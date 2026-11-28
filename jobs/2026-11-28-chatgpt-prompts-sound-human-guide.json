@@ -1,0 +1,268 @@
+{
+  "id": "2026-11-28-chatgpt-prompts-sound-human-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-11-28T13:40:00Z",
+  "story_time": "2026-11-28T13:40:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "OpenAI Help Center: Prompt engineering best practices for ChatGPT",
+      "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+    },
+    {
+      "name": "OpenAI Academy: Customizing ChatGPT",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/customizing-chatgpt"
+    }
+  ],
+  "caption": "Eight ChatGPT prompts that make its writing sound like you, built on OpenAI's own prompting tips.\nThe trick: paste your own writing and ask it to copy your style.\nThe full guide is on neurafeedai.com.\n\nDo you edit ChatGPT's drafts or send them as they are?\n\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI Help Center · Photo: 9to5Mac",
+  "threads_text": "ChatGPT sounds like ChatGPT because vague prompts make it guess. OpenAI's own tip: paste your writing, ask it to describe your style, then ask it to write in that style. Do you edit ChatGPT's drafts or send them as they are?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "8 ChatGPT prompts that make it *sound like you*",
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": [
+          "https://media.thenextweb.com/2026/09/openai-logo-smartphone-laptop-zac-wolff-unsplash.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        {
+          "url": "assets/logos/openai.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Name the *reader*",
+      "paras": [
+        "Say who reads it and how it should feel.",
+        "Plain tone words work best."
+      ],
+      "prompt": "Write a short email to [who]. Tone: friendly and direct, like a coworker. Short sentences, plain words."
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Let it *learn your style*",
+      "paras": [
+        "Paste real messages you sent.",
+        "OpenAI suggests exactly this."
+      ],
+      "prompt": "Here is my writing: \"\"\"[paste]\"\"\" Summarize my tone and style: word choice, sentence length, formality."
+    },
+    {
+      "kind": "prompt",
+      "heading": "3. Write *like me*",
+      "paras": [
+        "Run it in the same chat.",
+        "It reuses the style summary."
+      ],
+      "prompt": "Now write [the new piece] in my style, matching my tone, pacing and structure. No phrases I never use."
+    },
+    {
+      "kind": "prompt",
+      "heading": "4. Fix a *stiff draft*",
+      "paras": [
+        "Tell it what to keep.",
+        "Not only what to change."
+      ],
+      "prompt": "Rewrite this so it sounds like a person talking. Keep every fact, cut filler, use contractions. \"\"\"[draft]\"\"\""
+    },
+    {
+      "kind": "prompt",
+      "heading": "5. Save it in *Personalize*",
+      "paras": [
+        "Profile, then Personalize.",
+        "Every new chat starts with it."
+      ],
+      "prompt": "Paste your style summary from prompt 2 into Custom Instructions."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to the AI tools you already use."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "ChatGPT prompts to make writing sound human: 8 to copy",
+    "dek": "Eight copy and paste prompts, built on OpenAI's own prompting tips, that make ChatGPT write in your tone instead of its own, plus the settings that keep that style across chats.",
+    "summary": "Eight ChatGPT prompts that make drafts sound like a person: name the reader and tone, let ChatGPT learn your style from samples, rewrite stiff text and edit in steps. Custom Instructions, memory and project instructions keep the style in every new chat.",
+    "seo_title": "ChatGPT prompts to make writing sound human: 8 to copy",
+    "seo_description": "8 ChatGPT prompts to make writing sound human: set tone and reader, teach it your style from samples, fix stiff drafts, and save it in Custom Instructions.",
+    "answer_summary": "Tell ChatGPT who the reader is and name the tone in plain words, paste samples of your own writing and ask it to describe and then copy your style, and save that style in Custom Instructions under Personalize so every chat uses it.",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "Prompts",
+      "Writing",
+      "Guides"
+    ],
+    "hero_alt": "The ChatGPT app icon on a dark background.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "ChatGPT prompts to make writing sound human work best when they tell the model exactly how you sound, not just that you want it to sound natural. OpenAI's own help page on prompting says ChatGPT responds better to clear, specific prompts with enough context, and suggests naming the tone you want with plain adjectives like formal, informal, friendly, professional, humorous or serious.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI's Academy page on customizing ChatGPT goes a step further. It says you can paste samples of your own writing, ask ChatGPT to describe your tone and style, and then ask it to mirror that style in a new draft. The prompts below are built on those two pages.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "One honest note first. No prompt makes ChatGPT write like you every time. It gets you closer, and the last ten percent is your own edit: read the draft out loud and cut every line you would never say."
+      },
+      {
+        "kind": "heading",
+        "text": "Why ChatGPT writing sounds like ChatGPT"
+      },
+      {
+        "kind": "analysis",
+        "text": "A vague request gets a generic answer. If you only say \"write an email to my landlord\", ChatGPT has to guess the reader, the mood and your voice, so it falls back on safe, polished, slightly stiff wording. Every detail you add removes one guess."
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI's help page lists four techniques that matter here: give ChatGPT a role or persona, separate your text from your instructions with delimiters such as triple quotes, break the task into steps, and show examples of the result you want. It also recommends starting with a first prompt, reading the answer and refining the prompt instead of expecting a perfect draft on the first try.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "ChatGPT prompts to make writing sound human"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Name the reader and the tone",
+        "text": "Write a short email to [who], who [what they know or care about]. Tone: friendly and direct, like a coworker, not a press release. Use short sentences and plain words. Say what I need in the first line."
+      },
+      {
+        "kind": "analysis",
+        "text": "This is the persona and tone advice from OpenAI's help page in one line. Naming the reader matters as much as naming the tone: a note to your manager and a note to a friend should not sound the same."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Let it learn your style",
+        "text": "Here are three things I wrote: \"\"\"[paste your writing]\"\"\" Summarize my tone and style, including word choice, sentence length and level of formality. Keep the summary to five bullet points."
+      },
+      {
+        "kind": "fact",
+        "text": "This comes almost word for word from OpenAI's Academy page, which suggests asking ChatGPT to summarize your tone and style from samples you paste. The triple quotes are the delimiter trick from the help page: they tell ChatGPT where your writing starts and stops.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Write in that style",
+        "text": "Now write [the new piece] in my style, matching the tone, pacing and structure of my samples so it reads like I wrote it. Do not add phrases I never use."
+      },
+      {
+        "kind": "analysis",
+        "text": "Run this right after Prompt 2, in the same chat, so the style summary is still there. Paste real writing, like emails or messages you sent, not your most formal work, or you will get your most formal voice back."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Rewrite a stiff draft",
+        "text": "Rewrite the text in triple quotes so it sounds like a person talking. Keep every fact. Cut filler and buzzwords, use contractions, vary sentence length, and keep it as short as it can be. \"\"\"[paste draft]\"\"\""
+      },
+      {
+        "kind": "tip",
+        "text": "Tell ChatGPT what to keep, not only what to change. \"Keep every fact\" stops it from smoothing away the details that make the text yours."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Edit in steps",
+        "text": "You are given text in triple quotes. Step 1: list the sentences that sound robotic or overly formal. Step 2: explain in a few words why each one sounds that way. Step 3: rewrite only those sentences. \"\"\"[paste text]\"\"\""
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI's help page shows the same structure for editing: a prompt that asks ChatGPT to read the text, give feedback on grammar and structure, and then rewrite it with the edits. Splitting the work into steps lets you see what it changed and why, instead of getting a whole new text you have to check line by line.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 6: Show one example",
+        "text": "Here is a message I like: \"\"\"[paste example]\"\"\" Write a new one about [topic] with the same length, tone and structure."
+      },
+      {
+        "kind": "fact",
+        "text": "This is what OpenAI calls one-shot prompting: a single example helps the model infer the pattern, style or type of response you expect. If one example is not enough, add two or three. That is few-shot prompting.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 7: Adjust for a different audience",
+        "text": "Recreate this style, but adjust it slightly for [a different audience, for example my boss instead of my team]. Keep it sounding like me."
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI's Academy page gives a version of this prompt for the same voice aimed at a different audience, such as executives versus frontline staff.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 8: Ask for options, then pick",
+        "text": "Give me three versions of this opening line: one casual, one warm, one blunt. Keep each under 20 words."
+      },
+      {
+        "kind": "analysis",
+        "text": "Choosing between three short options is faster than fixing one long draft, and the version you pick tells ChatGPT more about your taste than any description."
+      },
+      {
+        "kind": "heading",
+        "text": "Make the style stick across chats"
+      },
+      {
+        "kind": "step",
+        "title": "1. Put your style in Custom Instructions",
+        "text": "OpenAI's Academy page says Custom Instructions let you set preferences on tone, level of detail and areas of focus, and that you set them by going to your profile and clicking Personalize. Paste the five bullet style summary from Prompt 2 there, so every new chat starts with it."
+      },
+      {
+        "kind": "step",
+        "title": "2. Turn on memory",
+        "text": "The same page suggests enabling memory so ChatGPT can remember your style preferences and reuse them across conversations, such as preferred formats, terminology or audiences."
+      },
+      {
+        "kind": "step",
+        "title": "3. Use project instructions for one kind of writing",
+        "text": "If you write in two voices, for example work updates and a personal blog, the Academy page says you can set project instructions that define the style and tone for a specific body of work. Make one project per voice."
+      },
+      {
+        "kind": "step",
+        "title": "4. Adjust in the chat for one-off changes",
+        "text": "For a single message that needs a different tone, just say so in the chat. The Academy page lists this as the third level of control, after your settings and your projects."
+      },
+      {
+        "kind": "heading",
+        "text": "What these prompts will not do"
+      },
+      {
+        "kind": "analysis",
+        "text": "They will not make ChatGPT know facts about your life, so check every detail it adds. They will not guarantee that a text passes an AI detector, and they are not a way to hand in work as your own where AI use is not allowed. What they do is cut the editing time between a generic draft and something you would actually send."
+      },
+      {
+        "kind": "tip",
+        "text": "Keep your best prompts and your style summary in a note. Rebuilding them every time is where most of the time goes."
+      }
+    ]
+  }
+}

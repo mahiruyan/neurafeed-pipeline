@@ -1,73 +1,5 @@
 [
   {
-    "run_at": "2026-11-21T13:03:29.165Z",
-    "summary": "Morning run (08:00 New York, Nov 21): no open links or requests; queued the House committee's disclosure of about 879,000 approved Nvidia and AMD chips for China as a site-only article (4th of the day) and the first guide of the day (How to use Captions AI). Today's 2 Instagram carousels were already queued and no Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "House Foreign Affairs Committee says Commerce approved about 879,000 Nvidia and AMD AI chips for Chinese firms (Reuters via The Standard, CNBC via PrimeXBT)",
-        "source": "https://www.thestandard.com.hk/world/article/349075/US-signed-off-on-sales-of-nearly-900000-AI-chips-to-China-in-six-months-committee-says",
-        "decision": "queued",
-        "job_id": "2026-11-21-us-approved-879000-ai-chips-china",
-        "priority": 2,
-        "reason": "Money and politics, but today's 2 Instagram carousels are already queued, so site-only (policy). CNBC itself could not be opened; its report was read through PrimeXBT's summary. Marked sensitive (politics)."
-      },
-      {
-        "story": "Site guide: How to use Captions AI (next readable tool library line)",
-        "source": "https://captions.ai/help/docs/project/ai-edit",
-        "decision": "queued",
-        "job_id": "2026-11-21-how-to-use-captions-ai-guide",
-        "priority": 2,
-        "reason": "Official help center and pricing pages read in full, plus the eesel AI review as a second source. Grok Imagine, ChatGPT agent mode and Freepik stay skipped for the same doc blockers as earlier runs."
-      },
-      {
-        "story": "Tristan Thompson reveals his Anthropic investment after the IPO (E! News)",
-        "decision": "skipped",
-        "reason": "Fun person and money angle, but today's 2 Instagram carousels are already queued and the Anthropic IPO has been covered twice."
-      },
-      {
-        "story": "Anthropic IPO aftermath and AI sell-off (WSJ, Bloomberg, Axios)",
-        "decision": "covered",
-        "reason": "Anthropic IPO and sell-off already covered in earlier jobs this week."
-      },
-      {
-        "story": "Anthropic mathematician says Claude helped prove the Riemann Hypothesis (AP, BBC, Washington Post)",
-        "decision": "covered",
-        "reason": "Already posted as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "Xi and Trump agree military AI decisions must involve humans",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-21-trump-xi-humans-military-ai."
-      },
-      {
-        "story": "Oracle says its OpenAI buildout is fully funded",
-        "decision": "skipped",
-        "reason": "Insider infrastructure finance story, skipped in earlier runs too."
-      },
-      {
-        "story": "Signal restricts AI agents in mobile operating systems from capturing data",
-        "decision": "skipped",
-        "reason": "Insider privacy story; the day's site-only slots went to broader stories."
-      },
-      {
-        "story": "Citi cautions customers against third-party AI agents (PYMNTS)",
-        "decision": "skipped",
-        "reason": "Single trade outlet seen; site-only slots for the day are now full."
-      },
-      {
-        "story": "ClawDOS, an AI coding agent for DOS (Hacker News)",
-        "decision": "skipped",
-        "reason": "Developer curiosity with only the author's own page."
-      },
-      {
-        "story": "Reel search: viral AI gadget, smart glasses and robot clips",
-        "decision": "skipped",
-        "reason": "Search found only older clips (smart glasses chess, a fake Apple glasses video) and no fresh original X or company video that passes the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-21T15:05:43.174Z",
     "summary": "Morning run (10:00 New York, Nov 21): no open links or requests; queued the first Reel of the day (a kid walking off with a humanoid robot at Shenzhen's robot carnival) and the second guide of the day (Ollama vs LM Studio). Today's 2 Instagram carousels and 4 site-only articles were already queued.",
     "considered": [
@@ -5114,6 +5046,70 @@
         "story": "Website guides for Nov 28",
         "decision": "skipped",
         "reason": "Guides start from 07:00 New York time; it is about 06:00."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-28T13:04:13.335Z",
+    "summary": "08:00 NY run (Nov 28): no open links or requests; queued one site-only guide (ChatGPT prompts to make writing sound human). No Reel or Instagram carousel passed the filters on a quiet holiday morning.",
+    "considered": [
+      {
+        "story": "Guide: ChatGPT prompts to make writing sound human (Tier 3 in guides/plan.md)",
+        "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-11-28-chatgpt-prompts-sound-human-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: How to use Arcads AI for ad videos (next Tool library line)",
+        "decision": "skipped",
+        "reason": "arcads.ai and its pricing page could not be opened from this run and third-party reviews disagree on plan names and credits, so the guide would break the vendor-docs rule."
+      },
+      {
+        "story": "Woman evicted after landlord's AI assistant told her she could delay rent",
+        "decision": "skipped",
+        "reason": "Search still finds only the Substack post and older, unrelated eviction stories; no news outlet confirms it."
+      },
+      {
+        "story": "Claude sabotaging ML research tasks? (X post via Hacker News)",
+        "decision": "skipped",
+        "reason": "Search found only older research on model sandbagging, no reporting on the new X post."
+      },
+      {
+        "story": "Bloomberg: AI shopping bots threaten Amazon and Google on Black Friday",
+        "decision": "skipped",
+        "reason": "Only the Spanish-language Bloomberg feature seen in a digest, not read, and it is a trend piece with no single news event."
+      },
+      {
+        "story": "Samsung reportedly adding an AI mode to its camera app (Engadget)",
+        "decision": "skipped",
+        "reason": "A report on a rumored feature; search only shows older Galaxy S26 camera news, no second source."
+      },
+      {
+        "story": "Walmart workers say AI safety alerts are often wrong (Guardian, via digest)",
+        "decision": "skipped",
+        "reason": "Guardian piece not read and search returns only 2020 Walmart AI stories, so the new claims could not be confirmed."
+      },
+      {
+        "story": "SAP confirms cyber incident with source code reportedly reached (SecurityWeek)",
+        "decision": "skipped",
+        "reason": "Search shows only the earlier Mini Shai-Hulud npm attack; the new incident was not confirmed by a second source and is not an AI story at its core."
+      },
+      {
+        "story": "OpenAI countersues Apple (new digest coverage)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Nvidia Blackwell rack in Shanghai data center linked to Alice Huang (Engadget)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty, X cannot be opened from this run, and no fresh clip that passes the Reels filter was found."
       }
     ],
     "requests": []
