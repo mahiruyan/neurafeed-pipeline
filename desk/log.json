@@ -5120,5 +5120,72 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-11-28T21:02:57.392Z",
+    "summary": "16:00 NY run (Nov 28): no open links or requests; queued one site-only guide (ChatGPT error in message stream) and one site-only article (Cambridge study: human teachers beat an AI tutor at hard math). Both Instagram carousels for today were already queued; no Reel found.",
+    "considered": [
+      {
+        "story": "Guide: ChatGPT error in message stream (Tier 4 in guides/plan.md)",
+        "source": "https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages",
+        "decision": "queued",
+        "job_id": "2026-11-28-chatgpt-error-in-message-stream-guide",
+        "priority": 2
+      },
+      {
+        "story": "Cambridge study: human teachers beat the AI tutor Khanmigo Lite on hard math (BBC)",
+        "source": "https://www.yahoo.com/news/world/articles/human-tutors-beat-ai-difficult-162356000.html",
+        "decision": "queued",
+        "job_id": "2026-11-28-cambridge-teachers-beat-ai-tutor-maths",
+        "priority": 2,
+        "reason": "An everyone story, but both Instagram carousels for today are already queued, so it is site-only."
+      },
+      {
+        "story": "Second guide for this run: Claude Code alternatives or ChatGPT image limit",
+        "decision": "skipped",
+        "reason": "Needs several vendor doc pages (or OpenAI's image FAQ, which failed before) and there was no time left to read them this run; next run."
+      },
+      {
+        "story": "Guide: ChatGPT Atlas and Sora lines in guides/plan.md",
+        "decision": "skipped",
+        "reason": "Earlier runs found Atlas shut down and Sora shelved, so a how-to would be wrong."
+      },
+      {
+        "story": "OpenAI countersues Apple (new TechCrunch coverage)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Saudi engineer accused of bugging OpenAI released on $1 million bond (WSJ)",
+        "decision": "skipped",
+        "reason": "WSJ is paywalled and earlier runs could not load other coverage, so no two sources I could read."
+      },
+      {
+        "story": "Google adds a text box to Gemini Live",
+        "decision": "skipped",
+        "reason": "Small feature update, insider interest only."
+      },
+      {
+        "story": "OpenAI retires the Flex API tier",
+        "decision": "skipped",
+        "reason": "Developer pricing detail from a single blog, little interest for a broad audience."
+      },
+      {
+        "story": "US Army plans private AI data centers on military bases (Futurism)",
+        "decision": "skipped",
+        "reason": "Not read this run and no second source found."
+      },
+      {
+        "story": "Claude Code sabotage benchmarking blog (Hacker News)",
+        "decision": "skipped",
+        "reason": "A single personal blog post with no independent coverage."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty, X cannot be opened from this run, and no clip in today's stories passed the Which Reels travel filter."
+      }
+    ],
+    "requests": []
   }
 ]
