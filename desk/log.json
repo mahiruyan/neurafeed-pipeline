@@ -1,140 +1,5 @@
 [
   {
-    "run_at": "2026-11-21T17:08:56.214Z",
-    "summary": "Midday run (12:00 New York, Nov 21): no open links or requests; queued two Reels (ETH Zurich's AI driving a 5 ton John Deere loader on two wheels, and an AI fire nozzle in China soaking a food stall over flames on a sign) and the third guide of the day (How to use Qwen Code). Today's 2 Instagram carousels and 4 site-only articles were already queued.",
-    "considered": [
-      {
-        "story": "ETH Zurich AI balances and spins a 5 ton John Deere loader on two wheels (Science Robotics)",
-        "source": "https://x.com/WevolverApp/status/2122676099071009258",
-        "decision": "queued",
-        "job_id": "2026-11-21-ai-drives-5-ton-loader-two-wheels-reel",
-        "priority": 2,
-        "reason": "Hardware that looks impossible, readable with the sound off; confirmed by Interesting Engineering and Glitchwire."
-      },
-      {
-        "story": "AI fire nozzle at a Hebei ski resort keeps spraying animated flames on a food stall sign",
-        "source": "https://x.com/Osint613/status/2123693212019699840",
-        "decision": "queued",
-        "job_id": "2026-11-21-ai-fire-nozzle-sprays-sign-flames-reel",
-        "priority": 2,
-        "reason": "Strange AI behavior anyone would send to a friend; Sunday Guardian and Metro Mode confirm it, and the caption mentions the grill heat explanation."
-      },
-      {
-        "story": "Guide: How to use Qwen Code (next tool library line; Gemini Gems already has a guide, Grok Imagine, ChatGPT agent mode and Freepik still blocked)",
-        "decision": "queued",
-        "job_id": "2026-11-21-how-to-use-qwen-code-guide",
-        "priority": 2,
-        "reason": "Built from the official README, auth docs and Alibaba Cloud pages plus Decrypt; chat.qwen.ai could not be opened, so the guide covers Qwen Code only."
-      },
-      {
-        "story": "Driverless EV in Anhui tries to park itself 868 times overnight",
-        "source": "https://x.com/sustainme_in/status/2124073604543287410",
-        "decision": "skipped",
-        "reason": "Make and cause unconfirmed, and the owner may have triggered it for a contest; two strange China clips in one day is enough."
-      },
-      {
-        "story": "OpenAI models helped AMD optimize its next flagship GPU design",
-        "decision": "skipped",
-        "reason": "Insider chip news and today's 4 site-only articles are already queued."
-      },
-      {
-        "story": "Frostbite: a CPU architecture designed and verified by AI (Hacker News, 643 points)",
-        "source": "https://architectlabs.com/blog/frostbite",
-        "decision": "skipped",
-        "reason": "Developer interest only, and the site-only cap for today is reached."
-      },
-      {
-        "story": "Signal on restricting AI agents in mobile operating systems",
-        "source": "https://signal.org/blog/protecting-your-privacy/",
-        "decision": "skipped",
-        "reason": "Policy blog post with no new event; site-only cap reached."
-      },
-      {
-        "story": "Nasdaq erases 2026 gains as AI sell-off hits Anthropic's second day",
-        "decision": "covered",
-        "reason": "Market slide already covered by today's Anthropic and Nvidia jobs; today's 2 carousels are used."
-      },
-      {
-        "story": "Google Duplex now calls businesses for you in Gemini",
-        "source": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
-        "decision": "skipped",
-        "reason": "Research blog explainer of an existing feature, not new news."
-      },
-      {
-        "story": "John Deere acquires Orchard Robotics",
-        "decision": "skipped",
-        "reason": "Small undisclosed deal with little US consumer interest."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-21T18:59:16.738Z",
-    "summary": "Afternoon run (14:00 New York, Nov 21): no open links or requests; queued the fourth guide of the day (Cursor limits explained, new X Subscription tiers vs legacy plans). Today's 2 Instagram carousels and 4 site-only articles were already queued, no new priority 1 story, and no fresh Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "Site guide: Cursor limits explained (guides/plan.md Tier 4 'cursor limits')",
-        "source": "https://cursor.com/help/models-and-usage/usage-limits",
-        "decision": "queued",
-        "job_id": "2026-11-21-cursor-limits-plans-guide",
-        "priority": 2,
-        "reason": "Built from Cursor's Models and Pricing, usage limits and legacy pricing docs plus TechCrunch; covers the new X Subscription tiers, the weekly pool shared with Grok and legacy Pro limits."
-      },
-      {
-        "story": "Guide plan lines for ChatGPT Atlas, Sora, Grok Imagine and DeepSeek vs ChatGPT",
-        "decision": "skipped",
-        "reason": "Same reasons as earlier runs: Atlas and Sora were retired, no official Grok Imagine help page, DeepSeek docs could not be read."
-      },
-      {
-        "story": "Gemini adds AI-generated GIFs, also for free users (Neowin)",
-        "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMG0wdWZ2ZW9xZkxVdVItNk16a2xCc1NnS2lTSG16ZFFPeVd",
-        "decision": "skipped",
-        "reason": "Small feature news and today's 4 site-only articles are already queued."
-      },
-      {
-        "story": "How Jensen Huang made humiliation routine at Nvidia (New York Times)",
-        "decision": "skipped",
-        "reason": "Strong person story, but today's 2 Instagram carousels are already queued; a candidate for tomorrow if more coverage appears."
-      },
-      {
-        "story": "AI companies make concessions to publishers (Axios)",
-        "decision": "skipped",
-        "reason": "Industry deal story for insiders, and the site-only cap for today is reached."
-      },
-      {
-        "story": "Musk calls Gemini 4 Neon 'a banger' (TIKR)",
-        "decision": "covered",
-        "reason": "Gemini 4 Neon launch already covered as 2026-11-18-gemini-4-neon-fourth-model; a single remark adds little."
-      },
-      {
-        "story": "Oracle says its OpenAI contract is fully funded",
-        "decision": "skipped",
-        "reason": "Insider infrastructure finance story, skipped in earlier runs too."
-      },
-      {
-        "story": "TechCrunch: selling an AI version of your face to a microdrama startup",
-        "decision": "skipped",
-        "reason": "Feature piece with no single new event; carousel and site-only slots are full."
-      },
-      {
-        "story": "California teenager's homemade AI flagged 1.5 million flickering objects in NASA data",
-        "decision": "skipped",
-        "reason": "Only one outlet seen in leads and today's site-only slots are full."
-      },
-      {
-        "story": "Anthropic mathematician says Claude helped prove the Riemann Hypothesis (Guardian, Le Monde)",
-        "decision": "covered",
-        "reason": "Already posted as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "Reel search: viral robot, smart glasses and gadget clips of November 20 and 21",
-        "decision": "skipped",
-        "reason": "Searches found only older or YouTube-only clips and fact-checks of old videos; nothing fresh on X passed the Which Reels travel filter, and 3 Reels are already queued today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-21T21:04:48.603Z",
     "summary": "Late afternoon run (16:00 New York, Nov 21): no open links or requests; queued the fifth and sixth guides of the day (Descript, HeyGen). Today's 2 Instagram carousels and 4 site-only articles were already queued, no new priority 1 story, and no fresh Reel video passed the filter.",
     "considered": [
@@ -5185,6 +5050,73 @@
         "story": "Reel videos (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no company clip passing the Reel filter was found."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-28T19:00:45.322Z",
+    "summary": "14:00 NY run (Nov 28): no open links or requests; nothing queued. Both Instagram carousels for today are already queued, and the pages needed for a guide and a site-only article could not be opened this run.",
+    "considered": [
+      {
+        "story": "Guide: How to use ChatPDF for free (next Tool library line)",
+        "source": "https://www.chatpdf.com/",
+        "decision": "skipped",
+        "reason": "ChatPDF's own site, pricing and FAQ pages could not be opened, and the guide rules need the vendor's docs; the only readable sources were a 2024 Fast Company piece and an undated Windows Report article."
+      },
+      {
+        "story": "Saudi national in OpenAI bugging case released on $1 million bond (CNBC, WSJ)",
+        "source": "https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html",
+        "decision": "skipped",
+        "reason": "Good site-only follow-up to our earlier bugging posts, but CNBC, Quartz and the other articles all failed to load, so there were no sources I could read."
+      },
+      {
+        "story": "Bill Gates says AI coding, starting with Claude Code, beats every human",
+        "source": "https://www.analyticsinsight.net/news/bill-gates-says-tech-has-truly-stunned-him-only-3-times-in-his-life-latest-was-now",
+        "decision": "skipped",
+        "reason": "Only secondhand write-ups found, no original interview or second solid outlet, and the Instagram carousel cap for today is already reached."
+      },
+      {
+        "story": "Anthropic worker claims to have solved a Holy Grail math problem with AI",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-24-claude-vp-vnp-proof-unchecked."
+      },
+      {
+        "story": "OpenAI countersues Apple (new TechCrunch coverage)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Tim Sweeney: silently degrading the model is sabotage (Hacker News)",
+        "decision": "covered",
+        "reason": "Sweeney's Claude criticism already covered as 2026-11-26-tim-sweeney-claude-garbage."
+      },
+      {
+        "story": "Claude Code sabotage: preliminary benchmarking (blog on Hacker News)",
+        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "decision": "skipped",
+        "reason": "A single personal blog post with no independent coverage; developer-only interest."
+      },
+      {
+        "story": "Malicious GGUF models on Hugging Face reached 2,400 victims",
+        "source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "decision": "skipped",
+        "reason": "Only a security vendor blog, no independent second source found."
+      },
+      {
+        "story": "Lenovo preloads ChatGPT on Windows 11 PCs with Business credits",
+        "decision": "skipped",
+        "reason": "Minor partner deal, little interest for a broad audience."
+      },
+      {
+        "story": "Google adds a text box to Gemini Live",
+        "decision": "skipped",
+        "reason": "Small feature update, insider interest only."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and no clip in today's stories passed the Which Reels travel filter."
       }
     ],
     "requests": []
