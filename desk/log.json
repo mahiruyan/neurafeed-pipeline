@@ -1,67 +1,5 @@
 [
   {
-    "run_at": "2026-11-21T15:05:43.174Z",
-    "summary": "Morning run (10:00 New York, Nov 21): no open links or requests; queued the first Reel of the day (a kid walking off with a humanoid robot at Shenzhen's robot carnival) and the second guide of the day (Ollama vs LM Studio). Today's 2 Instagram carousels and 4 site-only articles were already queued.",
-    "considered": [
-      {
-        "story": "A boy at the Shenzhen APEC Robot Carnival takes a humanoid robot by the hand and walks off with it (X clip by @Annie_0605, Sunday Guardian, CGTN)",
-        "source": "https://x.com/Annie_0605/status/2123214036217278695",
-        "decision": "queued",
-        "job_id": "2026-11-21-kid-walks-off-with-humanoid-robot-reel",
-        "priority": 2
-      },
-      {
-        "story": "Site guide: Ollama vs LM Studio (guides/plan.md Tier 2, next usable line)",
-        "source": "https://lmstudio.ai/docs/app",
-        "decision": "queued",
-        "job_id": "2026-11-21-ollama-vs-lm-studio-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide plan lines DeepSeek vs ChatGPT, Midjourney vs Nano Banana, NotebookLM vs Gemini",
-        "decision": "skipped",
-        "reason": "DeepSeek docs could not be read before, and the Gemini help pages were cited by guides in the last 72 hours, so those guides would be dropped as duplicates."
-      },
-      {
-        "story": "OpenAI says its models improved AMD's next GPU design by up to 14% (PC Gamer, Tom's Hardware)",
-        "decision": "skipped",
-        "reason": "Insider chip engineering story, skipped in earlier runs too, and today's 4 site-only slots are full."
-      },
-      {
-        "story": "Trump rejects 'globalist regulation' of AI at APEC (Yahoo)",
-        "decision": "skipped",
-        "reason": "Today's 2 Instagram carousels are used and the APEC AI angle is already covered by the Trump and Xi military AI post."
-      },
-      {
-        "story": "Robots serve ice cream and coffee in Shenzhen (Euronews)",
-        "source": "https://www.euronews.com/video/2026/11/18/robots-serve-ice-cream-and-coffee-in-chinas-tech-hub",
-        "decision": "skipped",
-        "reason": "Plain service robot footage with no original social post; the robot carnival clip is the stronger Reel."
-      },
-      {
-        "story": "Walmart's Sparky shopping agent usage doubles (AIM Media House)",
-        "decision": "skipped",
-        "reason": "Retail insider story from one trade outlet; site-only slots full."
-      },
-      {
-        "story": "Anthropic mathematician says Claude helped prove the Riemann Hypothesis",
-        "decision": "covered",
-        "reason": "Already posted as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "US approved about 879,000 Nvidia and AMD chips for Chinese firms",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-21-us-approved-879000-ai-chips-china."
-      },
-      {
-        "story": "Reel search: other viral smart glasses, gadget and robot clips",
-        "decision": "skipped",
-        "reason": "Search found only older clips (smart glasses chess, a Russian robot falling) and no fresh original video."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-21T17:08:56.214Z",
     "summary": "Midday run (12:00 New York, Nov 21): no open links or requests; queued two Reels (ETH Zurich's AI driving a 5 ton John Deere loader on two wheels, and an AI fire nozzle in China soaking a food stall over flames on a sign) and the third guide of the day (How to use Qwen Code). Today's 2 Instagram carousels and 4 site-only articles were already queued.",
     "considered": [
@@ -5110,6 +5048,72 @@
         "story": "Reel videos (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads are empty, X cannot be opened from this run, and no fresh clip that passes the Reels filter was found."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-28T15:06:13.406Z",
+    "summary": "10:00 NY run (Nov 28): no open links or requests; queued one Instagram carousel (and article) on Macquarie Dictionary naming \"pervert glasses\" its 2026 word of the year. No Reel and no guide: vendor doc pages for the next guide lines could not be opened this run.",
+    "considered": [
+      {
+        "story": "Macquarie Dictionary names \"pervert glasses\" (camera smart glasses like Meta's) its 2026 word of the year",
+        "source": "https://www.macquariedictionary.com.au/macquarie-dictionary-word-of-the-year-for-2026/",
+        "decision": "queued",
+        "job_id": "2026-11-28-pervert-glasses-word-of-the-year",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Claude Code alternatives (Tier 5 in guides/plan.md)",
+        "decision": "skipped",
+        "reason": "GitHub, Aider and Claude docs pages could not be opened from this run, so there were no vendor facts to write from; next run."
+      },
+      {
+        "story": "Guide: How to use Hailuo AI for free (next Tool library line)",
+        "decision": "skipped",
+        "reason": "Search found only third-party reviews, no Hailuo help page or official pricing doc, so the guide would break the vendor-docs rule."
+      },
+      {
+        "story": "Guide: ChatPDF and Arcads AI (Tool library)",
+        "decision": "skipped",
+        "reason": "Vendor pages were unreadable in earlier runs and new page fetches failed this run."
+      },
+      {
+        "story": "UK courts flooded with AI-written statements and fake case citations (Bureau of Investigative Journalism)",
+        "source": "https://www.thebureauinvestigates.com/stories/2026-11-26-ai-is-throwing-the-court-system-into-disarray",
+        "decision": "skipped",
+        "reason": "Not read this run and search shows mostly older stories on the same theme, so no second source for the new findings."
+      },
+      {
+        "story": "Suspect leaves video of his own face on stolen Ray-Ban Meta glasses (CTV Barrie)",
+        "source": "https://www.ctvnews.ca/barrie/article/watch-suspects-leaves-video-of-his-face-on-ray-ban-meta-smart-glasses/",
+        "decision": "skipped",
+        "reason": "Only CTV covers it, the article body and video could not be read, and it is a small local Canadian theft."
+      },
+      {
+        "story": "The Chicks and Suno identity lawsuit",
+        "decision": "skipped",
+        "reason": "Search still shows only the older Isbell and Lowery class action coverage, no confirmed report on The Chicks joining."
+      },
+      {
+        "story": "Dutch regulator urges people not to buy AI smart glasses (TechRadar, via Particle)",
+        "decision": "skipped",
+        "reason": "TechRadar could not be opened, so the Dutch regulator detail was left out of the glasses carousel."
+      },
+      {
+        "story": "Neuralink wins FDA approval for pivotal trial",
+        "decision": "skipped",
+        "reason": "Seen only as a digest line from November 25, health story, and Neuralink already had a Reel on November 23."
+      },
+      {
+        "story": "OpenAI countersues Apple (new coverage)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty, X cannot be opened from this run, and no clip passing the Reels filter was found."
       }
     ],
     "requests": []
