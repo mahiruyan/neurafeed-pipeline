@@ -5117,5 +5117,76 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-11-28T17:02:45.012Z",
+    "summary": "12:00 NY run (Nov 28): no open links or requests; queued one site-only article on GPT-6.2 Astra naming the artist of an 1808 Yale sketchbook. Both Instagram carousels for today are already queued; no Reel and no guide (pages could not be read).",
+    "considered": [
+      {
+        "story": "Historian Mark Humphries says GPT-6.2 Astra named the artist of an anonymous 1808 Yale sketchbook in 22 minutes",
+        "source": "https://madrobot.blog/2026/11/27/gpt-6-2-astra-yale-1808-sketchbook-artist/",
+        "decision": "queued",
+        "job_id": "2026-11-28-gpt-astra-yale-sketchbook-artist",
+        "priority": 2
+      },
+      {
+        "story": "Guide: ChatGPT image limit (Tier 4 in guides/plan.md)",
+        "decision": "skipped",
+        "reason": "OpenAI's image FAQ could not be opened and the readable Free plan FAQ gives no numbers per plan, so the guide would rest on third-party blogs; next run."
+      },
+      {
+        "story": "Guide: ChatPDF, Hailuo AI, Arcads AI (Tool library)",
+        "decision": "skipped",
+        "reason": "Only third-party reviews found again, no vendor help pages could be read."
+      },
+      {
+        "story": "Woman evicted after landlord's AI assistant told her she could delay rent (Hacker News)",
+        "source": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+        "decision": "skipped",
+        "reason": "The post could not be opened and search found no news outlet reporting it."
+      },
+      {
+        "story": "Claude sabotaging ML research tasks (X post on Hacker News)",
+        "source": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+        "decision": "skipped",
+        "reason": "X cannot be opened from this run and no news coverage was found to confirm it."
+      },
+      {
+        "story": "States sue SpaceX and xAI over Grok sexual images",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-23-states-sue-spacex-grok-deepfakes."
+      },
+      {
+        "story": "OpenAI countersues Apple (more coverage)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Restricted NVIDIA chips at a data center linked to Alice Huang",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
+      },
+      {
+        "story": "Anthropic finishes first full week above its IPO price (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Stock move only, Bloomberg paywalled, and the IPO price drop was covered on November 24."
+      },
+      {
+        "story": "Samsung reportedly adding an AI mode to its camera app (Engadget)",
+        "decision": "skipped",
+        "reason": "A report, not a launch, and it was not read this run."
+      },
+      {
+        "story": "SAP confirms cyberattack, source code reportedly stolen",
+        "decision": "skipped",
+        "reason": "Security story with little AI angle for our audience."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no company clip passing the Reel filter was found."
+      }
+    ],
+    "requests": []
   }
 ]
