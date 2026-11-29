@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T15:07:06.994Z",
-    "summary": "Mid-morning run (10:30 New York, Nov 22): no open links or requests; both Instagram carousels for today were already queued, so this run added one Reel (Tau Robotics humanoid cooking a burger), one site-only article (Anthropic stock dipping to near its IPO price on day two) and the second website guide of the day (Kling vs Seedance).",
-    "considered": [
-      {
-        "story": "Tau Robotics humanoid robot cooks a burger and cleans up (uncut, 4x speed)",
-        "source": "https://x.com/alexkoch_ai/status/2122404327864348990",
-        "decision": "queued",
-        "job_id": "2026-11-22-tau-humanoid-robot-cooks-burger-reel",
-        "priority": 2
-      },
-      {
-        "story": "Anthropic stock falls to $83.15 on day two, 15 cents above its IPO price",
-        "source": "https://finance.yahoo.com/markets/stocks/articles/anthropic-slid-just-5-cents-164439785.html",
-        "decision": "queued",
-        "job_id": "2026-11-22-anthropic-stock-nears-ipo-price-day-two",
-        "priority": 2,
-        "reason": "A money story, but both Instagram carousels for today are used, so it runs as a site-only article. The debut itself was covered on Nov 19; this is the new day two reversal."
-      },
-      {
-        "story": "Guide: Kling vs Seedance (guides/plan.md Tier 2)",
-        "source": "https://kling.ai/feature/kling-4-ai-video-generation",
-        "decision": "queued",
-        "job_id": "2026-11-22-kling-vs-seedance-guide",
-        "priority": 2
-      },
-      {
-        "story": "OpenAI says new safeguards cut reasoning extraction attacks on GPT-6.2 Astra to 0.2%",
-        "decision": "skipped",
-        "reason": "Only a crypto blog in the leads and no OpenAI page found in this run; insider safety detail."
-      },
-      {
-        "story": "Google adds Target and grocery chains to Search and Gemini Connected Apps",
-        "decision": "skipped",
-        "reason": "Only an aggregator report found for the new partners; the Connected Apps launch itself is months old."
-      },
-      {
-        "story": "LinkerBot O30 hand applies cream to a human hand (Humanoid Daily)",
-        "decision": "skipped",
-        "reason": "YouTube-only clip, which our servers cannot download, and a lab demo with little share appeal."
-      },
-      {
-        "story": "HEXUAN robot band plays piano and violin at Chery conference",
-        "decision": "skipped",
-        "reason": "YouTube-only clip; corporate stage show."
-      },
-      {
-        "story": "Anthropic stock ends first week at $88.91",
-        "decision": "skipped",
-        "reason": "Weekly close came only from low-quality finance sites; the article uses Fortune's day two figures instead."
-      },
-      {
-        "story": "Gemini camera redesign on Android",
-        "decision": "skipped",
-        "reason": "Minor interface change with little reader interest."
-      },
-      {
-        "story": "Guide plan lines DeepSeek vs ChatGPT, Midjourney vs Nano Banana, NotebookLM vs Gemini",
-        "decision": "skipped",
-        "reason": "Same reasons as earlier runs: DeepSeek docs unreadable, Gemini help pages cited by guides in the last 72 hours."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T17:06:50.934Z",
     "summary": "Midday run (noon New York, Nov 22): no open links or requests; both Instagram carousels for today were already used, no Reel video that passes the filter was found on X, so this run added only the third website guide of the day (How to use Replit Agent).",
     "considered": [
@@ -5343,6 +5279,84 @@
         "story": "Claude Fable 5.2 unmasks anonymous ICML reviewers",
         "decision": "covered",
         "reason": "Already queued as 2026-11-29-ai-unmasks-anonymous-reviewers."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T17:05:43.735Z",
+    "summary": "12:00 New York run (Nov 29): queued 1 site-only guide (free ChatGPT alternatives). No open links or requests; today's 2 Instagram carousels and 4 site-only articles were already used, and X stayed unreadable, so no Reel could be checked.",
+    "considered": [
+      {
+        "story": "Guide: Free ChatGPT alternatives that are actually good (guides/plan.md Tier 5)",
+        "source": "https://claude.com/pricing",
+        "decision": "queued",
+        "job_id": "2026-11-29-free-chatgpt-alternatives-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: ChatGPT image limit per plan (Tier 4)",
+        "source": "https://chatgpt.com/pricing/",
+        "decision": "skipped",
+        "reason": "OpenAI's pages give no image numbers and the help article on image limits could not be opened, so the guide would be too thin."
+      },
+      {
+        "story": "Figure humanoids sort 28,000 packages in a 24 hour autonomous run",
+        "source": "https://interestingengineering.com/ai-robotics/figure-ai-humanoids-24-hour-autonomous-run",
+        "decision": "skipped",
+        "reason": "Would be the third Figure Reel in a week (Nov 24, Nov 27), an official demo with no surprising shot, and X could not be opened to find the clip."
+      },
+      {
+        "story": "Man's video call with four AI agents draws laughs (X trending)",
+        "source": "https://x.com/i/trending/2125639232286863612",
+        "decision": "skipped",
+        "reason": "Possible funny Reel, but X blocks fetching, so the clip, creator and date could not be checked."
+      },
+      {
+        "story": "Viral Optimus hammer video is AI-generated (AGTP on X)",
+        "source": "https://x.com/AGTPinsights/status/2125489728904462547",
+        "decision": "skipped",
+        "reason": "X page unreadable and it is a fake clip from Nov 25; nothing to verify it with."
+      },
+      {
+        "story": "Mathematicians pack the Royal Society over the flood of AI proofs (Guardian)",
+        "decision": "skipped",
+        "reason": "Good story but today's 2 carousels and 4 site-only articles are used; candidate for tomorrow if still fresh."
+      },
+      {
+        "story": "US Army opens nine bases to AI data center developers",
+        "decision": "skipped",
+        "reason": "Insider infrastructure news and today's site-only slots are full."
+      },
+      {
+        "story": "UK MP orders Anthropic to unredact METR safety report by Dec 4",
+        "decision": "skipped",
+        "reason": "Insider safety story; site-only slots are full today."
+      },
+      {
+        "story": "UBTech Walker S3 humanoid launch",
+        "decision": "skipped",
+        "reason": "Company spec claims, no video found that passes the Reels filter."
+      },
+      {
+        "story": "DeepSeekMath-V2 open-sourced with IMO gold level results",
+        "decision": "skipped",
+        "reason": "From Nov 27 and insider model news; site-only slots are full."
+      },
+      {
+        "story": "Musk says Google wants more SpaceX compute",
+        "decision": "skipped",
+        "reason": "Only a Musk post with no new numbers, skipped in an earlier run for the same reason."
+      },
+      {
+        "story": "Anthropic denies Claude sabotage",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X refuses fetching, so no clip could be checked against the Reels filter; the day still has no Reel."
       }
     ],
     "requests": []
