@@ -54,6 +54,16 @@ section overrides any post count in the run prompt. Every New York day:
 - Mahir's own links and requests are always made and are outside these counts.
 Never exceed 8 posts per day in total.
 
+## Follow test (2 weeks, from 2026-11-29, agreed with Mahir)
+
+Goal: turn views into followers. Over the last 50 days the account got about 15 follows a day and lost about 20.
+- Every caption (Reels and carousels) gets ONE follow reason before the follow line, the same wording
+  every time: "Every day: what happened in AI, in 60 seconds." Then "Follow @neurafeed.ai for daily AI news."
+- Every CTA slide `hook` names what the reader gets by following, tied to this story.
+- Mahir sends his own chosen links every day; make them first, as in "Links from Mahir".
+- Success after 14 days: more than 25 follows a day and net followers above 0. Check `check-instagram.yml`
+  (followers_count) on 2026-12-13. If not met, the desk says so in the desk log.
+
 ## Rules that must never be broken
 
 - Never write a job on your own that copies another account's post. Use the original source.
