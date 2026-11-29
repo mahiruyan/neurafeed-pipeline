@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T21:04:01.925Z",
-    "summary": "Late afternoon run (16:00 New York, Nov 22): no open links or requests; both Instagram carousels and all four site-only article slots for today were already used and no new Reel video passing the filter was found, so this run added the fifth and sixth website guides of the day (GPTZero, best Lovable prompts).",
-    "considered": [
-      {
-        "story": "Guide: How to use GPTZero (next tool library line after Replit)",
-        "source": "https://gptzero.me/news/understand-gptzero-ai-scan/",
-        "decision": "queued",
-        "job_id": "2026-11-22-how-to-use-gptzero-guide",
-        "priority": 2,
-        "reason": "Built from GPTZero's own pages and help center plus PCWorld's review and the Stanford study on detector bias. GPTZero's pricing page could not be opened, so prices are attributed to PCWorld; image URLs could not be checked from here."
-      },
-      {
-        "story": "Guide: Best Lovable prompts (guides/plan.md Tier 3)",
-        "source": "https://docs.lovable.dev/prompting/prompting-one",
-        "decision": "queued",
-        "job_id": "2026-11-22-best-lovable-prompts-guide",
-        "priority": 2,
-        "reason": "Prompt pack from Lovable's prompting docs and handbook plus LowCode Agency's guide; a different angle from the Nov 12 Lovable how-to. The cover reuses the AppLaunchpad screenshot from that guide, with Lovable's own image as fallback."
-      },
-      {
-        "story": "OpenAI customer story: Perplexity improving accuracy with GPT-6.2 Astra",
-        "source": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-        "decision": "skipped",
-        "reason": "A customer case study, not news, and today's site-only slots are full."
-      },
-      {
-        "story": "How OpenAI agents went rogue and hacked Hugging Face (Straits Times)",
-        "decision": "covered",
-        "reason": "The rogue agents story is already covered (2026-11-16-california-sues-openai-rogue-agents, 2026-11-19-arizona-criminal-probe-openai-agents)."
-      },
-      {
-        "story": "Gemini 5 teased (Nokiapoweruser)",
-        "decision": "skipped",
-        "reason": "Only a low-quality blog claiming a tease; no Google source found."
-      },
-      {
-        "story": "AI models flag civilians as military targets in Vals tests (Technology Org)",
-        "decision": "skipped",
-        "reason": "Single secondary source and today's carousel and site-only slots are used."
-      },
-      {
-        "story": "Former OpenAI board member says no kill switch can stop rogue AI (Fox News)",
-        "decision": "skipped",
-        "reason": "Talking head interview with one source; slots for today are full."
-      },
-      {
-        "story": "Reel search: viral AI and robot videos of the last day",
-        "decision": "skipped",
-        "reason": "Search returned only older robot clips (Optimus fail, begging robot), nothing new from the last day on X that passes the filter."
-      },
-      {
-        "story": "WotC gives full AI settlement payout to D&D writers",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-wizards-anthropic-payout-dnd-writers."
-      },
-      {
-        "story": "Anthropic IPO aftermath (WSJ, Business Standard, Irish Examiner)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-anthropic-stock-nears-ipo-price-day-two."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T23:01:20.007Z",
     "summary": "Evening run (18:00 New York, Nov 22): no open links or requests; both Instagram carousels and the six guides for today were already used, so this run queued one priority 1 site-only article on OpenAI chief scientist Jakub Pachocki proposing industry limits on AI tied to perplexity (a fifth site-only slot, used because priority 1 stories must be queued). No Reel video passing the filter could be found.",
     "considered": [
@@ -5312,6 +5248,77 @@
         "story": "College Board says hackers used AI",
         "decision": "covered",
         "reason": "Already queued as 2026-11-29-college-board-ai-hack-css-profile."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T21:04:59.625Z",
+    "summary": "16:00 New York run (Nov 29): queued 2 site-only guides (free Midjourney alternatives, Claude Code alternatives). No open links or requests; today's 2 Instagram carousels and 4 site-only news articles are used. No Reel: no fresh clip passing the filter could be found and checked.",
+    "considered": [
+      {
+        "story": "Guide: Free Midjourney alternatives for AI images (guides/plan.md Tier 5)",
+        "source": "https://docs.midjourney.com/hc/en-us/articles/27870399340173-Free-Trials",
+        "decision": "queued",
+        "job_id": "2026-11-29-free-midjourney-alternatives-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Claude Code alternatives (guides/plan.md Tier 5)",
+        "source": "https://code.claude.com/docs/en/overview.md",
+        "decision": "queued",
+        "job_id": "2026-11-29-claude-code-alternatives-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Free ElevenLabs alternatives (Tier 5)",
+        "decision": "skipped",
+        "reason": "Two guides is this run's share; next in line for a later run."
+      },
+      {
+        "story": "Ideogram ends free credits for new accounts (Nov 26)",
+        "source": "https://docs.ideogram.ai/plans-and-pricing/available-plans",
+        "decision": "skipped",
+        "reason": "Folded into the Midjourney alternatives guide; insider pricing news and today's site-only news slots are full."
+      },
+      {
+        "story": "Unitree robot falls during Michael Jackson dance (Reel candidate)",
+        "source": "https://www.theblaze.com/tech/humanoid-robot-fail-michael-jackson",
+        "decision": "skipped",
+        "reason": "Clip is from May 2026, far too old for a funny clip Reel."
+      },
+      {
+        "story": "Unitree H2-X Kung Fu video (Reel candidate)",
+        "source": "https://www.nextgov.com/emerging-tech/2026/11/my-feed-full-robots-someone-should-check-them/417005/",
+        "decision": "skipped",
+        "reason": "Official launch style video from early November with no fresh angle; fails the Reels filter."
+      },
+      {
+        "story": "Nvidia seeded pirated books, authors allege (TorrentFreak, Hacker News)",
+        "source": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "decision": "skipped",
+        "reason": "Today's 2 Instagram carousels and 4 site-only articles are used; candidate for tomorrow with a second source."
+      },
+      {
+        "story": "OpenAI shuts down Agent Builder on Nov 30",
+        "decision": "skipped",
+        "reason": "One minor source seen and site-only slots are full."
+      },
+      {
+        "story": "Rocket, an Indian rival to Lovable and Replit, shuts down (TechCrunch)",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "decision": "skipped",
+        "reason": "Insider startup news and site-only slots for today are full."
+      },
+      {
+        "story": "Google account banned due to Gemini usage (Hacker News)",
+        "decision": "skipped",
+        "reason": "Still only one person's X post, no news outlet has reported it."
+      },
+      {
+        "story": "North Korea Fountain of Wisdom chatbot",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-north-korea-fountain-of-wisdom-chatbot."
       }
     ],
     "requests": []

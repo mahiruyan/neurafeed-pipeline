@@ -1,0 +1,101 @@
+{
+  "id": "2026-11-29-claude-code-alternatives-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-11-29T21:40:00Z",
+  "story_time": "2026-11-29T21:40:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Claude Code Docs: Overview", "url": "https://code.claude.com/docs/en/overview.md" },
+    { "name": "OpenAI Codex README (GitHub)", "url": "https://cdn.jsdelivr.net/gh/openai/codex@main/README.md" },
+    { "name": "GitHub Docs: Plans for GitHub Copilot", "url": "https://docs.github.com/en/copilot/get-started/plans" },
+    { "name": "Jules Docs: Limits and Plans", "url": "https://jules.google/docs/usage-limits/" },
+    { "name": "Cursor Help: Pricing and plans", "url": "https://cursor.com/help/account-and-billing/pricing.md" },
+    { "name": "Google Developers Blog: Transitioning Gemini CLI to Antigravity CLI", "url": "https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/" },
+    { "name": "Gemini CLI: Plans", "url": "https://geminicli.com/plans/" }
+  ],
+  "caption": "Claude Code is not the only AI coding agent, and it needs a paid Claude plan or a Console account.\nCodex, GitHub Copilot, Jules and Cursor all do similar work, and three of them have a free tier.\nThe full guide with limits and install commands is on neurafeedai.com.\n\nWhich coding agent do you use?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, OpenAI, GitHub, Google, Cursor · Photo: Anthropic, OpenAI, Microsoft, Google, BuildMVPFast",
+  "threads_text": "Claude Code has real competition. Codex comes with ChatGPT Plus, Copilot Free gives 2,000 completions a month, Jules gives 15 free tasks a day and Cursor has a free plan. Which coding agent would you pick if Claude Code disappeared tomorrow?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "*Claude Code alternatives* worth trying, and which ones are free",
+      "image": {
+        "url": "https://claude.com/resources/articles/auto-mode-default-in-claude-code/opengraph-image/og",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://assets.claude.com/454390de9d9ccefb6082b7c2440c7547c1ec3964.webp"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Codex: *ChatGPT users*",
+      "paras": [
+        "OpenAI's Codex runs in the terminal, in VS Code and Cursor, as a desktop app and on the web.",
+        "Sign in with a ChatGPT Plus, Pro, Business, Edu or Enterprise plan, or use an API key."
+      ],
+      "image": { "url": "https://raw.githubusercontent.com/openai/codex/main/.github/codex-cli-splash.png", "credit": "OpenAI", "fit": "contain" }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Copilot: *free in VS Code*",
+      "paras": [
+        "GitHub Copilot Free gives 2,000 completions a month with automatic model choice.",
+        "Pro costs $10 a month and Pro+ $39. The cloud agent is for paid plans only."
+      ],
+      "image": { "url": "https://media.githubusercontent.com/media/microsoft/vscode-docs/main/docs/setup/images/copilot/copilot-signedout-sign-in.png", "credit": "Microsoft / VS Code Docs", "fit": "contain" }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Jules: *15 free tasks*",
+      "paras": [
+        "Google's coding agent Jules has a free tier of 15 tasks a day, with 3 running at once.",
+        "Google AI Pro raises it to 100 a day, Ultra to 300."
+      ],
+      "image": { "url": "https://jules.google/docs/_astro/plan.DIuDTol0_Z1vwymz.webp", "credit": "Google", "fit": "contain",
+        "fallback_urls": ["https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image_5_IoKAzOn.width-1300.png"] }
+    },
+    {
+      "kind": "card",
+      "heading": "4. Cursor: *an AI editor*",
+      "paras": [
+        "Cursor's Free plan includes Agent, Chat and Tab completions with Cursor's own models, at limited usage.",
+        "Paid plans start with Plus at $8 a month. Premium is $30."
+      ],
+      "image": { "url": "https://www.buildmvpfast.com/images/blog/cursor-x-subscription-pricing-coding-bill-2026/cursor-x-subscription-pricing.webp", "credit": "BuildMVPFast", "fit": "contain" }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to the AI coding tools developers actually use."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Claude Code alternatives: Codex, Copilot, Jules and Cursor compared",
+    "dek": "Four AI coding agents do much of what Claude Code does. Three of them have a free tier, and each one fits a different way of working.",
+    "summary": "Claude Code needs a Claude subscription or an Anthropic Console account. OpenAI Codex comes with paid ChatGPT plans, GitHub Copilot Free offers 2,000 completions a month, Google's Jules gives 15 free tasks a day and Cursor has a Free plan with limited usage.",
+    "seo_title": "Claude Code alternatives: Codex, Copilot, Jules and Cursor",
+    "seo_description": "Claude Code alternatives compared: Codex, GitHub Copilot, Jules and Cursor, where each one runs, their free tiers, paid prices and how to install them.",
+    "answer_summary": "The main Claude Code alternatives are OpenAI Codex for ChatGPT subscribers, GitHub Copilot for a free start in VS Code, Google's Jules for 15 free tasks a day, and Cursor for an AI code editor with a free plan.",
+    "tags": ["Claude Code alternatives", "Claude Code", "Codex", "GitHub Copilot", "Jules", "Cursor", "Guides"],
+    "hero_alt": "Anthropic's promotional graphic for auto mode in Claude Code.",
+    "paragraphs": [
+      { "kind": "fact", "text": "If you are looking for Claude Code alternatives, it helps to know what you are replacing. Anthropic describes Claude Code as an agentic coding tool that reads your codebase, edits files, runs commands and works with your development tools. It runs in the terminal, in VS Code and JetBrains, in a desktop app and in the browser. Most of those need a Claude subscription or an Anthropic Console account, and the desktop app needs a paid plan.", "sources": [0] },
+      { "kind": "fact", "text": "So the two usual reasons to look elsewhere are price and fit. Below are four agents that do similar work: OpenAI Codex, GitHub Copilot, Google's Jules and Cursor. One former option is gone: Google replaced Gemini CLI with Antigravity CLI, and on June 18, 2026 Gemini CLI stopped serving free users and Google AI Pro and Ultra subscribers.", "sources": [5, 6] },
+      { "kind": "heading", "text": "Claude Code alternatives compared" },
+      { "kind": "fact", "text": "OpenAI Codex is the closest match. OpenAI calls it a coding agent that runs locally on your computer. It works in the terminal, in editors such as VS Code, Cursor and Windsurf through an extension, as a desktop app and as a cloud agent at chatgpt.com/codex. You sign in with a ChatGPT Plus, Pro, Business, Edu or Enterprise plan, or set it up with an API key. The README does not describe a free tier.", "sources": [1] },
+      { "kind": "fact", "text": "GitHub Copilot is the cheapest way in. Copilot Free is limited to 2,000 completions a month and picks the model for you. Copilot Pro costs $10 a month and Copilot Pro+ costs $39 a month. GitHub says Copilot in the cloud, the agent that works on your repositories, is for users on paid plans.", "sources": [2] },
+      { "kind": "fact", "text": "Jules is Google's coding agent, and it has the most generous free tier of the four. The free plan allows 15 tasks in a rolling 24 hours, with 3 running at once. Jules in Pro, included with Google AI Pro, allows 100 tasks a day and 15 at once, and Jules in Ultra allows 300 and 60. Google says the paid tiers are only for personal Google Accounts ending in gmail.com, and you must be 18 or older.", "sources": [3] },
+      { "kind": "fact", "text": "Cursor is a code editor built around AI rather than a terminal tool. Its Free plan includes Agent, Chat and Tab completions with Cursor's own models, at limited usage. Paid plans are Plus at $8 a month, Premium at $30, Super at $100 and Ultra at $200. Cursor says Plus runs models at fixed settings and leaves out Cloud Agents, Automations, Bugbot and third party models. Cursor is now part of The X Subscription, where new customers choose a plan.", "sources": [4] },
+      { "kind": "heading", "text": "How to try one in 10 minutes" },
+      { "kind": "step", "title": "1. Pick by where you already work", "text": "If you pay for ChatGPT, try Codex first, because your plan already covers it. If you live in VS Code and want to pay nothing, start with Copilot Free. If you want the biggest free daily allowance, try Jules. If you want a whole new editor, try Cursor." },
+      { "kind": "step", "title": "2. Install Codex from the terminal", "text": "On macOS or Linux, OpenAI's README gives this command. You can also install it with npm or Homebrew. Then run codex and choose Sign in with ChatGPT." },
+      { "kind": "prompt", "title": "Install command for Codex (macOS and Linux)", "text": "curl -fsSL https://chatgpt.com/codex/install.sh | sh" },
+      { "kind": "step", "title": "3. Give every tool the same small task", "text": "Open a small project you know well and ask each agent for the same change. A task you can check in a few minutes tells you more than any benchmark." },
+      { "kind": "prompt", "title": "Test prompt: the same task for every agent", "text": "Read this project and explain in five lines what it does. Then find one function that has no tests, write tests for it, run them, and show me the diff before you change anything else." },
+      { "kind": "tip", "text": "Watch the limit, not just the answer. A free tier that runs out halfway through a task costs you more time than a paid plan that finishes it, so note how many tasks each tool handles before it stops you." },
+      { "kind": "analysis", "text": "None of these is a straight copy of Claude Code. Codex is the nearest in shape, a terminal agent tied to a chat subscription. Copilot and Cursor live inside the editor, and Jules counts your work in tasks per day. For most people, the best alternative is the one whose subscription they already pay for." }
+    ]
+  }
+}
