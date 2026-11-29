@@ -1,0 +1,221 @@
+{
+  "id": "2026-11-28-grok-prompts-images-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-11-29T01:15:00Z",
+  "story_time": "2026-11-29T01:15:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "xAI docs: Imagine API prompting guide",
+      "url": "https://docs.x.ai/developers/model-capabilities/images/prompting-guide"
+    },
+    {
+      "name": "xAI docs: Image generation",
+      "url": "https://docs.x.ai/developers/model-capabilities/images/generation"
+    },
+    {
+      "name": "xAI: Grok image generation",
+      "url": "https://x.ai/grok/use-cases/image-generation"
+    },
+    {
+      "name": "fal.ai: How to use Grok Imagine Image 2.0",
+      "url": "https://fal.ai/learn/tools/how-to-use-grok-imagine-image-2-0"
+    },
+    {
+      "name": "Picsart: Grok Imagine prompts",
+      "url": "https://picsart.com/blog/grok-imagine-prompts/"
+    }
+  ],
+  "caption": "xAI's own guide says Grok makes better images when the prompt starts with the subject, then the light, color and crop.\nWe turned that into 8 prompts you can copy, plus when to edit instead of starting over.\nThe full guide is on neurafeedai.com.\n\nWhat would you make with Grok first?\n\nFollow @neurafeed.ai for daily AI news.\n\nSource: xAI docs · Photo: Grok Imagine via fal.ai",
+  "threads_text": "xAI's own prompting guide for Grok images says to lead with the subject, then light, color and crop, and to describe what you want instead of listing what to avoid. Edits beat new prompts once the subject is right. Do you write long prompts or short ones?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Grok prompts that make images *look real*",
+      "image": {
+        "url": "https://v3b.fal.media/files/b/0aaa005c/MA0v-3G7RIkjMzMcmXtCN_A%20dark%20gray%20electric%20sedan%20photographed%20at%20three%20quarter%20front%20on%20a%20wet%20salt%20flat%20at%20dusk.jpg",
+        "credit": "Grok Imagine via fal.ai",
+        "fallback_urls": [
+          "https://cdn.teslanorth.com/wp-content/uploads/2026/10/grok-official-og-1.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        {
+          "url": "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/grok-dark.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Subject *first*",
+      "paras": [
+        "xAI's order: subject, light, color, crop.",
+        "Swap in your product and props."
+      ],
+      "prompt": "[Product] on [surface], centered. Two props: [prop], [prop]. Soft daylight from the left. 50mm product photograph."
+    },
+    {
+      "kind": "card",
+      "heading": "2. Edit, don't *restart*",
+      "paras": [
+        "Subject already right? Change one to three details and keep the rest.",
+        "A full new prompt restages the scene."
+      ],
+      "image": {
+        "url": "https://v3b.fal.media/files/b/0aaa005e/PZO1kha838pp9cd9eG7Mw_Overhead%20campaign%20still%20of%20a%20cream%20leather%20handbag%20laid%20open%20on%20a%20bleached%20oak%20table.jpg",
+        "credit": "Grok Imagine via fal.ai",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://v3b.fal.media/files/b/0aaa005d/mP9pNcoF7zLqdkC4iWMXD_A%20slim%20cardboard%20coffee%20box%20standing%20on%20a%20raw%20plaster%20shelf%20in%20low%20warm%20light.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to the AI tools you already use."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Grok prompts for images: 8 to copy, built on xAI's own prompting guide",
+    "dek": "xAI explains how Grok Imagine reads a prompt: subject first, then light, color and crop. Here is that method as eight copy and paste prompts, plus when to edit instead of starting over.",
+    "summary": "xAI's prompting guide says Grok images come out right when the prompt leads with the subject and describes light, color and composition in plain words. These eight prompts follow that order for products, portraits, food, posters and ad variations.",
+    "seo_title": "Grok prompts for images: 8 to copy and paste",
+    "seo_description": "Grok prompts for images: xAI's own subject first method, 8 copy and paste prompts for products, portraits and posters, and when to edit instead of restart.",
+    "answer_summary": "Start a Grok image prompt with the subject, then add details, two or three props, the light, the colors and the crop, in four to six sentences. Describe what you want instead of listing what to avoid, and edit once the subject is right.",
+    "tags": [
+      "Grok",
+      "xAI",
+      "Grok Imagine",
+      "AI images",
+      "Prompts",
+      "Guides"
+    ],
+    "hero_alt": "A dark gray electric sedan seen from the front on a wet salt flat at dusk.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Prompts for Grok image generation work best as a short paragraph that starts with the subject, not as a pile of style words. xAI's own prompting guide for Grok Imagine says the first test of any picture is whether the subject matches the prompt, and only then do palette and grain matter. The prompts below follow that order, so you can copy them and swap in your own subject.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "xAI says Grok can make product mockups, illustrations, social graphics, concept art and marketing visuals from plain descriptions, and that you can keep changing colors, angle, elements or style in the same conversation and ask for variations. The current image model in xAI's developer docs is grok-imagine-image-2.0.",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How xAI says to write a Grok prompt"
+      },
+      {
+        "kind": "fact",
+        "text": "The guide puts the parts of a prompt in this order: the subject, its details and focal point, the art direction with two or three named props, the light with its source, direction and hardness, the color of the subject and the background as separate notes, and finally the composition, meaning the crop and what stays sharp. A single still works well at four to six sentences, ending with a framing line such as a 50mm product photograph or a 35mm photograph at eye level.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Two more rules from xAI: describe what you want to see instead of writing a long list of things to avoid, and keep a negative only for a count or a specific object. The guide also advises against asking for slightly underexposed or crushed shadows, and against adding chromatic fringing, dust and scratches.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Picsart's prompt guide points the same way: skip quality words like stunning or ultra detailed, keep a prompt to roughly 30 to 80 words, and change only one thing each time you try again."
+      },
+      {
+        "kind": "heading",
+        "text": "8 Grok prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Product photo on a clean surface",
+        "text": "[Product] standing upright on [surface, for example light gray concrete], centered, with the logo facing the camera. Two props next to it: [prop one] and [prop two]. Soft daylight from the left, gentle shadow to the right. The product is [color] and the background is [color]. 50mm product photograph, the product sharp, the background slightly soft."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Realistic lifestyle portrait",
+        "text": "A [age] [person] [doing what, for example potting a small olive tree] on [setting, for example a sunny balcony]. Their hands are in the frame and the main object is the focal point. Late afternoon sun from behind, warm light on the hair. 35mm photograph at eye level, the face and hands sharp."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Food shot for a menu or post",
+        "text": "Overhead shot of [dish] in a [bowl or plate] on a [table surface]. Next to it: [two small items, for example a linen napkin and a fork]. Bright, soft window light from the top of the frame. The dish keeps its real colors and the table is muted. Square crop with the dish filling two thirds of the frame."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Social graphic with readable text",
+        "text": "A poster for [event] on a [surface, for example a brick wall], shot straight on. The headline reads \"[YOUR HEADLINE]\" in large bold letters at the top, with \"[date and place]\" smaller underneath. Leave empty space at the bottom. Even light, no glare."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Blog header in one style",
+        "text": "A flat vector illustration of [topic] for a blog header, wide 2:1 format. One main object in the center, [two supporting objects] on the sides, simple shapes and no text. Background in [color], objects in [two colors]. Leave the left third empty for a title."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 6: Edit one detail of your last image",
+        "text": "Replace the [object] with [new object]. Keep the same subject, camera angle, crop and props as before."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 7: Variations for an ad test",
+        "text": "Make four variations of the last image. Keep the product and the layout the same, and change only the background color: [color one], [color two], [color three], [color four]."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 8: A consistent set",
+        "text": "Make five images in the same style: [describe the style in one sentence]. The subjects are [subject one], [subject two], [subject three], [subject four] and [subject five]. Same light, same background color and same framing in every image."
+      },
+      {
+        "kind": "heading",
+        "text": "When to edit and when to start over"
+      },
+      {
+        "kind": "fact",
+        "text": "xAI's guide is clear on this. Generate a new image when there is no picture yet or the subject is wrong. Edit when the subject and the layout are already right and only one to three details need to change. In an edit, lead with the change and add one sentence that keeps the subject, angle, crop and props. Pasting a whole new prompt into an edit restages the entire scene.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "For text inside an image, fal.ai's guide says wording in quotes comes back set into the scene, and that it helps to name the style of the lettering and the surface it sits on and to list text from largest to smallest. It also warns that past about eight hard requirements in one prompt, some of them start to fail.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Sizes and settings"
+      },
+      {
+        "kind": "fact",
+        "text": "In xAI's API, the default aspect ratio is auto, with fixed options from 1:1 and 16:9 to tall 9:16 and very wide 21:9, and images come at 1k by default or 2k. One request can return up to 10 images. Generated image links are temporary, so developers who want to keep the files should save them right away.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The pattern in all three guides is the same: Grok follows a clear subject and a clear scene, and it gets worse when a prompt is packed with adjectives, negatives or too many demands. Write the picture as a news photo caption, change one thing at a time, and switch to an edit as soon as the subject is right."
+      },
+      {
+        "kind": "tip",
+        "text": "Save the prompt that gave you a good image. Swapping only the subject in a prompt that already works is faster than writing a new one each time."
+      }
+    ]
+  }
+}
