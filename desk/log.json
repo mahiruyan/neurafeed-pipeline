@@ -1,62 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T13:02:39.006Z",
-    "summary": "Morning run (07:55 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added the first website guide of the day (How to use Grok Imagine). No Reel video found that passes the filter and can be verified.",
-    "considered": [
-      {
-        "story": "Guide: How to use Grok Imagine for images and video",
-        "source": "https://docs.x.ai/developers/model-capabilities/imagine.md",
-        "decision": "queued",
-        "job_id": "2026-11-22-how-to-use-grok-imagine-guide",
-        "priority": 2
-      },
-      {
-        "story": "Video of Tesla Optimus carrying Musk's suitcases off a private jet",
-        "source": "https://sundayguardianlive.com/world/watch-tesla-optimus-humanoid-robot-walks-beside-elon-musk-carrying-his-two-suitcases-off-private-jet-scene-reminds-users-of-a-sci-fi-movie-325622",
-        "decision": "skipped",
-        "reason": "Only one secondary report of a repost; nothing confirms where it was filmed, whether it is real or AI-made, or whether the robot was teleoperated."
-      },
-      {
-        "story": "Association for Human Mathematics urges mathematicians to stop working with OpenAI",
-        "source": "https://futurism.com/artificial-intelligence/mathematicians-openai-furious.md",
-        "decision": "skipped",
-        "reason": "The statement dates from October 7, 2026; the Digg item is a resurfaced old story, not news."
-      },
-      {
-        "story": "South Korean tax exam top scorer admits AI cheating",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-15-korea-tax-exam-topper-ai-cheating."
-      },
-      {
-        "story": "Gemini 4 Hydrogen launch",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-12-gemini-4-hydrogen-free-users and 2026-11-18-gemini-4-neon-fourth-model."
-      },
-      {
-        "story": "GPT-6.2 Sol in Microsoft Copilot worldwide",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-copilot-gpt-6-2-sol-astra-rollout."
-      },
-      {
-        "story": "Wizards of the Coast gives Anthropic settlement share to D&D writers",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-wizards-anthropic-payout-dnd-writers."
-      },
-      {
-        "story": "Anthropic sheds about $109 billion in market value after its Nasdaq debut",
-        "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50ekFnLVFhdTZHVm1qOUxTY3VrY2NfZXl3Qklobl9Hb1VQN0JfZEpMdm1wY294WlpDNm9",
-        "decision": "skipped",
-        "reason": "Only a low-quality aggregator in the leads, and both Instagram carousels for today are already used; worth a look in a later run if Reuters or CNBC confirm."
-      },
-      {
-        "story": "Gemini camera redesign on Android",
-        "decision": "skipped",
-        "reason": "Minor interface change with little reader interest."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T15:07:06.994Z",
     "summary": "Mid-morning run (10:30 New York, Nov 22): no open links or requests; both Instagram carousels for today were already queued, so this run added one Reel (Tau Robotics humanoid cooking a burger), one site-only article (Anthropic stock dipping to near its IPO price on day two) and the second website guide of the day (Kling vs Seedance).",
     "considered": [
@@ -5337,6 +5280,69 @@
         "story": "Trump says SEC's Atkins will make Super Intelligence mandatory (Benzinga)",
         "decision": "covered",
         "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T14:59:44.896Z",
+    "summary": "10:00 New York run (Nov 29): nothing queued. No open links or requests; today's 2 Instagram carousels and 4 site-only articles are already used, and again no web page could be read (page fetches needed a permission nobody could answer, direct downloads were blocked by the network proxy, web search returned only titles), so no Reel or guide could be sourced.",
+    "considered": [
+      {
+        "story": "Guide: Free ChatGPT alternatives / Claude free plan (guides/plan.md)",
+        "decision": "skipped",
+        "reason": "Needs the vendors' own plan pages; search returned only titles and no page could be opened, so the guide would rest on memory. Today's first guide is still open for the next run."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X could not be reached, so no clip could be checked against the Reels filter. Today still has no Reel."
+      },
+      {
+        "story": "Does task framing change how Claude Code works? (Hacker News, xinyadu.github.io)",
+        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "decision": "skipped",
+        "reason": "Follow-up to the Claude sabotage story already queued today, and the page could not be opened."
+      },
+      {
+        "story": "Bitcoin selloff blamed on rumored AI encryption break, no proof (BigGo Finance)",
+        "decision": "skipped",
+        "reason": "A rumor with one low-quality source, page unreadable, and today's 2 carousels are used."
+      },
+      {
+        "story": "Karpathy uses Claude Code on 31 federal data sets to map America (BigGo Finance)",
+        "decision": "skipped",
+        "reason": "Single source that could not be read; site-only slots for today are full."
+      },
+      {
+        "story": "Gemini 4 Argon price doubles December 1 (shattered.io)",
+        "decision": "skipped",
+        "reason": "Insider pricing news from one unreadable source; site-only slots are full."
+      },
+      {
+        "story": "Fake Claude Code skills install a Windows password stealer (Notebookcheck)",
+        "decision": "skipped",
+        "reason": "Still only one source and it could not be read."
+      },
+      {
+        "story": "Anthropic denies Claude sabotage",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "GGUF malware models on Hugging Face",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
+      },
+      {
+        "story": "SAP weighs 10,000 job cuts",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-sap-weighs-10000-job-cuts-ai."
+      },
+      {
+        "story": "Claude Fable 5.2 unmasks anonymous ICML reviewers",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-ai-unmasks-anonymous-reviewers."
       }
     ],
     "requests": []
