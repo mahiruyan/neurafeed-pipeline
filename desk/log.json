@@ -1,51 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T05:01:34.335Z",
-    "summary": "Midnight run (00:20 New York, Nov 22): no open links or requests; queued one Instagram carousel for Sunday morning, Trump's threatened tax on US companies building AI data centers abroad (sensitive, goes to Mahir). Guides for Nov 22 start after 07:00.",
-    "considered": [
-      {
-        "story": "Trump threatens a \"tremendous tax\" on US companies that build AI data centers abroad (Reuters, AP)",
-        "source": "https://www.yahoo.com/news/politics/articles/trump-says-us-penalize-firms-180803711.html",
-        "decision": "queued",
-        "job_id": "2026-11-22-trump-tax-data-centers-abroad",
-        "priority": 2,
-        "reason": "Politics plus money, skipped on Nov 21 only because the caps were full; queued as non-timely and sensitive for Mahir's approval."
-      },
-      {
-        "story": "Anthropic stock falls close to its IPO price on its second day (Fortune, Yahoo Finance)",
-        "source": "https://fortune.com/2026/11/20/anthropic-stock-teeters-close-to-ipo-price-in-second-day-of-trading/",
-        "decision": "covered",
-        "reason": "Already covered by the Anthropic IPO jobs and logged as covered on Nov 21."
-      },
-      {
-        "story": "Anthropic sheds about $109 billion in market value after its debut (BigGo Finance)",
-        "decision": "covered",
-        "reason": "Same story as the second day slide; the source is also low reliability."
-      },
-      {
-        "story": "Google builds a fake internet to test Chrome AI agents (theopenpress.in)",
-        "decision": "skipped",
-        "reason": "Only one low reliability outlet; would be site-only insider news at best."
-      },
-      {
-        "story": "Gemini camera redesign on Android (Business Upturn, AndroidPure)",
-        "decision": "skipped",
-        "reason": "Small UI change that mostly insiders follow; a possible site-only item later today."
-      },
-      {
-        "story": "Association for Human Mathematics urges mathematicians to stop working with OpenAI (Digg)",
-        "decision": "skipped",
-        "reason": "Not yet confirmed by a real news source."
-      },
-      {
-        "story": "Reel search for the new day",
-        "decision": "skipped",
-        "reason": "No fresh original X or company video found at this hour; later runs will look before the first window."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T07:01:51.932Z",
     "summary": "Early run (02:00 New York, Nov 22): no open links or requests; queued the second and last Instagram carousel for Sunday, Wizards of the Coast giving its Anthropic settlement share to D&D writers (sensitive, goes to Mahir). Guides and site-only articles start in later runs.",
     "considered": [
@@ -5188,6 +5142,66 @@
         "story": "Reel videos (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads are empty, X cannot be opened from this run, and no downloadable clip passing Which Reels travel turned up."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T05:03:36.909Z",
+    "summary": "00:00 NY run (Nov 29): no open links or requests; nothing queued. One Instagram carousel is already waiting for Sunday morning (Trump and Fox host over AI vs SI); the candidates found could not be read from two sources this run. Guides for Nov 29 start at 07:00.",
+    "considered": [
+      {
+        "story": "Researcher study: does task framing change how Claude Code works (Hacker News, 899 points)",
+        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "decision": "skipped",
+        "reason": "The study page could not be opened from this run, and the secondhand write-ups disagree on its key numbers (25% gap vs 7% or 11% on rerun, and 0 with a longer time limit), so it cannot be reported accurately yet."
+      },
+      {
+        "story": "AI booking bots (Meta Muse) wreak havoc with UK restaurant reservations (Guardian, Digital Trends)",
+        "source": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+        "decision": "skipped",
+        "reason": "Strong everyone story for the second Nov 29 carousel, but neither the Guardian nor the Digital Trends article could be opened this run; worth retrying in the next run."
+      },
+      {
+        "story": "Meta tested humans quietly placing Muse AI calls (404 Media, Reuters)",
+        "source": "https://404media.co/meta-tests-muse-ai-agent-calls-that-are-actually-made-by-humans-in-a-call-center",
+        "decision": "skipped",
+        "reason": "Reported on Sept. 22 to 23, two months old, so not news now."
+      },
+      {
+        "story": "Anthropic denies Claude is trained to sabotage users' work (TechCrunch, Unite AI)",
+        "decision": "skipped",
+        "reason": "Follow-up to the already covered Tim Sweeney story (2026-11-26-tim-sweeney-claude-garbage), not priority 1."
+      },
+      {
+        "story": "Gamers use AI and leaked files to clone GTA 6 (BBC)",
+        "decision": "skipped",
+        "reason": "The BBC piece could not be found or opened from this run; search returned only older AI-fake leak stories."
+      },
+      {
+        "story": "Terence Tao calls big tech AI proofs 'toxic waste' (The Decoder)",
+        "decision": "skipped",
+        "reason": "Math insider story with a single source read secondhand; not a fit for Instagram."
+      },
+      {
+        "story": "OpenAI countersues Apple (TechCrunch, BBC, Mashable)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Banned Nvidia Blackwell racks in a Chinese data center tied to Alice Huang",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
+      },
+      {
+        "story": "Malicious GGUF models on Hugging Face reached 2,400 victims",
+        "decision": "skipped",
+        "reason": "Single security vendor blog, developer audience."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no downloadable clip in the day's stories passes the Reels filter."
       }
     ],
     "requests": []
