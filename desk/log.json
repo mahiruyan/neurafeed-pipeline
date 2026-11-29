@@ -1,54 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T07:01:51.932Z",
-    "summary": "Early run (02:00 New York, Nov 22): no open links or requests; queued the second and last Instagram carousel for Sunday, Wizards of the Coast giving its Anthropic settlement share to D&D writers (sensitive, goes to Mahir). Guides and site-only articles start in later runs.",
-    "considered": [
-      {
-        "story": "Wizards of the Coast gives its full Bartz v. Anthropic settlement share to D&D authors (Wargamer, PC Gamer, EN World)",
-        "source": "https://www.wargamer.com/dnd/anthropic-settlement",
-        "decision": "queued",
-        "job_id": "2026-11-22-wizards-anthropic-payout-dnd-writers",
-        "priority": 2
-      },
-      {
-        "story": "25 Chinese employees get a huge Anthropic IPO windfall (36kr)",
-        "decision": "skipped",
-        "reason": "Single outlet so far and the Anthropic IPO is already covered; today's carousel slots are now full."
-      },
-      {
-        "story": "Korean retail investors buy $163.8M in Anthropic shares (Chosun)",
-        "decision": "skipped",
-        "reason": "Investor flow story with little US interest; IPO already covered."
-      },
-      {
-        "story": "Microsoft rolls out GPT-6.2 Sol worldwide in Copilot (Startup Fortune, Wisevoter)",
-        "decision": "skipped",
-        "reason": "Insider product news; a site-only candidate for a later run once a primary source is found."
-      },
-      {
-        "story": "Signal restricts mobile screenshots over AI surveillance (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Still a site-only candidate for later today."
-      },
-      {
-        "story": "Google adds Target and grocery chains to Gemini Connected Apps (Business Upturn)",
-        "decision": "skipped",
-        "reason": "Small product change; needs a Google source before a site-only article."
-      },
-      {
-        "story": "Association for Human Mathematics urges mathematicians to stop working with OpenAI (Digg)",
-        "decision": "skipped",
-        "reason": "Still not confirmed by a real news source."
-      },
-      {
-        "story": "Reel search for the new day (viral robot and gadget clips)",
-        "decision": "skipped",
-        "reason": "Only YouTube or older clips found at this hour; YouTube cannot be downloaded, later runs will look again before the first window."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T09:02:25.153Z",
     "summary": "Night run (04:00 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added one site-only article on Google retiring the Nest app and Assistant on speakers. No Reel found that passes the filter yet.",
     "considered": [
@@ -5202,6 +5153,76 @@
         "story": "Reel videos (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no downloadable clip in the day's stories passes the Reels filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T07:03:47.855Z",
+    "summary": "Overnight run (01:55 New York): queued 1 Instagram carousel (Anthropic denies Claude sabotage, priority 1) and 1 site-only article (malicious GGUF models on Hugging Face). No open links or requests. No Reels: X and video pages could not be opened from this run.",
+    "considered": [
+      {
+        "story": "Anthropic's Edwin Arbus says Claude is not trained to sabotage work; Fable 5 launch safeguard called a mistake",
+        "source": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
+        "decision": "queued",
+        "job_id": "2026-11-29-anthropic-denies-claude-sabotage",
+        "priority": 1
+      },
+      {
+        "story": "Five malicious GGUF models on Hugging Face downloaded 2,428 times",
+        "source": "https://news.lavx.hu/article/malicious-gguf-models-hid-malware-in-chat-templates-and-file-tails-on-hugging-face",
+        "decision": "queued",
+        "job_id": "2026-11-29-hugging-face-gguf-malware-models",
+        "priority": 2,
+        "reason": "Security news mostly insiders follow, so site-only article."
+      },
+      {
+        "story": "Raleigh woman evicted after landlord's AI assistant Olivia agreed she could pay rent on November 30",
+        "source": "https://futurism.com/artificial-intelligence/landlord-ai-deal-evicts-woman",
+        "decision": "skipped",
+        "reason": "Strong everyone story but only one Instagram carousel per run; left for the next daytime run as the day's second carousel (sources: WRAL via WAGM, Futurism, Yahoo/AfroTech; mark sensitive)."
+      },
+      {
+        "story": "Study: does task framing change how Claude Code works (sabotage study on Hacker News)",
+        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "decision": "covered",
+        "reason": "Could not open the study page; the sabotage debate is covered by the Anthropic denial job."
+      },
+      {
+        "story": "Tim Sweeney: silently degrading the model's capabilities is sabotage",
+        "source": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "decision": "covered",
+        "reason": "Sweeney's Claude complaint already posted as 2026-11-26-tim-sweeney-claude-garbage; X post could not be read."
+      },
+      {
+        "story": "Google's next Gemini model may be called Krypton",
+        "decision": "skipped",
+        "reason": "Unverified chatter, no real source."
+      },
+      {
+        "story": "Aschenbrenner's leaked investor letter and Situational Awareness 2.0",
+        "decision": "covered",
+        "reason": "Fund loss already covered as 2026-11-26-situational-awareness-lost-65-percent."
+      },
+      {
+        "story": "OpenAI countersues Apple",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Trump scolds Fox host over AI vs SI",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
+      },
+      {
+        "story": "AI agents settle 1,941 open OEIS problems",
+        "decision": "skipped",
+        "reason": "Only arXiv and mailing list sources found, no news coverage to confirm; may revisit."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads return HTTP 403 and X could not be opened from this run, so no clip could be checked against the Reels filter."
       }
     ],
     "requests": []
