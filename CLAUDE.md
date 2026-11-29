@@ -36,8 +36,11 @@ section overrides any post count in the run prompt. Every New York day:
   anyone would send to a friend (the @aifortuneclub kind; Mahir, 2026-11-12: "haberler böyle
   olsun"). Look for them on purpose in every run (leads, Reddit, general news). If no story of
   the day is that kind, post fewer carousels; never fill the count with weaker stories. Mark them
-  `sensitive: true` when they are (deaths, lawsuits, crime, politics, layoffs, health); Mahir
-  approves those on Telegram.
+  `sensitive: true` only for deaths, health and crime or accusations that name a private person
+  (see the `sensitive` rule below); Mahir approves those on Telegram. Lawsuits, politics, layoffs
+  and scandals of companies or public officials are NOT sensitive any more (decided 2026-11-29
+  with Mahir: eight of them expired unapproved in ten days): they go out automatically with 2
+  independent sources, worded as claims ("alleges", "the company denies"), never as facts.
 - Product, model, benchmark and funding news that mostly insiders follow does not go to
   Instagram: write it as a normal news job with `"site_only": true` (slides plus `site_article`),
   so it becomes an article on neurafeedai.com and nothing is posted. Up to 4 of these a day.
@@ -139,7 +142,7 @@ Reels are not posted to Threads (videos get almost no views there), so they need
 - `timely`: true for breaking news. Timely jobs expire 12 hours after `story_time`.
 - `priority`: 1 = must post (major news from OpenAI, Anthropic, Google, Meta, Microsoft, Apple,
   NVIDIA, xAI or a story everyone in AI is talking about), 2 = normal (default), 3 = filler.
-- `sensitive`: true for deaths, lawsuits, crime, politics, layoffs, health. Never auto-posted: it is sent to Mahir on Telegram with Approve / Reject buttons. Still write it, especially when it is priority 1.
+- `sensitive`: true only for deaths, a person's health, minors, and crime or accusations against a named private individual (since 2026-11-29). Lawsuits between companies, politics, layoffs and scandals of companies or public officials are `false`, but each needs 2 independent sources and attributed wording ("alleges", "according to", "denies"). Never auto-posted when true: it is sent to Mahir on Telegram with Approve / Reject buttons. Still write it, especially when it is priority 1.
 - `owner_approved`: only set to true when Mahir himself asked for that story to be posted.
 - `site_category` (news jobs): the website category for the article made from this story, one of
   `breaking` (major news everyone is talking about, the first hours), `companies`, `models` (a new
