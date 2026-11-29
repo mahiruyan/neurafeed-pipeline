@@ -1,56 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T09:02:25.153Z",
-    "summary": "Night run (04:00 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added one site-only article on Google retiring the Nest app and Assistant on speakers. No Reel found that passes the filter yet.",
-    "considered": [
-      {
-        "story": "Google retires the Nest app on Jan 25, 2027 and ends Google Assistant on speakers and displays on Aug 2, 2027 (9to5Google, Android Central, How-To Geek)",
-        "source": "https://9to5google.com/2026/11/20/nest-app-google-assistant/",
-        "decision": "queued",
-        "job_id": "2026-11-22-google-nest-app-assistant-shutdown-2027",
-        "priority": 2,
-        "reason": "Product change for normal users, site-only because today's two carousel slots are full."
-      },
-      {
-        "story": "Signal restricts mobile screenshots over AI surveillance (lead)",
-        "source": "https://techcrunch.com/?p=3010829",
-        "decision": "skipped",
-        "reason": "The TechCrunch link is the May 2025 Windows Recall story; no source describes a new mobile feature."
-      },
-      {
-        "story": "Amazon closes in on a $7.5 billion deal to buy Decart (FT)",
-        "decision": "skipped",
-        "reason": "The October talks are already covered as 2026-10-12-amazon-decart-7-billion-talks; no closed deal confirmed yet."
-      },
-      {
-        "story": "OpenAI launches ChatGPT Wallet (Mashable)",
-        "decision": "skipped",
-        "reason": "Launched November 15, a week old."
-      },
-      {
-        "story": "Gemini 4 Hydrogen and Gemini for Mac computer use",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-12-gemini-4-hydrogen-free-users and 2026-11-19-gemini-mac-computer-use."
-      },
-      {
-        "story": "Claude-assisted Riemann proof certified by Lean groups",
-        "decision": "covered",
-        "reason": "Riemann story already posted as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "Humanoid robot falls while dancing to Billie Jean (The Blaze)",
-        "decision": "skipped",
-        "reason": "The clip is from May 2026, not new."
-      },
-      {
-        "story": "Reel search for the new day",
-        "decision": "skipped",
-        "reason": "No fresh X clip passing the Reel filter found at this hour; later runs will look again before the first window."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T11:01:44.276Z",
     "summary": "Early run (06:00 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added one site-only article on GPT-6.2 Sol and Astra rolling out in Microsoft Copilot. No Reel video found that passes the filter and can be downloaded; guides start from 07:00.",
     "considered": [
@@ -5223,6 +5172,88 @@
         "story": "Reel videos (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads return HTTP 403 and X could not be opened from this run, so no clip could be checked against the Reels filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T09:02:43.754Z",
+    "summary": "Early run (03:55 New York): queued 1 Instagram carousel (Raleigh tenant evicted after landlord's AI agreed to a rent date, sensitive) and 1 site-only article (College Board AI-linked hack). No open links or requests. No Reels: X, Reddit and image hosts could not be opened from this run.",
+    "considered": [
+      {
+        "story": "Raleigh tenant evicted after Colony Townhome's AI assistant Olivia agreed she could pay rent on November 30",
+        "source": "https://www.wral.com/news/investigates/apartment-response-ai-bot-raleigh-eviction-november-2026/",
+        "decision": "queued",
+        "job_id": "2026-11-29-landlord-ai-olivia-rent-eviction",
+        "priority": 2,
+        "reason": "Day's second and last Instagram carousel; strange AI behavior plus money that anyone would share. Sensitive (eviction), so it waits for Mahir. Photos taken from the articles but could not be viewed from this run, please check the cover in the preview."
+      },
+      {
+        "story": "College Board says hackers used sophisticated AI tools to reach account and CSS Profile systems",
+        "source": "https://wghn.com/2026/11/28/college-board-says-it-hit-by-cyberattack-during-college-applications-season/",
+        "decision": "queued",
+        "job_id": "2026-11-29-college-board-ai-hack-css-profile",
+        "priority": 2,
+        "reason": "Strong story but today's 2 Instagram carousels are used, so site-only article. Washington Post and MLQ pages could not be opened."
+      },
+      {
+        "story": "Musk says Google wants to rent more compute from SpaceX beyond the $920M a month deal",
+        "source": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+        "decision": "skipped",
+        "reason": "The $920M deal is from June; the new part is only a Musk post with no numbers, and Bloomberg could not be read."
+      },
+      {
+        "story": "Claude.ai training opt-out toggle reportedly disappears",
+        "source": "https://emergent.sh/news/claude-ai-removes-training-opt-out-sparking",
+        "decision": "skipped",
+        "reason": "Status disputed and only one minor source; Anthropic docs still describe the toggle. Worth checking in a daytime run."
+      },
+      {
+        "story": "UK Commons committee demands unredacted METR report from Anthropic by December 4",
+        "source": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "decision": "skipped",
+        "reason": "Not read in full this run; insider safety story, candidate for a site-only article later."
+      },
+      {
+        "story": "Over 90% of new Chinese micro dramas are AI-generated",
+        "source": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
+        "decision": "skipped",
+        "reason": "Not read this run; possible site-only article later."
+      },
+      {
+        "story": "Wizards of the Coast passes Anthropic settlement money to D&D authors",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-22-wizards-anthropic-payout-dnd-writers."
+      },
+      {
+        "story": "Wells Fargo shifts AI-agent liability onto customers",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-23-wells-fargo-ai-agents-own-risk."
+      },
+      {
+        "story": "Developers accuse Claude of sabotage; Anthropic responds",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "Malicious GGUF models on Hugging Face",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
+      },
+      {
+        "story": "Google's next Gemini model may be called Krypton",
+        "decision": "skipped",
+        "reason": "Unverified chatter, no real source."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X and video pages could not be opened from this run."
+      },
+      {
+        "story": "Website guides",
+        "decision": "skipped",
+        "reason": "Before 07:00 New York time; guides start in the daytime runs."
       }
     ],
     "requests": []
