@@ -1,53 +1,5 @@
 [
   {
-    "run_at": "2026-11-22T11:01:44.276Z",
-    "summary": "Early run (06:00 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added one site-only article on GPT-6.2 Sol and Astra rolling out in Microsoft Copilot. No Reel video found that passes the filter and can be downloaded; guides start from 07:00.",
-    "considered": [
-      {
-        "story": "Microsoft rolls out OpenAI's GPT-6.2 Sol and Astra in Copilot worldwide (Microsoft Copilot Blog, Startup Fortune)",
-        "source": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
-        "decision": "queued",
-        "job_id": "2026-11-22-copilot-gpt-6-2-sol-astra-rollout",
-        "priority": 2,
-        "reason": "Insider product news, site-only; the GPT-6.2 launch itself was covered on Nov 17."
-      },
-      {
-        "story": "UK AI Security Institute found pre-release GPT-6.2 Astra easier to jailbreak (VentureBeat)",
-        "source": "https://venturebeat.com/security/openais-pre-release-gpt-6-2-astra-was-easier-to-jailbreak-than-its-predecessor-uk-government-testers-found",
-        "decision": "skipped",
-        "reason": "Published Nov 18 and only one outlet read so far; overlaps the Nov 17 GPT-6.2 Astra job. Possible site-only article later if a second source is read."
-      },
-      {
-        "story": "Anthropic shares fall about 9% after the Nasdaq debut, tech selloff (CNBC, CNN)",
-        "source": "https://www.cnbc.com/2026/11/20/anthropic-stock-ai-amd-nvidia.html",
-        "decision": "skipped",
-        "reason": "Nov 20 market move, two days old, and the debut is already covered as 2026-11-19-anthropic-opens-111-nasdaq; today's carousel slots are full."
-      },
-      {
-        "story": "Top scorer on South Korea's tax accountant exam admits AI cheating (TechRadar, Fortune)",
-        "decision": "skipped",
-        "reason": "First reported Nov 15, a week old."
-      },
-      {
-        "story": "Daughter's tiny robot greets her mom and tumbles down the stairs (TAG24 viral video)",
-        "source": "https://www.tag24.com/en/topic/viral-video-of-the-day/viral-video-of-the-day-for-november-21-2026-daughters-robot-visit-ends-in-hilarious-disaster-3543989",
-        "decision": "skipped",
-        "reason": "Fun Reel candidate, but the only copy found is a YouTube Short, which our servers cannot download; no X copy found."
-      },
-      {
-        "story": "Unitree G1 robot chef flings food across a kitchen (Interesting Engineering)",
-        "decision": "skipped",
-        "reason": "Clip is from November 2025."
-      },
-      {
-        "story": "Signal, Gemini camera redesign, Google AI Mode history and Gemini Connected Apps leads",
-        "decision": "skipped",
-        "reason": "Small product tweaks or already covered (AI Mode sidebar on Nov 20); not worth a site article this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-22T13:02:39.006Z",
     "summary": "Morning run (07:55 New York, Nov 22): no open links or requests; both Instagram carousels for today are already queued, so this run added the first website guide of the day (How to use Grok Imagine). No Reel video found that passes the filter and can be verified.",
     "considered": [
@@ -5244,6 +5196,79 @@
         "story": "Google's next Gemini model may be called Krypton",
         "decision": "skipped",
         "reason": "Unverified chatter, no real source."
+      },
+      {
+        "story": "Reel videos (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X and video pages could not be opened from this run."
+      },
+      {
+        "story": "Website guides",
+        "decision": "skipped",
+        "reason": "Before 07:00 New York time; guides start in the daytime runs."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-29T11:03:58.991Z",
+    "summary": "Early run (06:00 New York, Nov 29): no open links or requests; queued 2 site-only articles (AI unmasks anonymous ICML reviewers study, SAP weighs 10,000 AI job cuts). Both Instagram carousels for today were already queued; no Reel found.",
+    "considered": [
+      {
+        "story": "Study: Claude Fable 5.2 named the authors of 55% of 15,000 anonymous ICML reviews from one text",
+        "source": "https://arxiv.org/html/2611.26216",
+        "decision": "queued",
+        "job_id": "2026-11-29-ai-unmasks-anonymous-reviewers",
+        "priority": 2,
+        "reason": "Strong everyone story, but today's 2 Instagram carousels are used, so site-only article."
+      },
+      {
+        "story": "SAP weighs at least 10,000 job cuts in AI restructuring (Bloomberg)",
+        "source": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
+        "decision": "queued",
+        "job_id": "2026-11-29-sap-weighs-10000-job-cuts-ai",
+        "priority": 2,
+        "reason": "Now confirmed through Bloomberg's syndicated report; layoffs story, sensitive, site-only because today's carousels are full."
+      },
+      {
+        "story": "Anthropic researcher's Riemann hypothesis proof claim",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
+      },
+      {
+        "story": "Fake Claude Code skills install a Windows password stealer (Notebookcheck)",
+        "decision": "skipped",
+        "reason": "Search turned up only older fake installer campaigns from March and September; the new report was not read from two sources."
+      },
+      {
+        "story": "Karpathy uses Claude Code on 31 federal data sets (BigGo Finance)",
+        "decision": "skipped",
+        "reason": "Single low-quality source and no confirmation found."
+      },
+      {
+        "story": "Gemini 4 Argon price doubles December 1 (shattered.io)",
+        "decision": "skipped",
+        "reason": "Single minor blog, no Google source read."
+      },
+      {
+        "story": "Bitcoin selloff blamed on rumored AI encryption break",
+        "decision": "skipped",
+        "reason": "The source itself says no proof exists; a rumor, not news."
+      },
+      {
+        "story": "Anthropic denies Claude sabotage claims (Times of India, XDA)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "Malicious GGUF models on Hugging Face",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
+      },
+      {
+        "story": "Trump says SEC's Atkins will make Super Intelligence mandatory",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
       },
       {
         "story": "Reel videos (X, Reddit, company posts)",

@@ -1,0 +1,77 @@
+{
+  "id": "2026-11-29-ai-unmasks-anonymous-reviewers",
+  "created_at": "2026-11-29T11:20:00Z",
+  "story_time": "2026-11-24T08:46:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "arXiv (Desai et al.)", "url": "https://arxiv.org/html/2611.26216" },
+    { "name": "i10X News", "url": "https://i10x.ai/news/ai-models-unmask-anonymous-authors-single-text-study" }
+  ],
+  "caption": "Researchers gave Claude Fable 5.2 single anonymous texts and asked who wrote them.\nIt named the author of 55% of 15,000 ICML peer reviews that were never made public.\nNo web access, no list of names, no writing samples.\n\nWould you still post anonymously knowing this?\n\nFollow @neurafeed.ai for daily AI news.\n\nSource: arXiv, i10X News",
+  "threads_text": "A new study says Claude Fable 5.2 can name the author of an anonymous text from one sample, including 55% of 15,000 private ICML peer reviews. Anonymity online just got a lot thinner. Do you still trust a pseudonym?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Claude can now *unmask anonymous writers* from one text",
+      "image": {
+        "url": "https://arxiv.org/html/2611.26216v2/figure1_art.png",
+        "credit": "Desai et al., arXiv",
+        "fit": "contain",
+        "fallback_urls": ["https://i10x.ai/news/wp-content/uploads/2026/11/ai-models-unmask-anonymous-authors-single-text-study-title.webp"]
+      },
+      "badges": [{ "url": "assets/logos/claude.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "*55%* of hidden reviewers named",
+      "paras": [
+        "Claude Fable 5.2 named the reviewer behind 55% of 15,000 ICML 2020 peer reviews that were never published.",
+        "It had no web access, no candidate list and no writing samples."
+      ],
+      "image": {
+        "url": "https://i10x.ai/news/wp-content/uploads/2026/11/ai-models-unmask-anonymous-authors-single-text-study-title.webp",
+        "credit": "i10X (AI-generated image)"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Reddit users too",
+      "paras": [
+        "It named the account behind 69% of comments from very active Redditors.",
+        "The authors say defenses are limited, and rewriting a text with AI only helps partially."
+      ],
+      "image": { "url": "assets/logos/anthropic.png", "fit": "contain", "credit": "Anthropic" }
+    },
+    { "kind": "cta", "hook": "Follow for the AI research that changes what privacy means online." }
+  ],
+  "site_article": {
+    "headline": "Study finds Claude Fable 5.2 can name anonymous authors from a single text",
+    "dek": "University of Maryland researchers report that frontier models identified the writers of 55% of unpublished ICML peer reviews with no outside help.",
+    "summary": "A preprint posted to arXiv in November 2026 reports that Claude Fable 5.2 named the author of 55% of about 15,000 anonymous ICML 2020 peer reviews using a simple prompt and no web access. The same study found frontier models can tell AI text from human text and name the lab behind AI text.",
+    "seo_title": "Claude Fable 5.2 unmasks 55% of anonymous ICML reviewers",
+    "seo_description": "A new arXiv study finds Claude Fable 5.2 named the authors of 55% of 15,000 anonymous ICML peer reviews from one text. What it tested and what it means.",
+    "answer_summary": "Yes, according to a November 2026 preprint. With one text and a plain prompt, Claude Fable 5.2 named the author of 55% of 15,000 anonymous ICML 2020 reviews and the account behind 69% of comments from very active Reddit users.",
+    "tags": ["Claude Fable 5.2", "Anthropic", "Privacy", "Peer review", "Authorship attribution", "AI research"],
+    "hero_alt": "Diagram from the research paper showing a text sample and the model naming its AI or human author.",
+    "paragraphs": [
+      { "kind": "fact", "text": "A team of researchers led by the University of Maryland reports that current frontier language models can often identify who wrote an anonymous text from that single text alone. In their preprint, titled \"Frontier models need only one text to unmask its human or AI author,\" Claude Fable 5.2 named the author of 55% of roughly 15,000 ICML 2020 peer reviews that were never made public. The paper was posted to arXiv on November 19, 2026 and revised on November 23, according to i10X News.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The researchers used what they describe as a simple zero-shot prompt. The models had no web access, no tools, no list of candidate authors and no samples of anyone's writing to compare against. The test asked three things: whether a text was written by a person or by AI, which lab built the model if it was AI, and which person wrote it if it was human.", "sources": [0] },
+      { "kind": "fact", "text": "The authors come from the University of Maryland, Simon Fraser University, the University of British Columbia, Google DeepMind and Pangram Labs, a company that makes an AI text detector used as a benchmark in the study. Mohit Iyyer of the University of Maryland is a corresponding author.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What the models identified" },
+      { "kind": "fact", "text": "The ICML reviews covered 3,342 unique reviewers. Claude Fable 5.2 named the right reviewer for 55.4% of them, ahead of Claude Opus 5.5 at 48.8%, Gemini 4 Argon at 37.7%, GPT-6.1 Sol at 22.3% and DeepSeek V4.1 Flash at 5.4%, according to the paper's results tables. The ICML analysis ran under university ethics approval, and only aggregate results were reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Results in other areas were similar or higher. Fable 5.2 named the reviewer of 78% of public reviews from Nature journals, at least one author of 46% of arXiv papers, and the username behind 69% of comments from Reddit users with more than 500 posts in the past year. Across all 1,258 Reddit comments in the test, including less active accounts, the rate was 31%, i10X reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The paper found that accuracy depends on how much of a person's writing the model saw during training and on how much reasoning effort it uses. Asking a model how familiar it is with an author turned out to predict whether it would name that author. When Fable 5.2 gave a confidence of 25% or more, its guesses were right 87% of the time.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Spotting AI text and its maker" },
+      { "kind": "fact", "text": "The same models proved strong at telling AI writing from human writing. Across 36,427 documents from 24 benchmarks, Gemini 4 Carbon detected 97% of fully AI-written texts, matching the dedicated detector Pangram 4.1 at a very low false positive rate. Claude Opus 5.5 and Gemini 4 Argon named the correct lab for 98% of texts written by Anthropic, OpenAI and Google models, but did far worse for models from eight other labs.", "sources": [0] },
+      { "kind": "fact", "text": "On protection, the authors write that defenses are limited. Rewriting a human text with AI helped only partially, and the models rarely refused the task. i10X reported that paraphrasing with Gemini 4 Argon cut the private review hit rate for Opus 5.5 from about 41% to about 15%. The outlet also noted the study is a preprint that has not been independently replicated.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "The finding matters most for people who rely on anonymity to speak: double-blind peer reviewers, pseudonymous posters and whistleblowers. The paper suggests that a public writing history is now a fingerprint that large models already carry in their weights, and deleting old posts does not remove what a model learned from them." },
+      { "kind": "why_it_matters", "text": "Watch whether conferences such as ICML change how they collect and share reviews, and whether AI labs add refusals for authorship questions about private individuals." }
+    ]
+  }
+}
