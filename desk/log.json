@@ -5354,5 +5354,68 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-11-30T01:03:59.933Z",
+    "summary": "20:00 New York run (Nov 29): queued the 6th site-only guide of the day (DeepSeek vs ChatGPT). No open links or requests; today's Instagram carousels and 4 site-only news articles are used, no uncovered priority 1 story, and no Reel could be checked.",
+    "considered": [
+      {
+        "story": "Guide: DeepSeek vs ChatGPT, price, privacy and plans (guides/plan.md Tier line)",
+        "source": "https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq",
+        "decision": "queued",
+        "job_id": "2026-11-29-deepseek-vs-chatgpt-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: How to use Hailuo AI for free (tool library)",
+        "decision": "skipped",
+        "reason": "Search again found only third-party reviews and MiniMax API docs, no consumer Hailuo help or pricing page, so it would break the vendor-docs rule."
+      },
+      {
+        "story": "Guides: ChatGPT Atlas and Sora lines",
+        "decision": "skipped",
+        "reason": "Earlier runs found Atlas shut down and Sora shelved; the plan lines are out of date."
+      },
+      {
+        "story": "Nvidia seeded pirated books and shared them with Adobe, authors allege (TorrentFreak via Hacker News)",
+        "source": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+        "decision": "skipped",
+        "reason": "Good lawsuit story, but TorrentFreak could not be opened and today's Instagram carousels are used; candidate for tomorrow with two sources."
+      },
+      {
+        "story": "OpenAI countersues Apple over trade secrets and supplier pressure",
+        "decision": "covered",
+        "reason": "Already made as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Anthropic denies Claude is trained to sabotage work",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "Musk says Google wants to rent more compute from SpaceX (TNW)",
+        "source": "https://thenextweb.com/news/musk-says-google-wants-to-rent-more-computing-power-from-spacex",
+        "decision": "skipped",
+        "reason": "Insider compute deal; site-only slots for today are used."
+      },
+      {
+        "story": "Rocket.new AI app builder shuts down Dec 31 after funding is canceled",
+        "source": "https://www.unite.ai/rocket-to-shut-down-after-investors-cancel-planned-funding-round/",
+        "decision": "skipped",
+        "reason": "Small startup with little US interest; daily slots used."
+      },
+      {
+        "story": "Amateur astronomers and LLMs spot a potential dwarf planet (Scientific American)",
+        "source": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+        "decision": "skipped",
+        "reason": "Nice everyone story, but today's carousels are used; candidate for tomorrow."
+      },
+      {
+        "story": "Reel videos for the day",
+        "decision": "skipped",
+        "reason": "X and Reddit could not be read from this run, so no clip could be checked against the Reel filter."
+      }
+    ],
+    "requests": []
   }
 ]
