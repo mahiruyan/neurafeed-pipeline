@@ -1,74 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T09:13:39.336Z",
-    "summary": "04:00 New York run (Nov 23): no open links or requests; Instagram carousels for Nov 23 are full, so queued two Reels (Neuralink GTA VI, Waymo stuck in SF flood) and one site-only article (Amazon nears $7.5B Decart deal). Guides start after 07:00.",
-    "considered": [
-      {
-        "story": "Neuralink trial participant plays GTA VI with his mind",
-        "source": "https://x.com/neuralink/status/2123890949029818800",
-        "decision": "queued",
-        "job_id": "2026-11-23-neuralink-gta-vi-mind-reel",
-        "priority": 2,
-        "reason": "Real footage people would share, a day after GTA VI launched. Marked sensitive because it is a medical trial. Interesting Engineering and tbreak read."
-      },
-      {
-        "story": "Waymo robotaxi blocks a flooded San Francisco street, service paused",
-        "source": "https://x.com/julia_n_daniel/status/2123119690549715431",
-        "decision": "queued",
-        "job_id": "2026-11-23-waymo-stuck-sf-flood-reel",
-        "priority": 2,
-        "reason": "Viral bystander clip from Nov 18, readable with sound off. SFist and Engadget read. timely false."
-      },
-      {
-        "story": "Amazon nears $7.5 billion deal for AI startup Decart (FT)",
-        "source": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-nears-7-5-billion-purchase-of-ai-startup-decart/",
-        "decision": "queued",
-        "job_id": "2026-11-23-amazon-nears-decart-deal",
-        "priority": 2,
-        "reason": "Big money but insider chip story, and today's 2 carousels are used, so site-only. PYMNTS and Seeking Alpha read; FT itself not read. GeekWire could not be opened this run, its October facts come from the earlier Decart job."
-      },
-      {
-        "story": "Yann LeCun calls Dario Amodei's stance 'medieval obscurantism' on X",
-        "source": "https://digg.com/ai/yhgc3nhm",
-        "decision": "skipped",
-        "reason": "A feud that would travel, but today's two Instagram carousels are already used, and only aggregator sites (Digg, The Open Press, TheSwipeUp) quote the posts; the Amodei hearing remark LeCun reacted to is unverified."
-      },
-      {
-        "story": "Tesla Cybercab stops while a human driver keeps going in Austin",
-        "source": "https://x.com/BastropBill/status/2124299164561326180",
-        "decision": "skipped",
-        "reason": "Fan clip with only a Tesla accessory blog as second source, and the posts disagree on what happened (stopped vs dodged a crash)."
-      },
-      {
-        "story": "California sues OpenAI over safety failures",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-16-california-sues-openai-rogue-agents."
-      },
-      {
-        "story": "Nvidia accounting probe",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-20-nvidia-sec-accounting-probe."
-      },
-      {
-        "story": "OpenAI chief scientist calls for shared AI limits",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "ChatGPT teen safeguards failed to alert parents (reports)",
-        "decision": "skipped",
-        "reason": "Could not open The Times report this run and carousels are full; sensitive, worth a later run if a second source confirms."
-      },
-      {
-        "story": "Figure F.03 robots at the F1 Las Vegas Grand Prix",
-        "source": "https://x.com/Figure_robot/status/2123837601379721637",
-        "decision": "skipped",
-        "reason": "Promo clip; nobody reported what the robots actually did."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T11:03:38.878Z",
     "summary": "Early morning run (05:50 NY): queued one person/feud carousel (LeCun vs Amodei); no new links or requests; guides start at 07:00; no Reel video could be verified (X not readable from here).",
     "considered": [
@@ -5430,6 +5361,66 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "Reddit leads are empty and X and Wikimedia cannot be opened from this run, so no clip could be checked against the Reel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T10:56:31.038Z",
+    "summary": "Early run (06:00 New York, Nov 30): no open links or requests; both Instagram carousels for Nov 30 are already queued, so this run added one site-only article on OpenAI asking the Delhi High Court to keep overseas AI training outside Indian copyright law. No Reel and no guide (guides start at 07:00).",
+    "considered": [
+      {
+        "story": "OpenAI asks Delhi High Court to rule Indian copyright law cannot cover overseas AI training (ANI case)",
+        "source": "https://whtc.com/2026/11/30/openai-asks-indian-court-to-rule-copyright-law-cannot-cover-overseas-ai-training/",
+        "decision": "queued",
+        "job_id": "2026-11-30-openai-india-ani-overseas-training",
+        "priority": 2,
+        "reason": "Court and copyright story mostly insiders follow, so site-only; Reuters plus NewsBytes, Analytics Insight and exchange4media for the July ruling."
+      },
+      {
+        "story": "Elon Musk criticizes Google's wave of account suspensions (Mashable India)",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-11-30-google-account-ban-gemini-mistake."
+      },
+      {
+        "story": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-nvidia-pirated-books-adobe."
+      },
+      {
+        "story": "Anthropic cryptanalysis claims and 'AI could lock-pick the internet' (New York Post)",
+        "decision": "covered",
+        "reason": "Folded into 2026-11-29-ai-encryption-rumors-coinbase-cryptographers; still no Anthropic announcement."
+      },
+      {
+        "story": "Man asked an AI chatbot how to kill his wife and exposed the plot (Ynetnews)",
+        "decision": "skipped",
+        "reason": "Crime story about private people, not read from a second source; the day's two carousel slots are already full."
+      },
+      {
+        "story": "Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent for Q4 (VideoCardz)",
+        "decision": "skipped",
+        "reason": "Rumor from one hardware site, not an AI story for our audience."
+      },
+      {
+        "story": "Former OpenAI researcher's 167 page letter on Anthropic's profits (KuCoin)",
+        "decision": "skipped",
+        "reason": "Only a crypto exchange blog as source."
+      },
+      {
+        "story": "Xpeng unveils physical AI plans for vehicle production (Computer Weekly)",
+        "decision": "skipped",
+        "reason": "Little US interest; kept the site-only slot for the OpenAI court story."
+      },
+      {
+        "story": "Google DeepMind engineers quitting over Pentagon contracts (Military.com)",
+        "decision": "skipped",
+        "reason": "Opinion-style feature with no new event this run; could revisit if a news outlet reports specific departures."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X and image hosts cannot be opened from this run, so no clip could be checked against the Reel filter."
       }
     ],
     "requests": []
