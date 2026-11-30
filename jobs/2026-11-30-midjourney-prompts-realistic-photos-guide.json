@@ -1,0 +1,90 @@
+{
+  "id": "2026-11-30-midjourney-prompts-realistic-photos-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-11-30T15:40:00Z",
+  "story_time": "2026-11-30T15:40:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Midjourney Docs: Raw Mode", "url": "https://docs.midjourney.com/docs/style" },
+    { "name": "Midjourney Docs: Stylize", "url": "https://docs.midjourney.com/docs/stylize-1" },
+    { "name": "Midjourney Docs: Parameter List", "url": "https://docs.midjourney.com/docs/parameter-list" },
+    { "name": "Midjourney Docs: Style (legacy versions)", "url": "https://docs.midjourney.com/docs/style-1" },
+    { "name": "MindStudio", "url": "https://www.mindstudio.ai/blog/how-to-get-best-results-midjourney-v8" },
+    { "name": "Blake Crosley", "url": "https://blakecrosley.com/en/guides/midjourney" }
+  ],
+  "caption": "Midjourney's own docs say Raw Mode turns off its automatic styling, so simple prompts come out more like real photos.\nAdd a lens, the light and a low stylize value, and the plastic AI look goes away.\nThe full guide with 6 prompts to copy is on neurafeedai.com.\n\nCan you still tell an AI photo from a real one?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Midjourney Docs · Photo: Heather Cooper / Midjourney",
+  "threads_text": "Most Midjourney images look fake because Midjourney adds its own styling on top. Its docs say Raw Mode switches that off, and a low stylize value keeps the picture closer to your words. Can you still tell an AI photo from a real one?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Midjourney prompts that make *real-looking photos*",
+      "image": {
+        "url": "https://substackcdn.com/image/fetch/$s_!jjqb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc7deef6-c240-4109-b112-3ec54d0653f3_2912x1632.jpeg",
+        "credit": "Heather Cooper / Midjourney",
+        "fallback_urls": ["https://the-decoder.com/wp-content/uploads/2026/03/mj_v8_test.png"]
+      },
+      "pos": "35% center"
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Switch on *Raw*",
+      "paras": ["Raw turns off Midjourney's auto styling.", "Simple prompts look more like photos."],
+      "prompt": "Candid photo of [subject] in [place], [time of day] --raw --s 75 --ar 3:2"
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Name the *lens*",
+      "paras": ["Camera words set depth and framing.", "Keep it to one lens and one aperture."],
+      "prompt": "Portrait of [person] at [place], shot on an 85mm lens, f/1.8, shallow depth of field, soft overcast natural light --raw --ar 4:5"
+    },
+    {
+      "kind": "prompt",
+      "heading": "3. Describe the *light*",
+      "paras": ["Light is what makes a photo feel real.", "Say where it comes from and when."],
+      "prompt": "[Street or building] at golden hour, directional light from the right casting long shadows, 35mm film grain, slightly desaturated --raw --ar 3:2"
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for prompts that make AI tools do what you actually want."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Midjourney prompts for realistic photos: 6 prompts to copy and the settings that matter",
+    "dek": "Midjourney adds its own artistic touch to every image unless you tell it not to. These prompts and settings, taken from Midjourney's documentation, push the results toward something that looks like a real photo.",
+    "summary": "Midjourney's documentation says Raw Mode turns off the model's automatic styling, so simple prompts come out more photo-like, and that low stylize values keep images closer to the prompt. This guide turns those settings into six copy and paste prompts for portraits, streets, products and travel shots.",
+    "seo_title": "Midjourney prompts for realistic photos: 6 to copy",
+    "seo_description": "Midjourney prompts for realistic photos: what --raw and --stylize do according to Midjourney's docs, plus 6 copy and paste prompts with lens and light terms.",
+    "answer_summary": "Add --raw to turn off Midjourney's automatic styling, keep --stylize low (Midjourney's default is 100), and describe the shot like a photographer: the lens, the aperture, where the light comes from and the time of day.",
+    "tags": ["Midjourney", "AI images", "Prompts", "Photography", "Guides"],
+    "hero_alt": "A lone hiker stands on a dark rock by calm water, facing a huge sunlit glacier under a stormy sky.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Midjourney prompts for realistic photos need two things: settings that stop Midjourney from prettifying the picture, and words that describe the shot the way a photographer would. Midjourney's own documentation explains that the model applies a kind of automatic style to every image by default. Its Raw Mode page says switching to Raw essentially turns that auto pilot off, and that simple prompts then often give more realistic, photo-like images.", "sources": [0] },
+      { "kind": "fact", "text": "The second setting is stylize. Midjourney says the default value is 100 and that it accepts whole numbers from 0 to 1000 on the current models. Low values give images that match the prompt closely but look less artistic. High values look very artistic but drift away from what you wrote. For a photo, less art is usually what you want.", "sources": [1] },
+      { "kind": "heading", "text": "The settings for realistic Midjourney photos" },
+      { "kind": "step", "title": "1. Add --raw at the end", "text": "Type your prompt in the Imagine bar and add --raw at the end. Midjourney says Raw works with model versions 5.1 and later. On older versions (6, 5.2 and 5.1) the same idea is written as --style raw, which the docs describe as an alternative model with less automatic beautification." },
+      { "kind": "step", "title": "2. Lower --stylize", "text": "Add --s with a number below the default of 100 when the result looks too polished. MindStudio, which tested the newer models, suggests a range of about 50 to 150 for photorealistic work. Try 50 and 150 on the same prompt and keep the one that looks less like an illustration." },
+      { "kind": "step", "title": "3. Set the shape of the photo", "text": "Use --ar for the aspect ratio, for example --ar 3:2 for a classic camera frame or --ar 4:5 for an Instagram portrait. Midjourney's parameter list says to put all parameters after the prompt text and not to put commas or periods inside them." },
+      { "kind": "step", "title": "4. Remove what gives it away", "text": "Use --no for things you do not want, such as text or watermarks. Midjourney's parameter list describes --no as the way to tell it what you do not want in the image." },
+      { "kind": "tip", "text": "On Midjourney V8.1, the parameter list says --hd makes images at a higher 2048 pixel resolution and --sd at the standard 1024 pixels. Use the standard size while you test a prompt, then switch to --hd for the version you keep." },
+      { "kind": "heading", "text": "Six Midjourney prompts for realistic photos" },
+      { "kind": "analysis", "text": "Each prompt below follows the same pattern: what is in the frame, the camera, the light, then the parameters. Replace the parts in brackets. The camera and lighting phrases come from the prompt guides by MindStudio and Blake Crosley; Midjourney's docs do not list camera terms." },
+      { "kind": "prompt", "title": "Prompt 1: The simple everyday photo", "text": "Candid photo of [subject] in [place], [time of day], natural colors --raw --s 75 --ar 3:2" },
+      { "kind": "prompt", "title": "Prompt 2: A portrait with a blurred background", "text": "Portrait of [person, age, clothing] at [place], shot on an 85mm lens, f/1.8, shallow depth of field, soft overcast natural light --raw --ar 4:5 --no text, watermark" },
+      { "kind": "prompt", "title": "Prompt 3: A street at golden hour", "text": "[Street or building] at golden hour, directional light from the right casting long shadows, 35mm film grain, slightly desaturated --raw --s 50 --ar 3:2" },
+      { "kind": "prompt", "title": "Prompt 4: A product shot", "text": "Product photo of [product] on [surface], shot on medium format, shallow depth of field, soft window light from the left, plain background --raw --s 50 --ar 1:1 --no text" },
+      { "kind": "prompt", "title": "Prompt 5: A wide travel photo", "text": "Wide photo of [landscape or city] seen from [viewpoint], wide-angle lens, slight edge distortion, high dynamic range, [weather] --raw --ar 16:9" },
+      { "kind": "prompt", "title": "Prompt 6: A dramatic indoor portrait", "text": "Portrait of [person] sitting by a window, Rembrandt lighting with soft fill from camera left, dark background, 85mm lens --raw --s 75 --ar 4:5" },
+      { "kind": "heading", "text": "Keep the same person or style across photos" },
+      { "kind": "fact", "text": "Midjourney's parameter list includes Omni Reference, written --oref, which replaces the older Character Reference in V7 and lets you point Midjourney at an image to reuse. It also lists --profile, or --p, for personalized profiles and moodboards that apply your own saved style. Both are useful once a prompt works and you want a series that looks consistent.", "sources": [2] },
+      { "kind": "tip", "text": "Change one thing at a time. If you add a lens, new light and a new stylize value in one go, you will not know which one made the photo look real." },
+      { "kind": "heading", "text": "What Midjourney still gets wrong" },
+      { "kind": "fact", "text": "The docs are honest that Raw is a trade. The legacy style page says it suits people who are already comfortable with prompting and want more control, because less automatic beautification also means the model helps you less. Expect flatter, plainer images from short Raw prompts until you add the light and the lens yourself.", "sources": [3] },
+      { "kind": "analysis", "text": "Two habits make AI photos look fake more than any setting: too many adjectives and perfect light everywhere. Real photos have one light source, some shadow and a little mess. Describe that, and use the camera words only when they change the picture. A long list of camera bodies and lenses in one prompt rarely helps, because the model can only follow one look at a time." },
+      { "kind": "fact", "text": "Blake Crosley's guide, updated on November 27, 2026, says V8.2 has been the default model since July 24, 2026. Midjourney's own pages read for this guide name V7 and V8.1 but do not say which version is the default, so check the version setting in your account before you compare results with someone else.", "sources": [5, 2] }
+    ]
+  }
+}
