@@ -1,0 +1,69 @@
+{
+  "id": "2026-11-30-google-search-history-ai-training-opt-out",
+  "created_at": "2026-11-30T19:45:00Z",
+  "story_time": "2026-11-30T15:15:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "format": "carousel",
+  "site_only": true,
+  "site_category": "companies",
+  "sources": [
+    { "name": "Unite.AI", "url": "https://www.unite.ai/google-adds-ai-training-opt-out-for-search-services-history/" },
+    { "name": "DEV Community (frank chu)", "url": "https://dev.to/frankchu/googles-ai-opt-out-covers-future-searches-only-1gkb" }
+  ],
+  "caption": "Google will let people keep their Search history on while opting out of having future Search activity used to train its generative AI.\nThe change rolls out globally over the coming months and does not cover past data.\n\nWill you turn it off?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Unite.AI · Photo: Google",
+  "threads_text": "Google is splitting Search history from AI training: you can keep your history and still say no to training on future searches. Past searches you do not delete can still be used. Are you opting out?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Google will let you *keep your Search history* without feeding its AI",
+      "image": {
+        "url": "https://www.unite.ai/wp-content/uploads/2026/11/google-adds-ai-training-opt-out-for-search-services-history.jpg",
+        "credit": "Google"
+      },
+      "pos": "center"
+    },
+    {
+      "kind": "card",
+      "heading": "Future searches *only*",
+      "paras": [
+        "The new choice covers future activity in Search, Maps, Shopping and other Search services. Past history you do not delete can still be used.",
+        "It rolls out globally over the coming months."
+      ],
+      "image": {
+        "url": "https://raw.githubusercontent.com/frankchu91/WhatTechPost/main/published/2026-11-30-google-ai-training-optout/cover.png",
+        "credit": "frank chu / DEV Community",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to catch every AI privacy setting that changes for you, in 60 seconds a day."
+    }
+  ],
+  "site_article": {
+    "headline": "Google adds an option to keep Search history while opting out of AI training",
+    "dek": "The new control applies only to future activity in Search services, and past history that users do not delete can still be used.",
+    "summary": "Google is adding a way for signed-in users to keep Search Services History on while stopping future activity from being used to train its generative AI models. The change is rolling out globally over the coming months.",
+    "seo_title": "Google Search history: new opt-out from AI training",
+    "seo_description": "Google now lets users keep Search Services History on but opt out of AI training on future searches. What the control covers, what it misses, and the rollout.",
+    "answer_summary": "Yes, Google is adding a setting to keep Search history while opting out of generative AI training. It covers future activity only, and it is rolling out over the coming months.",
+    "tags": ["Google", "Google Search", "Privacy", "AI training"],
+    "hero_alt": "Promotional image from Google about Search history controls.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Google is introducing a setting that lets signed-in users keep Search Services History turned on while opting out of having their future activity used to train generative AI models, according to Unite.AI and a review of Google's help pages published on DEV Community on November 30, 2026. Google says the change will roll out globally over the coming months.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Search Services History is the record Google keeps for several of its search products when a user is signed in. Unite.AI lists Search, Maps, Shopping, Flights, Hotels, Translate and News as covered. Chrome, Gemini Apps, Google Assistant and YouTube are governed by their own settings.", "sources": [0] },
+      { "kind": "heading", "text": "What changes" },
+      { "kind": "fact", "text": "Until now, a single switch did two jobs. Keeping Search Services History on saved activity and also allowed it to be used for model training, and turning the history off was the only way to stop that training, according to the DEV Community review. The new option separates the two choices, so a user can keep history for features such as resuming AI Mode conversations while declining training.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The opt-out applies to future activity only. Google's help page, as quoted on DEV Community, says past history that a user does not delete can still be used after the setting changes. Saved activity can be removed by hand or through auto-delete, Unite.AI reported.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What stays the same" },
+      { "kind": "fact", "text": "Google says data used for training is disconnected from the user's Google Account and kept for up to four years, according to the help page text quoted on DEV Community. Unite.AI reported that queries and AI responses may be reviewed by people, including trained reviewers at service providers, and that Google will ask permission before sharing a user's media for review.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The new control does not change Gemini Apps Activity, YouTube History or Web & App Activity, both reports said. Search Services History data from accounts run by educational institutions is not used for training. Google may also still use data from a new request temporarily to answer it and to keep its services working and safe, Unite.AI reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Neither report found a statement from Google on whether the new option is on or off by default. The DEV Community author wrote that Google's help page still described the older setup on November 30, with a notice that the settings are rolling out gradually, and that the earlier Web & App Activity controls apply until the update reaches an account.", "sources": [1] },
+      { "kind": "fact", "text": "The earlier design had drawn criticism from privacy groups including the Electronic Frontier Foundation and the Consumer Federation of America, according to the DEV Community review, which said Google gave no reason for the change.", "sources": [1] },
+      { "kind": "analysis", "text": "The update gives people a choice that many privacy advocates asked for, but its reach is narrow. Anyone who wants to limit what Google can train on still has to delete older history, check the separate Gemini and YouTube settings, and wait for the option to appear in their own account." },
+      { "kind": "why_it_matters", "text": "Watch for Google's help pages to switch to the new wording, which will show when the control is live and whether new accounts start with training on or off." }
+    ]
+  }
+}
