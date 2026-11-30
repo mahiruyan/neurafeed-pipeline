@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T11:03:38.878Z",
-    "summary": "Early morning run (05:50 NY): queued one person/feud carousel (LeCun vs Amodei); no new links or requests; guides start at 07:00; no Reel video could be verified (X not readable from here).",
-    "considered": [
-      {
-        "story": "Yann LeCun says Dario Amodei hypes AI dangers to outlaw open models and keep control, calls it medieval obscurantism",
-        "source": "https://officechai.com/ai/dario-amodei-hypes-ai-dangers-so-that-open-models-are-made-illegal-and-he-can-stay-in-control-yann-lecun/",
-        "decision": "queued",
-        "job_id": "2026-11-23-lecun-amodei-medieval-open-models",
-        "priority": 2
-      },
-      {
-        "story": "SpaceX $74B AI data centers, Arizona and Texas ask who pays for power (Fortune)",
-        "source": "https://news.symplexia.com/2026/11/news/top-topics/elon-musks-spacex-is-betting-74-billion-on-ai-data-centers-texas-and-arizona-want-to-know-who-pays-for-the-power-fortune/",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-10-spacex-24-billion-starbase-ai-power-plant and 2026-11-13-spacex-50-billion-arizona-ai-campus-other-name."
-      },
-      {
-        "story": "California sues OpenAI over AI safety failures",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-16-california-sues-openai-rogue-agents."
-      },
-      {
-        "story": "OpenAI chief scientist Pachocki proposes shared perplexity limits",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "OpenRouter drops providers after prompt leaks / Dragos canary tokens",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-openrouter-drops-providers-prompt-leaks."
-      },
-      {
-        "story": "Meta reconsiders 2030 net-zero goal / Anthropic power from gas (HN)",
-        "decision": "covered",
-        "reason": "Meta emissions covered as 2026-11-21-meta-rethinks-net-zero-ai-emissions; the gas analysis is a blog estimate, not news."
-      },
-      {
-        "story": "Apple opens Siri AI to all developers in iOS 27.3 beta",
-        "source": "https://developer.apple.com/news/?id=gdk2umrf",
-        "decision": "skipped",
-        "reason": "Announced November 3, too old for news now."
-      },
-      {
-        "story": "YouTube Custom Feeds with 3 or 8 feeds",
-        "source": "https://ppc.land/youtube-lifts-custom-feed-limit-to-3-or-8-for-premium-members/",
-        "decision": "skipped",
-        "reason": "Rolled out October 22; no new development found today."
-      },
-      {
-        "story": "Tiny 2.1 AI model on a floppy disk for 486 PCs",
-        "decision": "skipped",
-        "reason": "Story from November 16 and no downloadable X video could be verified for a Reel."
-      },
-      {
-        "story": "Alice Huang tied to China's MSS (NYT)",
-        "decision": "skipped",
-        "reason": "The Nvidia spy story has run since late October; no clear new fact I could confirm from two sources this run."
-      },
-      {
-        "story": "Architect Labs says AI agents designed the Frostbite CPU",
-        "decision": "skipped",
-        "reason": "Simulation-only startup claim that mostly insiders follow; could be a site-only article in a later run."
-      },
-      {
-        "story": "Nothing teases screenless AI device for December 8",
-        "decision": "skipped",
-        "reason": "Only a teaser with undisclosed features."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T13:06:13.432Z",
     "summary": "08:00 NY run: queued the day's first website guide (How to use Kimi AI, site-only). Today's 2 Instagram carousels are already used (boy and AI python toilet, LeCun vs Amodei) and no new priority 1 story broke overnight; no Reel video could be verified; no open links or requests.",
     "considered": [
@@ -5421,6 +5349,87 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "Reddit leads are empty and X and image hosts cannot be opened from this run, so no clip could be checked against the Reel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T13:05:07.516Z",
+    "summary": "Queued one site-only article (OpenAI preprint against the polynomial Hirsch conjecture). No Reel, carousel or guide: this run's network blocked most sites (X, vendor pricing pages, Wikimedia Commons, Kalai's blog), so I could not read enough sources or view any images.",
+    "considered": [
+      {
+        "story": "OpenAI preprint claims to disprove the polynomial Hirsch conjecture",
+        "source": "https://pasqualepillitteri.it/en/news/37802/openai-polynomial-hirsch-conjecture-false",
+        "decision": "queued",
+        "job_id": "2026-11-30-openai-disproves-polynomial-hirsch-conjecture",
+        "priority": 2,
+        "reason": "Site-only: insider research story. Gil Kalai's own blog post and the OpenAI GitHub repo could not be opened, so the article cites Pillitteri, the cslib-frontier GitHub issue and Wikipedia. The cover and card images were not viewed (image hosts blocked), so please check them in the preview."
+      },
+      {
+        "story": "Claude and I found a dwarf planet candidate (Hacker News)",
+        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "decision": "skipped",
+        "reason": "Good 'everyone' story for a carousel, but the page could not be opened in this run and no second source was found; worth retrying in the next run."
+      },
+      {
+        "story": "OpenAI countersues Apple over trade secrets and suppliers",
+        "decision": "covered",
+        "reason": "Already posted as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Google account bans blamed on Gemini, Musk reacts, Google admits error",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-google-account-ban-gemini-mistake."
+      },
+      {
+        "story": "Anthropic cryptanalysis rumors and MIT workshop panel",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-29-ai-encryption-rumors-coinbase-cryptographers."
+      },
+      {
+        "story": "Aschenbrenner's leaked Situational Awareness investor letter (predictions on gold, Nvidia, Anthropic)",
+        "decision": "covered",
+        "reason": "Same letter as 2026-11-26-situational-awareness-lost-65-percent."
+      },
+      {
+        "story": "Nvidia shared pirated books with Adobe, authors allege",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-nvidia-pirated-books-adobe."
+      },
+      {
+        "story": "Fake Claude Code skills spread malware to 480 GitHub repos including GTA 6 PC ports",
+        "decision": "skipped",
+        "reason": "Search found only older FakeGit and AgentBaiting coverage, not the GTA 6 report itself, so I could not confirm it with 2 sources."
+      },
+      {
+        "story": "Google DeepMind chief says AI now helps build better Gemini models",
+        "decision": "skipped",
+        "reason": "Pages I could read were from August to October 2026; I could not open today's Business Standard report to see what is new."
+      },
+      {
+        "story": "Sakana AI CEO calls foundation models fast-depreciating assets (CNBC)",
+        "decision": "skipped",
+        "reason": "Could not find or open the CNBC report."
+      },
+      {
+        "story": "Anthropic in talks to anchor GS Group's 2.4 GW data center in Korea",
+        "decision": "skipped",
+        "reason": "Only older GS data center coverage came up; no readable report of the Anthropic talks."
+      },
+      {
+        "story": "Man asked an AI chatbot how to kill his wife (Ynetnews)",
+        "decision": "skipped",
+        "reason": "Crime story about a private person, sensitive, and only one source."
+      },
+      {
+        "story": "Guide: Free Canva AI alternatives (next line in guides/plan.md)",
+        "decision": "skipped",
+        "reason": "Vendor pricing pages for Canva, Adobe Express, Microsoft Designer and Clipchamp could not be opened in this run, and guides need the vendor's own docs. Next run should write it."
+      },
+      {
+        "story": "Reel search",
+        "decision": "skipped",
+        "reason": "X and video sites could not be reached from this run, so no Reel video could be checked."
       }
     ],
     "requests": []

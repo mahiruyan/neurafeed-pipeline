@@ -1,0 +1,87 @@
+{
+  "id": "2026-11-30-openai-disproves-polynomial-hirsch-conjecture",
+  "created_at": "2026-11-30T13:20:00Z",
+  "story_time": "2026-11-28T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "Pasquale Pillitteri", "url": "https://pasqualepillitteri.it/en/news/37802/openai-polynomial-hirsch-conjecture-false" },
+    { "name": "cslib-frontier on GitHub", "url": "https://github.com/cslib-community/cslib-frontier/issues/9001" },
+    { "name": "Wikipedia: Hirsch conjecture", "url": "https://en.wikipedia.org/wiki/Hirsch_conjecture" }
+  ],
+  "caption": "An OpenAI preprint claims to settle a famous open math problem: the polynomial Hirsch conjecture.\nThe 57 page paper lists only OpenAI as its author and comes with a computer-checked proof in Lean.\nMathematicians are now organizing a seminar to check it.\n\nWould you trust a proof written by an AI if a computer checked it?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Pasquale Pillitteri, cslib-frontier on GitHub",
+  "threads_text": "OpenAI posted a 57 page preprint that says the polynomial Hirsch conjecture, a famous open problem, is false. The proof was produced by an OpenAI model and checked in Lean, but no human referee has signed off yet. Would you trust a proof an AI wrote if a computer verified it?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI's model claims to disprove a *famous math conjecture*",
+      "image": {
+        "url": "https://pasqualepillitteri.it/uploads/img/news/congettura-hirsch-polinomiale-smentita-openai-cover.webp",
+        "credit": "Pasquale Pillitteri",
+        "fallback_urls": ["https://mindpattern.ai/og/story/gil-kalai-confirms-openai-s-nov-24-papers-disprove-the-polynomial-hirsch-conjecture-and-give-str.png"]
+      },
+      "badges": [{ "url": "assets/logos/openai.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "A 57 page paper with *no human name*",
+      "paras": [
+        "The preprint, dated November 24, lists only OpenAI as author. It says some polytopes have paths far longer than any polynomial bound allows.",
+        "The original 1957 conjecture fell in 2010, but this weaker version was still open."
+      ],
+      "image": {
+        "url": "https://mindpattern.ai/og/story/gil-kalai-confirms-openai-s-nov-24-papers-disprove-the-polynomial-hirsch-conjecture-and-give-str.png",
+        "credit": "mindpattern.ai",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Checked by a *computer*, not a referee",
+      "paras": [
+        "A contributor rebuilt its Lean proof and found only standard axioms. Mathematician Gil Kalai blogged about it on November 28.",
+        "No journal peer review is reported yet. A seminar to check it is being organized."
+      ],
+      "image": {
+        "url": "https://opengraph.githubassets.com/f4851c18d4de12827379e77532847208eb9cdcaf9c5135cb9a22743ba3bb6b4c/cslib-community/cslib-frontier/issues/9001",
+        "credit": "GitHub",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see whether mathematicians confirm the proof OpenAI's model wrote."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI preprint claims to disprove the polynomial Hirsch conjecture",
+    "dek": "The 57 page paper was produced by an internal OpenAI model and comes with a Lean formalization, but no human referee has reviewed it yet.",
+    "summary": "An OpenAI preprint dated November 24, 2026 argues that simple polytopes can have a graph diameter larger than any fixed power of their number of facets, which would make the polynomial Hirsch conjecture false. The proof ships with a Lean formalization that outside contributors say compiles, while mathematicians are still organizing a review.",
+    "seo_title": "OpenAI preprint claims polynomial Hirsch conjecture is false",
+    "seo_description": "An OpenAI model produced a 57 page preprint that says the polynomial Hirsch conjecture is false. What it claims, how it was checked in Lean and what comes next.",
+    "answer_summary": "Yes, OpenAI has published a preprint, produced by one of its internal models, that claims to disprove the polynomial Hirsch conjecture. Its Lean proof has been recompiled by outside contributors, but no journal peer review has been reported.",
+    "tags": ["OpenAI", "Mathematics", "Hirsch conjecture", "Lean", "AI research"],
+    "hero_alt": "Illustration of a polytope with a long path drawn between two of its corners.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI has published a preprint that claims to settle a long open question in geometry: whether the polynomial Hirsch conjecture holds. The paper, titled \"Superpolynomial graph diameter of simple polytopes\" and dated November 24, 2026, runs 57 pages and lists only OpenAI on its title page, according to a detailed write-up by Pasquale Pillitteri.", "sources": [0] },
+      { "kind": "fact", "text": "The preprint appears in OpenAI's public math repository on GitHub together with a formal version of the proof written in Lean, a language that lets a computer check every step of an argument.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What the conjecture says" },
+      { "kind": "fact", "text": "The original Hirsch conjecture goes back to a 1957 letter from Warren M. Hirsch to George B. Dantzig, the inventor of the simplex method for linear programming. It proposed that on a polytope with n facets in d dimensions, any two corners can be joined by a path of at most n minus d edges.", "sources": [2] },
+      { "kind": "fact", "text": "That exact bound was disproved by Francisco Santos of the University of Cantabria, who announced a counterexample in May 2010: a 43 dimensional polytope with 86 facets and a diameter above 43. A weaker version survived. The polynomial Hirsch conjecture asks only that the diameter stay below some fixed power of the number of facets, and it was still listed as an open problem.", "sources": [2] },
+      { "kind": "fact", "text": "The OpenAI paper argues that this weaker version also fails. According to Pillitteri's summary of its main theorem, for large n there are bounded simple polytopes with exactly n facets whose diameter eventually exceeds any fixed power of n.", "sources": [0] },
+      { "kind": "fact", "text": "A contributor to the cslib-frontier project, which collects formalized results in theoretical computer science, drew out a practical consequence on November 27: every simplex pivot rule that moves along edges would need more than any polynomial number of steps on some inputs.", "sources": [1] },
+      { "kind": "heading", "text": "How the proof was made and checked" },
+      { "kind": "fact", "text": "The repository's README says an unnamed internal OpenAI model produced the collection of results, using on average about three hours of reasoning compute per result across roughly 4,000 problems, according to Pillitteri. The article notes that no prompt, compute figure or account of human intervention has been published for the Hirsch result specifically.", "sources": [0] },
+      { "kind": "fact", "text": "The cslib-frontier contributor reported that the Lean development builds successfully, in 3,925 jobs taking about 16 minutes on 16 cores, and that the main theorems rely only on Lean's standard axioms. The same post describes the paper as a model-produced manuscript and notes that the repository calls its contents raw research data without claiming human refereeing.", "sources": [1] },
+      { "kind": "fact", "text": "Gil Kalai of the Hebrew University of Jerusalem, who has worked on the problem for decades, discussed the result on his blog on November 28, and Jesús De Loera of UC Davis is organizing an online seminar to go through the papers, Pillitteri reports. CNRS researcher Sophie Huiberts wrote on November 27 that she had not examined the proof but believed it because of the Lean certificate, while playing down its practical impact.", "sources": [0] },
+      { "kind": "fact", "text": "No journal peer review has been reported. The construction is also enormous: Huiberts reported a dimension of 10 to the power of 1019 for the smallest version, a figure she obtained by asking a model, according to the same article.", "sources": [0] },
+      { "kind": "analysis", "text": "In NeuraFeed's reading, the Lean check changes the usual question about AI-written mathematics. If the formal statement matches the conjecture and the code compiles, correctness is largely settled by the computer. The open work for human experts is to confirm that the formal statement says what the paper claims and to understand why the construction works, which is what the planned seminar is for." },
+      { "kind": "why_it_matters", "text": "The next signal is the outcome of the De Loera seminar and any submission to a journal: a human confirmation would make this one of the clearest cases so far of an AI system resolving a named open problem in mathematics." }
+    ]
+  }
+}
