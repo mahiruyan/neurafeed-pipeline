@@ -1,0 +1,126 @@
+{
+  "id": "2026-11-29-ai-encryption-rumors-coinbase-cryptographers",
+  "created_at": "2026-11-30T03:20:00Z",
+  "story_time": "2026-11-29T18:27:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 1,
+  "format": "carousel",
+  "site_category": "breaking",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "CoinDesk", "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption" },
+    { "name": "Implicator", "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/" },
+    { "name": "Sulat", "url": "https://news.sulat.com/2026/11/29/coinbase-ai-cryptography/" },
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-ai-has-not-yet-defeated-encryption/" }
+  ],
+  "caption": "Rumors that AI labs cracked modern encryption have spread since mid-November.\n21 top cryptographers just formed a group to plan for a possible break, and Coinbase says it sees no credible threat to client assets.\nNo one has publicly shown a practical break.\n\nDo you think AI will crack encryption before quantum computers do?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: CoinDesk, Implicator, Sulat · Photo: Illustration by Sulat; Steve Jurvetson / CC BY 2.0",
+  "threads_text": "Rumors say an AI lab cracked the math behind modern encryption. Coinbase says it sees no credible threat, and 21 top cryptographers just formed a group to plan for a real break anyway. Do you believe the rumors?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "AI encryption rumors got so loud *Coinbase* had to respond",
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg",
+        "credit": "Illustration by Sulat",
+        "fallback_urls": ["https://www.implicator.ai/content/images/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp"]
+      },
+      "pos": "center"
+    },
+    {
+      "kind": "card",
+      "heading": "It started with *posts*",
+      "paras": [
+        "Since November 15, posts have claimed AI labs found a way to crack RSA encryption or the signatures that protect crypto.",
+        "Elon Musk replied to one about 2,048-bit RSA: \"I've heard this from a few people.\" He gave no evidence."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Elon_Musk_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "credit": "Steve Jurvetson / CC BY 2.0",
+        "fallback_urls": ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Elon_Musk_%283017880307%29.jpg/1280px-Elon_Musk_%283017880307%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"]
+      },
+      "pos": "center 25%"
+    },
+    {
+      "kind": "card",
+      "heading": "A top scientist *weighed in*",
+      "paras": [
+        "UT Austin's Scott Aaronson wrote that the labs will soon release a major breakthrough in theoretical cryptanalysis.",
+        "He said it should not put any system in use today in danger. Bigger claims, he said, are only unverified rumors."
+      ],
+      "image": {
+        "url": "https://www.implicator.ai/content/images/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp",
+        "credit": "Implicator",
+        "fallback_urls": ["https://www.implicator.ai/content/images/size/w1000/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "21 cryptographers *on standby*",
+      "paras": [
+        "Researchers from Stanford, MIT and Johns Hopkins formed the Cryptography Incident Review Group.",
+        "Its job: advise on how to disclose a break, reach those affected and plan for resilience. Its first statement is marked forthcoming."
+      ],
+      "image": {
+        "url": "https://cdn.sanity.io/images/s3y3vcno/production/84db6d32026570ec7a089f8e5735a2a2ecf53946-1324x532.png",
+        "credit": "CIRG via CoinDesk",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Coinbase: *no credible threat*",
+      "paras": [
+        "Coinbase said it does not believe any AI breakthrough poses an immediate, practical threat to today's cryptography.",
+        "Researchers using AI did publish a mild factoring gain that affects RSA. Bitcoin does not use RSA: it relies on elliptic curve signatures."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/rsa-factoring-vs-bitcoin-ethereum-elliptic-curve-infographic.png",
+        "credit": "Illustration by Sulat",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Where *Anthropic* comes in",
+      "paras": [
+        "Anthropic engineer Steve Weis shared the group's website on X, then said it is independent and not an Anthropic group.",
+        "Anthropic did not respond to a request for comment, Implicator reported. No one has shown a practical break of RSA."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/rumour-is-not-research-ai-cryptography-infographic.png",
+        "credit": "Illustration by Sulat",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know the moment a real AI code break, not a rumor, is confirmed."
+    }
+  ],
+  "site_article": {
+    "headline": "Cryptographers form review group as rumors spread that AI labs broke encryption",
+    "dek": "Coinbase says it sees no credible threat to client assets, and no one has publicly shown a practical break of RSA or blockchain signatures.",
+    "summary": "Twenty-one cryptographers have formed the Cryptography Incident Review Group as rumors spread that AI labs found a way to break widely used encryption. Coinbase said on November 28, 2026 that it does not believe any AI breakthrough poses an immediate and practical threat.",
+    "seo_title": "AI encryption rumors: cryptographers form group, Coinbase responds",
+    "seo_description": "21 cryptographers formed a review group as rumors spread that AI labs broke encryption. Coinbase says it sees no credible threat; no practical break is shown.",
+    "answer_summary": "No AI lab has publicly shown a practical break of RSA or of the signatures used by Bitcoin. Coinbase says it sees no credible threat, while a new group of 21 cryptographers is preparing for a possible future break.",
+    "tags": ["Cryptography", "Coinbase", "Anthropic", "Encryption", "Bitcoin", "AI research"],
+    "hero_alt": "Illustration of a Coinbase logo in front of an open metal padlock with floating glass cubes of digits.",
+    "paragraphs": [
+      { "kind": "fact", "text": "A group of 21 cryptographers from universities, research institutions and industry has formed the Cryptography Incident Review Group, known as CIRG, as rumors circulate that artificial intelligence labs have found ways to break widely used encryption. CoinDesk and Implicator reported the group's launch on November 29, 2026.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Named members include Dan Boneh of Stanford, Matthew Green of Johns Hopkins, and Yael Tauman Kalai and Vinod Vaikuntanathan of MIT. According to its website, as quoted by CoinDesk, the group advises on how to disclose a break, how to communicate with those affected and how to plan for cryptographic resilience. Its first statement is listed as forthcoming, and the group has not said whether it will examine any specific claim.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Where the rumors came from" },
+      { "kind": "fact", "text": "Alex Thorn, head of research at Galaxy Digital, traced the speculation to social media posts that began on November 15, according to CoinDesk. The claims shifted over time, from an alleged attack on the signature technology used by cryptocurrencies to assertions that AI labs could factor very large numbers, which would threaten the RSA system used across the internet.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Scott Aaronson, a computer scientist at the University of Texas at Austin, added to the attention with blog posts. Sulat reported that he wrote he had specific information that the labs would soon release a major breakthrough in theoretical cryptanalysis, while also saying it would not create imminent danger for any currently deployed system. CoinDesk reported that he described reports of bigger discoveries as unverified rumors.", "sources": [0, 2] },
+      { "kind": "fact", "text": "Elon Musk replied to a post claiming that a leading AI lab might have cracked 2,048-bit RSA, writing that he had heard this from a few people. CoinDesk and Implicator noted that he offered no evidence. Vaikuntanathan, one of the group's members, wrote on X that there has been a steady stream of speculation about AI labs breaking cryptography and urged organizations to prepare backup plans.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Coinbase answers customers" },
+      { "kind": "fact", "text": "Coinbase published a blog post on November 28 saying it does not currently believe an AI breakthrough poses an immediate and practical threat to the cryptography modern systems rely on. The exchange said no one has publicly demonstrated a practical break of any major blockchain's signature scheme and that it has not identified a credible threat to client assets.", "sources": [0, 2, 3] },
+      { "kind": "fact", "text": "Coinbase also said that researchers using AI recently published a mild improvement to factoring that affects RSA, which blockchains do not use. Bitcoin relies on elliptic curve signatures and the SHA-256 hash function, CoinDesk noted. According to Sulat, Coinbase said it held $377 billion in assets on its platform and about 12 percent of all bitcoin at the end of the third quarter, and that it is building a custody system that can switch to post-quantum signatures.", "sources": [0, 2, 3] },
+      { "kind": "heading", "text": "The Anthropic connection" },
+      { "kind": "fact", "text": "Steve Weis, an Anthropic software engineer who works on cryptography and security, shared the CIRG website on X and then clarified that it is an independent review group and not an Anthropic group, according to CoinDesk and Implicator. Implicator reported that Anthropic did not respond to a request for comment. Sulat noted that Anthropic published research in July in which its Claude Mythos Preview model improved a known attack on HAWK, a candidate post-quantum signature design that is not deployed.", "sources": [0, 1, 2] },
+      { "kind": "analysis", "text": "In NeuraFeed's reading, the gap between rumor and record is the story. The published results so far are narrow: a modest factoring gain and weaknesses found in designs that are not in use. The formation of a review group by well-known cryptographers suggests the field takes AI-assisted research seriously enough to prepare a response plan, without confirming that any break has happened." },
+      { "kind": "why_it_matters", "text": "The next signal to watch is CIRG's first public statement, along with any paper an AI lab releases on cryptanalysis, which would show whether the rumored result is theoretical or affects systems in use." }
+    ]
+  }
+}
