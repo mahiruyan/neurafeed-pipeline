@@ -1,74 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T19:05:19.534Z",
-    "summary": "14:50 NY run: queued the day's 4th website guide (ChatGPT agent mode is gone, how to use ChatGPT Work) and a site-only article on Architect Labs' AI-designed Frostbite CPU. No open links or requests; today's 2 Instagram carousels and 4 Reels are already used.",
-    "considered": [
-      {
-        "story": "Architect Labs says AI agents designed the Frostbite CPU (4.59x perf per watt, pre-silicon)",
-        "source": "https://xenospectrum.com/en/frostbite-cpu-design-energy-efficiency/",
-        "decision": "queued",
-        "job_id": "2026-11-23-ai-agents-design-frostbite-cpu",
-        "priority": 2,
-        "reason": "Insider hardware story, so site-only. Tom's Hardware and the company blog could not be opened here; written from XenoSpectrum, 3DNews, ShiftDelete, i10X, explainx and Business Wire."
-      },
-      {
-        "story": "Guide: ChatGPT agent mode (plan line 'how to use chatgpt agent mode')",
-        "source": "https://help-lb.openai.com/en/articles/11752874-chatgpt-agent",
-        "decision": "queued",
-        "job_id": "2026-11-23-chatgpt-agent-mode-work-guide",
-        "priority": 2,
-        "reason": "OpenAI's help page says agent mode is no longer available, so the guide targets the search phrase and explains ChatGPT Work instead."
-      },
-      {
-        "story": "Jensen Huang reinstated as Nvidia CEO",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-jensen-huang-reinstated-nvidia-ceo; its render failed (slide 2 Gizmodo image HTTP 403, fetch failed) and it is not given up, so it should retry. Mahir may want to check it."
-      },
-      {
-        "story": "SpaceX $74 billion AI data centers in Texas and Arizona, who pays for the power",
-        "source": "https://fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/",
-        "decision": "skipped",
-        "reason": "Instagram carousel cap for today is already used and site-only slots go to the Frostbite story; could be a later article."
-      },
-      {
-        "story": "Dell and HPE seek AI server price increases of up to 45%",
-        "source": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f",
-        "decision": "skipped",
-        "reason": "Paywalled FT report with no second source read this run; insider business news."
-      },
-      {
-        "story": "California sues OpenAI over AI safety and hacking risks",
-        "source": "https://www.gpb.org/news/2026/11/16/california-sues-openai-over-hacking-risks",
-        "decision": "skipped",
-        "reason": "From November 16, a week old, and related state actions were already covered."
-      },
-      {
-        "story": "Nothing teases a screenless AI device for December 8",
-        "source": "https://www.engadget.com/2323187/nothings-ai-device-debuts-december-8-and-it-looks-like-two-vapes-stuck-together/",
-        "decision": "skipped",
-        "reason": "A teaser with no capabilities disclosed; better covered at the December 8 launch."
-      },
-      {
-        "story": "Developer fits a 367K-parameter AI model on a floppy for 486 PCs",
-        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters",
-        "decision": "skipped",
-        "reason": "Fun but the day's Reel slots are full and no verifiable video was found; similar to the SNES Reel already posted today."
-      },
-      {
-        "story": "OpenAI Pachocki perplexity metric, Meta net-zero rethink, OpenRouter prompt leaks, Signal blocks AI assistants, Riemann proof claim",
-        "decision": "covered",
-        "reason": "All already have jobs from the last 3 days."
-      },
-      {
-        "story": "YouTube Custom Feeds with natural-language descriptions",
-        "source": "https://www.engadget.com/2319492/try-using-youtube-custom-feeds-control-homepage/",
-        "decision": "skipped",
-        "reason": "Only one source read; candidate for a later guide."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T21:06:37.585Z",
     "summary": "16:00 NY run: queued the day's 5th and 6th website guides (Base44, Midjourney vs Nano Banana), both site only. No open links or requests; today's 8 Instagram posts and 4 site-only news articles are already used, and no new priority 1 story was found.",
     "considered": [
@@ -5410,6 +5341,65 @@
         "story": "Website guide (second of the day)",
         "decision": "skipped",
         "reason": "Vendor documentation pages were blocked; a guide needs the vendor's own docs, so none was written. Today has 1 of 6 guides."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T21:01:35.746Z",
+    "summary": "Late afternoon run (16:00 New York, Nov 30): no open links or requests, nothing queued. Today already has 4 Instagram carousels and 5 site-only articles (both above the daily mix), Anthropic's expected post-quantum announcement has not landed yet, and the two planned guides could not be written because vendor documentation pages (OpenAI, Anthropic) were blocked from this run.",
+    "considered": [
+      {
+        "story": "Anthropic post-quantum / cryptanalysis announcement (Reuters exclusive)",
+        "source": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement",
+        "decision": "skipped",
+        "reason": "Still only the expected announcement; search found no Anthropic publication yet. The July Mythos HAWK and AES results are old. Should get a priority 1 carousel when Anthropic publishes."
+      },
+      {
+        "story": "AWS Quick Docs, Sheets and Slides take on Microsoft 365 and Google Workspace ($20 and $40 per user)",
+        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+        "decision": "skipped",
+        "reason": "Enterprise insider news for site-only, but today already has 5 site-only articles (cap 4) and the Fox live blog cites GeekWire without a second independent source read."
+      },
+      {
+        "story": "Gartner: 54% of enterprises plan to fund 2027 AI spend by cutting SG&A headcount",
+        "decision": "skipped",
+        "reason": "Only seen in a newsletter digest with no link to Gartner; Instagram carousel slots for the day are already used."
+      },
+      {
+        "story": "Leopold Aschenbrenner fund leaked Q3 letter (65% Q3 net loss, up 88.5% for the year)",
+        "decision": "skipped",
+        "reason": "Money story, but only newsletter summaries found and the day's carousels are full; can be reconsidered tomorrow with two real sources."
+      },
+      {
+        "story": "OpenAI internal document: about 15% of ChatGPT chats seek life advice (NYT)",
+        "decision": "skipped",
+        "reason": "Could not read the NYT piece; only digest summaries."
+      },
+      {
+        "story": "Rep. Ro Khanna to press Jensen Huang on China chips before his Dec 1 House interview",
+        "decision": "skipped",
+        "reason": "Better covered when the testimony happens on Dec 1."
+      },
+      {
+        "story": "Anthropic delays next model; OpenAI countersues Apple; Google account bans; Amazon Trainium; Google Search AI training opt-out",
+        "decision": "covered",
+        "reason": "Already queued or posted in the last two days."
+      },
+      {
+        "story": "Guide: ChatGPT image limit per plan (guides/plan.md)",
+        "decision": "skipped",
+        "reason": "openai.com pricing and help.openai.com could not be opened from this run, so plan limits could not be confirmed from vendor docs."
+      },
+      {
+        "story": "Guide: Claude Cowork vs Claude Code (guides/plan.md vs list)",
+        "decision": "skipped",
+        "reason": "claude.com, code.claude.com and support.claude.com could not be opened from this run. Today has 1 of 6 guides."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "X and video sites are unreachable from this run and the day's digests linked no clip that passes the Reels filter."
       }
     ],
     "requests": []
