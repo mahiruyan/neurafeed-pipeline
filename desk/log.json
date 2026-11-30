@@ -1,61 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T07:05:37.496Z",
-    "summary": "02:00 New York run (Nov 23): no open links or requests; Instagram carousels for Nov 23 are full, so queued one site-only article on OpenRouter dropping three AI providers after Dragos caught prompt theft. No Reel video passing the filter and no new priority 1 story was found; guides start after 07:00.",
-    "considered": [
-      {
-        "story": "OpenRouter off-boards three inference providers and pulls 125 ZDR endpoints after Dragos canary research found prompt theft at three AI hosts",
-        "source": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
-        "decision": "queued",
-        "job_id": "2026-11-23-openrouter-drops-providers-prompt-leaks",
-        "priority": 2,
-        "reason": "Security story mostly insiders follow, so site-only. Dragos, Unite.AI and Rescana read. OpenRouter's own post and The Hacker News could not be opened. Cover is a Dragos screenshot, not ideal but it is the real evidence."
-      },
-      {
-        "story": "Apple starts Siri AI rollout in its own apps alongside the third-party developer preview (Forkast)",
-        "source": "https://forkast.news/apple-starts-siri-ai-rollout-in-its-apps-alongside-third-party-developer-preview/",
-        "decision": "skipped",
-        "reason": "The developer preview is from Nov 3; the 'rollout' claim rests on one AI-written Forkast piece, and the other pages read give different app lists, so it could not be confirmed."
-      },
-      {
-        "story": "Boston Dynamics puts Atlas on scooter wheels, 360 spin jump",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-10-atlas-on-wheels-spin-jump-reel."
-      },
-      {
-        "story": "Nvidia succession, Alice Huang and Megaspeed follow-ups (Fortune, NYT, WSJ)",
-        "decision": "skipped",
-        "reason": "Huang story covered many times since Nov 15; today's carousels are full and the NYT and WSJ pieces could not be read."
-      },
-      {
-        "story": "Lean community certifies the Claude-assisted Riemann proof",
-        "decision": "skipped",
-        "reason": "Follow-up to 2026-11-20-anthropic-mathematician-riemann-proof-claude; digests disagree on whether it is certified or still under review."
-      },
-      {
-        "story": "Tiny 2.1: an AI model on a floppy disk for 486 PCs",
-        "decision": "skipped",
-        "reason": "Reported around Nov 16, no downloadable X video found for a Reel."
-      },
-      {
-        "story": "OpenAI chief scientist calls for shared AI development limits",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "Army partners with OpenAI on software accreditation (SC Media)",
-        "decision": "skipped",
-        "reason": "Could not confirm with a second source in this run; narrow defense procurement news."
-      },
-      {
-        "story": "Reel search: viral AI and robot videos of the last day",
-        "decision": "skipped",
-        "reason": "Nothing new and downloadable from X that passes the Reel filter was found at this hour."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T09:13:39.336Z",
     "summary": "04:00 New York run (Nov 23): no open links or requests; Instagram carousels for Nov 23 are full, so queued two Reels (Neuralink GTA VI, Waymo stuck in SF flood) and one site-only article (Amazon nears $7.5B Decart deal). Guides start after 07:00.",
     "considered": [
@@ -5431,6 +5375,61 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "Reddit leads are empty, X cannot be opened from here and Wikimedia Commons was blocked this run, so no video could be checked."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T08:55:51.508Z",
+    "summary": "Overnight run (04:00 New York, Nov 30): no open links or requests; both Instagram carousels for Nov 30 are already queued, so this run added one site-only article on Amazon preparing to sell Trainium systems outside AWS. No Reel and no guide (guides start at 07:00).",
+    "considered": [
+      {
+        "story": "Amazon prepares to sell Trainium AI chip systems outside AWS (Bloomberg report)",
+        "source": "https://xenospectrum.com/en/amazon-trainium-system-sales-plans/",
+        "decision": "queued",
+        "job_id": "2026-11-30-amazon-trainium-sales-outside-aws",
+        "priority": 2,
+        "reason": "Chip business news that mostly insiders follow, so site-only; Bloomberg itself could not be opened, written from XenoSpectrum and TokenPost."
+      },
+      {
+        "story": "Google says viral account ban blamed on Gemini was a false positive",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-google-account-ban-gemini-mistake."
+      },
+      {
+        "story": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-nvidia-pirated-books-adobe."
+      },
+      {
+        "story": "Anthropic cryptanalysis claims, MIT workshop panel, Coinbase response",
+        "decision": "covered",
+        "reason": "Folded into 2026-11-29-ai-encryption-rumors-coinbase-cryptographers."
+      },
+      {
+        "story": "OpenAI countersues Apple over trade secrets (follow-up coverage)",
+        "decision": "covered",
+        "reason": "Already made as 2026-11-27-openai-countersues-apple-suppliers."
+      },
+      {
+        "story": "Amateur astronomers and Claude find a dwarf planet candidate (Digg, blog)",
+        "decision": "skipped",
+        "reason": "Still no news outlet confirms it beyond the personal blog and aggregators."
+      },
+      {
+        "story": "CNBC: China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "decision": "skipped",
+        "reason": "Analysis piece with no single new event; the day's two carousel slots are already full."
+      },
+      {
+        "story": "Canada adds C$700 million to its AI compute access fund",
+        "decision": "skipped",
+        "reason": "Little US interest."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X and Wikimedia cannot be opened from this run, so no clip could be checked against the Reel filter."
       }
     ],
     "requests": []
