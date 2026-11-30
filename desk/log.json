@@ -1,55 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T05:01:59.055Z",
-    "summary": "Midnight run (00:00 New York, Nov 23): no open links or requests; queued the second and last Instagram carousel for Nov 23, a strange-event story about a 9-year-old in Italy whose AI-generated photo of a python in a toilet set off a 48-hour search. No new priority 1 story or Reel video passing the filter was found; guides for Nov 23 start after 07:00.",
-    "considered": [
-      {
-        "story": "A 9-year-old in Castelfidardo, Italy, faked a python in a toilet with an AI app and set off a 48-hour search by firefighters and Carabinieri Forestali",
-        "source": "https://www.dexerto.com/entertainment/9-year-old-sparks-48-hour-snake-hunt-after-fooling-firefighters-with-ai-python-in-toilet-3428641/",
-        "decision": "queued",
-        "job_id": "2026-11-23-boy-ai-python-toilet-48-hour-hunt",
-        "priority": 2,
-        "reason": "A strange AI story anyone would send to a friend, still spreading today (Times of India). Dexerto and AGI read. Event was Nov 12, so timely false. Only the three images on Dexerto could be used (Wikimedia was unreachable from this run), so it has 2 inner cards; one card shows a Pexels stock photo labeled as such."
-      },
-      {
-        "story": "India Today: an 'AI godfather' says Dario Amodei has a medieval mindset and left OpenAI when things went out of control",
-        "decision": "skipped",
-        "reason": "The article could not be opened (link too long for the fetcher) and no other source naming who said it was found, so the quote could not be confirmed."
-      },
-      {
-        "story": "GPT-6.2 Astra finds zero-day flaws enabling mobile OS bypass (CyberSecurityNews)",
-        "decision": "skipped",
-        "reason": "Astra's zero-day abilities were reported at launch; nothing new confirmed by a second source in this run."
-      },
-      {
-        "story": "OpenAI chief scientist calls for common AI development limits (India Today, Stocktwits, BW Businessworld)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "Anthropic IPO aftermath and AI stock slide (The Hindu, StoneX, Mitrade)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-anthropic-stock-nears-ipo-price-day-two."
-      },
-      {
-        "story": "Korea AI exam cheating follow-ups (The Korea Daily)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-korea-minister-quits-ai-cheating-exam."
-      },
-      {
-        "story": "87% of Anthropic power from gas and 11% from coal in 2028 (Hacker News)",
-        "decision": "skipped",
-        "reason": "Advocacy blog estimate from November 16 with no second source."
-      },
-      {
-        "story": "Reel search: viral AI and robot videos of the last day",
-        "decision": "skipped",
-        "reason": "Nothing new and downloadable from X that passes the Reel filter was found at this hour."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T07:05:37.496Z",
     "summary": "02:00 New York run (Nov 23): no open links or requests; Instagram carousels for Nov 23 are full, so queued one site-only article on OpenRouter dropping three AI providers after Dragos caught prompt theft. No Reel video passing the filter and no new priority 1 story was found; guides start after 07:00.",
     "considered": [
@@ -5432,6 +5382,55 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "Reddit leads are empty and X cannot be opened from this run, so no clip could be checked against the Reel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T07:03:21.070Z",
+    "summary": "Early run (02:00 New York, Nov 30): no open links or requests; queued one Instagram carousel, Google saying the viral account ban blamed on Gemini was a false positive. No Reel or site-only article this run.",
+    "considered": [
+      {
+        "story": "Google says viral account suspension blamed on Gemini was a false positive, expands SMS verification",
+        "source": "https://www.digit.in/news/general/google-responds-to-sudden-account-bans-says-gemini-and-antigravity-are-not-responsible.html",
+        "decision": "queued",
+        "job_id": "2026-11-30-google-account-ban-gemini-mistake",
+        "priority": 1
+      },
+      {
+        "story": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-nvidia-pirated-books-adobe (it expired before a posting window)."
+      },
+      {
+        "story": "Anthropic cryptanalysis breakthrough claims and MIT workshop panel",
+        "decision": "covered",
+        "reason": "Folded into 2026-11-29-ai-encryption-rumors-coinbase-cryptographers; still no Anthropic announcement."
+      },
+      {
+        "story": "Google Antigravity custom agent uses 4x quota per token (GitHub issue)",
+        "decision": "skipped",
+        "reason": "Developer-only bug report with no news coverage."
+      },
+      {
+        "story": "Four federal cases trace $974M in Nvidia chips to China (ailately.com)",
+        "decision": "skipped",
+        "reason": "Still one little-known source."
+      },
+      {
+        "story": "Claude and an amateur found a dwarf planet candidate",
+        "decision": "skipped",
+        "reason": "Only a personal blog and AI-written digests, no news outlet confirms it."
+      },
+      {
+        "story": "Google DeepMind chief says recent AI gains came from AI itself",
+        "decision": "skipped",
+        "reason": "Could not find a readable second source; insider topic for a site-only slot."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty, X cannot be opened from here and Wikimedia Commons was blocked this run, so no video could be checked."
       }
     ],
     "requests": []
