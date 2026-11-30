@@ -1,165 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T15:17:46.929Z",
-    "summary": "Queued 1 news carousel (Wells Fargo AI agent terms), 2 Reels (Tesla Reality View, AI chatbot on a Super Nintendo), 1 site-only article (Binding of Isaac AI music) and 1 site-only guide (Veo for free in Flow). No open links or requests.",
-    "considered": [
-      {
-        "story": "Wells Fargo says customers use AI agents at their own risk from November 24",
-        "source": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents",
-        "decision": "queued",
-        "job_id": "2026-11-23-wells-fargo-ai-agents-own-risk",
-        "priority": 2
-      },
-      {
-        "story": "Tesla FSD v15 Reality View draws the street like a video game",
-        "source": "https://www.teslarati.com/tesla-full-self-driving-v15-first-hand-look-at-reality-view-new-features/",
-        "decision": "queued",
-        "job_id": "2026-11-23-tesla-fsd-reality-view-reel",
-        "priority": 2
-      },
-      {
-        "story": "Tiny ChatGPT-style chatbot runs on a real Super Nintendo",
-        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/35-year-old-snes-runs-chatgpt-accelerated-with-a-super-fx-2-chip-21-mhz-of-risc-muscle-speeds-2-2m-parameter-chatbot-replies",
-        "decision": "queued",
-        "job_id": "2026-11-23-chatgpt-style-ai-on-snes-reel",
-        "priority": 2
-      },
-      {
-        "story": "Binding of Isaac update shipped Suno AI music, pulled after backlash",
-        "source": "https://www.pcgamer.com/games/roguelike/binding-of-isaac-dlc-adds-ai-music-in-gta-6-parodying-update-despite-not-having-an-ai-disclosure-steam-reviews-drop-to-overwhelmingly-negative-music-gets-pulled/",
-        "decision": "queued",
-        "job_id": "2026-11-23-binding-of-isaac-ai-music-pulled",
-        "priority": 2,
-        "reason": "Site only: the 2 Instagram carousels for today are used."
-      },
-      {
-        "story": "Guide: How to use Veo for free in Google Flow",
-        "source": "https://support.google.com/flow/answer/16353333",
-        "decision": "queued",
-        "job_id": "2026-11-23-how-to-use-veo-free-flow-guide",
-        "priority": 2,
-        "reason": "Next open plan line (Sora skipped: OpenAI shelved Sora). Angle changed because the Gemini app now needs a paid plan for video."
-      },
-      {
-        "story": "Claude-assisted Riemann hypothesis proof claim",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "OpenAI chief scientist proposes shared AI development limits",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "South Korea education minister resigns over AI exam cheating",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-korea-minister-quits-ai-cheating-exam."
-      },
-      {
-        "story": "OpenRouter drops providers after prompt leaks",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-openrouter-drops-providers-prompt-leaks."
-      },
-      {
-        "story": "METR warns AI R&D capabilities are outpacing safety tests",
-        "source": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-        "decision": "skipped",
-        "reason": "Three days old and insider-only; site slots used on stronger stories this run."
-      },
-      {
-        "story": "AI agents design the Frostbite CPU architecture",
-        "source": "https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests",
-        "decision": "skipped",
-        "reason": "Pre-silicon simulation claim from one startup, little US consumer interest."
-      },
-      {
-        "story": "Governors ask Congress for federal frontier AI rules",
-        "source": "https://nga.org/news/press-releases/governors-call-for-ai-action",
-        "decision": "skipped",
-        "reason": "Principles only, not law; carousel slots already used."
-      },
-      {
-        "story": "Optimus robot carrying Musk's suitcases off a jet",
-        "decision": "skipped",
-        "reason": "No original X post found and no source confirms the video is real."
-      },
-      {
-        "story": "Nothing teases a screenless AI device for December 8",
-        "decision": "skipped",
-        "reason": "A teaser with no product details yet; better on launch day."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-23T17:05:04.285Z",
-    "summary": "Queued Jensen Huang's reinstatement as Nvidia CEO (priority 1, sensitive) and the Freepik/Magnific guide (site only). No open links or requests.",
-    "considered": [
-      {
-        "story": "Nvidia board reinstates Jensen Huang as CEO, 11 days after he resigned",
-        "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-        "decision": "queued",
-        "job_id": "2026-11-23-jensen-huang-reinstated-nvidia-ceo",
-        "priority": 1,
-        "reason": "Priority 1 story of the day, queued as a carousel past the 2-carousel limit under the priority 1 exception. Marked sensitive because the foreign intelligence probe is still open."
-      },
-      {
-        "story": "Guide: How to use Freepik AI (now Magnific)",
-        "source": "https://www.magnific.com/ai/docs/your-first-ai-image",
-        "decision": "queued",
-        "job_id": "2026-11-23-how-to-use-freepik-ai-magnific-guide",
-        "priority": 2,
-        "reason": "Next open guides/plan.md line. Freepik was renamed Magnific in April 2026, so the guide uses both names."
-      },
-      {
-        "story": "Funny Reel about Huang's return",
-        "decision": "skipped",
-        "reason": "No original clip found yet on X or company posts; 4 Reels are already queued today."
-      },
-      {
-        "story": "OpenAI tests Dots personal agents on ChatGPT Plus",
-        "source": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
-        "decision": "skipped",
-        "reason": "Limited test; today's site-only slots are mostly used, so the Huang story got priority."
-      },
-      {
-        "story": "SpaceX $74B AI data centers and who pays the power bill",
-        "source": "https://fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/",
-        "decision": "skipped",
-        "reason": "Day-old analysis piece; carousel slots for today are used."
-      },
-      {
-        "story": "Anthropic power from gas and coal by 2028 (Hacker News)",
-        "source": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-        "decision": "skipped",
-        "reason": "Week-old blog analysis, not a news event."
-      },
-      {
-        "story": "Dell and HPE raise AI server prices up to 45%",
-        "source": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f",
-        "decision": "skipped",
-        "reason": "Insider supply chain news behind a paywall; not read in full."
-      },
-      {
-        "story": "YouTube Custom Feeds with natural language",
-        "source": "https://www.engadget.com/2319492/try-using-youtube-custom-feeds-control-homepage/",
-        "decision": "skipped",
-        "reason": "Not from the last 12 hours; site-only slots used on stronger stories."
-      },
-      {
-        "story": "OpenAI chief scientist proposes shared AI limits",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-22-openai-pachocki-perplexity-limits."
-      },
-      {
-        "story": "Meta reconsiders 2030 net-zero goal",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-21-meta-rethinks-net-zero-ai-emissions."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-23T19:05:19.534Z",
     "summary": "14:50 NY run: queued the day's 4th website guide (ChatGPT agent mode is gone, how to use ChatGPT Work) and a site-only article on Architect Labs' AI-designed Frostbite CPU. No open links or requests; today's 2 Instagram carousels and 4 Reels are already used.",
     "considered": [
@@ -5431,6 +5271,73 @@
         "source": "https://ailately.com/articles/chip-smuggling-route-to-china",
         "decision": "skipped",
         "reason": "Little-known aggregator; could not read the court records or a major outlet to confirm."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T17:05:14.679Z",
+    "summary": "Noon run (12:00 New York, Nov 30): no open links or requests. Queued the second Instagram carousel of the day (hedge fund manager who secretly recorded dates for Claude feedback, banned by Hinge) and a site-only article on Reuters' report that Anthropic plans a post-quantum encryption announcement. No Reel (X and video sites unreachable from this run) and no guide (next plan lines are discontinued products or lack current vendor docs).",
+    "considered": [
+      {
+        "story": "Hedge fund manager secretly recorded dates with Granola, asked Claude to critique them, then was banned from Hinge (NYT profile)",
+        "source": "https://www.techtimes.co.uk/man-secretly-recorded-dates-used-ai-1810551",
+        "decision": "queued",
+        "job_id": "2026-11-30-man-recorded-dates-asked-claude",
+        "priority": 2,
+        "reason": "A person plus strange AI use that people send to friends; 3 outlets read; the man is unnamed beyond the middle name the Times used, so not sensitive."
+      },
+      {
+        "story": "Reuters exclusive: Anthropic plans an announcement on post-quantum encryption security",
+        "source": "https://whbl.com/2026/11/30/anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-sources-say/",
+        "decision": "queued",
+        "job_id": "2026-11-30-anthropic-post-quantum-announcement-reuters",
+        "priority": 2,
+        "reason": "Site-only: the encryption rumors carousel already posted this morning, so Instagram waits for Anthropic's actual announcement, which should get a priority 1 carousel when it lands."
+      },
+      {
+        "story": "Jensen Huang and Nvidia general counsel to testify before Congress this week",
+        "source": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "decision": "skipped",
+        "reason": "Testimony starts Tuesday; better covered when it happens."
+      },
+      {
+        "story": "Indian vibe coding startup Rocket shuts down after a funding round collapsed",
+        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+        "decision": "skipped",
+        "reason": "Little US interest and the carousel slots are used; could not read TechCrunch from this run."
+      },
+      {
+        "story": "UK committee asks Anthropic for the unredacted METR report",
+        "source": "https://committees.parliament.uk/publications/56062/standard/pdf/",
+        "decision": "skipped",
+        "reason": "Only one source found; insider policy story."
+      },
+      {
+        "story": "Claude and I found a dwarf planet candidate (Hacker News)",
+        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "decision": "skipped",
+        "reason": "Personal blog post with no independent second source yet."
+      },
+      {
+        "story": "OpenAI countersues Apple; Google account ban; Nvidia pirated books; OpenAI India copyright case",
+        "decision": "covered",
+        "reason": "Already queued or posted in the last two days."
+      },
+      {
+        "story": "Guide: How to use Hailuo AI for free (guides/plan.md)",
+        "decision": "skipped",
+        "reason": "MiniMax's own pages are from June 2025 and third party sources conflict on models, free credits and prices, so the guide could not be written from vendor docs."
+      },
+      {
+        "story": "Guides: ChatGPT Atlas, Atlas for Windows, Atlas vs Comet, How to use Sora (guides/plan.md)",
+        "decision": "skipped",
+        "reason": "OpenAI discontinued Atlas in July 2026 and the Sora app in March 2026; these plan lines should be removed."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "X, YouTube and most news sites were blocked by this run's network, so no video could be found or checked."
       }
     ],
     "requests": []
