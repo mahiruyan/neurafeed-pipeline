@@ -1,124 +1,5 @@
 [
   {
-    "run_at": "2026-11-23T21:06:37.585Z",
-    "summary": "16:00 NY run: queued the day's 5th and 6th website guides (Base44, Midjourney vs Nano Banana), both site only. No open links or requests; today's 8 Instagram posts and 4 site-only news articles are already used, and no new priority 1 story was found.",
-    "considered": [
-      {
-        "story": "Guide: How to use Base44 to build an app for free",
-        "source": "https://docs.base44.com/Account-and-billing/Billing-and-plans",
-        "decision": "queued",
-        "job_id": "2026-11-23-how-to-use-base44-guide",
-        "priority": 2,
-        "reason": "Next open Tool library line in guides/plan.md. Image host could not be checked from here."
-      },
-      {
-        "story": "Guide: Midjourney vs Nano Banana, which image AI",
-        "source": "https://docs.midjourney.com/docs/plans",
-        "decision": "queued",
-        "job_id": "2026-11-23-midjourney-vs-nano-banana-guide",
-        "priority": 2,
-        "reason": "Next usable Tier 2 line (DeepSeek vs ChatGPT skipped earlier because its docs could not be read). Midjourney's Models page still says V7, so V8.2 comes from its own update posts."
-      },
-      {
-        "story": "Nvidia in talks to buy diffusion LLM startup Inception for over $500 million",
-        "source": "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/",
-        "decision": "skipped",
-        "reason": "Unconfirmed report from The Information on November 19, insider deal news, and today's 4 site-only article slots are used; better covered if the deal is announced."
-      },
-      {
-        "story": "Gemini makes looping GIFs with Omni 1.2 Flash",
-        "source": "https://support.google.com/gemini/answer/16126339",
-        "decision": "skipped",
-        "reason": "Small feature update; site-only slots for today are used."
-      },
-      {
-        "story": "OpenAI requires approval for model resellers and gateways",
-        "source": "https://www.semafor.com/article/11/20/2026/openai-tightens-grip-on-model-resellers",
-        "decision": "skipped",
-        "reason": "From November 20 and insider business news."
-      },
-      {
-        "story": "Apple builds an autonomous AI agent",
-        "source": "https://dataconomy.com/2026/11/23/apple-builds-autonomous-ai-agent-to-take-on-openai-and/",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-20-apple-mac-ai-agent-job-listing."
-      },
-      {
-        "story": "Google homepage goes AI-first",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-20-google-homepage-ai-mode-sidebar."
-      },
-      {
-        "story": "SpaceX $74 billion AI data centers and who pays for the power",
-        "source": "https://fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/",
-        "decision": "skipped",
-        "reason": "Day-old analysis; carousel and site-only slots for today are used."
-      },
-      {
-        "story": "Developer fits a tiny AI language model on a floppy disk for 486 PCs",
-        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-squeezes-an-ai-language-model-onto-a-floppy-for-486dx-and-pentium-pc-stalwarts-tiny-2-1-needs-540kb-of-memory-and-speaks-via-pc-speaker-is-a-question-answering-transformer-with-367k-parameters",
-        "decision": "skipped",
-        "reason": "Fun but close to today's SNES chatbot Reel, and the 8 Instagram posts for today are used."
-      },
-      {
-        "story": "Nothing teases a screenless AI device for December 8",
-        "decision": "skipped",
-        "reason": "Teaser only; better at the December 8 launch."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-23T23:01:28.775Z",
-    "summary": "18:00 NY run: queued Oregon and Virginia suing SpaceX over Grok sexual deepfakes (priority 1, sensitive, goes to Mahir for approval). No open links or requests; today's other slots and all 6 guides were already filled.",
-    "considered": [
-      {
-        "story": "Oregon and Virginia sue SpaceX over Grok sexual deepfakes, including images of children",
-        "source": "https://therecord.media/oregon-virginia-sue-spacex-over-grok-csam-ncii",
-        "decision": "queued",
-        "job_id": "2026-11-23-states-sue-spacex-grok-deepfakes",
-        "priority": 1,
-        "reason": "Major xAI/Musk lawsuit story, confirmed by The Record and AP/Reuters via Al Jazeera; sensitive, so Mahir approves. CNBC and Ars pages could not be read, and today's Instagram cap may already be reached."
-      },
-      {
-        "story": "Anthropic launches Claude Ship to review, fix and approve pull requests",
-        "decision": "skipped",
-        "reason": "Developer tool news that mostly insiders follow, and today's 4 site-only articles are already used; only aggregator coverage seen so far."
-      },
-      {
-        "story": "Cisco and OpenAI launch Shirudo open-source security project",
-        "decision": "skipped",
-        "reason": "Enterprise security news for insiders; site-only slots for today are full."
-      },
-      {
-        "story": "Gemini 4 Carbon comes to AI Pro subscribers in Google Antigravity",
-        "decision": "skipped",
-        "reason": "Developer tool rollout, insider news, and site-only slots are full."
-      },
-      {
-        "story": "Futurism: Dario Amodei suggested addictive video games could keep people calm after AI takes jobs",
-        "decision": "skipped",
-        "reason": "Only one outlet seen and the original remark was not found in this run; Amodei was already covered today in the LeCun carousel."
-      },
-      {
-        "story": "Megaspeed appears headed for a US blacklist (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Follow-up to the Huang story that has been covered many times since Nov 15."
-      },
-      {
-        "story": "Nvidia employees greet Jensen Huang as he returns to HQ",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-jensen-huang-reinstated-nvidia-ceo."
-      },
-      {
-        "story": "Reuters: first US federal appeals court AI disclosure rule",
-        "decision": "skipped",
-        "reason": "Narrow legal procedure story with little reach for our audience."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-24T00:55:10.990Z",
     "summary": "20:00 NY run: nothing queued. No open links or requests; today already has 4 Reels, 5 Instagram carousels, 4 site-only articles and all 6 guides, and no new priority 1 story appeared since the 18:00 run.",
     "considered": [
@@ -5400,6 +5281,53 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "X and video sites are unreachable from this run and the day's digests linked no clip that passes the Reels filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-11-30T23:02:06.709Z",
+    "summary": "Evening run (18:00 New York, Nov 30): no open links or requests. Queued the priority 1 OpenAI story (Altman and Brockman propose limits on superintelligence and reveal a September training pause) as a fifth Instagram carousel, above the 2 carousel mix because it is priority 1. No Reel and no guide.",
+    "considered": [
+      {
+        "story": "OpenAI says it paused training its most capable models in September; Altman and Brockman propose limits on superintelligence",
+        "source": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "decision": "queued",
+        "job_id": "2026-11-30-openai-paused-training-superintelligence-limits",
+        "priority": 1
+      },
+      {
+        "story": "Anthropic delays its next model, Amodei calls for laws to pace AI (Al Jazeera, Bloomberg follow ups)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei; Al Jazeera used only as context in the OpenAI job."
+      },
+      {
+        "story": "Amazon launches Quick Docs, Sheets and Slides and will sell Trainium outside AWS",
+        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+        "decision": "covered",
+        "reason": "Trainium part already queued as 2026-11-30-amazon-trainium-sales-outside-aws; the office apps are insider news and today already has 5 site-only articles."
+      },
+      {
+        "story": "Cleveland Clinic AI co-pilot for stroke care",
+        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
+        "decision": "skipped",
+        "reason": "Health research with one source only, and the day is already above the carousel and site-only mix."
+      },
+      {
+        "story": "Guide: ChatGPT image limit",
+        "source": "https://help.openai.com/en/articles/9275245",
+        "decision": "skipped",
+        "reason": "OpenAI's help center gives no image counts per plan, and the only numbers found are from April 2025, so the guide would rest on outdated figures."
+      },
+      {
+        "story": "Guides: Otter vs Fireflies, HeyGen vs Synthesia, Windsurf vs Cursor, NotebookLM alternatives",
+        "decision": "skipped",
+        "reason": "Vendor pricing pages could not be opened from this run, and guides need the vendor's own docs. Today has 1 of 6 guides."
+      },
+      {
+        "story": "Reel videos (viral robot and AI clips)",
+        "decision": "skipped",
+        "reason": "Search only turned up clips from earlier months, and X could not be opened from this run to find a fresh video."
       }
     ],
     "requests": []
