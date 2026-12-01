@@ -5288,5 +5288,63 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-01T17:05:26.634Z",
+    "summary": "Midday run (12:40 NY): no open links or requests. Queued Nvidia's Kyber Galaxy space rack as a priority 1 site-only article (today's 2 Instagram carousels are used and no verifiable video was found for a Reel) and the second website guide of the day (free Canva AI alternatives). No Reel queued.",
+    "considered": [
+      {
+        "story": "Nvidia unveils Kyber Galaxy, a SpaceX-designed AI rack for data centers in orbit, at GTC Washington",
+        "source": "https://www.businessday.co.za/world/international-companies/2026-12-01-nvidia-debuts-supercomputer-for-space-data-centres-as-huang-faces-legislators-scrutiny/",
+        "decision": "queued",
+        "job_id": "2026-12-01-nvidia-kyber-galaxy-space-supercomputer",
+        "priority": 1,
+        "reason": "Major Nvidia news. Site-only: today's 2 Instagram carousels are used and NVIDIA's X video could not be opened from here to check it for a Reel. This is a 5th site-only article, above the usual 4, because priority 1 must be queued."
+      },
+      {
+        "story": "Guide: Free Canva AI alternatives (guides/plan.md Tier 5)",
+        "decision": "queued",
+        "job_id": "2026-12-01-canva-ai-alternatives-free-guide",
+        "priority": 2,
+        "reason": "Second guide of the day. Tool library lines are covered or obsolete (Sora shelved, ChatGPT Atlas deprecated)."
+      },
+      {
+        "story": "Guide: ChatGPT image limit (guides/plan.md Tier 4)",
+        "decision": "skipped",
+        "reason": "OpenAI's own help pages give no per-plan image numbers, only third-party estimates, so the guide would not meet the vendor-docs rule."
+      },
+      {
+        "story": "Reel: NVIDIA's X video of space computing with SpaceX",
+        "source": "https://x.com/nvidia/status/2127727216771387551",
+        "decision": "skipped",
+        "reason": "Could not open the post to see what the video shows, and an official launch video rarely passes the Reels filter."
+      },
+      {
+        "story": "Nvidia Nemotron 4 open models at GTC Washington",
+        "decision": "skipped",
+        "reason": "Insider model news and the site-only cap is already passed today."
+      },
+      {
+        "story": "China restricts humanoid and legged robot exports",
+        "decision": "skipped",
+        "reason": "Policy news with little US consumer interest; daily caps reached."
+      },
+      {
+        "story": "Nvidia and partners plan 200,000+ GPUs in Israel by 2030",
+        "decision": "skipped",
+        "reason": "Infrastructure insider news; site-only cap reached."
+      },
+      {
+        "story": "Anthropic lattice papers, OpenAI encryption memo, Huang congressional interview, Apple Siri news deals, AWS Quick Docs, Cursor folded into Grok Build",
+        "decision": "covered",
+        "reason": "Already queued today as separate jobs."
+      },
+      {
+        "story": "Anthropic delays next model; OpenAI calls for limits",
+        "decision": "covered",
+        "reason": "Already queued on 2026-11-30."
+      }
+    ],
+    "requests": []
   }
 ]
