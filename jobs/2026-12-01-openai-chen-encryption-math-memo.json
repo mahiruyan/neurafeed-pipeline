@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-01-openai-chen-encryption-math-memo",
+  "created_at": "2026-12-01T15:30:00Z",
+  "story_time": "2026-11-30T23:22:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "long",
+    "photo": "face"
+  },
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/"
+    },
+    {
+      "name": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/openai-reportedly-tells-researchers-to-avoid-cryptography-br-7b605e9a"
+    },
+    {
+      "name": "The State of AI",
+      "url": "https://www.thestateofai.com/news/openai-cryptography-research-encryption-disclosure"
+    }
+  ],
+  "caption": "OpenAI research chief Mark Chen reportedly told staff on November 12 to stop using AI on math that could break encryption.\nHe warned a breakthrough could \"melt the internet\", according to The Information.\nOpenAI declined to comment.\n\nShould AI labs keep this kind of research secret?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: The Information via The Decoder · Photo: larazon.es",
+  "threads_text": "OpenAI's research chief reportedly told staff to stop pointing AI at math that could break encryption, warning a breakthrough could melt the internet. Anthropic went the other way and published its lattice papers. Should labs publish this kind of research or keep it quiet?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI's research chief told staff to stop using AI on math that could *break encryption*",
+      "image": {
+        "url": "https://fotografias-2.larazon.es/clipping/cmsimages01/2025/12/04/E8C69C5B-D2E2-4E60-B01F-AE49112E2989/mark-chen-jefe-investigacion-openai-entrevista-core-memory_98.jpg?crop=1365,768,x1,y0&width=1900&height=1069&optimize=low&format=webply",
+        "credit": "via larazon.es",
+        "fallback_urls": []
+      },
+      "pos": "center 30%",
+      "badges": [
+        {
+          "url": "assets/logos/openai.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "An internal *warning*",
+      "paras": [
+        "On November 12, Mark Chen told OpenAI staff to stop using AI models on math that could break encryption, The Information reported.",
+        "He reportedly wrote that a breakthrough could \"melt the internet\". OpenAI declined to comment."
+      ],
+      "image": {
+        "url": "https://tii.imgix.net/production/articles/18308/687a6af0-0a5f-48b9-a914-4d20726ba873.png?fm=jpg&auto=compress&w=1200&frame=0",
+        "credit": "Let's Data Science"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Anthropic went *public*",
+      "paras": [
+        "Anthropic published papers showing unreleased Claude models found a new attack on lattice encryption.",
+        "It needs a quantum computer that does not exist yet, and is slower than guessing keys at real sizes."
+      ],
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_unintended_actions.png",
+        "credit": "The Decoder"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know the moment any lab says AI really broke the encryption you use every day."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI told researchers to keep AI away from encryption breaking math, report says",
+    "dek": "Research chief Mark Chen warned staff on November 12 that a cryptography breakthrough could melt the internet, according to The Information.",
+    "summary": "OpenAI chief research officer Mark Chen told staff on November 12, 2026 to stop using AI models on math problems that could break encryption, The Information reported. The memo became public the same week Anthropic published research on lattice cryptography.",
+    "seo_title": "OpenAI bars AI encryption math research, Mark Chen memo",
+    "seo_description": "OpenAI research chief Mark Chen told staff to stop using AI on math that could break encryption, The Information reports, as Anthropic publishes lattice papers.",
+    "answer_summary": "According to The Information, OpenAI's Mark Chen told staff on November 12, 2026 to stop using AI models on math that could break encryption, including lattice problems, and made such research need to know. OpenAI declined to comment.",
+    "tags": [
+      "OpenAI",
+      "Mark Chen",
+      "Encryption",
+      "Cryptography",
+      "Anthropic",
+      "AI safety"
+    ],
+    "hero_alt": "Photo of OpenAI research chief Mark Chen speaking.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "OpenAI's chief research officer, Mark Chen, told staff on November 12, 2026 to stop using the company's AI models on math problems that could break encryption, according to a report by The Information that was summarized by several outlets on November 30 and December 1. The Decoder reported that Chen named lattice problems specifically, the math behind a newer family of encryption schemes.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "In the internal message, Chen reportedly wrote that the company needed to tread carefully, and that an encryption breakthrough could melt the internet. AI assisted cryptography research inside OpenAI is now handled on a need to know basis, according to the report. OpenAI declined to comment to The Information.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Why encryption math is suddenly sensitive"
+      },
+      {
+        "kind": "fact",
+        "text": "The memo surfaced in the same week that Anthropic published research on lattice cryptography. According to The Decoder, unreleased Claude models found a new attack on structured lattice cryptography that targets a math problem studied for 14 years. Anthropic released four related papers on GitHub.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The Decoder reported two important limits on that result. The attack would need a large quantum computer that does not exist yet, and at real world key sizes it runs slower than known approaches and slower than simply guessing keys. Drafts of the work went to the U.S. government and to the Cryptography Incident Review Group, a panel of 21 researchers, in mid November.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The State of AI reported that Anthropic showed several members of that review group a result on two U.S. security standards on November 16 and announced its papers on November 30. The reviewers advised organizations to keep moving to newer encryption standards and asked AI labs to report which systems held up under testing.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Rumors, denials and what is confirmed"
+      },
+      {
+        "kind": "fact",
+        "text": "Let's Data Science noted that the OpenAI directive rests on a single report. It also pointed to a November 25 blog post by computer scientist Scott Aaronson, who wrote that he was virtually certain, from multiple reliable sources, that AI labs hold major results in cryptography, naming OpenAI and Anthropic. Aaronson said he had seen no verified evidence for a viral claim of a fast factoring algorithm.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "According to the same summary, Reuters reported weekend rumors that a leading American lab had cracked RSA 2048, the encryption widely used to protect web traffic. No lab has publicly claimed such a break. University College London professor Steven Murdoch said the result was looking like it was not about RSA, and that there were credible claims it could affect lattice based algorithms.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Let's Data Science also cited Reuters reporting that Germany's cybersecurity agency is examining the claims, and that an Anthropic engineer used Claude in September to help break an 896 bit RSA challenge. That effort took about 10 days and thousands of chips and did not produce a faster method against modern encryption.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Taken together, the reports show the two leading labs handling the same risk in different ways. Anthropic chose to publish its lattice findings after briefing government and outside cryptographers, while OpenAI, according to The Information, chose to restrict internal work and keep it on a need to know basis. Neither approach has been tested in public, and the OpenAI memo itself has not been released."
+      },
+      {
+        "kind": "analysis",
+        "text": "For ordinary users, nothing in these reports shows that the encryption protecting payments or messages today has been broken. The confirmed research concerns newer lattice schemes and depends on hardware that does not exist, while the RSA rumors remain unverified."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next signal to watch is whether OpenAI confirms or explains Chen's directive, and whether the Cryptography Incident Review Group publishes a fuller assessment of the lattice papers and of any results other labs report to it."
+      }
+    ]
+  }
+}
