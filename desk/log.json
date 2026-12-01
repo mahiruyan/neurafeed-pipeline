@@ -1,52 +1,5 @@
 [
   {
-    "run_at": "2026-11-24T02:54:18.600Z",
-    "summary": "22:00 NY run: nothing queued. No open links or requests; today already has 4 Reels, 5 Instagram carousels, 4 site-only articles and all 6 guides, the last posting window closes at 22:00, and no new priority 1 story appeared since the 20:00 run.",
-    "considered": [
-      {
-        "story": "Anthropic launches Claude Ship for pull request review and approval",
-        "decision": "skipped",
-        "reason": "Developer tool news for insiders; today's site-only slots are full, so it is a candidate for a site-only article tomorrow."
-      },
-      {
-        "story": "Cisco and OpenAI launch Shirudo open-source security project",
-        "decision": "skipped",
-        "reason": "Enterprise security news for insiders; site-only slots for today are full."
-      },
-      {
-        "story": "Gemini 4 Carbon comes to AI Pro subscribers in Google Antigravity",
-        "decision": "skipped",
-        "reason": "Developer tool rollout for insiders; site-only slots for today are full."
-      },
-      {
-        "story": "Futurism: Dario Amodei suggested addictive video games could keep people calm after AI takes jobs",
-        "decision": "skipped",
-        "reason": "Still only one outlet and the original remark was not found; today's carousel count is already past the limit."
-      },
-      {
-        "story": "HPE lifts outlook as AI demand boosts revenue (WSJ)",
-        "decision": "skipped",
-        "reason": "Earnings news with little interest for our audience."
-      },
-      {
-        "story": "AI data centers complicate UN climate talks (The Verge)",
-        "decision": "skipped",
-        "reason": "Policy story with low reach, and today's carousel slots are well past the limit."
-      },
-      {
-        "story": "Nvidia reinstates Jensen Huang after Trump spoke to the board (Washington Post)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-jensen-huang-reinstated-nvidia-ceo."
-      },
-      {
-        "story": "Oregon and Virginia sue SpaceX over Grok deepfakes (Ars Technica)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-states-sue-spacex-grok-deepfakes."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-24T05:03:40.256Z",
     "summary": "00:30 NY run (Nov 24): queued Google's rejected \"My Channel\" patent for AI TV shows starring the viewer as the first carousel of the day. No open links or requests; guides start after 07:00; no Reel video could be checked this run.",
     "considered": [
@@ -5351,6 +5304,50 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "No video that passes Which Reels travel was found in tonight's leads (Reddit feeds are returning 403) and X could not be searched from this run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-01T02:59:53.155Z",
+    "summary": "Late run (21:53 NY): nothing queued. Page fetching was blocked in this run (every article and pricing page fetch failed with an unanswered permission prompt), so no story or guide could be confirmed from sources actually read. No open links or requests.",
+    "considered": [
+      {
+        "story": "Valve cancels the February 2027 Steam Next Fest amid a flood of AI-made games",
+        "source": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
+        "decision": "skipped",
+        "reason": "Strong 'everyone' carousel for tomorrow morning, but GameSpot, Neowin and TechPowerUp could not be opened in this run, so the facts could not be read; the next run should pick it up if still fresh."
+      },
+      {
+        "story": "Nvidia plans a 200,000-chip AI build-out in Israel",
+        "source": "https://www.al-monitor.com/",
+        "decision": "skipped",
+        "reason": "Site-only candidate; search only returned older Nvidia Israel stories and no article could be opened to confirm the new figures."
+      },
+      {
+        "story": "Queensland pauses review of a major Anthropic data center (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Site-only candidate; paywalled and no second source could be read in this run."
+      },
+      {
+        "story": "Guides: Replit vs Lovable, Gumloop vs n8n (guides/plan.md vs list)",
+        "decision": "skipped",
+        "reason": "Today has 3 of 6 guides, but the vendors' pricing and docs pages could not be opened in this run, and guides need the vendor's own docs."
+      },
+      {
+        "story": "Anthropic stock jumps 16% as AI stocks rebound",
+        "decision": "skipped",
+        "reason": "Today's carousel slots are already used (5 carousels); money angle is folded into the Anthropic stories already posted."
+      },
+      {
+        "story": "Anthropic delays next model / OpenAI calls for limits / post-quantum result / Apple v. OpenAI amended complaint",
+        "decision": "covered",
+        "reason": "Already queued and posted today."
+      },
+      {
+        "story": "Reel videos for today",
+        "decision": "skipped",
+        "reason": "No Reel queued today; X and company pages could not be opened in this run to check a video against 'Which Reels travel'."
       }
     ],
     "requests": []
