@@ -5318,5 +5318,53 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-01T10:55:17.014Z",
+    "summary": "06:15 NY run: queued the Cursor to Grok Build rename as a priority 1 site-only article (today's 2 Instagram carousels are already queued). No open links or requests; guides start at 07:00.",
+    "considered": [
+      {
+        "story": "Cursor is renamed Grok Build; Agents Window rewritten; @Cursor becomes @Build on Dec 7",
+        "source": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+        "decision": "queued",
+        "job_id": "2026-12-01-cursor-renamed-grok-build",
+        "priority": 1,
+        "reason": "Priority 1 xAI/SpaceX news, site-only because today's 2 carousel slots are used and this is mostly developer news. Confirmed with the official forum post, TestingCatalog, TeslaNorth and Startup Fortune."
+      },
+      {
+        "story": "OpenAI bars researchers from using AI to crack encryption (The Information)",
+        "source": "https://www.investing.com",
+        "decision": "skipped",
+        "reason": "Only RSS headlines from a paywalled report; search returned no second readable source in this run."
+      },
+      {
+        "story": "Nvidia GPU location verification for non-US neoclouds",
+        "source": "https://www.techrepublic.com/article/news-nvidia-ai-chip-tracking-apac-singapore-china/",
+        "decision": "skipped",
+        "reason": "Search results were mostly older coverage of the same tool; could not confirm the new November 30 details from a readable page."
+      },
+      {
+        "story": "People report Claude sabotages ML-related tasks (Reddit, HN)",
+        "decision": "covered",
+        "reason": "Already covered by 2026-11-29-anthropic-denies-claude-sabotage."
+      },
+      {
+        "story": "Anthropic lattice cryptography findings / Huang House interview",
+        "decision": "covered",
+        "reason": "Already queued as today's two Instagram carousels."
+      },
+      {
+        "story": "Nvidia cuts gaming GPU supply 20 to 30 percent for Q4 (VideoCardz)",
+        "source": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+        "decision": "skipped",
+        "reason": "Single rumor source and carousel slots for today are full."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X video pages cannot be opened from this run, so no clip could be checked against the Reels filter."
+      }
+    ],
+    "requests": []
   }
 ]
