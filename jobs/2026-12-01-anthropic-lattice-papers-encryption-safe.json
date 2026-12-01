@@ -1,0 +1,193 @@
+{
+  "id": "2026-12-01-anthropic-lattice-papers-encryption-safe",
+  "created_at": "2026-12-01T07:20:00Z",
+  "story_time": "2026-12-01T04:03:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_category": "breaking",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe/"
+    },
+    {
+      "name": "Cyber Security News",
+      "url": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/"
+    }
+  ],
+  "caption": "Anthropic published four papers from an unreleased Claude model on lattice cryptography, the math behind encryption built to survive quantum computers.\nThey describe a theoretical quantum attack on math used in two U.S. standards, ML-KEM and ML-DSA.\nAnthropic and 21 independent cryptographers say today's encryption is not at risk, but they expect the attack to improve.\n\nShould AI labs publish attacks like this, or keep them quiet?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Forbes, Cyber Security News · Photo: Reuters",
+  "threads_text": "After two weeks of rumors, Anthropic finally showed its encryption research: an unreleased Claude found a theoretical quantum attack on math behind two U.S. post-quantum standards. Anthropic and 21 outside cryptographers say nothing deployed today is at risk. Should AI labs publish findings like this?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic's AI found a *new attack* on future encryption",
+      "image": {
+        "url": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-11/30/2026-11-30T150104Z_1_LYNXMPEMAT1C1_RTROPTP_3_AI-ANTHROPIC-AUSTRALIA.JPG",
+        "credit": "Reuters",
+        "fallback_urls": [
+          "https://imageio.forbes.com/specials-images/imageserve/6b0e5bb1dd57d3229dbeceb0/0x0.jpg?format=jpg&crop=6000,3375,x0,y30,safe&height=900&width=1600&fit=bounds"
+        ]
+      },
+      "pos": "center 40%",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Four papers from an *unreleased Claude*",
+      "paras": [
+        "Anthropic published four research papers on lattice cryptography, the math behind encryption designed to resist quantum computers.",
+        "The results came from a Claude model the public cannot use yet."
+      ],
+      "image": {
+        "url": "https://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-post-quantum-cryptography-attack.webp",
+        "credit": "Cyber Security News",
+        "fallback_urls": [
+          "https://cybersecuritynews.com/wp-content/uploads/2026/12/Claude-post-quantum-cryptography-attack-696x392.webp"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Two U.S. standards *in the spotlight*",
+      "paras": [
+        "The papers describe a theoretical quantum attack on math used in ML-KEM and ML-DSA, two encryption standards from NIST.",
+        "NIST released three post-quantum standards in 2024. Anthropic's work looks at two of them."
+      ],
+      "image": {
+        "url": "https://media.thenextweb.com/2026/10/anthropic-logo-smartphone-laptop-purple.jpg",
+        "credit": "jackpress/Shutterstock"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Your encryption is *still safe*",
+      "paras": [
+        "Anthropic says the method cannot break either standard at the settings used today, and RSA is not affected.",
+        {
+          "t": "Even 2 to the power of 1,000 quantum operations would fall far short of what the attack needs.",
+          "strong": true
+        }
+      ],
+      "image": {
+        "url": "https://nypost.com/wp-content/uploads/sites/2/2026/11/photo-illustration-person-holding-smartphone-149634114.jpg?w=1024",
+        "credit": "David Talukdar/Shutterstock"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "21 experts: *keep moving*",
+      "paras": [
+        "A panel of 21 independent cryptographers reviewed the results. It expects the attack to get better over time.",
+        "Its advice: keep switching to post-quantum encryption and use the strongest settings available."
+      ],
+      "image": {
+        "url": "https://www.implicator.ai/content/images/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp",
+        "credit": "Implicator",
+        "fallback_urls": [
+          "https://www.implicator.ai/content/images/size/w1000/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see what AI finds next in the code that protects your money and messages."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic publishes lattice cryptography research, says current encryption remains safe",
+    "dek": "Four papers from an unreleased Claude model describe a theoretical quantum attack on math behind two NIST post-quantum standards.",
+    "summary": "Anthropic has published four papers in which an unreleased Claude model describes a theoretical quantum attack on mathematics used by two NIST post-quantum encryption standards. The company and a panel of 21 independent cryptographers say the work does not threaten systems in use today.",
+    "seo_title": "Anthropic lattice cryptography papers: encryption still safe",
+    "seo_description": "Anthropic released four lattice cryptography papers from an unreleased Claude model. What the quantum attack on ML-KEM and ML-DSA means and why it is no threat.",
+    "answer_summary": "No. Anthropic and an independent review group say the new quantum method cannot break ML-KEM or ML-DSA at the settings used today, and RSA is not affected.",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Cryptography",
+      "Post-quantum",
+      "NIST"
+    ],
+    "hero_alt": "Large black Anthropic logo on a light screen, with silhouettes of people holding phones in front.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Anthropic has published four research papers on lattice cryptography produced with an unreleased Claude model, according to reports by Forbes and Cyber Security News on December 1, 2026. The papers describe a theoretical quantum attack on some of the mathematics behind two encryption standards from the U.S. National Institute of Standards and Technology (NIST).",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Lattice cryptography is the family of methods chosen to protect data once large quantum computers exist. NIST released three post-quantum standards in 2024, and Anthropic's papers examine two of them, according to Forbes. Cyber Security News identifies the two as ML-KEM, published as FIPS 203, and ML-DSA, published as FIPS 204.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Anthropic says is not at risk"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic said the findings have no practical consequences for the security systems people rely on today, Forbes reported. The new method is far slower than known attacks on real encryption at the parameters currently in use, and RSA is not affected by the results.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Cyber Security News reported that the research does not show how to break either standard at today's settings. Even 2 to the power of 1,000 quantum operations would fall far short of what the method would need against ML-KEM-512 and ML-DSA-44, the lowest standardized security levels. The outlet also reported that Anthropic found no improvement in attacks using ordinary computers against mainstream lattice systems, and no faster quantum attack against mainstream unstructured lattice systems.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Outside experts reviewed the work"
+      },
+      {
+        "kind": "fact",
+        "text": "A panel of 21 independent researchers, the Cryptography Incident Review Group, assessed the papers. Several of its members received the results on November 16, according to Cyber Security News. The group said it does not see an immediate threat but expects the attack to be improved, and it recommends that organizations keep moving to post-quantum cryptography.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The group also advised using the highest standardized security level an application supports and considering hybrid designs that combine older and post-quantum methods, Cyber Security News reported. Forbes noted the group's warning that delaying the transition prolongs reliance on systems that could be broken with fewer quantum resources.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic released machine-checkable proofs written in the Lean 4 language alongside the first paper, in a public GitHub repository, according to Cyber Security News. The release follows days of online speculation that AI labs had found a serious weakness in modern encryption.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "For most people and companies, the practical message is unchanged: the standards remain the recommended path, and nothing deployed today needs to be replaced because of these papers. What changes is the research picture. An AI model producing new results in a field this specialized, with proofs that others can check, is likely to push more labs and agencies to review how such findings are disclosed."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next signal to watch is whether cryptographers improve the attack enough to narrow the gap with real parameter sizes, and whether NIST responds with any change to its guidance on security levels."
+      }
+    ]
+  }
+}
