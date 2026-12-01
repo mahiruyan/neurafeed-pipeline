@@ -1,53 +1,5 @@
 [
   {
-    "run_at": "2026-11-24T00:55:10.990Z",
-    "summary": "20:00 NY run: nothing queued. No open links or requests; today already has 4 Reels, 5 Instagram carousels, 4 site-only articles and all 6 guides, and no new priority 1 story appeared since the 18:00 run.",
-    "considered": [
-      {
-        "story": "Nvidia confirms Jensen Huang will testify at a December 3 Senate Banking hearing and creates a Chief Compliance Officer role",
-        "source": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-11-23-jensen-huang-reinstated-nvidia-ceo, queued earlier today; better as part of a story on the December 3 hearing itself."
-      },
-      {
-        "story": "NYT: Musk tells SpaceX staff the company is behind in AI and rents compute to Anthropic and Google",
-        "source": "https://aiweekly.co/alerts/musk-spacex-falling-behind-in-ai-compute-rentals-pay-more",
-        "decision": "skipped",
-        "reason": "Only a secondhand summary of a paywalled NYT report was seen, and today's carousel slots are well past the limit; candidate for tomorrow if a second source confirms it."
-      },
-      {
-        "story": "Anthropic launches Claude Ship for pull request review and approval",
-        "source": "https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/",
-        "decision": "skipped",
-        "reason": "Developer tool news for insiders; today's 4 site-only articles are already used (same call as the 18:00 run)."
-      },
-      {
-        "story": "Sierra raises $1.75 billion at a $30 billion valuation",
-        "source": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-        "decision": "skipped",
-        "reason": "Funding news insiders follow; site-only slots for today are full."
-      },
-      {
-        "story": "Commerce set to add Megaspeed to the entity list",
-        "source": "https://aiweekly.co/alerts/commerce-set-to-add-nvidia-linked-megaspeed-to-entity-list-monday-blocking-chip",
-        "decision": "skipped",
-        "reason": "Another follow-up to the Huang story, which has been covered many times since November 15."
-      },
-      {
-        "story": "Report: AI-heavy sectors cut early-career hiring 3 to 8 percent",
-        "source": "https://www.semafor.com/article/11/23/2026/ai-disrupting-entry-level-work-report-finds",
-        "decision": "skipped",
-        "reason": "A good jobs story for our audience, but the day's carousel count is already exceeded; worth checking tomorrow with a second source."
-      },
-      {
-        "story": "Oregon and Virginia sue SpaceX over Grok deepfakes",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-states-sue-spacex-grok-deepfakes."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-24T02:54:18.600Z",
     "summary": "22:00 NY run: nothing queued. No open links or requests; today already has 4 Reels, 5 Instagram carousels, 4 site-only articles and all 6 guides, the last posting window closes at 22:00, and no new priority 1 story appeared since the 20:00 run.",
     "considered": [
@@ -5328,6 +5280,77 @@
         "story": "Reel videos (viral robot and AI clips)",
         "decision": "skipped",
         "reason": "Search only turned up clips from earlier months, and X could not be opened from this run to find a fresh video."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-01T01:06:18.353Z",
+    "summary": "Evening run (20:00 NY): queued the Apple amended complaint against OpenAI's hardware chief as a priority 1 carousel, plus two site-only guides (Hailuo AI, Zapier alternatives). No open links or requests. No Reel queued.",
+    "considered": [
+      {
+        "story": "Apple's amended complaint says OpenAI hardware chief Tang Tan cloned his work Mac before leaving",
+        "source": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
+        "decision": "queued",
+        "job_id": "2026-11-30-apple-says-openai-hardware-chief-cloned-mac",
+        "priority": 1,
+        "reason": "New filing with new forensic claims, three days after the counterclaim post. Apple plus OpenAI lawsuit, priority 1, so it goes past the 2 carousel limit; worded as Apple's claims, not sensitive under the 2026-11-29 rule. The 481 trade secrets figure in Bloomberg's headline was left out because no readable source confirmed it."
+      },
+      {
+        "story": "Guide: How to use Hailuo AI for free",
+        "source": "https://hailuoai.video/doc/payment-policy.html",
+        "decision": "queued",
+        "job_id": "2026-11-30-how-to-use-hailuo-ai-free-guide",
+        "priority": 2,
+        "reason": "Next uncovered tool in guides/plan.md; only 1 guide existed today."
+      },
+      {
+        "story": "Guide: Zapier alternatives for AI automation",
+        "source": "https://zapier.com/pricing",
+        "decision": "queued",
+        "job_id": "2026-11-30-zapier-alternatives-ai-automation-guide",
+        "priority": 2,
+        "reason": "Next uncovered line in guides/plan.md. Pipedream left out because its pricing page could not be read cleanly. Today still has only 3 of 6 guides."
+      },
+      {
+        "story": "OpenAI tells researchers to steer clear of cryptography-breaking math (The Information)",
+        "decision": "skipped",
+        "reason": "Part of the encryption story already covered by several jobs today and yesterday; only paywalled or rewrite sources."
+      },
+      {
+        "story": "Anthropic and OpenAI call for AI limits / Anthropic delays next model",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei and 2026-11-30-openai-paused-training-superintelligence-limits."
+      },
+      {
+        "story": "Anthropic's post-quantum cryptography result (New Scientist, CoinDesk, CIRG statement)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-anthropic-post-quantum-announcement-reuters."
+      },
+      {
+        "story": "LAUSD blocks Google AI Overviews for students",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-28-lausd-blocks-google-ai-overviews."
+      },
+      {
+        "story": "Anthropic is retiring Claude Dispatch (XDA)",
+        "decision": "skipped",
+        "reason": "Could not find a second independent source in this run."
+      },
+      {
+        "story": "Trump angry nobody uses his new name for AI (Futurism)",
+        "decision": "skipped",
+        "reason": "Today already has 5 Instagram carousels; not checked further."
+      },
+      {
+        "story": "Rep. Ro Khanna admits using AI to edit a family photo",
+        "decision": "skipped",
+        "reason": "Small political story; carousel limit already reached today."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "No video that passes Which Reels travel was found in tonight's leads (Reddit feeds are returning 403) and X could not be searched from this run."
       }
     ],
     "requests": []

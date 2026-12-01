@@ -1,0 +1,96 @@
+{
+  "id": "2026-11-30-zapier-alternatives-ai-automation-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-01T01:40:00Z",
+  "story_time": "2026-12-01T01:40:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Zapier pricing", "url": "https://zapier.com/pricing" },
+    { "name": "Zapier blog: pricing explained", "url": "https://zapier.com/blog/zapier-pricing/" },
+    { "name": "n8n pricing", "url": "https://n8n.io/pricing/" },
+    { "name": "Make: Make vs Zapier", "url": "https://www.make.com/compare/make-vs-zapier" },
+    { "name": "Make pricing", "url": "https://www.make.com/pricing" },
+    { "name": "Activepieces pricing", "url": "https://activepieces.com/pricing/" },
+    { "name": "Gumloop pricing", "url": "https://gumloop.com/pricing" },
+    { "name": "G2 Learn", "url": "https://learn.g2.com/make-vs-zapier" }
+  ],
+  "caption": "Zapier's free plan stops at two-step Zaps and 100 tasks a month, according to Zapier's own blog.\nMake and Activepieces both give 1,000 free credits a month, and n8n and Activepieces can be self-hosted.\nThe full comparison with prices and AI features is on neurafeedai.com.\n\nWhich automation tool do you use?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Zapier, n8n, Make, Activepieces · Photo: n8n",
+  "threads_text": "Zapier's free plan gives you two-step Zaps and 100 tasks a month. Make and Activepieces both give 1,000 free credits a month, and n8n can run on your own server. Which one do you automate with?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "*Zapier alternatives* for AI automation, free and cheap",
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/size/w1200/2025/08/Screenshot-2025-08-07-at-09.43.25.png",
+        "credit": "n8n",
+        "fallback_urls": ["https://cdn.prod.website-files.com/6a294495bc84130c6dd0c4fd/6a7067a7d21b3c94c87c268c_og-img05.png"]
+      },
+      "pos": "center"
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Start with *Make*",
+      "paras": [
+        "Make's free plan gives 1,000 credits a month.",
+        "Paid plans add Make AI Agents."
+      ],
+      "prompt": "When a new row is added to [Google Sheet], summarize it with AI and post the summary to [Slack channel]"
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Self-host with *n8n*",
+      "paras": [
+        "n8n offers a self-hosted version on GitHub.",
+        "Its AI Agent node is on every plan."
+      ],
+      "prompt": "Every morning at 8, read my unread emails, sort them into urgent and later, and send me a short list"
+    },
+    {
+      "kind": "prompt",
+      "heading": "3. Try *Activepieces*",
+      "paras": [
+        "Free plan: 1,000 credits a month, 5 users.",
+        "Its Community Edition is free to self-host."
+      ],
+      "prompt": "When a form is submitted, draft a reply with AI and save it as a Gmail draft for me to check"
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for AI tools that save you money, explained in plain steps."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Zapier alternatives for AI automation: free and cheap options compared",
+    "dek": "Zapier's free plan is small. Make, n8n, Activepieces and Gumloop each take a different approach to price, limits and AI agents.",
+    "summary": "Zapier's free plan allows two-step Zaps and 100 tasks a month, according to Zapier. Make and Activepieces each offer 1,000 free credits a month, n8n and Activepieces can be self-hosted, and Gumloop is a paid AI agent platform with a free trial.",
+    "seo_title": "Zapier alternatives for AI automation: free and cheap",
+    "seo_description": "Zapier alternatives for AI automation compared: Make, n8n, Activepieces and Gumloop, with free plan limits, cheapest paid prices, self-hosting and AI agents.",
+    "answer_summary": "For a free start, Make and Activepieces each give 1,000 credits a month. To run automations on your own server, n8n and Activepieces both offer self-hosted versions. Gumloop is built for AI agents but has no free plan, only a 14 day trial of its $37 Pro plan.",
+    "tags": ["Zapier", "Make", "n8n", "Activepieces", "Gumloop", "AI automation", "Guides"],
+    "hero_alt": "Screenshot from n8n's blog about its pricing.",
+    "paragraphs": [
+      { "kind": "fact", "text": "People look for Zapier alternatives for AI automation for one main reason: the free plan runs out fast. Zapier's pricing page lists a free plan at $0 a month with unlimited Zaps, but each one can only have two steps. Zapier's own pricing explainer puts the free limit at 100 tasks a month, and the Professional plan starts at $19.99 a month billed annually, with 750 tasks.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Zapier also sells AI products, including Zapier Agents, AI by Zapier and Copilot, according to its pricing page. The tools below are the main alternatives if you want more room on a free plan, a lower price, or the option to run everything on your own server.", "sources": [0] },
+      { "kind": "heading", "text": "Make: the most free credits on a hosted plan" },
+      { "kind": "fact", "text": "Make is a visual automation builder that counts usage in credits. Its pricing page says the free plan includes 1,000 credits a month with no end date. Make's comparison page says the Core plan starts at $9 for 10,000 credits a month, and that all paid plans include Make AI Agents. Make notes that steps using AI providers can use more credits than ordinary steps.", "sources": [3, 4] },
+      { "kind": "fact", "text": "Make also connects to fewer apps than Zapier. A G2 comparison lists Make at more than 3,000 apps and Zapier at more than 8,000, so check that the apps you need are on Make before you move.", "sources": [7] },
+      { "kind": "heading", "text": "n8n: best if you want to self-host" },
+      { "kind": "fact", "text": "n8n is a workflow automation tool you can use in its cloud or run yourself. Its pricing page says a standard self-hosted version is available on GitHub. The cloud version has no permanent free plan, only a free trial without a credit card that includes 1,000 executions. Paid cloud plans start with Starter at 20 euros a month billed annually for 2,500 executions, and Pro at 50 euros for 10,000. The AI Agent node and MCP support are listed on all plans.", "sources": [2] },
+      { "kind": "tip", "text": "n8n counts executions, meaning whole workflow runs, not single steps. A workflow with ten steps that runs once uses one execution, which matters a lot for long AI workflows." },
+      { "kind": "heading", "text": "Activepieces: open source with a free plan" },
+      { "kind": "fact", "text": "Activepieces is an open source automation tool. Its pricing page lists a free plan with 1,000 credits a month, unlimited flows and up to 5 users. A run costs 1 credit, and AI steps add credits based on the cost of the model. The Plus plan costs a flat $20 a month for 10,000 credits. Self-hosting is available on every plan, and the page says the Community Edition is free. AI agents and MCP support are included on the free plan.", "sources": [5] },
+      { "kind": "heading", "text": "Gumloop: built for AI agents, no free plan" },
+      { "kind": "fact", "text": "Gumloop describes itself as a platform for AI agents and workflows. Its pricing page shows no free plan, only a 14 day free trial of the Pro plan, which costs $37 a month for 20,000 credits and includes unlimited agents and access to more than 35 AI models.", "sources": [6] },
+      { "kind": "heading", "text": "Which Zapier alternative to pick" },
+      { "kind": "step", "title": "1. You want the biggest free plan", "text": "Start with Make or Activepieces. Both give 1,000 credits a month for free, against 100 tasks on Zapier's free plan. Build the same simple workflow in both and keep the one that feels easier." },
+      { "kind": "step", "title": "2. You want to run it on your own server", "text": "Choose n8n or Activepieces. Both offer self-hosted versions, so your data stays on your machine. You will need to set up and maintain the server yourself." },
+      { "kind": "step", "title": "3. You mainly want AI agents", "text": "Look at Gumloop or the agent features in Make and n8n. Remember that AI steps usually cost more credits than normal steps on every platform." },
+      { "kind": "step", "title": "4. You need a rare app", "text": "Stay on Zapier or check the app list first. Zapier connects to the most apps, and the cheapest tool is no use if it cannot reach the app you depend on." },
+      { "kind": "analysis", "text": "None of these tools is free in every sense. Hosted free plans cap your usage, and self-hosting trades the monthly bill for setup and upkeep. Prices and limits on all of them change often, so check each pricing page on the day you sign up, and count how many runs your AI workflows will really need before you pick a plan. A test week on a free plan is the cheapest way to find that number." }
+    ]
+  }
+}
