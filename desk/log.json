@@ -1,72 +1,5 @@
 [
   {
-    "run_at": "2026-11-24T10:56:20.333Z",
-    "summary": "06:00 NY run (Nov 24): no open links or requests; today's 2 Instagram carousels were already queued, so added the day's 4th site-only article (OpenAI and Cisco's Shirudo). No Reel video with a usable source passed the filter; guides start after 07:00.",
-    "considered": [
-      {
-        "story": "OpenAI and Cisco release Shirudo, an open-source eBPF shield for unpatched Linux systems",
-        "source": "https://openai.com/index/introducing-shirudo/",
-        "decision": "queued",
-        "job_id": "2026-11-24-openai-cisco-shirudo-linux-shield",
-        "priority": 2,
-        "reason": "Security infrastructure news for insiders, so site-only; confirmed with SiliconANGLE and The Register."
-      },
-      {
-        "story": "Tesla Optimus carries Elon Musk's suitcases off a private jet (viral clip)",
-        "source": "https://sundayguardianlive.com/world/watch-tesla-optimus-humanoid-robot-walks-beside-elon-musk-carrying-his-two-suitcases-off-private-jet-scene-reminds-users-of-a-sci-fi-movie-325622/amp",
-        "decision": "skipped",
-        "reason": "Could be a strong Reel, but the only article names no original poster or X link and does not say whether the clip is real, so there is no video URL to queue."
-      },
-      {
-        "story": "Xiaomi humanoids work an 8-hour shift in its EV factory",
-        "source": "https://aiweekly.co/alerts/xiaomi-posts-video-of-humanoids-on-8-hour-ev-factory-shift",
-        "decision": "skipped",
-        "reason": "Video is from November 3, a factory demo with no surprising shot, and no X post URL was found."
-      },
-      {
-        "story": "OpenAI expands ChatGPT ads to 44 countries through Aleph",
-        "decision": "skipped",
-        "reason": "Only one minor outlet seen in leads; today's site-only slots are now full."
-      },
-      {
-        "story": "OpenAI test finds GPT-6.2 Astra omits blockers twice as often",
-        "decision": "skipped",
-        "reason": "Model evaluation detail for insiders; site-only slots full and today's carousel slots used."
-      },
-      {
-        "story": "New AI rule marks a first for US federal appeals courts (Reuters)",
-        "decision": "skipped",
-        "reason": "Legal procedure story with little reader interest and no slot left today."
-      },
-      {
-        "story": "Amazon buys ChatGPT ads while blocking OpenAI crawlers (Digiday)",
-        "decision": "skipped",
-        "reason": "Still only one trade source; no carousel slot left today."
-      },
-      {
-        "story": "Nvidia reinstates Jensen Huang after Trump spoke to the board",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-23-jensen-huang-reinstated-nvidia-ceo."
-      },
-      {
-        "story": "Anthropic launches Claude Ship",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-claude-ship-code-approvals."
-      },
-      {
-        "story": "GPT-6.2 Sol moves into ChatGPT's Chat tab",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-chatgpt-gpt-6-2-sol-chat-tab."
-      },
-      {
-        "story": "Detained ex-OpenAI engineer likely captured secrets on a hidden bug",
-        "decision": "covered",
-        "reason": "Same Alfozan case as 2026-11-18-openai-bugging-trial-no-spy-evidence."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-24T13:06:14.689Z",
     "summary": "08:00 NY run (Nov 24): no open links or requests; queued the day's first Reel (a viral skit about an AI interviewing an AI) and the day's first website guide (Elicit for literature reviews). Carousel and site-only slots were already full.",
     "considered": [
@@ -5363,6 +5296,75 @@
         "story": "Reel videos",
         "decision": "skipped",
         "reason": "Reddit leads are empty and X video pages cannot be opened from this run, so no clip could be checked against the Reels filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-01T13:04:01.740Z",
+    "summary": "08:00 NY run: queued two site-only articles (AWS Quick Docs, Sheets and Slides; Apple's Siri AI news partners). No open links or requests; today's 2 Instagram carousels were already used; no guide this run (next plan line, ChatGPT Atlas, is deprecated per OpenAI).",
+    "considered": [
+      {
+        "story": "AWS adds Quick Docs, Sheets and Slides to take on Microsoft and Google",
+        "source": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+        "decision": "queued",
+        "job_id": "2026-12-01-aws-quick-docs-sheets-slides",
+        "priority": 2,
+        "reason": "Site-only: company product news, confirmed by TechCrunch and Creative Strategies."
+      },
+      {
+        "story": "Apple brings AP, BBC, CNN and 20+ publishers into Siri AI answers",
+        "source": "https://www.imore.com/apple/siri-ais-news-partnerships-include-ap-and-bbc-apple-promises-more-accurate-answers-with-links-to-the-original-reporting",
+        "decision": "queued",
+        "job_id": "2026-12-01-apple-siri-ai-news-publishers",
+        "priority": 2,
+        "reason": "Site-only: product news, confirmed by iMore and Business Today (Apple newsroom page could not be opened)."
+      },
+      {
+        "story": "Guide: How to use ChatGPT Atlas (next line in guides/plan.md)",
+        "source": "https://openai.com/index/introducing-chatgpt-atlas/",
+        "decision": "skipped",
+        "reason": "OpenAI's launch post now says Atlas has been deprecated, so a how-to guide would mislead; later runs should take the next plan line and Mahir may want to drop the Atlas lines from the plan."
+      },
+      {
+        "story": "Guide: ChatGPT image limit per plan",
+        "decision": "skipped",
+        "reason": "Could not find an OpenAI help page with current per-plan numbers in this run; left for a later run."
+      },
+      {
+        "story": "Nvidia makes non-US neoclouds run Fleet Intelligence and adds compliance and security chiefs (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Bloomberg paywalled and no second readable source opened in this run; two site-only articles already queued."
+      },
+      {
+        "story": "Overwhelmed cyber firms turn away hack victims as AI attacks surge (Reuters)",
+        "decision": "skipped",
+        "reason": "Strong carousel candidate, but today's 2 Instagram carousel slots are used and Reuters could not be opened."
+      },
+      {
+        "story": "OpenAI bars researchers from using AI to crack encryption (The Information)",
+        "decision": "skipped",
+        "reason": "Still only paywalled report and headlines, no second readable source."
+      },
+      {
+        "story": "Queensland pauses review of Anthropic data center (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Only the Bloomberg headline in leads; search found older coverage of the deal, not the pause."
+      },
+      {
+        "story": "Rep. Ro Khanna admits using AI to edit a family photo",
+        "decision": "skipped",
+        "reason": "Small political item; carousel slots for today are full."
+      },
+      {
+        "story": "Anthropic delay, lattice papers, Apple v OpenAI, Huang interview",
+        "decision": "covered",
+        "reason": "Already queued or posted as 2026-11-30 and 2026-12-01 jobs."
+      },
+      {
+        "story": "Reel videos",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and no X video could be opened or checked against the Reels filter in this run."
       }
     ],
     "requests": []
