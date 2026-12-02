@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-02-amazon-ergo-open-weight-model",
+  "created_at": "2026-12-02T07:20:00Z",
+  "story_time": "2026-12-01T17:35:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Amazon Web Services", "url": "https://aws.amazon.com/products/ergo/" },
+    { "name": "NewsBytes", "url": "https://www.newsbytesapp.com/news/science/amazon-unveils-ergo-ai-model-to-challenge-chinese-rivals/story" }
+  ],
+  "caption": "Amazon released Ergo, its first open-weight AI model, built for coding and agent work.\nIt has 1.1 trillion parameters, and anyone can download the weights from Hugging Face.\nAmazon says it costs about a tenth as much to run as Claude Opus 5.5 on one coding test.\n\nWould you switch to an open model to save money?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Amazon Web Services, NewsBytes · Photo: Amazon",
+  "threads_text": "Amazon just released Ergo, its first open-weight model, and says it is the most capable open model on day one. It is built for coding agents and costs $1 per million input tokens on Bedrock. Would you trust Amazon's model with your code?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Amazon just gave away its own *1.1 trillion parameter* AI model for anyone to download",
+      "image": {
+        "url": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/191:100/w_1280,c_limit/image%20(1).png",
+        "credit": "Amazon",
+        "fallback_urls": ["https://d1.awsstatic.com/onedam/marketing-channels/website/public/26-QUICK-AIIDP-Web-NA-Illustration-3DRayTracerPython-en-US-1280x720-final.5809b6e708d9326c5eb8481ff7008e847bc32ec1.png"]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "Built for *coding agents*",
+      "paras": [
+        "Ergo is a mixture of experts model: 1.1 trillion parameters in total, 55 billion active for each token.",
+        "It reads up to 1 million tokens and writes up to 128,000 in one answer."
+      ],
+      "image": {
+        "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/26-QUICK-AIIDP-Web-NA-Illustration-3DRayTracerPython-en-US-1280x720-final.5809b6e708d9326c5eb8481ff7008e847bc32ec1.png",
+        "credit": "Amazon Web Services",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Top of the *U.S. open models*",
+      "paras": [
+        "Amazon says Ergo beats every U.S. open-weight model on seven coding tests.",
+        "By its own numbers it still trails Moonshot's Kimi among open models and the best closed models from Anthropic and OpenAI."
+      ],
+      "image": {
+        "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/images/26-QUICK-AIIDP-Web-NA-Image-Benchmark-en-US-1200x900-FINAL.42f3b96dfd862616baa3421401b6ba6c526c4f59.png",
+        "credit": "Amazon Web Services",
+        "fit": "contain"
+      },
+      "note": "Benchmarks published by Amazon."
+    },
+    {
+      "kind": "card",
+      "heading": "A tenth of *the price*",
+      "paras": [
+        "On Bedrock it costs $1 per million input tokens and $3 per million output tokens.",
+        "Amazon says that is about a tenth of what Claude Opus 5.5 costs on one coding test."
+      ],
+      "image": {
+        "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/26-QUICK-AIIDP-Web-NA-Illustration-interactiveGravitySimulator-en-US-1280x720-final.435ac75a80d0f2c4074f0256549d597ba9e4f83f.png",
+        "credit": "Amazon Web Services",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see which cheap open models are really catching up with ChatGPT and Claude."
+    }
+  ],
+  "site_article": {
+    "headline": "Amazon releases Ergo, its first open-weight AI model, aimed at coding agents",
+    "dek": "The 1.1 trillion parameter model can be downloaded from Hugging Face or used on Amazon Bedrock for $1 per million input tokens.",
+    "summary": "Amazon has released Ergo, its first open-weight large language model, built for multi-step coding and agent tasks. The company says it leads all U.S. open-weight models on seven coding benchmarks and costs about a tenth as much to run as Claude Opus 5.5 on one test.",
+    "seo_title": "Amazon Ergo: Amazon's first open-weight AI model explained",
+    "seo_description": "Amazon released Ergo, a 1.1 trillion parameter open-weight model for coding agents. Here are its size, price on Bedrock, benchmark claims and where to get it.",
+    "answer_summary": "Amazon Ergo is Amazon's first open-weight AI model, with 1.1 trillion parameters, built for coding and agent work. The weights are on Hugging Face, and Bedrock charges $1 per million input tokens.",
+    "tags": ["Amazon", "AWS", "Ergo", "Open-weight models", "AI coding"],
+    "hero_alt": "Promotional image for Amazon's Ergo AI model.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Amazon released Ergo, its first open-weight AI model, at its re:Invent conference in Las Vegas on December 1, 2026. The company describes it as a model for complex coding and multi-step agent tasks, and Peter DeSantis, the executive who leads Amazon's AI work, told Wired he considers it the most capable open-weight model available on its first day, according to NewsBytes.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Size and design" },
+      { "kind": "fact", "text": "Ergo is a mixture of experts transformer with 1.1 trillion parameters in total, of which 55 billion are active for each token, according to Amazon's product page. That design sends each request through specialized parts of the network instead of the whole model, which lowers the cost of running it. The model accepts up to 1 million tokens of context and can produce up to 128,000 tokens of output.", "sources": [0, 1] },
+      { "kind": "fact", "text": "NewsBytes reported that the model's size is comparable to the largest Chinese open-weight models and that DeSantis said Amazon plans to keep scaling Ergo with more data and compute.", "sources": [1] },
+      { "kind": "heading", "text": "Where it can be used and what it costs" },
+      { "kind": "fact", "text": "The weights are published on Hugging Face for companies that want to run the model on their own hardware, and Amazon also offers it as a hosted service on Amazon Bedrock and for customization in SageMaker AI. Amazon lists support for coding tools including Claude Code, OpenAI Codex, OpenCode and its own Kiro. The model is released under the Amazon Ergo Open Weight License, which allows commercial use subject to an acceptable use policy.", "sources": [0] },
+      { "kind": "fact", "text": "On Bedrock, Ergo costs $1 per million input tokens, $3 per million output tokens and $0.03 per million cached input tokens. Amazon says it generates 400 output tokens per second there, and that a turbo mode in limited preview reaches 2,200 tokens per second. The company also promises zero data retention on Bedrock and says prompts and outputs are not used for training.", "sources": [0] },
+      { "kind": "heading", "text": "Amazon's benchmark claims" },
+      { "kind": "fact", "text": "Amazon says Ergo ranks first among U.S. open-weight models on seven coding benchmarks, four of them public, including Terminal-Bench 4.0, and three internal. Among all open-weight models it compared, Ergo placed first on four of the seven. NewsBytes reported that Amazon's figures put Moonshot AI's Kimi ahead of Ergo in some cases, and that Ergo still trails the best closed models from Anthropic and OpenAI.", "sources": [0, 1] },
+      { "kind": "fact", "text": "On one public code-writing benchmark, Amazon says Ergo costs about 10 percent less to run than Kimi K3.1 Pro and about one tenth as much as Claude Opus 5.5, while running 1.5 times faster than Kimi and 3.5 times faster than Opus. These are the company's own figures and have not been independently checked.", "sources": [1] },
+      { "kind": "analysis", "text": "Open-weight models at the top of the rankings have mostly come from Chinese labs such as DeepSeek, Alibaba and Moonshot. A large U.S. company publishing a model of this size gives businesses that want to keep code and data on their own servers a domestic option, and it lets Amazon compete with the closed models it also sells through Bedrock, including those of Anthropic and OpenAI, in which it has invested heavily." },
+      { "kind": "why_it_matters", "text": "Independent tests of Ergo on public coding benchmarks will show whether Amazon's cost and speed claims hold up against Kimi and the leading closed models." }
+    ]
+  }
+}

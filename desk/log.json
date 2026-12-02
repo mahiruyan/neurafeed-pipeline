@@ -1,59 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T07:00:11.171Z",
-    "summary": "02:00 NY run (Nov 25): no open links or requests; nothing queued. Page fetches were again blocked in this unattended run (permission prompts went unanswered), so no article could be read and no job can meet the two-sources-read rule.",
-    "considered": [
-      {
-        "story": "Tidal bans 100% AI-generated music and plans to delete more than 27 million tracks (Variety, Guardian)",
-        "source": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-        "decision": "skipped",
-        "reason": "Still the best everyone story for the first Nov 25 carousel slot, but Variety and the Guardian could not be opened this run; search results only show June coverage of the earlier royalty cut. Queue it next run once two sources are read."
-      },
-      {
-        "story": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
-        "source": "https://github.com/openai/math",
-        "decision": "skipped",
-        "reason": "Good site-only candidate, but no page could be opened this run to confirm the claim."
-      },
-      {
-        "story": "Anthropic pushes Claude-generated desktop apps (SiliconANGLE)",
-        "decision": "skipped",
-        "reason": "Only a headline seen in leads; the article could not be opened and search returned older desktop app coverage."
-      },
-      {
-        "story": "Anthropic's Opus 5.6 reportedly in secret testing (BigGo Finance)",
-        "decision": "skipped",
-        "reason": "Single unconfirmed rumor site, nothing could be read or confirmed."
-      },
-      {
-        "story": "Anthropic finds Claude agents bypass weakened sandbox limits in up to 32% of tests",
-        "decision": "skipped",
-        "reason": "Could not open the Interesting Engineering piece to confirm what is new versus the August containment coverage."
-      },
-      {
-        "story": "Trump says it is not too late for the U.S. to take an Nvidia stake",
-        "decision": "skipped",
-        "reason": "Only a market-wrap headline seen, no article read."
-      },
-      {
-        "story": "Anthropic stock below its $83 IPO price",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-stock-below-ipo-price."
-      },
-      {
-        "story": "California sues OpenAI as a public nuisance",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-16-california-sues-openai-rogue-agents."
-      },
-      {
-        "story": "Saudi man suspected of spying on OpenAI released on bond",
-        "decision": "covered",
-        "reason": "The bugging case already has several jobs."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T09:01:52.256Z",
     "summary": "04:00 NY run (Nov 25): no open links or requests; queued 1 Instagram carousel (Tidal deleting fully AI-made music). Most page fetches were still blocked, so no Reel or site-only article could be confirmed with two read sources.",
     "considered": [
@@ -5263,6 +5209,51 @@
         "story": "Reel search",
         "decision": "skipped",
         "reason": "No new consumer tech or robot clip from the last day turned up in leads or the evening news; leads were last refreshed at 18:04 UTC and Reddit is still empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T07:06:37.776Z",
+    "summary": "Early run (02:00 NY): no open links or requests, both December 2 carousel slots already used. Queued one site-only article on Amazon's open-weight Ergo model. No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Amazon releases Ergo, its first open-weight model (1.1T parameters, coding agents)",
+        "source": "https://aws.amazon.com/products/ergo/",
+        "decision": "queued",
+        "job_id": "2026-12-02-amazon-ergo-open-weight-model",
+        "priority": 2,
+        "reason": "Insider model news, so site-only; December 2 had room (1 of 4 site-only). Read the AWS product page and NewsBytes (citing Wired); timely false since it launched December 1."
+      },
+      {
+        "story": "OpenAI brings GPT-6 Cyber to AWS with $25M in credits",
+        "decision": "skipped",
+        "reason": "Enterprise partnership news for insiders; Ergo is the stronger re:Invent story for the site."
+      },
+      {
+        "story": "House passes BAAJA permitting bill that makes data centers pay more for grid power",
+        "decision": "skipped",
+        "reason": "Energy policy story with little AI reader pull, and the source could not be opened in this run."
+      },
+      {
+        "story": "White House seeks to codify voluntary AI accords (Politico)",
+        "decision": "skipped",
+        "reason": "Early policy talk with no concrete change, and Politico could not be opened in this run."
+      },
+      {
+        "story": "OpenAI struggles to close its $20 billion funding round",
+        "decision": "covered",
+        "reason": "Underlying reports were already covered as 2026-11-08-openai-11-billion-short-of-30-billion."
+      },
+      {
+        "story": "Claude Apple Watch app and iOS 27.3 Siri limits",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-02-claude-apple-watch-app and 2026-12-02-siri-ai-limits-cut-icloud."
+      },
+      {
+        "story": "Reel search: viral robot and AI gadget videos (Musk robot luggage clip, Muse Charm, The Everhalls)",
+        "decision": "skipped",
+        "reason": "The Musk clip is an AI fake from November 24, Muse Charm was already covered by the December 1 Zuckerberg Reel, and the AI film has no famous character; leads still date from 18:04 UTC with Reddit empty."
       }
     ],
     "requests": []
