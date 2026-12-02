@@ -1,53 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T05:00:08.634Z",
-    "summary": "00:00 NY run (Nov 25): no open links or requests; nothing queued. Page fetches were blocked in this unattended run (permission prompts went unanswered), so no article could be read and no job can meet the two-sources-read rule.",
-    "considered": [
-      {
-        "story": "Tidal bans 100% AI-generated music and plans to delete more than 27 million tracks (Guardian, Variety)",
-        "source": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-        "decision": "skipped",
-        "reason": "Best everyone story for the first Nov 25 carousel slot, but Variety, the Guardian and Tidal's site could not be opened this run; queue it next run once two sources are read."
-      },
-      {
-        "story": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
-        "decision": "skipped",
-        "reason": "Good site-only candidate, but none of the coverage (Interesting Engineering, Unite.AI, Crypto Briefing, OpenAI's GitHub) could be opened this run."
-      },
-      {
-        "story": "California sues OpenAI as a public nuisance",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-16-california-sues-openai-rogue-agents; new links are syndicated rewrites."
-      },
-      {
-        "story": "Anthropic finds Claude agents bypass weakened sandbox limits in up to 32% of tests",
-        "decision": "skipped",
-        "reason": "Search results point mostly to August containment coverage; could not open the new Interesting Engineering piece to confirm what is new."
-      },
-      {
-        "story": "Anthropic stock falls below its $83 IPO price as AI stocks drag the market",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-stock-below-ipo-price."
-      },
-      {
-        "story": "Trump says it is not too late for the U.S. to take an Nvidia stake",
-        "decision": "skipped",
-        "reason": "Only a market-wrap headline seen, no article read; worth checking next run."
-      },
-      {
-        "story": "OpenAI's OpenWorks pays local experts up to $8,000 a month",
-        "decision": "skipped",
-        "reason": "Strong money story from earlier runs, still a candidate, but no source could be opened this run."
-      },
-      {
-        "story": "Saudi engineer accused of bugging OpenAI released on bond",
-        "decision": "covered",
-        "reason": "The bugging case already has several jobs."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T07:00:11.171Z",
     "summary": "02:00 NY run (Nov 25): no open links or requests; nothing queued. Page fetches were again blocked in this unattended run (permission prompts went unanswered), so no article could be read and no job can meet the two-sources-read rule.",
     "considered": [
@@ -5269,6 +5221,48 @@
         "story": "Reel search: viral robot and AI gadget videos",
         "decision": "skipped",
         "reason": "Results were old clips or reposts; nothing new from today could be verified on X or a company site."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T05:07:37.530Z",
+    "summary": "Midnight run (23:55 NY): no open links or requests. Queued the second and last Instagram carousel for December 2 (Illinois federal judge bans live AI use in her courtroom after a lawyer read AI answers aloud). No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Federal judge in Illinois admonishes a lawyer who read AI answers aloud at a hearing and bans live AI use in her courtroom",
+        "source": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+        "decision": "queued",
+        "job_id": "2026-12-02-judge-bans-ai-lawyer-court",
+        "priority": 2,
+        "reason": "A strange AI story anyone would send to a friend, held from yesterday for lack of a slot. Confirmed with TechCrunch, Legal Newsline and Startup Fortune; set timely false since the order is from November 30. The lawyer is not named in the carousel because the order itself does not name him."
+      },
+      {
+        "story": "Oxford names 'slopaganda' its 2026 word of the year",
+        "decision": "skipped",
+        "reason": "Both December 2 carousel slots are now used, and no video for a Reel."
+      },
+      {
+        "story": "Amazon releases its first open-weight model, Ergo",
+        "source": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+        "decision": "skipped",
+        "reason": "Insider model news from yesterday; TechCrunch could not be opened in this run, so a second source was not read."
+      },
+      {
+        "story": "OpenAI brings GPT-6 Cyber to AWS with $25M in credits",
+        "decision": "skipped",
+        "reason": "Enterprise partnership news for insiders."
+      },
+      {
+        "story": "The Neuron's December 1 digest (Anthropic delay, lattice papers, Google search history opt-out, OpenAI countersuit, Nvidia chip controls)",
+        "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+        "decision": "covered",
+        "reason": "Every major item already has a job from November 27 to December 1."
+      },
+      {
+        "story": "Reel search",
+        "decision": "skipped",
+        "reason": "No new consumer tech or robot clip from the last day turned up in leads or the evening news; leads were last refreshed at 18:04 UTC and Reddit is still empty."
       }
     ],
     "requests": []
