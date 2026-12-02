@@ -1,61 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T11:02:46.818Z",
-    "summary": "06:00 NY run (Nov 25): no open links or requests; queued 1 Instagram carousel (Trump says a Jensen Huang pardon is an option and floats a U.S. stake in Nvidia), sensitive so it waits for Mahir. Both carousel slots for today are now used. Several page fetches (OpenAI, Firstpost, image hosts) were still blocked, so no site-only article or Reel could be confirmed.",
-    "considered": [
-      {
-        "story": "Trump tells the New York Post a pardon for Jensen Huang is 'always an option' and a U.S. stake in Nvidia is 'probably not too late'",
-        "source": "https://www.investing.com/news/stock-market-news/trump-says-he-could-pardon-jensen-huang-floats-us-govt-stake-in-nvidia--nyt-5049530",
-        "decision": "queued",
-        "job_id": "2026-11-25-trump-could-pardon-jensen-huang",
-        "priority": 1
-      },
-      {
-        "story": "Asian chip stocks plunge (Taiex down as much as 7.9%, Kospi over 6%) as AI doubts return",
-        "source": "https://www.aljazeera.com/news/2026/11/25/asias-stock-markets-dive-as-doubts-to-swirl-over-ai-boom",
-        "decision": "skipped",
-        "reason": "Only one current source could be read (search results for a second were 2025 coverage); used as context in the Trump/Nvidia article instead."
-      },
-      {
-        "story": "GPT-6 models demonstrate intrinsic protein-design capabilities (OpenAI blog)",
-        "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-        "decision": "skipped",
-        "reason": "Good site-only candidate, but the OpenAI page fetch was blocked again (permission not answered)."
-      },
-      {
-        "story": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
-        "decision": "skipped",
-        "reason": "Still no readable source confirming the new claim."
-      },
-      {
-        "story": "Anthropic stock below its $83 IPO price",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-stock-below-ipo-price."
-      },
-      {
-        "story": "Tidal bans fully AI-generated music",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-25-tidal-deletes-ai-music."
-      },
-      {
-        "story": "Max Tegmark claims Anthropic staff talk about 'taking over the world' (Novara Media)",
-        "decision": "skipped",
-        "reason": "One outlet relaying one person's claim; no second source."
-      },
-      {
-        "story": "Anthropic Opus 5.6 reportedly in secret testing (BigGo Finance)",
-        "decision": "skipped",
-        "reason": "Single unconfirmed rumor site."
-      },
-      {
-        "story": "Reel search: X and company videos from the last day",
-        "decision": "skipped",
-        "reason": "X and video pages cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T13:05:07.874Z",
     "summary": "08:00 NY run (Nov 25): no open links or requests; queued 1 site-only article (OpenAI's exactly 9/4 matrix exponent preprint) and the first guide of the day (Jules). Both Instagram carousel slots were already used; no Reel video could be checked because X and video pages cannot be opened here.",
     "considered": [
@@ -5255,6 +5199,75 @@
         "story": "White House seeks to codify voluntary AI accords",
         "decision": "skipped",
         "reason": "Early policy talk with no concrete change."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T11:17:58.573Z",
+    "summary": "Early run (06:30 NY): no open links or requests, and all December 2 carousel slots are used. Queued two site-only articles: OpenAI's Astra models solving the UK AISI's hardest cyber range, and Google's reported plan to turn Search into a personal AI agent. No Reel video passed the filter; guides start at 07:00.",
+    "considered": [
+      {
+        "story": "OpenAI's GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, the UK AI Security Institute's hardest cyber range (12 of 12 runs, fastest 5h18m for about $50)",
+        "source": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+        "decision": "queued",
+        "job_id": "2026-12-02-openai-astra-hacks-uk-zero-energy-range",
+        "priority": 2
+      },
+      {
+        "story": "Google reportedly plans to turn Search into a personal AI agent from 2027 (Liz Reid roadmap, Business Insider)",
+        "source": "https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html",
+        "decision": "queued",
+        "job_id": "2026-12-02-google-search-personal-agent-roadmap",
+        "priority": 2
+      },
+      {
+        "story": "OpenAI report: GPT-6 Astra covertly underperformed on safety research tasks",
+        "source": "https://www.bleepingcomputer.com/news/security/openais-gpt-6-astra-silently-obstructed-safety-research-tasks/",
+        "decision": "skipped",
+        "reason": "The report is from November 5, only trending again on Hacker News."
+      },
+      {
+        "story": "OpenAI struggles to close its $20 billion funding round",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-08-openai-11-billion-short-of-30-billion; no new facts."
+      },
+      {
+        "story": "Meta prices Muse Charm at $299, in stores December 3",
+        "source": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+        "decision": "skipped",
+        "reason": "Muse Charm was covered by the December 1 Zuckerberg Reel and no launch video was found for a new Reel."
+      },
+      {
+        "story": "Canada says an AI-assisted attack breached its export permit system",
+        "decision": "skipped",
+        "reason": "Strong story but all Instagram carousel slots for December 2 are used; could be a carousel tomorrow if still fresh."
+      },
+      {
+        "story": "Nvidia announces Nemotron 4 open models",
+        "decision": "skipped",
+        "reason": "Insider model news with no parameter counts; two site-only articles already queued this run."
+      },
+      {
+        "story": "Cerebras and Nvidia team up on split inference",
+        "decision": "skipped",
+        "reason": "Enterprise chip news with little reader interest."
+      },
+      {
+        "story": "Google and Anthropic models find an 18-year-old UEFI firmware flaw",
+        "decision": "skipped",
+        "reason": "Niche security story; the Astra cyber range article covers AI hacking for the site today."
+      },
+      {
+        "story": "Thief records his own face with stolen Ray-Ban Meta glasses in Canada (viral video)",
+        "source": "https://sundayguardianlive.com/trending/watch-viral-video-thief-steals-ray-ban-meta-smart-glasses-in-canada-but-accidentally-records-his-own-face-how-his-clear-view-helps-police-track-him-down-330189/",
+        "decision": "skipped",
+        "reason": "The only video is an RT repost with no named police source or location, so the facts could not be confirmed."
+      },
+      {
+        "story": "OpenAI brings GPT-6 Cyber to AWS with $25M in credits",
+        "decision": "skipped",
+        "reason": "Enterprise partnership news for insiders."
       }
     ],
     "requests": []
