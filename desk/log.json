@@ -1,79 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T21:04:01.268Z",
-    "summary": "16:00 NY run (Nov 25): no open links or requests; queued the 3rd and 4th guides of the day (Lindy AI, Gumloop, both site-only). Both Instagram carousel slots and all 4 site-only news slots were already used, no new priority 1 story was found, and no Reel video could be verified.",
-    "considered": [
-      {
-        "story": "Guide: How to use Lindy AI to build an assistant",
-        "source": "https://www.lindy.ai/docs/start-here/quickstart",
-        "decision": "queued",
-        "job_id": "2026-11-25-how-to-use-lindy-ai-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use Gumloop for AI automations",
-        "source": "https://docs.gumloop.com/core-concepts/agents",
-        "decision": "queued",
-        "job_id": "2026-11-25-how-to-use-gumloop-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use Hailuo AI for free",
-        "source": "https://www.tomsguide.com/ai/this-ai-video-generator-is-going-viral-and-its-completely-free-to-use",
-        "decision": "skipped",
-        "reason": "Hailuo's own site could not be opened and third-party sources disagree on free credits and prices, so the guide would not meet the vendor-docs rule."
-      },
-      {
-        "story": "OpenAI merges ChatGPT Chat and Work tabs, Codex shares one usage allowance",
-        "source": "https://thenewstack.io/openai-chatgpt-codex-shared-limits/",
-        "decision": "skipped",
-        "reason": "Announced November 1 to 3 (BleepingComputer, The New Stack, Thurrott); not new today, and today's slots are full."
-      },
-      {
-        "story": "Gemini 4 Neon sets a day-one usage record",
-        "source": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/",
-        "decision": "skipped",
-        "reason": "Model launched November 18; the record claim comes only from a minor outlet."
-      },
-      {
-        "story": "Google's Gemini 4 agent claims six math proofs in a day",
-        "decision": "skipped",
-        "reason": "Seen only as a headline in leads; no source read, and site-only news slots for today are full. Candidate for tomorrow."
-      },
-      {
-        "story": "Historian says AI found the author of a 200-year-old anonymous sketchbook in 22 minutes (Business Insider)",
-        "decision": "skipped",
-        "reason": "Good everyone story, but both Instagram carousel slots are used today; candidate for tomorrow if still fresh."
-      },
-      {
-        "story": "Anthropic stock slides to $74 in the AI sell-off (Reuters)",
-        "decision": "skipped",
-        "reason": "Below-IPO story was already written on Nov 24 (2026-11-24-anthropic-stock-below-ipo-price) and skipped; same story."
-      },
-      {
-        "story": "Dario Amodei pushes back on Axios report about AI and free will",
-        "decision": "skipped",
-        "reason": "Headline only in leads, no source read; carousel slots full."
-      },
-      {
-        "story": "OpenAI to charge for ChatGPT-built site hosting in 2027",
-        "decision": "skipped",
-        "reason": "Insider product news and site-only slots are full for today."
-      },
-      {
-        "story": "Saudi ex-OpenAI engineer released on bond",
-        "decision": "covered",
-        "reason": "Already considered and skipped in earlier runs today."
-      },
-      {
-        "story": "Reel search: viral AI videos of the day",
-        "decision": "skipped",
-        "reason": "No story in leads linked a usable video, and X and video pages cannot be opened from this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T23:01:18.822Z",
     "summary": "18:00 NY run (Nov 25): no open links or requests; queued the 5th guide of the day (Ideogram, site-only). Both Instagram carousel slots and all 4 site-only news slots were already used, no new priority 1 story was found, and a 6th guide and any Reel could not be done because web pages beyond Ideogram's docs could not be opened in this run.",
     "considered": [
@@ -5241,6 +5167,69 @@
         "story": "Reel search (X, robots, smart glasses, consumer products)",
         "decision": "skipped",
         "reason": "No clip from the last days that passes Which Reels travel could be verified; X posts cannot be opened from this run. The Groktimus Diablo Reel from this morning failed to render (yt-dlp download error)."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T21:08:47.284Z",
+    "summary": "Late afternoon run (16:00 NY): no open links or requests (the four old October links and three completed requests stay as before). Queued guides 5 and 6 of December 2 (Adobe Firefly vs Midjourney, Gumloop vs n8n); no new Instagram post since today's carousel slots are used and no Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: Adobe Firefly vs Midjourney (vs line in guides/plan.md)",
+        "source": "https://docs.midjourney.com/docs/plans",
+        "decision": "queued",
+        "job_id": "2026-12-02-adobe-firefly-vs-midjourney-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Gumloop vs n8n (vs line in guides/plan.md)",
+        "source": "https://gumloop.com/pricing",
+        "decision": "queued",
+        "job_id": "2026-12-02-gumloop-vs-n8n-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: ChatGPT image limit (Tier 4)",
+        "decision": "skipped",
+        "reason": "Left for tomorrow; today's 6 guides are done and OpenAI's help pages could not be read this run."
+      },
+      {
+        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
+        "decision": "skipped",
+        "reason": "Good everyone story, but December 2 already has 3 carousels posted; candidate for December 3."
+      },
+      {
+        "story": "Anthropic passed a Claude user's bomb threat to police; South Korean tactical unit went to his apartment (SBS)",
+        "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008874353",
+        "decision": "skipped",
+        "reason": "Carousel cap reached today; still the best candidate for tomorrow's first carousel slot, needs a second source."
+      },
+      {
+        "story": "Claude runs on premises with AWS AI Factories (new coverage in leads)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-02-claude-on-premises-aws-ai-factories."
+      },
+      {
+        "story": "ChatGPT tops 100 million paying users",
+        "decision": "covered",
+        "reason": "Already in 2026-12-02-chatgpt-dots-plus-wallet-purchases."
+      },
+      {
+        "story": "Google DeepMind CellGemma model for cancer therapy discovery (Hacker News)",
+        "source": "https://deepmind.google/models/gemma/cellgemma/",
+        "decision": "skipped",
+        "reason": "Science model news for insiders, and today's site-only news slots are already over the daily 4."
+      },
+      {
+        "story": "California blueprint on catastrophic risks of frontier AI",
+        "decision": "skipped",
+        "reason": "Policy news mostly for insiders, only a law firm note in leads, and site-only slots are full today."
+      },
+      {
+        "story": "Reel search: viral robot and consumer AI clips from December 1 and 2",
+        "decision": "skipped",
+        "reason": "Search found only YouTube Shorts and older clips; nothing downloadable from X that passes Which Reels travel."
       }
     ],
     "requests": []

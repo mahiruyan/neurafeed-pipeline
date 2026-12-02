@@ -1,0 +1,248 @@
+{
+  "id": "2026-12-02-gumloop-vs-n8n-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-02T21:35:00Z",
+  "story_time": "2026-12-02T21:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "n8n Docs: Choose how to use n8n",
+      "url": "https://docs.n8n.io/choose-how-to-use-n8n"
+    },
+    {
+      "name": "n8n Docs: Community edition features",
+      "url": "https://docs.n8n.io/deploy/host-n8n/community-edition-features/"
+    },
+    {
+      "name": "n8n Docs: Start your free trial",
+      "url": "https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial"
+    },
+    {
+      "name": "n8n: Pricing",
+      "url": "https://n8n.io/pricing"
+    },
+    {
+      "name": "Gumloop: Pricing",
+      "url": "https://gumloop.com/pricing"
+    },
+    {
+      "name": "Gumloop docs: Credits",
+      "url": "https://docs.gumloop.com/core-concepts/credits"
+    },
+    {
+      "name": "Zapier: Gumloop vs n8n",
+      "url": "https://zapier.com/blog/gumloop-vs-n8n/"
+    },
+    {
+      "name": "Gumloop: Gumloop vs n8n",
+      "url": "https://gumloop.com/blog/gumloop-vs-n8n"
+    }
+  ],
+  "caption": "n8n is free if you host it yourself. Gumloop is cloud only, from $37 a month for 20,000 credits.\nGumloop runs the AI models for you. With n8n you bring your own API keys.\nThe full comparison, with trials, limits and which to pick, is on neurafeedai.com.\n\nWould you rather pay for ease or host it yourself?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: n8n, Gumloop, Zapier · Photo: Gumloop, n8n",
+  "threads_text": "n8n costs nothing if you run it on your own server. Gumloop starts at $37 a month but handles the AI models and hosting for you. Which matters more to you: control or not having to maintain anything?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "*Gumloop vs n8n*: which AI automation tool to pick",
+      "image": {
+        "url": "https://cdn.prod.website-files.com/67cf28c724fc70867ea9f1a7/68a361fd46521b2e0aefd179_comms-cover.webp",
+        "credit": "Gumloop",
+        "fallback_urls": [
+          "https://mintcdn.com/agenthub/gMMzij-M4FoYonlk/images/agents/builder_agent_tab.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. n8n: *free if you host it*",
+      "paras": [
+        "The self-hosted Community edition is free with almost every feature, n8n says.",
+        "You need the skills to install it, and you pay your AI provider separately."
+      ],
+      "image": {
+        "url": "https://storage.ghost.io/c/0d/78/0d78b34c-0c5f-4975-900e-61d00ccb1c2d/content/images/2025/04/Screenshot-2025-04-14-073558.png",
+        "credit": "n8n",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Gumloop: *one bill, no keys*",
+      "paras": [
+        "Pro costs $37 a month for 20,000 credits, with a 14-day trial that needs a card.",
+        "AI model use comes out of the same credits, plus an 8% fee."
+      ],
+      "image": {
+        "url": "https://mintcdn.com/agenthub/gMMzij-M4FoYonlk/images/agents/builder_agent_tab.png",
+        "credit": "Gumloop",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. The *catch* on each side",
+      "paras": [
+        "n8n Cloud counts executions: 2,500 a month on Starter.",
+        "Gumloop credits do not roll over, and agents stop when your overage cap is hit."
+      ],
+      "image": {
+        "url": "https://mintcdn.com/agenthub/97jK77BHf3QUeDX9/images/agents/task-title-credits.png",
+        "credit": "Gumloop",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain comparisons of the AI tools that save you hours."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Gumloop vs n8n: which AI automation tool to use, with prices and limits compared",
+    "dek": "n8n is free to self-host and bills its cloud by executions. Gumloop is a cloud agent platform that bills by credits and runs the AI models for you.",
+    "summary": "n8n's self-hosted Community edition is free, and its cloud plans start with 2,500 executions a month on Starter. Gumloop has one self-serve plan, Pro, at $37 a month for 20,000 credits, with a 14-day trial.",
+    "seo_title": "Gumloop vs n8n: which AI automation tool to use in 2026",
+    "seo_description": "Gumloop vs n8n compared: free self-hosting vs $37 Pro, credits vs executions, trials, AI model costs, integrations and which tool fits your team.",
+    "answer_summary": "Use n8n if you can host it yourself or want full control over models and data, since the Community edition is free. Use Gumloop if you want AI agents running quickly without servers or API keys and accept paying $37 a month and up.",
+    "tags": [
+      "Gumloop",
+      "n8n",
+      "AI automation",
+      "AI agents",
+      "Guides"
+    ],
+    "hero_alt": "Gumloop promotional graphic for its AI agent platform.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gumloop vs n8n is the question for anyone who wants AI to run tasks across their apps without writing a full program. n8n is a workflow tool you can host yourself for free, with a hosted cloud version on top. Gumloop is a cloud only AI agent platform that charges one pool of credits for models, tool calls and compute.",
+        "sources": [
+          0,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Zapier, a competitor of both, summed up the split in June 2026: Gumloop trades depth for speed, while n8n trades speed for depth. Gumloop's own comparison page describes n8n as built for developers and low-code builders and itself as built for business and technical users.",
+        "sources": [
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Gumloop vs n8n at a glance"
+      },
+      {
+        "kind": "fact",
+        "text": "Hosting: n8n's docs call the self-hosted Community edition free with almost the complete feature set, but say installing and configuring it needs technical expertise. For people without that, n8n recommends n8n Cloud, which is fully managed. Gumloop runs only in its cloud; for private infrastructure, its comparison page says it deploys and operates the stack inside your own cloud.",
+        "sources": [
+          0,
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "AI models: with n8n you bring your own API keys for the AI models and pay those providers directly. Gumloop handles model access for you and bills model use in credits at cost, converted at $0.005 per credit. On Pro and higher you can also bring your own key, which makes eligible model calls cost 0 model credits but doubles Gumloop's orchestration fee from 8 to 16 percent.",
+        "sources": [
+          6,
+          5
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Integrations: Gumloop's comparison table lists 300 or more prebuilt integrations for Gumloop and 600 or more for n8n.",
+        "sources": [
+          7
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Prices and limits compared"
+      },
+      {
+        "kind": "fact",
+        "text": "n8n's pricing page lists Starter at 20 euros a month and Pro at 50 euros a month, billed annually, with 2,500 and 10,000 executions a month and unlimited active workflows. Zapier's comparison put n8n Cloud's US starting price at $24 a month for 2,500 executions. One execution is a full workflow run, however many steps it has.",
+        "sources": [
+          3,
+          6
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The n8n Cloud trial lasts 14 days with Pro features and a limit of 1,000 executions. n8n says you do not need to cancel: the trial simply expires, the instance is deleted, and you have 90 days to download your workflows.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Gumloop's pricing page lists one self-serve plan, Pro, at $37 a month with 20,000 credits, unlimited agents, seats and teams, 35 or more models, 5 concurrent workflow runs and 25 concurrent agent chats. Enterprise is custom. The 14-day Pro trial needs a card, is one time per customer and turns into a paid subscription unless you cancel.",
+        "sources": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Gumloop charges for chat and reasoning tokens, at least 1 credit per successful connector call, and 5 credits per minute of active processing, plus the 8 percent orchestration fee. Failed tool calls are free. Credits do not roll over on Pro. Overage is billed at the same $0.005 per credit, with a default cap of 1,000,000 credits, or $5,000, per billing period, and agents stop at the cap.",
+        "sources": [
+          5
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The free n8n edition has limits too. The docs list features it lacks, including team projects, sharing workflows and credentials, environments, external secrets, log streaming, single sign-on and version control with Git. Registering the free edition unlocks folders, debug in editor and custom execution data.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to test both in one afternoon"
+      },
+      {
+        "kind": "step",
+        "title": "1. Pick one real task",
+        "text": "Choose something you do every week, such as summarizing new form responses into a message to your team. Use the same task in both tools."
+      },
+      {
+        "kind": "step",
+        "title": "2. Try n8n Cloud first",
+        "text": "Start the 14-day n8n Cloud trial. It needs no cancellation, so nothing is charged if you walk away. Connect your AI provider with your own API key."
+      },
+      {
+        "kind": "step",
+        "title": "3. Try Gumloop with a cap",
+        "text": "Start the Gumloop Pro trial, then set a low overage cap right away so a looping agent cannot run up a bill. Note how many credits your test task uses."
+      },
+      {
+        "kind": "step",
+        "title": "4. Do the math",
+        "text": "Multiply the credits per run by your monthly runs and divide by 200 to get dollars. For n8n, count runs against the execution limit and add your AI provider's bill."
+      },
+      {
+        "kind": "tip",
+        "text": "If you already run a small server, the free n8n Community edition is the cheapest option by far, but you are responsible for updates, backups and security."
+      },
+      {
+        "kind": "heading",
+        "text": "Which one to pick"
+      },
+      {
+        "kind": "analysis",
+        "text": "Pick n8n if someone on your team is comfortable with a terminal and JSON, if data has to stay on your own servers, or if you run many workflows where a flat execution count beats paying per step. The cost is setup time and ongoing maintenance."
+      },
+      {
+        "kind": "analysis",
+        "text": "Pick Gumloop if the people building the automations are not developers and you want AI agents working the same day, with one bill instead of separate API accounts. The cost is a monthly price from $37 that rises with use, credits that expire each month, and less control over where everything runs. Both companies' comparison pages are marketing, so your own test task is the only benchmark that counts."
+      }
+    ]
+  }
+}
