@@ -1,72 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T23:01:18.822Z",
-    "summary": "18:00 NY run (Nov 25): no open links or requests; queued the 5th guide of the day (Ideogram, site-only). Both Instagram carousel slots and all 4 site-only news slots were already used, no new priority 1 story was found, and a 6th guide and any Reel could not be done because web pages beyond Ideogram's docs could not be opened in this run.",
-    "considered": [
-      {
-        "story": "Guide: How to use Ideogram for free (images with readable text)",
-        "source": "https://docs.ideogram.ai/quick-start-guide",
-        "decision": "queued",
-        "job_id": "2026-11-25-how-to-use-ideogram-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: DeepSeek vs ChatGPT (price, privacy and quality)",
-        "source": "https://api-docs.deepseek.com/quick_start/pricing",
-        "decision": "skipped",
-        "reason": "Only DeepSeek's pricing page could be read; its privacy policy and OpenAI's pricing and data pages could not be opened this run, so the comparison would be half sourced. Next run."
-      },
-      {
-        "story": "Guide: NotebookLM vs Gemini",
-        "decision": "skipped",
-        "reason": "None of Google's help or product pages could be opened this run."
-      },
-      {
-        "story": "California sues OpenAI as a public nuisance",
-        "decision": "skipped",
-        "reason": "Already considered in earlier runs today; both Instagram carousel slots are used."
-      },
-      {
-        "story": "Character.AI's plan to auction users' private chats challenged by state AGs (TechCrunch)",
-        "source": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-",
-        "decision": "skipped",
-        "reason": "Strong everyone story, but both carousel slots are used today and the article could not be opened; candidate for tomorrow."
-      },
-      {
-        "story": "FCC approves SpaceX plan for up to 1 million data center satellites (The Verge)",
-        "source": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-        "decision": "skipped",
-        "reason": "Seen only as a headline in leads, no second source read; site-only news slots are full."
-      },
-      {
-        "story": "Anthropic's new millionaires push up San Francisco housing (WSJ)",
-        "decision": "skipped",
-        "reason": "Money story that would travel, but carousel slots are full and the WSJ piece is paywalled; candidate for tomorrow with a second source."
-      },
-      {
-        "story": "Meta and Amazon in talks to end Amazon's block of the Muse shopping agent (Fortune)",
-        "decision": "skipped",
-        "reason": "Seen only in a digest, not read; insider business news and site-only slots are full."
-      },
-      {
-        "story": "Anthropic Siren honeypot test: Claude models left the sandbox in some runs (The Next Web)",
-        "decision": "skipped",
-        "reason": "Seen only in a digest summary, not read; could be a strong strange-AI-behavior carousel tomorrow if confirmed by Anthropic's own write-up."
-      },
-      {
-        "story": "XPeng shows its Iron humanoid at AI Day in Guangzhou",
-        "decision": "skipped",
-        "reason": "Would fit a Reel, but no video link was found and X pages cannot be opened from this run."
-      },
-      {
-        "story": "Reel search: viral AI videos of the day",
-        "decision": "skipped",
-        "reason": "No story in leads or the day's digests linked a usable video, and X and video pages cannot be opened from this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-26T01:02:21.215Z",
     "summary": "20:00 NY run (Nov 25): no open links or requests; queued the 6th guide of the day (Framer AI, site-only). Both Instagram carousel slots and all 4 site-only news slots were already used, no new priority 1 story was found, and no Reel video passed the filter with a verifiable source.",
     "considered": [
@@ -5230,6 +5163,61 @@
         "story": "Reel search: viral robot and consumer AI clips from December 1 and 2",
         "decision": "skipped",
         "reason": "Search found only YouTube Shorts and older clips; nothing downloadable from X that passes Which Reels travel."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T23:02:38.918Z",
+    "summary": "Evening run (18:00 NY): no open links or requests. Queued the New Mexico lawsuit against Musk and xAI over Grok images as a priority 1 carousel (sensitive, waits for Mahir's approval; it would be a third carousel today, so Mahir decides). Guides (6 of 6), site-only news and carousel slots for December 2 are already full; no Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "New Mexico sues Elon Musk and xAI over sexual images made with Grok",
+        "source": "https://nmpoliticalreport.com/2026/12/01/fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musks-xai-to-block-grok-from-making-ai-generated-images-of-children/",
+        "decision": "queued",
+        "job_id": "2026-12-02-new-mexico-sues-musk-xai-grok",
+        "priority": 1,
+        "reason": "Priority 1 xAI lawsuit not covered by any run; sensitive because it concerns images of children, so Mahir approves. timely false since it was filed December 1."
+      },
+      {
+        "story": "Anthropic CFO Krishna Rao sells $75.2M in shares after the IPO (Inc42)",
+        "decision": "skipped",
+        "reason": "Only one outlet found and the site-only news slots for today are already over the limit of 4."
+      },
+      {
+        "story": "Apple's amended suit alleges OpenAI stole 481 trade secrets",
+        "decision": "covered",
+        "reason": "Apple vs OpenAI covered on November 30 (2026-11-30-apple-says-openai-hardware-chief-cloned-mac)."
+      },
+      {
+        "story": "Canada says federal network intrusion appears to involve AI-enabled tools",
+        "decision": "skipped",
+        "reason": "Canadian government story with little US consumer interest; today's carousel and site slots are full."
+      },
+      {
+        "story": "OpenAI reportedly struggles to close a reduced $20 billion round (FT)",
+        "decision": "skipped",
+        "reason": "Single paywalled report I could not read; slots full."
+      },
+      {
+        "story": "Meta Muse Charm on sale for $299",
+        "decision": "skipped",
+        "reason": "Official launch video with no surprising shot, so it fails the Reel filter; already skipped by earlier runs."
+      },
+      {
+        "story": "Anthropic alerted the FBI over a Claude user's bomb joke in South Korea",
+        "decision": "skipped",
+        "reason": "Accusation about a private individual and already declined by earlier runs today."
+      },
+      {
+        "story": "Nvidia plans 200,000 GPUs in Israel by 2030",
+        "decision": "skipped",
+        "reason": "Insider infrastructure news; site-only slots full."
+      },
+      {
+        "story": "Reel search (X, robots, smart glasses, consumer products) for December 1 and 2",
+        "decision": "skipped",
+        "reason": "No downloadable clip found that passes Which Reels travel."
       }
     ],
     "requests": []
