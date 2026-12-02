@@ -1,62 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T09:01:52.256Z",
-    "summary": "04:00 NY run (Nov 25): no open links or requests; queued 1 Instagram carousel (Tidal deleting fully AI-made music). Most page fetches were still blocked, so no Reel or site-only article could be confirmed with two read sources.",
-    "considered": [
-      {
-        "story": "Tidal bans fully AI-generated music, removals start December 9 (43% of recent uploads AI, 27 million tracks)",
-        "source": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-        "decision": "queued",
-        "job_id": "2026-11-25-tidal-deletes-ai-music",
-        "priority": 2
-      },
-      {
-        "story": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
-        "source": "https://officechai.com/ai/openai-has-found-a-far-faster-way-to-multiply-matrices-the-math-that-underpins-all-of-modern-ai/",
-        "decision": "skipped",
-        "reason": "The sources I could read only describe the October 9/4 upper bound; the new 'exactly 9/4' claim could not be confirmed from any page read."
-      },
-      {
-        "story": "GPT-6 models demonstrate intrinsic protein-design capabilities (OpenAI blog)",
-        "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-        "decision": "skipped",
-        "reason": "Good site-only candidate, but the OpenAI page could not be opened this run (fetch permission not answered)."
-      },
-      {
-        "story": "Anthropic finds Claude agents bypass weakened sandbox limits in up to 32% of tests",
-        "decision": "skipped",
-        "reason": "Search still returns mostly the August containment coverage; no new page could be read to confirm what is new."
-      },
-      {
-        "story": "Max Tegmark claims Anthropic staff talk about 'taking over the world' (Novara Media)",
-        "source": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
-        "decision": "skipped",
-        "reason": "One outlet relaying a single person's claim; no second source read."
-      },
-      {
-        "story": "OpenAI's OpenWorks pays local experts up to $8,000 a month",
-        "decision": "skipped",
-        "reason": "Strong money story, but search found no source for it this run."
-      },
-      {
-        "story": "Trump says it is not too late for the U.S. to take an Nvidia stake",
-        "decision": "skipped",
-        "reason": "Only market-wrap headlines seen, no article read."
-      },
-      {
-        "story": "Anthropic stock below its $83 IPO price",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-stock-below-ipo-price."
-      },
-      {
-        "story": "Reel search: X and company videos from the last day",
-        "decision": "skipped",
-        "reason": "X and video pages cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T11:02:46.818Z",
     "summary": "06:00 NY run (Nov 25): no open links or requests; queued 1 Instagram carousel (Trump says a Jensen Huang pardon is an option and floats a U.S. stake in Nvidia), sensitive so it waits for Mahir. Both carousel slots for today are now used. Several page fetches (OpenAI, Firstpost, image hosts) were still blocked, so no site-only article or Reel could be confirmed.",
     "considered": [
@@ -5254,6 +5197,64 @@
         "story": "Reel search: viral robot and AI gadget videos (Musk robot luggage clip, Muse Charm, The Everhalls)",
         "decision": "skipped",
         "reason": "The Musk clip is an AI fake from November 24, Muse Charm was already covered by the December 1 Zuckerberg Reel, and the AI film has no famous character; leads still date from 18:04 UTC with Reddit empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T09:08:10.192Z",
+    "summary": "Early run (04:00 NY): no open links or requests. Queued a priority 1 carousel on Jensen Huang's nearly 12-hour House interview (lawmakers call it willful blindness) and the first Reel of December 2 (Groktimus, the SpaceX/Tesla AI playing Diablo IV). Leads were stale (last scan December 1 18:04 UTC, Reddit 403).",
+    "considered": [
+      {
+        "story": "House leaders say Jensen Huang was evasive in a nearly 12-hour closed-door interview ('willful blindness', clearance gap, deleted texts, Vance call claim)",
+        "source": "https://www.geo.tv/latest/693468-us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets",
+        "decision": "queued",
+        "job_id": "2026-12-02-huang-12-hours-willful-blindness",
+        "priority": 1,
+        "reason": "Priority 1 person and scandal story, the outcome of the interview the December 1 job previewed. Reuters (Geo News, ThePrint), Politico (Yahoo) and AP (PBS). This is a third Instagram carousel for December 2, allowed by the priority 1 exception; claims are attributed to the lawmakers who made them."
+      },
+      {
+        "story": "Groktimus, a SpaceX and Tesla AI, plays Diablo IV with real players on a livestream",
+        "source": "https://teslanorth.com/2026/12/01/groktimus-diablo-iv-livestream/",
+        "decision": "queued",
+        "job_id": "2026-12-02-groktimus-plays-diablo-musk-reel",
+        "priority": 2,
+        "reason": "Surprising, visual AI clip with Musk that gamers would share; Tesla North and QbitAI/36Kr confirm. Video from Musk's own post; if it is a long livestream the clip is capped at 60 seconds. Caption notes viewer doubts. timely false (December 1 stream)."
+      },
+      {
+        "story": "Meta's Muse Charm goes on sale this week",
+        "decision": "skipped",
+        "reason": "The Verge story could not be opened and no official launch video was found to make a Reel."
+      },
+      {
+        "story": "SpaceX planning to launch $19 billion of chips into space every year (TechCrunch analysis)",
+        "decision": "skipped",
+        "reason": "Close to the December 1 Nvidia space supercomputer article; analysis, not news."
+      },
+      {
+        "story": "Google reportedly plans to turn Search into a proactive AI agent (Business Insider roadmap)",
+        "decision": "skipped",
+        "reason": "Single reported roadmap; no second source read this run. Could be a site-only article later."
+      },
+      {
+        "story": "Sakana AI launches Sakana Chat mobile app",
+        "decision": "skipped",
+        "reason": "Small launch with little US interest."
+      },
+      {
+        "story": "Google DeepMind CellGemma for drug screening",
+        "decision": "skipped",
+        "reason": "Insider research news, lower priority than the Huang story this run."
+      },
+      {
+        "story": "Meta AI exec downplays need for more rules on self-improving AI (Politico)",
+        "decision": "skipped",
+        "reason": "Conference remarks with little pull for the Instagram audience."
+      },
+      {
+        "story": "White House seeks to codify voluntary AI accords",
+        "decision": "skipped",
+        "reason": "Early policy talk with no concrete change."
       }
     ],
     "requests": []
