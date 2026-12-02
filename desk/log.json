@@ -1,61 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T02:55:06.355Z",
-    "summary": "22:00 NY run (Nov 24): no open links or requests; nothing queued. All Instagram carousel slots, all four site-only article slots and all six guides are used today, no new priority 1 story appeared since the 20:00 run, and no Reel video passed the filter (anything queued now would only post in tomorrow's first window).",
-    "considered": [
-      {
-        "story": "Jensen Huang tells Nvidia staff it is not true Trump got him rehired",
-        "source": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-11-23-jensen-huang-reinstated-nvidia-ceo; too close to repeat the same story."
-      },
-      {
-        "story": "Anthropic falls below its $83 IPO price, AI stocks drag the market",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-stock-below-ipo-price."
-      },
-      {
-        "story": "Anthropic Claude Ship code review agents",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-24-anthropic-claude-ship-code-approvals."
-      },
-      {
-        "story": "SpaceX sells compute to Anthropic and Google (NYT)",
-        "source": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
-        "decision": "skipped",
-        "reason": "Insider compute deal; site-only slots for today are full."
-      },
-      {
-        "story": "DeepMind agents find faster quantum algorithms for fusion research",
-        "source": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "decision": "skipped",
-        "reason": "Research news for insiders; no site-only slot left today."
-      },
-      {
-        "story": "Nothing Ear Note AI earbuds with a recording case",
-        "source": "https://www.cnet.com/tech/mobile/nothing-ear-note-ai-earbuds/",
-        "decision": "skipped",
-        "reason": "Gadget launch with no surprising video; site-only slots full."
-      },
-      {
-        "story": "Amateur astronomers use OpenAI's Astra to spot 49 hidden planet candidates",
-        "decision": "skipped",
-        "reason": "Good everyone story but no carousel slot left today; worth a look tomorrow with a second source."
-      },
-      {
-        "story": "Saudi engineer accused of bugging OpenAI released on $1 million bond",
-        "decision": "covered",
-        "reason": "The bugging case already has several jobs, most recently 2026-11-18-openai-bugging-trial-no-spy-evidence."
-      },
-      {
-        "story": "Reel search: viral robot and gadget clips of the last day",
-        "decision": "skipped",
-        "reason": "Search results were older viral clips already seen; nothing new that passes the filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T05:00:08.634Z",
     "summary": "00:00 NY run (Nov 25): no open links or requests; nothing queued. Page fetches were blocked in this unattended run (permission prompts went unanswered), so no article could be read and no job can meet the two-sources-read rule.",
     "considered": [
@@ -5269,6 +5213,62 @@
         "story": "Reel search: viral humanoid robot videos",
         "decision": "skipped",
         "reason": "Results were older clips or YouTube compilations already judged in earlier runs; YouTube downloads also fail."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T03:18:02.430Z",
+    "summary": "Late night run (21:55 NY): no open links or requests. Queued the first Instagram carousel for December 2 (iOS 27.3 beta cuts free Siri AI from 320 to 20 requests a day) and a site-only article on Claude for Apple Watch. No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "iOS 27.3 beta cuts free Siri AI from 320 to 20 daily requests; more only with bigger iCloud+ plans",
+        "source": "https://www.ithinkdiff.com/siri-ai-daily-limit-320-to-20-ios-27-3/",
+        "decision": "queued",
+        "job_id": "2026-12-02-siri-ai-limits-cut-icloud",
+        "priority": 2,
+        "reason": "A product change that hits every iPhone owner and ties AI to money (paid iCloud+). Confirmed by iThinkDifferent, iDrop News and Android Headlines; framed as beta data, not final. The November 16 job covered Apple announcing limits; this is the new numbers."
+      },
+      {
+        "story": "Anthropic launches Claude app for Apple Watch",
+        "source": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+        "decision": "queued",
+        "job_id": "2026-12-02-claude-apple-watch-app",
+        "priority": 2,
+        "reason": "Product news, written as a site-only article (MacRumors, iClarified)."
+      },
+      {
+        "story": "House passes BAAJA permitting bill that makes data centers pay more for grid power",
+        "source": "https://www.techmeme.com/261201/p55",
+        "decision": "skipped",
+        "reason": "Energy policy story with little pull for the Instagram audience, and the source could not be read in this run."
+      },
+      {
+        "story": "White House seeks to codify voluntary AI accords (Politico)",
+        "source": "https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668",
+        "decision": "skipped",
+        "reason": "Early policy talk with no concrete change yet."
+      },
+      {
+        "story": "Meta's David Singleton downplays need for rules on self-improving AI (Politico)",
+        "decision": "skipped",
+        "reason": "Conference remarks, insider interest only."
+      },
+      {
+        "story": "AI pricing platform Kalibrate and gas station companies sued over alleged fuel price fixing (Gizmodo)",
+        "source": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974",
+        "decision": "skipped",
+        "reason": "Good everyday-money angle, but the article could not be opened in this run and no second source was found; worth another look in the morning run."
+      },
+      {
+        "story": "Nvidia's Kari Briski on open models (NVIDIA blog)",
+        "decision": "skipped",
+        "reason": "Corporate blog interview, no news."
+      },
+      {
+        "story": "Reel search: viral robot and AI gadget videos",
+        "decision": "skipped",
+        "reason": "Results were old clips or reposts; nothing new from today could be verified on X or a company site."
       }
     ],
     "requests": []
