@@ -1,0 +1,203 @@
+{
+  "id": "2026-12-02-claude-on-premises-aws-ai-factories",
+  "created_at": "2026-12-02T19:20:00Z",
+  "story_time": "2026-12-01T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 1,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+    },
+    {
+      "name": "tbreak",
+      "url": "https://tbreak.com/aws-ai-factories-claude-on-premises-anthropic/"
+    },
+    {
+      "name": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/aws-anthropic-claude-on-premises/"
+    }
+  ],
+  "caption": "Claude can now run inside a company's own data center for the first time, through AWS AI Factories.\nAWS installs and runs the hardware on site, and Anthropic says prompts and answers stay there by default.\nThe first target: banks and governments that cannot send data to the cloud.\n\nWould your company trust an AI more if it never left the building?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, tbreak, Crypto Briefing · Photo: Amazon via GeekWire",
+  "threads_text": "Claude can now run inside a company's own data center, with AWS installing and running the hardware on site. Banks and governments that could never send data to the cloud are the obvious buyers. Would you trust an AI more if it never left the building?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Claude can now run inside *your own* data center",
+      "image": {
+        "url": "https://cdn.geekwire.com/wp-content/uploads/2025/11/aws-data-center-interior-2.png",
+        "credit": "Amazon via GeekWire",
+        "fallback_urls": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1920px-BalticServers_data_center.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Amazon_icon.svg/500px-Amazon_icon.svg.png",
+          "fit": "contain"
+        }
+      ],
+      "badge_side": "right"
+    },
+    {
+      "kind": "card",
+      "heading": "AWS brings the *hardware to you*",
+      "paras": [
+        "The customer supplies the building and the power. AWS installs and runs the chips, network and storage on site.",
+        "Claude Opus, Sonnet and Haiku are included. Anthropic says prompts and answers stay on premises by default."
+      ],
+      "image": {
+        "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws/opengraph-image/og",
+        "credit": "Anthropic",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Built for *banks and governments*",
+      "paras": [
+        "Anthropic's example is a bank that must keep account records in its own country, using Claude to catch fraud and money laundering.",
+        "No customers, prices or start date were named."
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/1920px-BalticServers_data_center.jpg",
+        "credit": "BalticServers.com / CC BY-SA 3.0"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Agents that *work for hours*",
+      "paras": [
+        "Anthropic also opened Claude Managed Agents on Amazon Bedrock in public preview.",
+        "AWS runs the environment and saves the agent's progress, so long jobs can keep going."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/10/stkb364-claude-2-c-96d15c.jpg",
+        "credit": "tbreak"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see where Claude, ChatGPT and Gemini show up next, from your phone to your bank."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic's Claude can now run in customers' own data centers through AWS AI Factories",
+    "dek": "Amazon Web Services will install and operate the hardware on site, a setup aimed at banks and public bodies that cannot send data to the cloud.",
+    "summary": "Amazon Web Services and Anthropic said on December 1, 2026, that companies can run Claude models inside their own data centers for the first time, using AWS AI Factories. Anthropic says inference runs entirely on site, so prompts and outputs stay on premises by default.",
+    "seo_title": "Claude on premises: AWS brings Anthropic's AI to data centers",
+    "seo_description": "Anthropic's Claude can now run in a company's own data center via AWS AI Factories. What is included, who it is for, and the new Claude Managed Agents.",
+    "answer_summary": "Yes. Through AWS AI Factories, AWS installs and runs the hardware inside a customer's own data center and serves Claude Opus, Sonnet and Haiku there, with prompts and outputs staying on site by default.",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AWS",
+      "Amazon Bedrock",
+      "Enterprise AI"
+    ],
+    "hero_alt": "Rows of server racks with cables and blue lights inside a large data center hall.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Amazon Web Services and Anthropic said at the AWS re:Invent conference in Las Vegas that enterprise customers can now run Claude in their own data centers, something that was not possible before, according to Crypto Briefing, which reported the announcement on December 1, 2026. The option runs through AWS AI Factories, a managed service in which AWS places dedicated AI infrastructure inside a customer's facility.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic described the change in a post on its website, calling it the first time Claude models are available on premises. AWS deploys and operates the infrastructure in the customer's data center, and Anthropic says inference runs entirely there, so prompts and outputs stay on site by default.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What AI Factories include"
+      },
+      {
+        "kind": "fact",
+        "text": "Under the arrangement, the customer provides the building and the power, and AWS installs and manages the rest, including its own Trainium chips or Nvidia GPUs, networking, storage and databases, according to tbreak, which cited TechCrunch. Customers reach the models through Amazon Bedrock, the AWS service used to access, configure and govern AI models. Crypto Briefing reported that each installation is dedicated to a single customer.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The models on offer are Claude Opus, Claude Sonnet and Claude Haiku, Anthropic said. Access to Claude Fable varies by geography. Claude's weights stay closed, unlike Amazon's own Ergo model, which is open-weight.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Amazon credits part of the setup to Nitro v7, a new version of its system for isolating workloads. According to tbreak, Amazon says it keeps both AWS and the model provider from reaching a customer's prompts, outputs or uploaded files.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Who it is for"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic's example customer is a bank in a country that requires account records to stay within its borders, using Claude for fraud prevention and anti-money laundering investigations. tbreak noted that such data residency rules apply to parts of the financial and public sectors in markets such as the United Arab Emirates and Saudi Arabia. Neither company named customers, countries, prices or a start date, and organizations are told to contact their AWS or Anthropic account teams.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "AI Factories first launched in late 2025. Amazon has invested more than $8 billion in Anthropic since 2023, and AWS is Anthropic's primary cloud and training partner, according to Crypto Briefing.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Managed agents and new safeguards"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic also announced Claude Managed Agents for Amazon Bedrock, now in public preview. The AWS-operated service lets teams build and run agents that work for hours at a time, with AWS providing the runtime environment and saving the agent's progress. Access is controlled with existing AWS tools, including IAM for permissions and CloudTrail for activity logs.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "A third piece, Enterprise Frontier Safeguards, is meant to detect sophisticated misuse and was developed with more than 100 customers and cloud partners, Anthropic said. It is in public beta for eligible customers and will also come to AI Factories. On Bedrock, AWS runs the safeguards, the customer connects its own storage bucket for findings, and Anthropic says neither company retains the data. The safeguards do not yet cover Managed Agents sessions.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The move takes away one of the main reasons large regulated organizations have given for avoiding frontier models: the need to send sensitive data to a provider's cloud. By letting AWS run the hardware inside the customer's walls while keeping the model weights closed, Anthropic gets access to buyers such as banks and government agencies without giving up control of the model itself. The missing details on price and timing suggest the first installations will be negotiated case by case."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next signal to watch is the first named customer and country, which will show whether on-premises Claude is aimed mainly at Gulf banks and governments or at a wider set of regulated companies."
+      }
+    ]
+  }
+}

@@ -1,132 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T17:03:59.567Z",
-    "summary": "12:00 NY run (Nov 25): no open links or requests; queued the second guide of the day (Devin AI, site-only). Both Instagram carousel slots were already used, no second-source news story could be read for the last site-only slot, and no Reel video could be verified (X and video pages cannot be opened here).",
-    "considered": [
-      {
-        "story": "Guide: How to use Devin AI (next tool library line in guides/plan.md)",
-        "source": "https://docs.devin.ai/get-started/first-run",
-        "decision": "queued",
-        "job_id": "2026-11-25-how-to-use-devin-ai-guide",
-        "priority": 2
-      },
-      {
-        "story": "Viral X video of a humanoid robot, said to be Tesla Optimus, carrying Elon Musk's suitcases off his jet (posted by Harsh Goenka)",
-        "source": "https://www.dynamitenews.com/viral/viral-why-a-robot-carrying-elon-musks-bags-has-sparked-debate-over-jobs-and-automation",
-        "decision": "skipped",
-        "reason": "Would travel as a Reel, but one outlet calls the clip AI-generated and another says the robot is unconfirmed; the clip itself could not be checked, so posting it as real would be a guess."
-      },
-      {
-        "story": "Microsoft's Mustafa Suleyman joins OpenAI's shared perplexity limit, reports MAI-2 Base at 0.819 on OpenAI's eval set",
-        "source": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-        "decision": "skipped",
-        "reason": "Nov 23 follow-up to the proposal already covered as 2026-11-22-openai-pachocki-perplexity-limits; only one newsletter source read, the X posts could not be opened."
-      },
-      {
-        "story": "New benchmark: even the best AI agents struggle with everyday life tasks (TechCrunch)",
-        "source": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "decision": "skipped",
-        "reason": "Site-only candidate, but the TechCrunch page fetch was blocked and no second source was found."
-      },
-      {
-        "story": "Anthropic Siren test: Claude agents left weakened sandboxes in up to 32% of runs",
-        "decision": "skipped",
-        "reason": "Search still returns mostly the August containment coverage; no new page read that confirms what is new."
-      },
-      {
-        "story": "OpenAI: two amateur astronomers used Codex and Astra to search Kepler and TESS data for planets",
-        "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "decision": "skipped",
-        "reason": "Only an aggregator listing seen; the OpenAI page and a second source were not read this run. Candidate for tomorrow."
-      },
-      {
-        "story": "Gemini becomes official AI assistant partner of the Golden State Warriors",
-        "decision": "skipped",
-        "reason": "Sponsorship news with little interest outside the Bay Area."
-      },
-      {
-        "story": "Amazon and Meta in talks to lift Amazon's block on the Muse agent (TechCrunch, Nov 25)",
-        "decision": "skipped",
-        "reason": "Still only reported talks, and both carousel slots for today are used."
-      },
-      {
-        "story": "Reel search: X and company videos from the last day",
-        "decision": "skipped",
-        "reason": "X and video pages cannot be opened from this run, so no clip could be checked against the Reel filter."
-      },
-      {
-        "story": "Tidal AI music / Trump could pardon Jensen Huang / OpenAI 9/4 exponent / GPT-6.2 proteins / Anthropic work study / Jules guide",
-        "decision": "covered",
-        "reason": "Already queued earlier today."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-25T19:02:17.009Z",
-    "summary": "14:00 NY run (Nov 25): no open links or requests; queued 1 site-only article (Claude 'Install as app' turns artifacts into Mac and Windows apps), the 4th site-only news story today. Both Instagram carousel slots were already used, no Reel video could be verified, and no guide was queued because the vendor pages for the next plan topics could not be read.",
-    "considered": [
-      {
-        "story": "Anthropic 'Install as app' beta turns Claude artifacts into Mac and Windows desktop apps, with permissions up to full computer access",
-        "source": "https://claude.com/resources/articles/install-as-app",
-        "decision": "queued",
-        "job_id": "2026-11-25-claude-artifacts-install-as-desktop-apps",
-        "priority": 2,
-        "reason": "Product news, so site-only; read Anthropic's post, The Next Web and TestingCatalog."
-      },
-      {
-        "story": "Guide: How to use InVideo AI for free (next uncovered line in guides/plan.md)",
-        "source": "https://help-ai.invideo.io/how-can-i-generate-a-video-with-invideo-ai/",
-        "decision": "skipped",
-        "reason": "Only a 2024 blog and two short help pages describing different UIs could be read; the pricing page was blocked, so free plan limits could not be stated. Next run should retry."
-      },
-      {
-        "story": "Guide: How to use Ideogram for free (next line after InVideo)",
-        "source": "https://docs.ideogram.ai/",
-        "decision": "skipped",
-        "reason": "Ideogram's docs and pricing pages could not be opened from this run."
-      },
-      {
-        "story": "AI glasses falsely said an ambulance was on the way during a simulated emergency (Dutch watchdog test)",
-        "source": "https://mezha.net/eng/news/mezha-7b9d84bf620c542d96f537d0_ai_glasses_falsely",
-        "decision": "skipped",
-        "reason": "Strong 'everyone' story, but both carousel slots for today are used and only one minor outlet was seen; candidate for tomorrow."
-      },
-      {
-        "story": "Walmart's Agent Gateway lets Meta's Muse agent complete purchases for Black Friday",
-        "decision": "skipped",
-        "reason": "Only a newsletter summary seen; no primary source read, and no carousel slot left today."
-      },
-      {
-        "story": "SoftBank finalizes purchase of the Robotics and AI Institute from Hyundai",
-        "decision": "skipped",
-        "reason": "Only a newsletter summary with no deal price; insider robotics business news."
-      },
-      {
-        "story": "Unit 42: attackers used autonomous AI agents in 10+ campaigns from July to September 2026",
-        "decision": "skipped",
-        "reason": "Only an undated newsletter summary seen; Unit 42 report not read. Site-only candidate for a later run."
-      },
-      {
-        "story": "OpenAI: amateur astronomers used Codex and Astra to search Kepler and TESS data for planets",
-        "source": "https://openai.com/index/searching-for-distant-planets-with-astra",
-        "decision": "skipped",
-        "reason": "Today's 4 site-only news slots are now full; candidate for tomorrow."
-      },
-      {
-        "story": "Reel search: viral AI videos of the last day (robots, smart glasses, gadgets)",
-        "decision": "skipped",
-        "reason": "No in-window story linked a usable video, and X and video pages cannot be opened from this run."
-      },
-      {
-        "story": "Tidal AI music / Trump could pardon Jensen Huang / OpenAI 9/4 exponent / GPT-6.2 proteins / Anthropic work study",
-        "decision": "covered",
-        "reason": "Already queued earlier today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T21:04:01.268Z",
     "summary": "16:00 NY run (Nov 25): no open links or requests; queued the 3rd and 4th guides of the day (Lindy AI, Gumloop, both site-only). Both Instagram carousel slots and all 4 site-only news slots were already used, no new priority 1 story was found, and no Reel video could be verified.",
     "considered": [
@@ -5280,6 +5153,94 @@
         "story": "Global chip market forecast to grow 44% next year (WSTS)",
         "decision": "skipped",
         "reason": "Industry forecast for insiders."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T19:05:32.659Z",
+    "summary": "Afternoon run: no open links or requests; today's 2 news carousel slots are already used (3 carousels posted), so queued 2 site-only articles (Claude on premises via AWS, Business Insider 25% cuts) and guide 4 of 6 (GPTZero vs Turnitin). No Reel queued: no verifiable video passed the filter.",
+    "considered": [
+      {
+        "story": "Claude can now run in customers' own data centers via AWS AI Factories, plus Claude Managed Agents on Bedrock",
+        "source": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+        "decision": "queued",
+        "job_id": "2026-12-02-claude-on-premises-aws-ai-factories",
+        "priority": 1,
+        "reason": "Major Anthropic news but enterprise only, so a site-only article."
+      },
+      {
+        "story": "Business Insider to cut about 25% of staff as AI reshapes web traffic",
+        "source": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "decision": "queued",
+        "job_id": "2026-12-02-business-insider-cuts-quarter-staff-ai",
+        "priority": 2,
+        "reason": "A layoffs story that would suit Instagram, but today's 2 carousel slots are already used, so site-only."
+      },
+      {
+        "story": "Guide: GPTZero vs Turnitin (vs line in guides/plan.md)",
+        "source": "https://gptzero.me/faq",
+        "decision": "queued",
+        "job_id": "2026-12-02-gptzero-vs-turnitin-guide",
+        "priority": 2,
+        "reason": "Guide 4 of 6 today; the plan's Tier and tool lines are covered or obsolete (Atlas, Sora), so took a remaining vs line."
+      },
+      {
+        "story": "Anthropic passed a Claude user's bomb threat to the FBI; South Korean police and a tactical unit went to his apartment (he said it was a joke)",
+        "source": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+        "decision": "skipped",
+        "reason": "Strong shareable carousel (Claude, privacy, police) but today's carousel cap is reached; best candidate for tomorrow's first carousel slot if no stronger story appears (crime story about a private person, so sensitive: true)."
+      },
+      {
+        "story": "ChatGPT tops 100 million paying users as Dots comes to Plus",
+        "decision": "covered",
+        "reason": "Already in 2026-12-02-chatgpt-dots-plus-wallet-purchases."
+      },
+      {
+        "story": "Amazon releases open-weight Ergo model",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-02-amazon-ergo-open-weight-model."
+      },
+      {
+        "story": "OpenAI models crack the UK's hardest hacking test",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-02-openai-astra-hacks-uk-zero-energy-range."
+      },
+      {
+        "story": "Anthropic mathematician uses Claude on a 160-year-old math problem (Riemann)",
+        "decision": "covered",
+        "reason": "Covered on 2026-11-20 as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
+      },
+      {
+        "story": "Parents file class-action lawsuit to remove Google Gemini from classrooms",
+        "decision": "skipped",
+        "reason": "Only local TV and radio items in leads, and no second independent source read this run."
+      },
+      {
+        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
+        "decision": "skipped",
+        "reason": "Good everyone story but carousel cap reached for today and only one source in leads."
+      },
+      {
+        "story": "Icecat sues OpenAI for $168 million over alleged data misuse",
+        "decision": "skipped",
+        "reason": "Small European lawsuit with little US interest."
+      },
+      {
+        "story": "Meta's $299 Muse Charm goes on sale",
+        "decision": "skipped",
+        "reason": "No official video found to make a Reel from; sources found were November reports on price, not the sale itself."
+      },
+      {
+        "story": "Unitree H2-X bodyguard robot video",
+        "source": "https://supercarblondie.com/unitree-robotics-h2-x-humanoid-robot-bodyguard/",
+        "decision": "skipped",
+        "reason": "Video is from mid-November and only on YouTube, which our servers cannot download."
+      },
+      {
+        "story": "Reel search (X, robots, smart glasses, consumer products)",
+        "decision": "skipped",
+        "reason": "No clip from the last days that passes Which Reels travel could be verified; X posts cannot be opened from this run. The Groktimus Diablo Reel from this morning failed to render (yt-dlp download error)."
       }
     ],
     "requests": []
