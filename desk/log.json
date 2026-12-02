@@ -1,83 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T15:04:20.367Z",
-    "summary": "10:00 NY run (Nov 25): no open links or requests; queued 2 site-only articles (OpenAI GPT-6.2 protein design lab results, Anthropic's 'Working with AI' study). Both Instagram carousel slots were already used; no Reel video could be checked and the Devin guide docs could not be opened, so no guide this run.",
-    "considered": [
-      {
-        "story": "OpenAI: GPT-6.2 designed proteins with reasoning and code; 35 of 322 minibinders bound their targets in Onava's lab",
-        "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-        "decision": "queued",
-        "job_id": "2026-11-25-openai-gpt-6-designs-proteins-lab",
-        "priority": 2,
-        "reason": "Research news mostly insiders follow, so site-only; read OpenAI's post, AlphaSignal and StartupHub.ai."
-      },
-      {
-        "story": "Anthropic 'Working with AI' study: 58 US companies, nearly 300 deployments, 19% no business value so far",
-        "source": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-        "decision": "queued",
-        "job_id": "2026-11-25-anthropic-study-ai-work-no-value",
-        "priority": 2,
-        "reason": "Good jobs angle but both carousel slots are used today, so site-only; read The Decoder, AI Daily Post and Today for AI."
-      },
-      {
-        "story": "Jensen Huang all-hands: thanks the White House, apologizes to staff, says he is in therapy (TechCrunch)",
-        "source": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-        "decision": "skipped",
-        "reason": "Huang is already today's sensitive carousel (Trump pardon) and no carousel slot is left; health detail makes it sensitive. Candidate for tomorrow if it grows."
-      },
-      {
-        "story": "EA Sports FC 27 brings back late commentator John Motson with AI, with his family's permission (BBC)",
-        "decision": "skipped",
-        "reason": "Strong 'everyone' story, but no carousel slot left today and the BBC page was not read; good candidate for tomorrow's first carousel."
-      },
-      {
-        "story": "Jensen Huang says a succession plan creates unnecessary hierarchy (TechCrunch)",
-        "source": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-        "decision": "skipped",
-        "reason": "Third Huang angle in a day; no slot left."
-      },
-      {
-        "story": "New benchmark: even the best AI agents struggle with everyday tasks (TechCrunch)",
-        "source": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-        "decision": "skipped",
-        "reason": "Only a digest summary seen with no numbers; not read directly."
-      },
-      {
-        "story": "Google DeepMind uses AI agents to run experiments for upcoming Gemini models (The Decoder)",
-        "decision": "skipped",
-        "reason": "Only a one-line feed mention seen; site-only candidate for a later run."
-      },
-      {
-        "story": "PrismML Ternary Bonsai 2.5 27B shrinks a 54 GB model to 5.9 GB",
-        "source": "https://prismml.com/news/bonsai-2-5-27b",
-        "decision": "skipped",
-        "reason": "Niche developer model news; two site-only articles already queued this run."
-      },
-      {
-        "story": "Amazon and Meta in talks to end Amazon's block of the Muse agent (TechCrunch/Fortune)",
-        "decision": "skipped",
-        "reason": "Still only reported talks, not read directly."
-      },
-      {
-        "story": "Guide: How to use Devin AI (next line in guides/plan.md)",
-        "source": "https://docs.devin.ai/",
-        "decision": "skipped",
-        "reason": "Devin's docs and pricing pages could not be opened this run; the guide needs the vendor docs. Next run should try again or take the next line."
-      },
-      {
-        "story": "Reel search: X and company videos from the last day",
-        "decision": "skipped",
-        "reason": "No story of the day linked a usable video, and X pages cannot be opened from this run."
-      },
-      {
-        "story": "Tidal deletes AI music / Trump could pardon Jensen Huang / OpenAI 9/4 matrix exponent",
-        "decision": "covered",
-        "reason": "Already queued earlier today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T17:03:59.567Z",
     "summary": "12:00 NY run (Nov 25): no open links or requests; queued the second guide of the day (Devin AI, site-only). Both Instagram carousel slots were already used, no second-source news story could be read for the last site-only slot, and no Reel video could be verified (X and video pages cannot be opened here).",
     "considered": [
@@ -5303,5 +5225,63 @@
         "reason": "Searches only turned up old clips (Optimus fail, showroom robots) and nothing new from December 1 or 2 that passes the Reel filter."
       }
     ]
+  },
+  {
+    "run_at": "2026-12-02T16:57:20.727Z",
+    "summary": "Midday run (12:00 NY): no open links or requests. December 2 Instagram carousels (3) and site-only news slots (5) are already full, so only the third guide of the day was queued (Claude Cowork vs Claude Code). No new Reel video passed the filter; the Groktimus Reel failed to render because Musk's post has no downloadable video, and the only other copies are X livestreams.",
+    "considered": [
+      {
+        "story": "Guide: Claude Cowork vs Claude Code (vs line in guides/plan.md)",
+        "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+        "decision": "queued",
+        "job_id": "2026-12-02-claude-cowork-vs-claude-code-guide",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic mathematician and Claude prove the Riemann hypothesis (new coverage in leads)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
+      },
+      {
+        "story": "ChatGPT tops 100 million paying users",
+        "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYVBMQzRvWmRnbExUVTZqTmdQLVN",
+        "decision": "skipped",
+        "reason": "Only a crypto blog in leads and December 2 carousel and site-only slots are full; worth checking with a primary source tomorrow."
+      },
+      {
+        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
+        "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2FLeHV1bW9JV19wenM2LUszQ01",
+        "decision": "skipped",
+        "reason": "Strong everyone story, but both December 2 carousel slots are used and the Reason article could not be found or read this run; good carousel candidate for December 3 if a second source exists."
+      },
+      {
+        "story": "Parents file class-action lawsuit over Google AI (KYMA)",
+        "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVZxT0VGTU4xaTZSN3JKcUowZ3d",
+        "decision": "skipped",
+        "reason": "Only a local TV item in leads and no carousel slot left today."
+      },
+      {
+        "story": "Claude runs on premises through AWS AI Factories",
+        "decision": "skipped",
+        "reason": "Enterprise news for insiders and site-only slots for December 2 are full."
+      },
+      {
+        "story": "Groktimus plays Diablo IV: replacement video for the failed Reel",
+        "source": "https://driveteslacanada.ca/news/tesla-si-spacex-si-unveil-groktimus-diablo-iv/",
+        "decision": "skipped",
+        "reason": "The SpaceX SI and Tesla SI posts are livestreams, not a clip the pipeline can download, so a new Reel would likely fail again."
+      },
+      {
+        "story": "Reel search: robot, smart glasses and viral AI clips from December 1 and 2",
+        "decision": "skipped",
+        "reason": "Searches only found CES and older clips; nothing new passes the Reel filter."
+      },
+      {
+        "story": "Global chip market forecast to grow 44% next year (WSTS)",
+        "decision": "skipped",
+        "reason": "Industry forecast for insiders."
+      }
+    ],
+    "requests": []
   }
 ]
