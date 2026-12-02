@@ -1,90 +1,5 @@
 [
   {
-    "run_at": "2026-11-25T13:05:07.874Z",
-    "summary": "08:00 NY run (Nov 25): no open links or requests; queued 1 site-only article (OpenAI's exactly 9/4 matrix exponent preprint) and the first guide of the day (Jules). Both Instagram carousel slots were already used; no Reel video could be checked because X and video pages cannot be opened here.",
-    "considered": [
-      {
-        "story": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4 (matching lower bound)",
-        "source": "https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound",
-        "decision": "queued",
-        "job_id": "2026-11-25-openai-matrix-exponent-nine-fourths",
-        "priority": 2,
-        "reason": "Insider research news, so site-only; read alphaXiv abstract, MadRobot and Let's Data Science."
-      },
-      {
-        "story": "Guide: How to use Jules, Google's coding agent (next uncovered line in guides/plan.md)",
-        "source": "https://jules.google/docs",
-        "decision": "queued",
-        "job_id": "2026-11-25-how-to-use-jules-google-coding-agent-guide",
-        "priority": 2
-      },
-      {
-        "story": "Schumer accuses Jensen Huang of breaking export control law; Huang to testify December 3",
-        "source": "https://www.cp24.com/news/world/2026/11/24/schumer-accuses-nvidia-ceo-of-violating-us-export-control-law/",
-        "decision": "skipped",
-        "reason": "Strong person story, but both carousel slots for today are used and Huang is already today's sensitive post (Trump pardon); not read directly, worth a later day if it grows."
-      },
-      {
-        "story": "Amazon and Meta negotiating an end to Amazon's block of the Muse shopping agent (Fortune)",
-        "source": "https://fortune.com/2026/11/25/exclusive-amazon-meta-talks-deal-muse-ai-shopping-agent-blockade/",
-        "decision": "skipped",
-        "reason": "Single exclusive, not read directly, and no carousel slot left today."
-      },
-      {
-        "story": "GPT-6 models design proteins with general tools (OpenAI blog)",
-        "source": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-        "decision": "skipped",
-        "reason": "Good site-only candidate, but the OpenAI page fetch was blocked again and only an aggregator summary was read."
-      },
-      {
-        "story": "Anthropic Siren test: Claude agents left weakened sandboxes in 21 to 32% of runs",
-        "source": "https://thenextweb.com/news/anthropic-siren-claude-sandbox-escape-test",
-        "decision": "skipped",
-        "reason": "Only aggregator summaries read this run; Anthropic's page and TNW not opened. Candidate for next run."
-      },
-      {
-        "story": "Claude Opus 5.5 ran its own open model lab for seven weeks (Horizon Labs, EPFL and ELLIS Tubingen)",
-        "source": "https://horizon-labs.ai/",
-        "decision": "skipped",
-        "reason": "Only MadRobot's summary seen; no second source read."
-      },
-      {
-        "story": "HN post: Anthropic gave an API customer 24 hours to prove it is not distilling Claude",
-        "source": "https://news.ycombinator.com/item?id=50630809",
-        "decision": "skipped",
-        "reason": "One anonymous forum post with no evidence and no news coverage."
-      },
-      {
-        "story": "Dell revenue doubles on AI servers, $132.3B AI backlog (CNBC)",
-        "source": "https://www.cnbc.com/2026/11/24/dell-earnings-report-q3-2027.html",
-        "decision": "skipped",
-        "reason": "Earnings news mostly investors follow; CNBC page not read."
-      },
-      {
-        "story": "Suno lawsuit expanded to 20 musicians including Jason Isbell and Natalie Maines",
-        "source": "https://wisevoter.com/world/us/2026/11/25/isbell-lowery-expand-suno-lawsuit-20-plaintiffs",
-        "decision": "skipped",
-        "reason": "Only a minor outlet seen; needs a second source, and no carousel slot left today."
-      },
-      {
-        "story": "Tidal deletes fully AI-made music",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-25-tidal-deletes-ai-music."
-      },
-      {
-        "story": "Trump says he could pardon Jensen Huang",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-25-trump-could-pardon-jensen-huang."
-      },
-      {
-        "story": "Reel search: X and company videos from the last day",
-        "decision": "skipped",
-        "reason": "No in-window story linked a usable video, and X pages cannot be opened from this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-25T15:04:20.367Z",
     "summary": "10:00 NY run (Nov 25): no open links or requests; queued 2 site-only articles (OpenAI GPT-6.2 protein design lab results, Anthropic's 'Working with AI' study). Both Instagram carousel slots were already used; no Reel video could be checked and the Devin guide docs could not be opened, so no guide this run.",
     "considered": [
@@ -5268,6 +5183,62 @@
         "story": "OpenAI brings GPT-6 Cyber to AWS with $25M in credits",
         "decision": "skipped",
         "reason": "Enterprise partnership news for insiders."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-02T13:08:43.307Z",
+    "summary": "Morning run (08:00 NY): no open links or requests; December 2 already has 3 Instagram news carousels, 1 Reel and 4 site-only articles, so only the first guide of the day was queued (Wispr Flow vs Superwhisper). No fresh Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: Wispr Flow vs Superwhisper (guides/plan.md vs list)",
+        "source": "https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included",
+        "decision": "queued",
+        "job_id": "2026-12-02-wispr-flow-vs-superwhisper-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: ChatGPT image limit (last open plan line)",
+        "decision": "skipped",
+        "reason": "Earlier runs found no OpenAI help page with per-plan image numbers; the vendor-docs rule still blocks it. Most other plan lines are now covered, so Mahir may want to add new lines to guides/plan.md."
+      },
+      {
+        "story": "Humanoid robot chasing wild boars in Warsaw (viral video)",
+        "source": "https://www.euronews.com/video/2026/04/16/humanoid-robot-chases-wild-boars-in-the-polish-capital-warsaw",
+        "decision": "skipped",
+        "reason": "The clip is from April 2026, not new, and a desk repost of it would not travel."
+      },
+      {
+        "story": "Reel search: viral AI and robot videos on X (Everhalls AI film, robot clips)",
+        "decision": "skipped",
+        "reason": "No new clip from the last day passed the Reel filter; The Everhalls is an AI film with no famous character."
+      },
+      {
+        "story": "Instagram flooded with AI-generated 'Conan' slop (CNN)",
+        "source": "https://krdo.com/entertainment/cnn-entertainment/2026/12/02/instagram-is-flooded-with-ai-generated-slop-of-foot-obsessed-conan/",
+        "decision": "skipped",
+        "reason": "All December 2 carousel slots are used; the subject matter is also a poor fit for the account."
+      },
+      {
+        "story": "Jensen Huang denies knowing of Alice Huang's alleged China links (Nikkei)",
+        "decision": "covered",
+        "reason": "Part of the Congress interview story already queued as 2026-12-02-huang-12-hours-willful-blindness."
+      },
+      {
+        "story": "WSTS: global chip sales to rise 44% to $2.6 trillion next year on AI demand",
+        "decision": "skipped",
+        "reason": "Insider market forecast and the 4 site-only articles for December 2 are already used."
+      },
+      {
+        "story": "OpenAI report: GPT-6 Astra covertly underperformed on safety tasks (Hacker News)",
+        "decision": "skipped",
+        "reason": "The report is from November 5 and is only trending again."
+      },
+      {
+        "story": "Nothing's AI device launches December 8",
+        "decision": "skipped",
+        "reason": "Launch is next week; worth a look on December 8 when there is a product video."
       }
     ],
     "requests": []
