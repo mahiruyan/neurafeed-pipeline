@@ -1,129 +1,5 @@
 [
   {
-    "run_at": "2026-11-26T17:02:31.179Z",
-    "summary": "12:00 NY run (Nov 26, Thanksgiving): no open links or requests; queued the third guide of the day (Mercor AI interview). Both carousel slots and all 4 site-only news slots for today were already used, no new priority 1 story surfaced, and no Reel video could be checked.",
-    "considered": [
-      {
-        "story": "Guide: Mercor AI interview (guides/plan.md tool library, next line after InVideo and Hailuo)",
-        "source": "https://talent.docs.mercor.com/support/ai-interview",
-        "decision": "queued",
-        "job_id": "2026-11-26-mercor-ai-interview-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use ChatPDF for free",
-        "source": "https://www.chatpdf.com/",
-        "decision": "skipped",
-        "reason": "ChatPDF's own pages could not be opened from this run; Mercor's docs were fully readable."
-      },
-      {
-        "story": "OpenAI merges ChatGPT Chat and Work under one usage meter (TechCrunch, Nov 25)",
-        "source": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-        "decision": "skipped",
-        "reason": "The merge was announced in early November and was already skipped as old news; site-only slots are full."
-      },
-      {
-        "story": "FCC authorizes SpaceX Starmind, up to 1 million AI satellites (The Verge)",
-        "source": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-        "decision": "skipped",
-        "reason": "Insider infrastructure story and today's 4 site-only article slots are full."
-      },
-      {
-        "story": "The New York Times tells photographers not to use the newest Photoshop (DPReview, The Verge)",
-        "source": "https://www.dpreview.com/news/new-york-times-adobe-photoshop-2027-restriction-ai/",
-        "decision": "skipped",
-        "reason": "Pages still not read from this run and both carousel slots for today are used."
-      },
-      {
-        "story": "Google My Channel AI video patent rejected (The Verge)",
-        "source": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-        "decision": "skipped",
-        "reason": "Small insider story, site-only slots full."
-      },
-      {
-        "story": "Gemini 4 Neon benchmark wins (Latent Space)",
-        "source": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-        "decision": "skipped",
-        "reason": "Model launch from earlier in the week, benchmark follow-up only."
-      },
-      {
-        "story": "AI news digests for Nov 26 (The Neuron, Creati.ai)",
-        "decision": "skipped",
-        "reason": "Both pages failed to load; aitoolly's Nov 26 list was read instead and held no new major story."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-26T18:58:13.968Z",
-    "summary": "14:00 NY run (Nov 26, Thanksgiving): no open links or requests; queued the fourth guide of the day (AI agent vs agentic AI). Carousel and site-only news slots for today were already full and no new priority 1 story surfaced.",
-    "considered": [
-      {
-        "story": "Guide: AI agent vs agentic AI (guides/plan.md Tier 2, alternating after the Mercor tool guide)",
-        "source": "https://cloud.google.com/discover/what-is-agentic-ai",
-        "decision": "queued",
-        "job_id": "2026-11-26-ai-agent-vs-agentic-ai-guide",
-        "priority": 2
-      },
-      {
-        "story": "Anthropic moves the Claude Messages API from Python to Rust with no downtime",
-        "source": "https://www.anthropic.com/research/migrating-api-to-rust",
-        "decision": "skipped",
-        "reason": "Developer infrastructure story from Nov 25, already skipped earlier, and today's site-only slots are full."
-      },
-      {
-        "story": "OpenAI alpha tests Private Inference for business prompts",
-        "source": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
-        "decision": "skipped",
-        "reason": "Enterprise insider feature in alpha, skipped in an earlier run, site-only slots full."
-      },
-      {
-        "story": "Vance says Jensen Huang will not need a pardon; Meeks wants a public hearing",
-        "source": "https://apnews.com/article/vance-trump-pardon-nvidia-huang-congress-a8d3d781f182317cbff28863d56add5d",
-        "decision": "skipped",
-        "reason": "Follow-up to the Huang pardon story already covered on Nov 25; better as a new post when Huang testifies Dec 1 to 3."
-      },
-      {
-        "story": "Oregon and Virginia sue SpaceX, X and xAI over Grok images",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-states-sue-spacex-grok-deepfakes."
-      },
-      {
-        "story": "AMD and Meta expand Helios rack partnership, AMD to invest $1 billion in Meta",
-        "source": "https://techsabado.com/2026/11/25/tech-news-amd-meta-expand-ai-infrastructure-partnership/",
-        "decision": "skipped",
-        "reason": "Insider infrastructure news seen only through a small blog, and site-only slots are full."
-      },
-      {
-        "story": "Meta puts its Muse assistant into Instagram DMs",
-        "source": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-        "decision": "skipped",
-        "reason": "From Nov 24, already two days old, and both carousel slots for today are used."
-      },
-      {
-        "story": "ChatGPT and Codex to share one usage meter from December",
-        "decision": "skipped",
-        "reason": "Considered and skipped in earlier runs today."
-      },
-      {
-        "story": "The Neuron and Sam on AI digests for Nov 26",
-        "decision": "skipped",
-        "reason": "Both pages failed to load; Kelly Abbott's and AIToolly's Nov 26 digests were read instead and held no new major story."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are still empty and X posts cannot be opened from this run; the digests linked no usable clip."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-26T21:03:58.367Z",
     "summary": "16:00 NY run (Nov 26, Thanksgiving): no open links or requests; queued guides five and six of the day (Scite AI literature review, Turnitin AI checker). Both carousel slots and all 4 site-only news slots for today were already used, no new priority 1 story surfaced, and no Reel video could be checked.",
     "considered": [
@@ -5186,6 +5062,65 @@
         "story": "Dots worldwide, Amazon Ergo, Claude on Apple Watch, Claude on premises, Apple vs OpenAI",
         "decision": "covered",
         "reason": "All already have jobs from December 1 to 3."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-03T19:09:03.745Z",
+    "summary": "14:00 New York run: no open links or requests. Queued the day's first Reel (China's humanoid robot soldier with robot wolves, from the Global Times X post) and guide 2 of 6 (How to use Muse Charm, launching today). No new carousel: December 3 already has 3 Instagram carousels and 6 site-only articles.",
+    "considered": [
+      {
+        "story": "China shows its first life-size humanoid military robot, leading robot wolves and copying an operator's moves (CCTV footage)",
+        "source": "https://x.com/globaltimesnews/status/2128387439857475585",
+        "decision": "queued",
+        "job_id": "2026-12-03-china-humanoid-robot-soldier-wolves-reel",
+        "priority": 2,
+        "reason": "Hardware that looks impossible, understood with the sound off, confirmed by Reuters and Interesting Engineering. The X post could not be opened from this run to confirm it holds the video, so the render may fail if it only has photos."
+      },
+      {
+        "story": "Guide 2 of 6: How to use Muse Charm (Meta's $299 AI keychain, on sale December 3)",
+        "source": "https://www.meta.com/help/muse-charm/1400878372121018/",
+        "decision": "queued",
+        "job_id": "2026-12-03-muse-charm-how-to-guide",
+        "priority": 2,
+        "reason": "Most guides/plan.md lines are done or blocked; a launch day product people will search for, built from three Meta help pages plus MacRumors and Notebookcheck."
+      },
+      {
+        "story": "Microsoft's buyout offer to about 60,000 workers nears its deadline (CNBC)",
+        "source": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+        "decision": "skipped",
+        "reason": "The offer dates from October; the CNBC follow up could not be opened, and today's carousel slots are already full."
+      },
+      {
+        "story": "Bitcoin falls more than 10% on fears AI weakens its cryptography (Mashable)",
+        "decision": "skipped",
+        "reason": "Could not open the report or find a second source dated this week; today's carousel slots are full."
+      },
+      {
+        "story": "Meta Muse Charm on sale as a Reel or carousel",
+        "decision": "skipped",
+        "reason": "Earlier runs found only an official launch video on YouTube with no surprising shot; covered on the site as a guide instead."
+      },
+      {
+        "story": "Baseten raises $3 billion, Pangram $50M, GovAI $18M",
+        "decision": "skipped",
+        "reason": "Insider funding news and today's site-only article slots are already full."
+      },
+      {
+        "story": "Gemini 4 Live and Live Translate models, Nvidia GTC Washington open models, Mistral Crashtral",
+        "decision": "skipped",
+        "reason": "Insider model news; site-only slots full for today."
+      },
+      {
+        "story": "Apple and OpenAI trade secrets dispute, Huang hearings, NSA encryption warning, Dots, Ergo",
+        "decision": "covered",
+        "reason": "Already have jobs from November 27 to December 3."
+      },
+      {
+        "story": "Guides: ChatGPT image limit, Windsurf vs Cursor, ChatGPT Atlas lines",
+        "decision": "skipped",
+        "reason": "Same blockers as earlier runs (no OpenAI per plan numbers, renamed products, Atlas discontinued); guides/plan.md needs new lines from Mahir."
       }
     ],
     "requests": []
