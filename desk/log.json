@@ -5221,5 +5221,54 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-03T05:02:14.187Z",
+    "summary": "Midnight run (00:00 NY, December 3): no open links or requests. Queued the OpenAI $20 billion round story as the second and last December 3 Instagram carousel (priority 1, money) and a site-only article on Canada's AI-enabled government hack. No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "OpenAI struggles to close a $20 billion round cut from $30 billion (FT, via Gizmodo and The Next Web)",
+        "source": "https://thenextweb.com/news/openai-20-billion-funding-round-struggles",
+        "decision": "queued",
+        "job_id": "2026-12-03-openai-struggles-20-billion-round",
+        "priority": 1
+      },
+      {
+        "story": "Canada confirms data stolen in a cyberattack that appears to involve AI-enabled tools (AP, CP24)",
+        "source": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+        "decision": "queued",
+        "job_id": "2026-12-03-canada-ai-enabled-hack-government-data",
+        "priority": 2,
+        "reason": "Government security news with little US consumer pull, so a site-only article."
+      },
+      {
+        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
+        "decision": "skipped",
+        "reason": "Good everyone story, but December 3 now has its 2 carousels (Playtika, OpenAI round); candidate for December 4 if a second source is found."
+      },
+      {
+        "story": "Meta sued over AI-assisted layoff decisions",
+        "source": "https://gizmodo.com/meta-sued-for-allegedly-using-discriminatory-ai-in-layoff-decisions-2000785427",
+        "decision": "skipped",
+        "reason": "The lawsuit is from July 2026 and only resurfaced in search results."
+      },
+      {
+        "story": "Apple alleges OpenAI took 481 trade secrets",
+        "decision": "covered",
+        "reason": "Apple vs OpenAI already covered as 2026-11-30-apple-says-openai-hardware-chief-cloned-mac."
+      },
+      {
+        "story": "Nvidia GeoNeMo, Model Risk Bench and other December 2 developer launches (ai.info daily)",
+        "source": "https://ai.info/daily/2026-12-02",
+        "decision": "skipped",
+        "reason": "Insider product news."
+      },
+      {
+        "story": "Reel search: viral robot clips",
+        "decision": "skipped",
+        "reason": "Results were older clips (Optimus fail, showroom robot) already judged by earlier runs; nothing new and downloadable passes Which Reels travel."
+      }
+    ],
+    "requests": []
   }
 ]
