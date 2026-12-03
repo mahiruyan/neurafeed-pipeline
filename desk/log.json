@@ -1,113 +1,5 @@
 [
   {
-    "run_at": "2026-11-26T21:03:58.367Z",
-    "summary": "16:00 NY run (Nov 26, Thanksgiving): no open links or requests; queued guides five and six of the day (Scite AI literature review, Turnitin AI checker). Both carousel slots and all 4 site-only news slots for today were already used, no new priority 1 story surfaced, and no Reel video could be checked.",
-    "considered": [
-      {
-        "story": "Guide: How to use Scite AI for a literature review (guides/plan.md tool library, next readable line after Udio vs Suno and ChatPDF)",
-        "source": "https://scite.ai/getting-started",
-        "decision": "queued",
-        "job_id": "2026-11-26-how-to-use-scite-ai-literature-review-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How Turnitin's AI checker works (guides/plan.md tool library)",
-        "source": "https://www.turnitin.com/products/features/ai-writing-detection/",
-        "decision": "queued",
-        "job_id": "2026-11-26-turnitin-ai-checker-how-it-works-guide",
-        "priority": 2,
-        "reason": "Written without the planned Turnitin vs GPTZero comparison: GPTZero's site could not be opened this run, so that part would have rested on unread sources. Turnitin card images come from its FAQ page; if they fail to download the render may lack inner pictures."
-      },
-      {
-        "story": "Guide: Udio vs Suno",
-        "decision": "skipped",
-        "reason": "Not attempted this run; Scite and Turnitin docs were readable in full, Udio vs Suno stays next in line."
-      },
-      {
-        "story": "Guide: How to use ChatPDF for free",
-        "decision": "skipped",
-        "reason": "ChatPDF's pages could not be opened in the previous run; not retried."
-      },
-      {
-        "story": "OpenAI cuts GPT-6.2 usage: Astra hits limits about 40% faster, Sol 25% (Hacker News, X post by Codex lead)",
-        "source": "https://twitter.com/thsottiaux/status/2125784147889393806",
-        "decision": "skipped",
-        "reason": "Mostly a Codex and power user limits story, the X post cannot be opened from here, and today's carousel and site-only slots are full; candidate for Nov 27 if it spreads to normal ChatGPT users."
-      },
-      {
-        "story": "SAP looks to cut another 10,000 jobs in an AI-driven restructuring (Calcalist via RSS)",
-        "decision": "skipped",
-        "reason": "Single small source in the feed and both carousel slots for today are used; candidate for Nov 27 if Reuters or Bloomberg confirm."
-      },
-      {
-        "story": "The New York Times warns photographers not to update Photoshop over AI features (The Verge)",
-        "decision": "skipped",
-        "reason": "Still a candidate everyone story, but both carousel slots for today are used."
-      },
-      {
-        "story": "Character.AI plans to auction user chats; 42 state AGs object (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Strong scandal carousel held for Nov 27, before the Dec 1 auction; today's carousel slots are full."
-      },
-      {
-        "story": "Google researchers use Gemini 4 to prove the Hadwiger conjecture (OfficeChai)",
-        "decision": "skipped",
-        "reason": "Math research story in the same week as the Cogentic six papers job; site-only slots are full."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are still empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter. Today has no Reels."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-26T23:01:31.798Z",
-    "summary": "18:00 NY run (Nov 26, Thanksgiving): no open links or requests; queued the GPT-6.2 billing mistake story as a priority 1 carousel (third Instagram carousel today under the priority 1 exception). Site-only and guide slots for today were already full.",
-    "considered": [
-      {
-        "story": "OpenAI fixes GPT-6.2 billing mistake, users hit limits 40% faster on Astra and 25% on Sol, one banked reset",
-        "source": "https://thenextweb.com/news/openai-billing-mistake-gpt-6-2-usage-limits",
-        "decision": "queued",
-        "job_id": "2026-11-26-chatgpt-gpt-6-2-billing-mistake-limits",
-        "priority": 1
-      },
-      {
-        "story": "SAP weighs cutting at least 10,000 jobs in AI restructuring",
-        "decision": "skipped",
-        "reason": "Both regular Instagram carousel slots for today are used and SAP is not a priority 1 company; worth a look tomorrow if it is confirmed."
-      },
-      {
-        "story": "New York Times warns photographers not to update Photoshop over AI features",
-        "source": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-        "decision": "skipped",
-        "reason": "Carousel slots full today and no second source read yet."
-      },
-      {
-        "story": "OpenAI Codex helps amateur astronomer find two possible planets",
-        "decision": "skipped",
-        "reason": "All 4 site-only news slots for today are used and only one crypto outlet covered it in leads."
-      },
-      {
-        "story": "Google Gemini 4 solver writes proof of the Hadwiger conjecture",
-        "decision": "skipped",
-        "reason": "Insider math news; today's site-only slots are full and Google math work was already covered today."
-      },
-      {
-        "story": "Alphabet investor class action over Gemini 3.5 Pro delay claims",
-        "decision": "skipped",
-        "reason": "Proposed lawsuit from a stock news wire only; no second source read."
-      },
-      {
-        "story": "Reel videos for today",
-        "decision": "skipped",
-        "reason": "No video in today's stories passed the Reel filter, and X posts could not be opened from this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T00:55:11.414Z",
     "summary": "20:00 NY run (Nov 26, Thanksgiving): no open links or requests and nothing queued. Today already has 3 Instagram carousels (one under the priority 1 exception), 4 site-only news articles and 6 guides; no new priority 1 story surfaced and no Reel video could be checked.",
     "considered": [
@@ -5172,6 +5064,73 @@
         "story": "NSA and tech giants on post-quantum encryption (Fortune, NBC)",
         "decision": "covered",
         "reason": "Already queued as 2026-12-03-big-tech-nsa-upgrade-encryption-now."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-03T23:07:17.761Z",
+    "summary": "18:00 New York run: no open links or requests. Queued website guides 5 and 6 of 6 for December 3 (Claude Personal Finance, Google Pillowfort), taken from today's news because guides/plan.md is used up. No new carousel (the day already has 3 Instagram carousels and 6 site-only articles) and no Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: How to use Claude Personal Finance (beta now open to all US Pro, Max and Ultra users)",
+        "source": "https://claude.com/changelog/personal-finance-beta",
+        "decision": "queued",
+        "job_id": "2026-12-03-claude-personal-finance-how-to-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: How to use Google Pillowfort, the new Google Labs game builder",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+        "decision": "queued",
+        "job_id": "2026-12-03-google-pillowfort-how-to-guide",
+        "priority": 2
+      },
+      {
+        "story": "Developer of unofficial GTA 6 PC port (Leonida Legacy) reportedly arrested over an alleged $600,000 Claude exploit",
+        "source": "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html",
+        "decision": "skipped",
+        "reason": "Strong story, but the arrest and the $600,000 claim come only from Discord posts, police and Anthropic have confirmed nothing, it accuses a private person (would be sensitive), and December 3 already has 3 Instagram carousels."
+      },
+      {
+        "story": "Microsoft AI chief Mustafa Suleyman calls Anthropic's model welfare approach dangerous",
+        "source": "https://www.axios.com/2026/09/16/microsoft-ai-chief-anthropic-consciousness",
+        "decision": "skipped",
+        "reason": "The lead resurfaced an old story: Suleyman's comments are from September 2026, not new."
+      },
+      {
+        "story": "Man uses Claude to reprogram his 1994 Jeep Cherokee's engine computer to pass emissions",
+        "source": "https://www.thedrive.com/news/cant-pass-emissions-with-your-pre-obd-ii-car-have-claude-tune-it-for-you",
+        "decision": "skipped",
+        "reason": "Fun story, but no downloadable video for a Reel, and the day's carousel slots are already over the limit."
+      },
+      {
+        "story": "Anthropic shares hit a record high as cybersecurity fears spike; Bitcoin slides on encryption warning",
+        "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzA5blB4aUtVNG0tcEJjbEZ0a3NWUERTdEY0dHdzNEtNb2plNlBRcXJPa2U4RzhzeW02b1J0VERadWdJcWR6ZEgzSTJaZ2NSbm1QUTFHMWtweC1Zd19WMWhJenQ2NEdtdjhqd0pFMG1KeHZaYk41TTl1cWlCMmUtZnd0N0puNDR5dDZKdU1wakZIemJXeGpYektsOWJzLUxZTTRjYURYV2s",
+        "decision": "covered",
+        "reason": "Follow-on of the encryption warning already queued as 2026-12-03-big-tech-nsa-upgrade-encryption-now."
+      },
+      {
+        "story": "Google adds mid-conversation instructions to the Gemini API",
+        "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "decision": "skipped",
+        "reason": "Developer-only API change, and the day already has more site-only articles than the limit of 4."
+      },
+      {
+        "story": "Microsoft sued by families over data center noise",
+        "source": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+        "decision": "skipped",
+        "reason": "Good lawsuit story, but December 3 is already over the 2 carousel limit; can be reconsidered tomorrow as non-timely."
+      },
+      {
+        "story": "Reel search: viral AI and robot videos of the day",
+        "decision": "skipped",
+        "reason": "Only the China robot soldier clip turned up, already queued as 2026-12-03-china-humanoid-robot-soldier-wolves-reel; Pillowfort's demo is a YouTube launch video with no surprising shot."
+      },
+      {
+        "story": "Guides: ChatGPT image limit, Windsurf vs Cursor, ChatGPT Atlas lines",
+        "decision": "skipped",
+        "reason": "Same blockers as earlier runs; guides/plan.md is used up, so Mahir may want to add new lines."
       }
     ],
     "requests": []

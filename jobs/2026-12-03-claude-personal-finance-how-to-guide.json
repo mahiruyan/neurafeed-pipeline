@@ -1,0 +1,231 @@
+{
+  "id": "2026-12-03-claude-personal-finance-how-to-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-03T23:20:00Z",
+  "story_time": "2026-12-03T16:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "Claude changelog: Personal Finance in Claude, in beta",
+      "url": "https://claude.com/changelog/personal-finance-beta"
+    },
+    {
+      "name": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/anthropic-claude-personal-finance-beta-expands/"
+    }
+  ],
+  "caption": "Claude's Personal Finance beta is now open to every eligible US Pro, Max and Ultra subscriber.\nYou link bank and card accounts, then ask about your spending in plain words. Claude can read your money, but it cannot move it.\nThe full guide, with setup steps and 6 prompts to copy, is on neurafeedai.com.\n\nWould you link your bank account to an AI?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, Crypto Briefing · Photo: Anthropic",
+  "threads_text": "Claude's Personal Finance beta is now open to all US Pro, Max and Ultra users. It reads your bank and card transactions through Plaid and can spot double charges or bills that went up, but it cannot move a cent. Would you link your bank account to an AI?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude Personal Finance*, now open to all US paid users",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/11/Claude-Personal-Finance-2.png",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://assets.claude.com/2112373ea14df7ab6af0ece25bd4264fc1bc8146.png"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ],
+      "badge_side": "right"
+    },
+    {
+      "kind": "card",
+      "heading": "1. Open *Personal Finance*",
+      "paras": [
+        "Find Personal Finance in Claude's sidebar and connect one account by signing in to your bank.",
+        "Claude never asks for or sees your bank password, and you can unlink an account at any time."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/b87507b2ca680b626804a95946d15f34391e07f7.png",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://techcrunch.com/wp-content/uploads/2026/11/Claude-Personal-Finance.png?w=680"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Ask about *your money*",
+      "paras": [
+        "Ask it to total spending across accounts, flag charges that appear twice or chart where your money went.",
+        "It is read-only: it cannot pay bills, move money or invest."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/bc5343b7f36d1704f728e53c69f672ae05c576e1.png",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to new AI features like Claude Personal Finance, so you know what they can and cannot do with your data."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude Personal Finance: setup, 6 prompts and what it cannot do",
+    "dek": "Anthropic's read-only money feature is now open to every eligible US Pro, Max and Ultra subscriber. Here is how to connect an account and what to ask first.",
+    "summary": "Claude Personal Finance lets US Pro, Max and Ultra subscribers link bank and card accounts and ask about their spending in plain words. This guide covers setup, six prompts to copy and the feature's read-only limits.",
+    "seo_title": "How to use Claude Personal Finance: setup and prompts",
+    "seo_description": "How to use Claude Personal Finance: who can get it, 5 setup steps, 6 prompts to find double charges and rising bills, and why it is read-only.",
+    "answer_summary": "Open Personal Finance in Claude's sidebar, connect an account by signing in to your bank, then ask about your spending in plain words. It needs a US Pro, Max or Ultra plan and is read-only.",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Personal Finance",
+      "Guides"
+    ],
+    "hero_alt": "Claude's Personal Finance screen showing account balances and a spending summary.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "How to use Claude Personal Finance is simple once you know where it lives. Personal Finance is a beta feature in Claude that lets you connect your bank and card accounts and then ask questions about your money in everyday language. Claude answers from your real balances and transactions. Anthropic first announced it on November 5, 2026, for Pro, Max and Ultra subscribers in the United States, with a gradual rollout.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "On December 3, 2026, Crypto Briefing reported that the beta is now available to every eligible US subscriber on those three plans. Free users and subscribers outside the US are still not included.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Claude Personal Finance can do"
+      },
+      {
+        "kind": "fact",
+        "text": "According to Anthropic's changelog, Claude can total your spending across accounts, flag charges that appear twice, point out a bill that has gone up, build a chart of your spending and lay out a calendar of upcoming bills. It can also explain financial terms you do not recognize.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Crypto Briefing reports that accounts are linked through Plaid and that Claude can show up to 24 months of transaction history. The hub shows account names, account types and the last four digits of each account number, not the full number.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The most important limit: access is read-only. Anthropic says Personal Finance cannot move, manage or invest your money. Crypto Briefing adds that Anthropic positions it as analysis rather than advice, so it will not give you investment recommendations.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to set up Personal Finance in Claude"
+      },
+      {
+        "kind": "step",
+        "title": "1. Check your plan",
+        "text": "You need a Pro, Max or Ultra subscription and a US account. If you are on the free plan, the feature will not show up."
+      },
+      {
+        "kind": "step",
+        "title": "2. Open Personal Finance",
+        "text": "Look for Personal Finance in the Claude sidebar. Anthropic says to open it from there once it appears on your account."
+      },
+      {
+        "kind": "step",
+        "title": "3. Connect one account",
+        "text": "Pick your bank and sign in to it directly. Claude does not ask for your bank password and does not see it. Start with the account you use most, then add cards later if the answers are useful."
+      },
+      {
+        "kind": "step",
+        "title": "4. Ask your first question",
+        "text": "Type a question in plain words, the same way you would ask a friend who can see your statements. The prompts below are a good start."
+      },
+      {
+        "kind": "step",
+        "title": "5. Unlink when you want",
+        "text": "You can disconnect any account at any time, according to Anthropic."
+      },
+      {
+        "kind": "tip",
+        "text": "Start with one checking account. Fewer accounts make it easier to see whether Claude's totals match what your bank app shows before you rely on them."
+      },
+      {
+        "kind": "heading",
+        "text": "6 Claude Personal Finance prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Find double charges",
+        "text": "Look at my transactions from the last 60 days and list any charges that appear twice, with the date, merchant and amount of each."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Catch bills that went up",
+        "text": "Compare my recurring bills over the last 6 months. Which ones went up, by how much, and when did the change start?"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: See where the money went",
+        "text": "Total my spending by category for last month across all my connected accounts and show it as a chart. Then name the three biggest categories."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Plan for upcoming bills",
+        "text": "Make a calendar of the bills I am likely to pay in the next 30 days, based on my past transactions, with the expected amount for each."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Find forgotten subscriptions",
+        "text": "List every subscription you can find in my transactions, how much each one costs per month, and when I last paid for it."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 6: Explain a term",
+        "text": "My statement mentions [term]. Explain what it means in plain words and show me where it appears in my transactions."
+      },
+      {
+        "kind": "tip",
+        "text": "Ask for dates and amounts in every answer. That makes it quick to check a claim against your bank statement."
+      },
+      {
+        "kind": "heading",
+        "text": "What it is bad at, and what to keep in mind"
+      },
+      {
+        "kind": "analysis",
+        "text": "Personal Finance reads your history; it does not act on it. If you want a bill paid, a transfer made or an investment changed, you still do that in your bank's own app. That is a deliberate limit, and for most people it is the safer design."
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic says conversations in the Personal Finance hub are not used to train its models and that the hub carries no ads or sponsored content, according to Crypto Briefing. It is still a beta, so features and limits can change.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Treat the answers as a fast first pass, not a final number. Check anything important, like a disputed charge or a tax figure, against the statement from your bank before you act on it."
+      },
+      {
+        "kind": "fact",
+        "text": "Claude is not the only assistant doing this. Crypto Briefing notes that OpenAI added a comparable finance feature to ChatGPT in May 2026.",
+        "sources": [
+          1
+        ]
+      }
+    ]
+  }
+}
