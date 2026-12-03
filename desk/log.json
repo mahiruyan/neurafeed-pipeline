@@ -1,55 +1,5 @@
 [
   {
-    "run_at": "2026-11-26T09:01:27.292Z",
-    "summary": "04:00 NY run (Nov 26): no open links or requests; queued OpenAI's MedChemBench as a site-only article. Both Instagram carousel slots for today are already used, no new priority 1 story was found, no Reel video could be checked, and guides start after 07:00.",
-    "considered": [
-      {
-        "story": "OpenAI introduces MedChemBench: GPT-6.2 Astra scores 84.5% on 99 medicinal chemistry problems",
-        "source": "https://openai.com/index/introducing-medchembench/",
-        "decision": "queued",
-        "job_id": "2026-11-26-openai-medchembench-drug-chemistry",
-        "priority": 2
-      },
-      {
-        "story": "Dario Amodei calls surrendering human free will to AI absurd and takes aim at rival CEOs (Digit, Business Insider)",
-        "source": "https://www.digit.in/news/general/anthropic-ceo-calls-surrendering-human-free-will-to-ai-absurd-takes-aim-at-rival-ceos.html",
-        "decision": "skipped",
-        "reason": "Person and feud story that fits a carousel, but the article could not be opened this run and both carousel slots for today are used; candidate for Nov 27."
-      },
-      {
-        "story": "Ex-OpenAI engineer's meeting recordings may contain trade secrets, prosecutors say",
-        "decision": "skipped",
-        "reason": "Still only an aggregator headline, no original source read; carousel slots are full."
-      },
-      {
-        "story": "The New York Times warns photographers not to update Photoshop over AI features (The Verge)",
-        "decision": "skipped",
-        "reason": "Page still not readable from this run; carousel slots are full."
-      },
-      {
-        "story": "Musk antitrust suit against Apple and OpenAI set for a Texas jury trial in March",
-        "decision": "skipped",
-        "reason": "Only an aggregator headline seen, no source read."
-      },
-      {
-        "story": "Gemini 4 Neon day-one usage record",
-        "decision": "skipped",
-        "reason": "Model already covered on Nov 18; record claim only from minor outlets."
-      },
-      {
-        "story": "AI news digests for Nov 26 (The Neuron, Creati, AIToolly)",
-        "decision": "skipped",
-        "reason": "All three pages refused to load, so no new stories could be found there."
-      },
-      {
-        "story": "Situational Awareness 65% loss / Skills over MCP / Tim Sweeney vs Claude",
-        "decision": "covered",
-        "reason": "Already queued earlier today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-26T11:02:22.659Z",
     "summary": "06:00 NY run (Nov 26): no open links or requests; queued Google's Cogentic six math papers as a site-only article. Both carousel slots for today are used, no Reel video could be opened, and guides start at 07:00.",
     "considered": [
@@ -5211,6 +5161,66 @@
         "story": "Reel search: viral smart glasses and robot clips",
         "decision": "skipped",
         "reason": "Only articles and older clips turned up; nothing new and downloadable from X passed the filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-03T09:02:14.003Z",
+    "summary": "Early run (04:00 NY, December 3): no open links or requests. December 3 already has its 2 Instagram carousels, so queued the 4th and last site-only article of the day (NVIDIA GR00T 2 open robot model from GTC Washington). No Reel video passed the filter; guides start after 07:00.",
+    "considered": [
+      {
+        "story": "NVIDIA presents GR00T 2 open robot model, Alpamayo 2 Edge and a safety-certified IGX Thor chip at GTC Washington (The Neuron, N Globe News, Humanoids Daily)",
+        "source": "https://www.theneuron.ai/robotics-insider/nvidia-gr00t-2-alpamayo-2-edge-robotics-gtc-dc/",
+        "decision": "queued",
+        "job_id": "2026-12-03-nvidia-groot-2-open-robot-model",
+        "priority": 2,
+        "reason": "Model news mostly insiders follow, so site-only (robotics); no clean video for a Reel."
+      },
+      {
+        "story": "Anthropic delays next model's pretraining by six weeks; Amodei proposes frontier AI laws",
+        "source": "https://ai.info/news/anthropic-delays-next-model-training-security",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei."
+      },
+      {
+        "story": "Perplexity says an autonomous AI agent tried to steal cloud credentials for Bedrock access",
+        "source": "https://ai.info/news/perplexity-autonomous-ai-attacker-cloud-credentials",
+        "decision": "skipped",
+        "reason": "Strange AI behavior story worth a carousel, but December 3 carousels are full and I found only one source; revisit on December 4 if more outlets report it."
+      },
+      {
+        "story": "Bernie Sanders calls AI a national emergency and seeks a pause and ban",
+        "source": "https://ai.info/news/bernie-sanders-ai-national-emergency-pause-ban",
+        "decision": "skipped",
+        "reason": "Could not confirm a new December statement with a second source (search only returned his September bill); carousel slots full."
+      },
+      {
+        "story": "EU ban on AI nudification apps takes effect",
+        "source": "https://ai.info/news/eu-ai-act-nudification-app-ban-takes-effect",
+        "decision": "skipped",
+        "reason": "Site-only slots for December 3 used by the stronger NVIDIA story; single source read."
+      },
+      {
+        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
+        "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2FLeHV1bW9JV19wenM2LUszQ01PMGdMd01oLWxfZ0dxenp",
+        "decision": "skipped",
+        "reason": "Good everyone story but slots are full and the search found only older Fulton County coverage; candidate for December 4 once the Reason piece is read."
+      },
+      {
+        "story": "Meta's first humanoid robot built with China's Fourier",
+        "decision": "covered",
+        "reason": "Already queued as 2026-11-02-meta-fourier-humanoid-robot-max."
+      },
+      {
+        "story": "Gods Don't Give Gifts AI film, FrontierCS 2, UK AISI monitoring, Ai2 MolmoWeb 2, Eon $250M round",
+        "decision": "skipped",
+        "reason": "Insider or niche news, or an AI film with no famous characters; site-only cap reached."
+      },
+      {
+        "story": "Reel search: GTC robot clips, viral X robot and glasses videos",
+        "decision": "skipped",
+        "reason": "Found only YouTube compilations and reposts, nothing original on X that passes the Reel filter."
       }
     ],
     "requests": []
