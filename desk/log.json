@@ -5221,5 +5221,57 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-03T01:02:18.572Z",
+    "summary": "Night run (20:00 NY): no open links or requests. Queued guide 6 of December 2 (Opus Clip vs CapCut) to replace the Gumloop vs n8n guide the pipeline dropped for sharing a source with the Zapier guide. No new Instagram post: today's carousel slots are used and no Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: Opus Clip vs CapCut (vs line in guides/plan.md)",
+        "source": "https://help.opus.pro/docs/article/plans-and-credits",
+        "decision": "queued",
+        "job_id": "2026-12-02-opus-clip-vs-capcut-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Windsurf vs Cursor (vs line in guides/plan.md)",
+        "decision": "skipped",
+        "reason": "Cursor was renamed Grok Build on November 30 and Windsurf is now Devin Desktop, so the comparison needs fresh vendor docs; left for a later run."
+      },
+      {
+        "story": "Guides: ChatGPT Atlas lines and Bolt.new vs Lovable",
+        "decision": "skipped",
+        "reason": "Atlas is discontinued (earlier runs); Bolt.new vs Lovable already has a guide from November 17."
+      },
+      {
+        "story": "Nvidia GR00T 2 robotics model and GTC DC agent announcements (The Neuron digest)",
+        "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/",
+        "decision": "skipped",
+        "reason": "Insider model news, and site-only news for December 2 is already past its daily limit of 4."
+      },
+      {
+        "story": "Meta and Mercedes smart glasses audio integration",
+        "source": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+        "decision": "skipped",
+        "reason": "A planned partnership with nothing users can try yet; site-only slots for the day are full."
+      },
+      {
+        "story": "OpenAI claims matrix multiplication exponent result (Scientific American)",
+        "source": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-01-openai-chen-encryption-math-memo."
+      },
+      {
+        "story": "Apple's amended suit alleges OpenAI took 481 trade secrets",
+        "decision": "covered",
+        "reason": "Marked covered by the previous run."
+      },
+      {
+        "story": "Reel search: viral robot, smart glasses and consumer AI clips on December 2",
+        "decision": "skipped",
+        "reason": "No clip from today with a downloadable X or company video passed the Which Reels travel filter."
+      }
+    ],
+    "requests": []
   }
 ]
