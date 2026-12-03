@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-11-26T13:05:17.388Z",
-    "summary": "08:00 NY run (Nov 26): no open links or requests; queued the first guide of the day (Krea) and Nvidia's Southeast Asia server halt as the fourth site-only article. Both Instagram carousel slots were already used and no Reel video could be opened.",
-    "considered": [
-      {
-        "story": "Nvidia halts AI server shipments to Malaysia, Singapore, Thailand and Indonesia (FT via The National, Lowyat.NET)",
-        "source": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/",
-        "decision": "queued",
-        "job_id": "2026-11-26-nvidia-halts-servers-southeast-asia",
-        "priority": 2,
-        "reason": "Big Nvidia story but export controls are insider news and both carousel slots for today are used, so it is a site-only article."
-      },
-      {
-        "story": "Guide: How to use Krea for free (next readable tool line in guides/plan.md)",
-        "source": "https://www.krea.ai/docs/user-guide/get-started/what-is-krea",
-        "decision": "queued",
-        "job_id": "2026-11-26-how-to-use-krea-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide plan lines InVideo AI, Hailuo AI and Mercor",
-        "decision": "skipped",
-        "reason": "InVideo's help pages still conflict and pricing could not be read; Hailuo skipped earlier for the same reason; Mercor docs not checked, Krea's docs were fully readable."
-      },
-      {
-        "story": "Character.AI plans to auction data from 21M US accounts; 42 state AGs object (TechCrunch, Nov 25)",
-        "decision": "skipped",
-        "reason": "Strong scandal story for a carousel, but both carousel slots for today are used and the article was not read this run. Candidate for tomorrow."
-      },
-      {
-        "story": "OpenAI merges ChatGPT Chat and Work tabs with a shared usage meter; heavy users may hit limits sooner (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Not read this run and today's site-only article slots are now full."
-      },
-      {
-        "story": "FCC authorizes SpaceX Starmind constellation of 1M satellites for space data centers (Reuters, The Verge)",
-        "decision": "skipped",
-        "reason": "Not read this run; site-only slots full."
-      },
-      {
-        "story": "Karpathy had Claude build a Civilization style hex map of the US (X)",
-        "decision": "skipped",
-        "reason": "X cannot be opened from this run, so the post and any video could not be checked."
-      },
-      {
-        "story": "Anthropic moves its Messages API from Python to Rust",
-        "decision": "skipped",
-        "reason": "Developer insider story, site-only slots full."
-      },
-      {
-        "story": "New York bans AI chatbot toys for five years (NBC News)",
-        "decision": "skipped",
-        "reason": "Not read this run; politics story with carousel slots full."
-      },
-      {
-        "story": "AI news digests for Nov 26 (The Neuron, Sam on AI, Creati, AIToolly)",
-        "decision": "skipped",
-        "reason": "Pages refused to load; Techmeme and The Neuron Daily were used instead."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "No Reddit leads (API still pending) and X posts cannot be opened from this run, so no video could be checked against the Reel filter."
-      },
-      {
-        "story": "Situational Awareness 65% loss / Tim Sweeney vs Claude / Skills over MCP / MedChemBench / Google Cogentic",
-        "decision": "covered",
-        "reason": "Already queued earlier today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-26T15:04:18.202Z",
     "summary": "10:00 NY run (Nov 26): no open links or requests; queued the second guide of the day (NotebookLM vs Gemini). Both Instagram carousel slots and all 4 site-only news slots for today were already used, no new priority 1 story was found, and no Reel video could be opened.",
     "considered": [
@@ -5238,6 +5166,54 @@
         "story": "Reel search (robots, smart glasses, viral clips)",
         "decision": "skipped",
         "reason": "X posts cannot be opened from this run and no downloadable clip passing 'Which Reels travel' turned up; later runs should keep looking, today still has 0 Reels."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-03T13:11:46.407Z",
+    "summary": "07:55 New York run: no open links or requests; December 3 already has its 2 Instagram carousels and 6 site-only articles, so queued the day's first website guide (How to use ChatGPT dots). No Reel passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: How to use ChatGPT dots (new tool line: dots just reached ChatGPT Plus)",
+        "source": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+        "decision": "queued",
+        "job_id": "2026-12-03-chatgpt-dots-how-to-guide",
+        "priority": 2,
+        "reason": "Guide 1 of 6 today. The plan's lines are covered or blocked, so took a hot tool people will search for now that Plus users get dots; built from OpenAI's help center, OpenAI's Wallet release note and Engadget."
+      },
+      {
+        "story": "Guides: Windsurf vs Cursor, ChatGPT image limit, ChatGPT Atlas lines",
+        "decision": "skipped",
+        "reason": "Same as earlier runs: renamed products need fresh vendor docs, no OpenAI page gives image numbers per plan, Atlas is discontinued. guides/plan.md is nearly used up, so Mahir may want to add lines."
+      },
+      {
+        "story": "Humanoid robot kicks at a man who pushed it in a Russian store (Tom's Guide)",
+        "source": "https://www.tomsguide.com/ai/humanoid-robot-fights-back-after-man-pushes-it-in-store-is-the-beginning-of-the-uprising",
+        "decision": "skipped",
+        "reason": "Reel candidate, but the clip is from September 2026 and the original was on Instagram, not X."
+      },
+      {
+        "story": "Serve delivery robot steers around a sleeping man in Miami, 3 million TikTok views",
+        "source": "https://www.yahoo.com/news/articles/nothing-reality-3-million-people-140000717.html",
+        "decision": "skipped",
+        "reason": "Clip is from January 2026 and only on TikTok; old and not downloadable from X."
+      },
+      {
+        "story": "The Neuron's December 3 digest: FrontierCS 2, NHS CaRi-Heart, Novo Nordisk AI lab, AI lung nodule trial, GovAI $18M, Serve Robotics model",
+        "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
+        "decision": "skipped",
+        "reason": "No new priority 1 story; insider or health research items, and today's site-only slots are already used."
+      },
+      {
+        "story": "Apple and OpenAI trade secrets dispute, Amazon Ergo, Claude on Apple Watch, Claude on premises, Dots on Plus",
+        "decision": "covered",
+        "reason": "All already have jobs from December 1 to 2."
+      },
+      {
+        "story": "Gods Don't Give Gifts, AI-made film opening in Los Angeles on December 4",
+        "decision": "skipped",
+        "reason": "AI film with no famous character; fails Which Reels travel."
       }
     ],
     "requests": []
