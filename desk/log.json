@@ -1,54 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T04:56:43.377Z",
-    "summary": "Midnight NY run (Nov 26 to 27): no open links or requests; queued the Character.AI chat auction story as a sensitive carousel for the Nov 27 morning windows (needs Mahir's approval).",
-    "considered": [
-      {
-        "story": "42 state AGs move to block Character.AI's Dec 1 auction of chats from 21M US accounts",
-        "source": "https://gizmodo.com/character-ai-wants-to-sell-millions-of-user-chats-to-the-highest-bidder-2000845664",
-        "decision": "queued",
-        "job_id": "2026-11-27-character-ai-chat-auction-states",
-        "priority": 2
-      },
-      {
-        "story": "They pledged to give away 10% of their income, now they are AI billionaires (WSJ) / Anthropic staff pledges (BigGo)",
-        "decision": "skipped",
-        "reason": "WSJ is paywalled here and the second source is a small aggregator; the Anthropic giving pledge was covered on Oct 14."
-      },
-      {
-        "story": "Wall Street flips from AI euphoria to gloom (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Paywalled market piece with no single concrete event; left for the Nov 27 day runs."
-      },
-      {
-        "story": "FCC authorizes SpaceX to deploy 1 million satellites for AI data centers in space",
-        "decision": "skipped",
-        "reason": "Only a local TV item in leads; still waiting for Reuters or AP confirmation, candidate for Nov 27."
-      },
-      {
-        "story": "SoftBank default risk hits a four-year high over debt-funded AI bets",
-        "decision": "skipped",
-        "reason": "Single small outlet; candidate for a money carousel if Bloomberg or Reuters confirm."
-      },
-      {
-        "story": "Japan's JERA in talks with Anthropic and Meta to build data centers (Nikkei via Arab News)",
-        "decision": "skipped",
-        "reason": "Insider infrastructure talks based on one Nikkei report; site-only candidate for Nov 27."
-      },
-      {
-        "story": "AI agents now control part of DeepMind's compute for Gemini experiments (The Decoder)",
-        "decision": "skipped",
-        "reason": "Insider research story, already passed on in earlier runs."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T07:06:01.895Z",
     "summary": "02:00 NY run (Nov 27): no open links or requests; queued the Cornwall AI-advert Christmas market fiasco as today's second Instagram carousel, plus two site-only articles (New York's AI chatbot toy ban, Anthropic's Claude-written Rust API). No Reel video could be checked.",
     "considered": [
@@ -5154,6 +5105,59 @@
         "source": "https://aienews.org/digest/2026-12-03/",
         "decision": "skipped",
         "reason": "Layoff story fits the carousel mix, but the carousel cap for December 3 is used; check freshness in the next run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T05:01:15.824Z",
+    "summary": "23:53 New York run (December 3 to 4 overnight): no open links or requests (the four October links are already in inbox/skipped.json). Queued the Vineland data center noise lawsuit against Microsoft as the first December 4 news carousel; it posts in the 07:00 window.",
+    "considered": [
+      {
+        "story": "Vineland, NJ residents file federal class action against Microsoft, Nebius and DataOne over 24/7 data center noise from 62 gas generators",
+        "source": "https://www.inquirer.com/south-jersey/dataone-microsoft-nebius-vineland-data-center-ai-lawsuit-20261202.html",
+        "decision": "queued",
+        "job_id": "2026-12-04-vineland-families-sue-microsoft-data-center-noise",
+        "priority": 2
+      },
+      {
+        "story": "Goldman Sachs sees first signs of AI taking American jobs",
+        "source": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+        "decision": "skipped",
+        "reason": "Fits the jobs kind, but only one carousel per run; not yet confirmed with a second source. Good candidate for the next December 4 run."
+      },
+      {
+        "story": "Anthropic to open an applied frontier AI lab in India in early 2027",
+        "decision": "skipped",
+        "reason": "Insider company news for a site-only article; not verified with two sources in this run, left for a daytime run."
+      },
+      {
+        "story": "Mistral Crash Dynamics (Crashtral), a model for car crash simulation",
+        "source": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "decision": "skipped",
+        "reason": "Niche industry model news that few US readers follow."
+      },
+      {
+        "story": "Prelude 9B open European model",
+        "source": "https://openeurollm.eu/blog/prelude-announcement",
+        "decision": "skipped",
+        "reason": "Insider model release with little US consumer interest."
+      },
+      {
+        "story": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+        "source": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+        "decision": "skipped",
+        "reason": "Fun, but no downloadable clip for a Reel, and the similar Claude Jeep story was already passed over on December 3."
+      },
+      {
+        "story": "Big Tech and NSA urge an immediate encryption upgrade over AI",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-03-big-tech-nsa-upgrade-encryption-now."
+      },
+      {
+        "story": "Microsoft AI chief calls Anthropic's model welfare approach dangerous",
+        "decision": "skipped",
+        "reason": "Resurfaced old story from September 2026."
       }
     ],
     "requests": []
