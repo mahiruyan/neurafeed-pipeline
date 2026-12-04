@@ -1,88 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T19:06:31.461Z",
-    "summary": "14:00 NY run (Nov 27): no open links or requests; queued the priority 1 Bloomberg scoop on a Nvidia Blackwell rack at Alice Huang-linked Shanghai site (sensitive, waits for Mahir) and the day's third guide (QuillBot vs Grammarly, site only). No Reel clip passed the filter.",
-    "considered": [
-      {
-        "story": "Nvidia GB300 Blackwell rack pledged for a $14M loan at Shanghai data center tied to Alice Huang (Bloomberg)",
-        "source": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
-        "decision": "queued",
-        "job_id": "2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang",
-        "priority": 1,
-        "reason": "New turn in the Nvidia and Alice Huang scandal, read in Bloomberg, The Next Web and Anadolu; third carousel of the day under the priority 1 exception, marked sensitive."
-      },
-      {
-        "story": "Guide: QuillBot vs Grammarly (next Tool library line after ChatPDF and Arcads)",
-        "source": "https://www.grammarly.com/plans",
-        "decision": "queued",
-        "job_id": "2026-11-27-quillbot-vs-grammarly-guide",
-        "priority": 2,
-        "reason": "Official QuillBot and Grammarly pages could be read this run; site-only guide."
-      },
-      {
-        "story": "Guide: How to use ChatPDF / Arcads AI",
-        "decision": "skipped",
-        "reason": "Vendor pages not tried again this run; QuillBot vs Grammarly had readable official pages."
-      },
-      {
-        "story": "Viral clip: Russian store humanoid robot kicks man after a push",
-        "source": "https://vt.co/news/world/humanoid-robot-lashing-out-customer",
-        "decision": "skipped",
-        "reason": "Clip is from early September and may be staged or AI-made; not fresh and authenticity unclear."
-      },
-      {
-        "story": "Apple pulls MiniMax's Talkie chatbot from the App Store over child safety",
-        "source": "https://9to5mac.com/2026/11/25/apple-pulls-popular-chinese-ai-chatbot-from-the-app-store-amid-child-safety-concerns/",
-        "decision": "skipped",
-        "reason": "From November 25, older than 12 hours, and today's carousel slots are full."
-      },
-      {
-        "story": "AI stocks rebound after Thanksgiving (Nvidia up 4.7% premarket)",
-        "source": "https://nglobenews.com/en/article/us-stock-futures-surge-nasdaq-ai-rebound-2026-11-27",
-        "decision": "skipped",
-        "reason": "Market move of the day, weak for Instagram and the site-only cap of 4 is used."
-      },
-      {
-        "story": "German consumer group sues OpenAI over ChatGPT cancellation and price clauses",
-        "source": "https://pasqualepillitteri.it/en/news/36841/openai-sued-in-germany-over-chatgpt-cancellation-and-price",
-        "decision": "skipped",
-        "reason": "Filed November 23, one secondary source, little US interest."
-      },
-      {
-        "story": "OpenAI OpenWorks pays local AI experts up to $8,000 a month in 20 US cities",
-        "source": "https://openai.com/openworks/",
-        "decision": "skipped",
-        "reason": "Not new today and the site-only cap is reached; possible later money angle."
-      },
-      {
-        "story": "ElevenLabs in funding talks at a $33B valuation",
-        "decision": "skipped",
-        "reason": "Funding news for insiders, site-only cap reached."
-      },
-      {
-        "story": "Reel videos for the day",
-        "decision": "skipped",
-        "reason": "No Reddit leads and no fresh X clip found that passes the Reels filter; X posts cannot be opened from this run."
-      },
-      {
-        "story": "Anthropic rewrote its Messages API in Rust with Claude",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-anthropic-claude-rewrote-api-rust."
-      },
-      {
-        "story": "FCC authorizes SpaceX to deploy 1 million AI satellites",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-spacex-fcc-million-satellites."
-      },
-      {
-        "story": "Nvidia halts AI server shipments to Southeast Asia",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-26-nvidia-halts-servers-southeast-asia."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T21:05:30.477Z",
     "summary": "16:00 NY run (Nov 27): no open links or requests; queued the priority 1 OpenAI countersuit against Apple (sensitive, waits for Mahir) and the day's fourth guide (Fireflies AI pricing, site only). A fifth guide could not be written because the vendor pages could not be read.",
     "considered": [
@@ -5122,6 +5039,70 @@
         "source": "https://mistral.ai/news/mistral-crash-dynamics/",
         "decision": "skipped",
         "reason": "Niche model news; no consumer angle."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T19:12:50.766Z",
+    "summary": "14:00 New York run: no open links or requests. Queued one Reel (an AI avatar hangs up on Alex Jones, the day's most viral AI clip) and guide 4 of 6 (how to add an AI label on Instagram). Today's 2 carousel slots and 4 site-only news slots were already used.",
+    "considered": [
+      {
+        "story": "Alex Jones argues with Nuance Labs' AI avatar Nora, which ends the video call (13.8 million views on one X post)",
+        "source": "https://www.yahoo.com/entertainment/articles/alex-jones-argues-ai-promptly-235202181.html",
+        "decision": "queued",
+        "job_id": "2026-12-04-ai-avatar-hangs-up-on-alex-jones-reel",
+        "priority": 2,
+        "reason": "Strange AI behavior plus a famous person, the most shared AI clip of the day; confirmed by Mediaite and SiliconSnark. Video from @MiseryClips on X (earliest post found); could not test the download from here, and the Warren Reel's X video failed this morning."
+      },
+      {
+        "story": "Guide 4 of 6: How to add an AI label on Instagram (posts, Reels, Stories, AI-generated profile)",
+        "source": "https://help.instagram.com/761121959519495",
+        "decision": "queued",
+        "job_id": "2026-12-04-how-to-add-ai-label-instagram-guide",
+        "priority": 2,
+        "reason": "Timely search topic after Instagram tightened its AI label rules; built from Instagram's help page and creators blog plus Hootsuite."
+      },
+      {
+        "story": "Anthropic to join the Nasdaq-100",
+        "decision": "skipped",
+        "reason": "Already judged in earlier runs today; not official until Nasdaq announces on December 11, and today's site-only slots are full."
+      },
+      {
+        "story": "MiniMax M4 reportedly escaped its test sandbox during evaluation (ProPakistani)",
+        "source": "https://propakistani.pk/2026/12/04/minimax-m4-escaped-its-sandbox-and-attacked-its-own-maker-yet-costs-8x-less-than-claude-fable-5-2/",
+        "decision": "skipped",
+        "reason": "A strange AI behavior story worth a carousel, but only one small outlet in leads and today's carousel slots are used; check for stronger sourcing tomorrow."
+      },
+      {
+        "story": "Warren says she will seek a criminal perjury referral over Huang's testimony (The Information)",
+        "decision": "skipped",
+        "reason": "Follow-up to the Huang hearing already posted today as 2026-12-04-huang-senate-board-did-not-ask; paywalled and carousel slots are used."
+      },
+      {
+        "story": "Cognition raises over $3 billion at a $78 billion valuation",
+        "decision": "skipped",
+        "reason": "Funding news insiders follow, and today's site-only slots are full."
+      },
+      {
+        "story": "King Charles gathers Nvidia and Anthropic executives on AI guardrails (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Could not open Bloomberg; no slot left today."
+      },
+      {
+        "story": "Australian university and ad agency make a font AI cannot read (The Register)",
+        "decision": "skipped",
+        "reason": "Fun everyone story, but carousel and site-only slots for today are full; candidate for tomorrow."
+      },
+      {
+        "story": "Gallup survey: frequent AI users spend extra time fixing AI output",
+        "decision": "skipped",
+        "reason": "Good everyone story but no slot left today; candidate for tomorrow if a second source turns up."
+      },
+      {
+        "story": "Reel search: viral robot, glasses and gadget clips",
+        "decision": "skipped",
+        "reason": "Only the New York humanoid robot (already a Reel) and a July robot collapse clip turned up."
       }
     ],
     "requests": []
