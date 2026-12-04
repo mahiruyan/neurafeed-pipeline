@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-04-what-is-gemini-4-neon-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-04T13:20:00Z",
+  "story_time": "2026-11-18T16:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "Google Blog: Introducing Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/"
+    }
+  ],
+  "caption": "Gemini 4 Neon is Google's middle Gemini 4 model, between Hydrogen and Carbon, and it is now the Deeper analysis option in the Gemini app for Pro and Ultra subscribers.\nThe full guide on what it is, where to find it and what to ask it is on neurafeedai.com.\n\nHave you switched your Gemini model picker yet?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google, 9to5Google · Photo: Google",
+  "threads_text": "Gemini 4 Neon is the middle model of Google's Gemini 4 family: Hydrogen for quick help, Neon for deeper analysis, Carbon for the hardest work. Pro and Ultra subscribers can pick it in the Gemini app. Which one do you leave it on?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "What is *Gemini 4 Neon* and how to use it",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2026/11/gemini-4-neon-cover.webp?w=1600"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The *middle* Gemini 4 model",
+      "paras": [
+        "Hydrogen is for fast everyday help, Carbon for the hardest long projects. Neon sits between them.",
+        "In the Gemini app it is the Deeper analysis option, for Google AI Pro and Ultra subscribers."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__comparison-graphi.width-1200.format-webp.webp",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_neon_table.width-1200.format-webp.webp"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to every new Gemini, ChatGPT and Claude model the week it lands."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "What is Gemini 4 Neon: Google's middle model explained, and how to use it",
+    "dek": "Neon sits between Hydrogen and Carbon in the Gemini 4 family. Here is what it is good at, who can use it, what it costs in the API and five prompts that play to its strengths.",
+    "summary": "Gemini 4 Neon is the Gemini 4 model Google released on November 18, 2026, built for complex coding, analysis and multi-step work at lower cost than Carbon. Google AI Pro and Ultra subscribers can pick it in the Gemini app, and developers can use it through the paid Gemini API at $3 per million input tokens.",
+    "seo_title": "What is Gemini 4 Neon and how to use it",
+    "seo_description": "What is Gemini 4 Neon: where it sits next to Hydrogen and Carbon, who can use it in the Gemini app and AI Studio, its API price, and 5 prompts to try.",
+    "answer_summary": "Gemini 4 Neon is Google's middle Gemini 4 model, made for deeper analysis, coding and multi-step tasks. Google AI Pro and Ultra subscribers choose it in the Gemini app model picker as Deeper analysis; in the paid Gemini API it costs $3 per million input tokens and $15 per million output tokens.",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Gemini 4 Neon",
+      "Guides"
+    ],
+    "hero_alt": "Google's Gemini 4 Neon announcement graphic with the Gemini star on a dark background.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gemini 4 Neon is the model Google added to its Gemini 4 family on November 18, 2026, a week after Gemini 4 Carbon and Gemini 4 Hydrogen. Google describes Neon as the model that balances depth and efficiency: strong enough for complex coding, analysis and long multi-step tasks, but faster and cheaper per task than Carbon.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "In Google's own words, Carbon is for the hardest long-horizon projects and Hydrogen is for fast everyday execution. Neon sits in the middle. Google says that at its default high thinking level, Neon's cost per task is 32% lower than Carbon's, and 9to5Google reports Google's claim that it performs comparably to or better than Carbon on coding, reasoning and agent tasks.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "Gemini 4 Neon vs Hydrogen vs Carbon"
+      },
+      {
+        "kind": "fact",
+        "text": "In the Gemini app model picker for paid subscribers, 9to5Google lists four choices: Auto, which adapts to the request; Everyday help, which is 4 Hydrogen; Deeper analysis, which is 4 Neon; and Code and complex work, which is 4 Carbon. Neon replaced Gemini 4 Argon in the app, according to the same report.",
+        "sources": [1]
+      },
+      {
+        "kind": "analysis",
+        "text": "In practice that gives a simple rule. Leave the picker on Auto or Hydrogen for quick questions and short emails. Switch to Neon when the answer needs real reading or reasoning: a long PDF, a spreadsheet, a comparison of several options or a plan with many steps. Use Carbon when Neon gets lost on a very long or very hard project."
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use Gemini 4 Neon"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says Neon is available in the Gemini app to Google AI Pro and Ultra subscribers through the model drop-down. Pro and Ultra subscribers can also try it in Google AI Studio and in Google Antigravity, Google's coding tool. Developers get it through the paid tier of the Gemini API, in Google AI Studio and Android Studio, and businesses through Gemini Enterprise. Neither source says that free Gemini users can select it.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "step",
+        "title": "1. Open the Gemini app on a paid plan",
+        "text": "Sign in at gemini.google.com or in the Gemini mobile app with an account that has Google AI Pro or Ultra. Without one of those plans you will not see Neon in the list."
+      },
+      {
+        "kind": "step",
+        "title": "2. Pick Deeper analysis",
+        "text": "Open the model drop-down and choose Deeper analysis, which is 4 Neon. If you leave it on Auto, Gemini decides which model to use for you."
+      },
+      {
+        "kind": "step",
+        "title": "3. Give it the whole job at once",
+        "text": "Neon is built for multi-step requests, so put the goal, the material and the format you want in one message. Upload the PDF, spreadsheet or file in the same chat instead of pasting pieces of it."
+      },
+      {
+        "kind": "step",
+        "title": "4. For developers: try it in Google AI Studio first",
+        "text": "Open Google AI Studio, select Gemini 4 Neon as the model and test your prompt before you write code. API use needs the paid tier of the Gemini API."
+      },
+      {
+        "kind": "heading",
+        "text": "What Gemini 4 Neon costs in the API"
+      },
+      {
+        "kind": "fact",
+        "text": "Google lists Neon at $3 per million input tokens, $15 per million output tokens and $0.15 per million cached input tokens, a 95% discount for repeated context. It has a 1 million token context window. 9to5Google reports four thinking levels: Low, Medium, High and Extra High. Higher levels think longer and cost more per task.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "9to5Google notes that Neon costs twice as much as Hydrogen, and that after Google's launch promotion for Argon and Carbon ended on November 30, those two models rose to $4 per million input tokens and $20 per million output tokens, which makes Neon about 25% cheaper than them.",
+        "sources": [1]
+      },
+      {
+        "kind": "heading",
+        "text": "What Google says Neon is good at"
+      },
+      {
+        "kind": "fact",
+        "text": "Google points to long, tool-heavy agent workflows, debugging and refactoring code across many files with small targeted edits, and working across spreadsheets, PDFs, charts, audio and video in one context. On Artificial Analysis' Intelligence Index it scored 61 at its highest thinking setting, third overall and behind larger, slower models, and Google says it ranks first on the same group's Coding Agent Index.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Google also reports first place on Zapier's AutomationBench and on Legal Research Bench and Tax Agent Bench. Those scores come from Google's announcement and the test makers, not from independent testing by NeuraFeed.",
+        "sources": [0]
+      },
+      {
+        "kind": "heading",
+        "text": "5 Gemini 4 Neon prompts to try"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Read a long PDF for you",
+        "text": "I uploaded a [contract / report / manual]. List the 10 points that matter most for [my situation], with the page number for each. Then list anything that looks unusual or risky, and say which parts you are not sure about."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Check a spreadsheet",
+        "text": "Here is my spreadsheet of [monthly expenses / sales]. Find the three biggest changes between months, explain what drove each one using only the data in the file, and suggest one chart that would show it best."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Compare options properly",
+        "text": "I am choosing between [option A], [option B] and [option C] for [goal]. Build a comparison table on price, limits, setup time and risks. Then recommend one for someone who [your constraint], and say what would change your answer."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Plan a multi-step project",
+        "text": "Turn this goal into a step by step plan: [goal]. I have [time] and [budget]. Give each step a deadline, the tools I need and one way to check it is done. Ask me up to three questions first if something is missing."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Debug code across files",
+        "text": "Here are the files from my project. When I [action], I get this error: [error]. Find the cause, show the smallest change that fixes it, and explain why it fixes it. Do not rewrite code that is not part of the problem."
+      },
+      {
+        "kind": "tip",
+        "text": "Ask Neon to say what it is unsure about. Google says the model is tuned to cut fabrication and shortcuts, but it can still be wrong, so check numbers and page references against the original file."
+      },
+      {
+        "kind": "heading",
+        "text": "Where Neon falls short"
+      },
+      {
+        "kind": "analysis",
+        "text": "Neon is not Google's top scorer. By Google's own description, larger and slower models still rank ahead of it on Artificial Analysis' index, and Carbon remains the pick for the hardest long projects. Free Gemini users are not listed among the people who can choose it, and in the API the highest thinking level costs more per task than the default. For a quick question, Hydrogen or Auto is faster and good enough."
+      }
+    ]
+  }
+}
