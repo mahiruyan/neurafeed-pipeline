@@ -5161,5 +5161,72 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-04T07:03:53.665Z",
+    "summary": "Overnight run (01:55 New York): queued Jensen Huang's Senate testimony as today's second Instagram carousel (p1) and the Amazon AI toy removals as a site-only article; no open links or requests; no Reel found that passes the filter.",
+    "considered": [
+      {
+        "story": "Jensen Huang admits affair under oath, says Nvidia board did not ask him to leave; Semafor says a director urged him to resign",
+        "source": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+        "decision": "queued",
+        "job_id": "2026-12-04-huang-senate-board-did-not-ask",
+        "priority": 1
+      },
+      {
+        "story": "Amazon removes most AI chatbot toys and requires seller pre-approval after safety tests",
+        "source": "https://www.kqed.org/news/12112320/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns",
+        "decision": "queued",
+        "job_id": "2026-12-04-amazon-pulls-ai-chatbot-toys",
+        "priority": 2,
+        "reason": "Site-only: strong story, but today's 2 Instagram carousel slots go to the Vineland lawsuit and the p1 Huang story."
+      },
+      {
+        "story": "Anthropic hits record share price, Bitcoin falls after NSA encryption warning",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-03-big-tech-nsa-upgrade-encryption-now, only a market angle."
+      },
+      {
+        "story": "Microsoft AI chief Suleyman calls Anthropic's model welfare policies dangerous",
+        "decision": "skipped",
+        "reason": "Old: his comments are from September 2026, the lead is a late rewrite."
+      },
+      {
+        "story": "OpenAI reaches deal to keep models on Grok Build",
+        "decision": "skipped",
+        "reason": "Could not confirm with two sources in this run; Grok Build rename already covered on 2026-12-01. Next run can revisit."
+      },
+      {
+        "story": "GTA 6 PC port developer reportedly arrested over alleged $600,000 Claude exploit",
+        "decision": "skipped",
+        "reason": "Crime accusation against a private individual from a single aggregator report; would need sensitive review and stronger sourcing."
+      },
+      {
+        "story": "Parents across 8 states sue Google over AI in schools",
+        "decision": "skipped",
+        "reason": "Instagram carousel cap reached; candidate for a site-only article in a later run."
+      },
+      {
+        "story": "Anthropic plans applied AI lab in India in early 2027",
+        "decision": "skipped",
+        "reason": "Insider company news; left for a later site-only slot."
+      },
+      {
+        "story": "Google MedGemma 2 and Gemini API mid-conversation instructions",
+        "decision": "skipped",
+        "reason": "Developer news with little US consumer interest; possible site-only later."
+      },
+      {
+        "story": "Man hooks up 1994 Jeep Cherokee to ChatGPT",
+        "decision": "covered",
+        "reason": "Already made as 2026-11-13-claude-jeep-cherokee-smog-reel."
+      },
+      {
+        "story": "Reel search",
+        "decision": "skipped",
+        "reason": "No X or company video in today's leads passed 'Which Reels travel' (Reddit leads are empty)."
+      }
+    ],
+    "requests": []
   }
 ]
