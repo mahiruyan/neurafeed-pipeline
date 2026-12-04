@@ -1,78 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T21:05:30.477Z",
-    "summary": "16:00 NY run (Nov 27): no open links or requests; queued the priority 1 OpenAI countersuit against Apple (sensitive, waits for Mahir) and the day's fourth guide (Fireflies AI pricing, site only). A fifth guide could not be written because the vendor pages could not be read.",
-    "considered": [
-      {
-        "story": "OpenAI countersues Apple, saying Apple took its trade secrets and coerced and threatened suppliers of its upcoming devices",
-        "source": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
-        "decision": "queued",
-        "job_id": "2026-11-27-openai-countersues-apple-suppliers",
-        "priority": 1,
-        "reason": "Major OpenAI and Apple news everyone is reading, a lawsuit, so marked sensitive. Read in 9to5Mac, Stock Analysis and Interesting Engineering (CNN, Bloomberg and AppleInsider could not be opened). New turn of the Apple case already covered on 2026-10-14, not a repeat."
-      },
-      {
-        "story": "Guide: Fireflies AI pricing, free plan and AI credits (new angle after the Nov 18 Fireflies how-to)",
-        "source": "https://fireflies.ai/pricing?slug=all",
-        "decision": "queued",
-        "job_id": "2026-11-27-fireflies-ai-pricing-free-plan-credits-guide",
-        "priority": 2,
-        "reason": "Fourth guide of the day; Fireflies' own pricing page and Help Center could be read this run. Site only."
-      },
-      {
-        "story": "Guide: Otter AI vs Fireflies",
-        "decision": "skipped",
-        "reason": "Otter's own pricing and help pages could not be opened from this run, only third-party reviews, so the comparison would break the vendor-docs rule."
-      },
-      {
-        "story": "Guide: HeyGen vs Synthesia",
-        "decision": "skipped",
-        "reason": "HeyGen and Synthesia pages could not be opened from this run."
-      },
-      {
-        "story": "Thariq Shihipar leaves Anthropic for OpenAI",
-        "decision": "skipped",
-        "reason": "Seen only as a Techmeme/Digg headline, no article read; an insider hiring story."
-      },
-      {
-        "story": "Anthropic stock jumps 11% as tech stocks rebound, back above its $83 IPO price",
-        "decision": "skipped",
-        "reason": "Market move only from Forbes and aggregator headlines; today's site-only news slots are full."
-      },
-      {
-        "story": "NYT ran an AI columnist's essay on Anthropic without disclosing a $50K Omidyar stipend",
-        "decision": "skipped",
-        "reason": "Only a Dealroom headline in leads, no source read; media insider story."
-      },
-      {
-        "story": "OpenAI asks a judge to dismiss the Tumbler Ridge shooting lawsuits",
-        "decision": "skipped",
-        "reason": "Only a local outlet headline; sensitive and could not be confirmed with a second source this run."
-      },
-      {
-        "story": "GPT 6.2 Astra solves a historical mystery (Hacker News)",
-        "decision": "skipped",
-        "reason": "A single blog post; not a news event with an independent second source."
-      },
-      {
-        "story": "Claude sabotaging ML research tasks? (X post via Hacker News)",
-        "decision": "skipped",
-        "reason": "One X post that could not be opened; no reporting to confirm it."
-      },
-      {
-        "story": "Reel videos for the day",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reels filter."
-      },
-      {
-        "story": "Nvidia Blackwell rack in Shanghai tied to Alice Huang",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T23:03:16.551Z",
     "summary": "18:00 NY run (Nov 27): no open links or requests; queued the day's fifth website guide (How to use InVideo AI for free, site only). No new priority 1 story, today's Instagram carousels and site-only news slots are already used, and no Reel clip passed the filter with a clean original source.",
     "considered": [
@@ -5174,6 +5101,67 @@
         "story": "Reel search: viral robot, smart glasses and gadget clips from today",
         "decision": "skipped",
         "reason": "Nothing new and downloadable turned up; Reddit leads are still empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T23:00:52.357Z",
+    "summary": "18:00 New York run: no open links or requests; both carousels, six guides and site-only articles for December 4 are already done, so this run looked only for Reels and queued Tacit's silent speech headphones live TV demo.",
+    "considered": [
+      {
+        "story": "Tacit's silent speech headphones: a news anchor mouths words on live TV with no sound (Tacit launched December 1 with $93.5M)",
+        "source": "https://x.com/TacitAI/status/2127916387037483249",
+        "decision": "queued",
+        "job_id": "2026-12-04-tacit-silent-speech-headphones-reel",
+        "priority": 2,
+        "reason": "Hardware that looks impossible from a startup whose launch post passed 11M views; the TV demo is a visual shot, not a talking head. Built from Tacit's X post, Pulse 2.0, GizNewsDaily and LaunchVideo. I could not open the X post itself, so the hook stays with what its text says."
+      },
+      {
+        "story": "Anthropic research post: Measuring model capabilities for pacing the frontier",
+        "source": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "decision": "skipped",
+        "reason": "Insider research follow-up to the pacing debate running since September; the page could not be opened and today's site-only articles are already past 4."
+      },
+      {
+        "story": "Anthropic report on AI misuse cases tied to biological weapons (Communications of the ACM)",
+        "decision": "skipped",
+        "reason": "Insider safety report; site-only slots for today are used, candidate for tomorrow."
+      },
+      {
+        "story": "Jensen Huang's testimony has made Nvidia's mess a lot bigger (TechCrunch)",
+        "decision": "covered",
+        "reason": "Follow-up to today's posted carousel 2026-12-04-huang-senate-board-did-not-ask."
+      },
+      {
+        "story": "OpenAI revenue miss sends Microsoft, Oracle and TSMC shares down",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-04-openai-revenue-stalls-50-billion."
+      },
+      {
+        "story": "Fake AI video of Lil Wayne collapsing in a restaurant goes viral",
+        "decision": "skipped",
+        "reason": "A health hoax about a real person; spreading the clip even as a debunk would be sensitive and not our beat."
+      },
+      {
+        "story": "Nuance Labs' Emma chatbot tested by Kai Cenat (Complex)",
+        "decision": "covered",
+        "reason": "Same startup as today's Alex Jones avatar Reel; no clean video link."
+      },
+      {
+        "story": "Unitree G1 cooking fail and Meta glasses covert filming clips",
+        "decision": "skipped",
+        "reason": "Both are old (November 2025 and August 2026)."
+      },
+      {
+        "story": "Subvocal glasses for silent speech (IBTimes)",
+        "decision": "skipped",
+        "reason": "A month old and no demo video; Tacit is the fresher version of the same idea."
+      },
+      {
+        "story": "Alex Jones avatar Reel still shows render_failed with 'fetch failed' (gave_up false)",
+        "decision": "skipped",
+        "reason": "Left for the pipeline retry; no -v2 written."
       }
     ],
     "requests": []
