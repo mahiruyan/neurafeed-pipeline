@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T13:15:12.756Z",
-    "summary": "08:00 NY run (Nov 27): no open links or requests; today's 2 Instagram carousels are already queued, so added one site-only article (Google's Workspace MCP rule for AI agents) and the day's first website guide (Udio vs Suno). No Reel video could be checked.",
-    "considered": [
-      {
-        "story": "Google requires AI agents to reach Workspace through its MCP servers from Feb 1, 2027; the Gmail server cannot send email",
-        "source": "https://developers.google.com/workspace/guides/configure-mcp-servers",
-        "decision": "queued",
-        "job_id": "2026-11-27-google-workspace-ai-agents-mcp-rule",
-        "priority": 2
-      },
-      {
-        "story": "Guide: Udio vs Suno (next readable line in guides/plan.md)",
-        "source": "https://help.suno.com/en/articles/13614785",
-        "decision": "queued",
-        "job_id": "2026-11-27-udio-vs-suno-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use ChatGPT Atlas (Tier 1 in guides/plan.md)",
-        "source": "https://help.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work",
-        "decision": "skipped",
-        "reason": "OpenAI shut the Atlas browser down on August 9, 2026, so a how-to would be wrong; the plan lines for Atlas and Atlas for Windows are out of date."
-      },
-      {
-        "story": "FDA clears DeepHealth's Mammo Risk AI for breast cancer risk from mammograms",
-        "decision": "skipped",
-        "reason": "Seen only in a newsletter roundup this run; no second source read, and the site-only slot went to the Workspace story."
-      },
-      {
-        "story": "Hugging Face launches a llama.cpp benchmark dashboard for AMD hardware",
-        "source": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-        "decision": "skipped",
-        "reason": "Developer niche with little US general interest."
-      },
-      {
-        "story": "AI made self-hosting fun again (Hacker News)",
-        "source": "https://janlukas.blog/posts/ai-self-hosting",
-        "decision": "skipped",
-        "reason": "Personal blog essay, not news."
-      },
-      {
-        "story": "Tracking diseases cured by AI (Hacker News)",
-        "source": "https://diseasescuredbyai.com/",
-        "decision": "skipped",
-        "reason": "A tracker site, no single news event or second source."
-      },
-      {
-        "story": "OpenAI cuts GPT-6.2 usage limits (Hacker News)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-26-chatgpt-gpt-6-2-billing-mistake-limits."
-      },
-      {
-        "story": "FCC authorizes SpaceX's 1 million Starmind satellites",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-spacex-fcc-million-satellites."
-      },
-      {
-        "story": "Robot carrying Elon Musk's luggage (viral clip)",
-        "decision": "skipped",
-        "reason": "Outlets still disagree on whether the clip is real or AI-made, so we cannot say truthfully what it shows."
-      },
-      {
-        "story": "Morphing NTNU drone squeezes through a 15 cm gap (IEEE Spectrum Video Friday)",
-        "source": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-        "decision": "skipped",
-        "reason": "Lab clip from Nov 20 with no X post to download from; would likely need YouTube, which fails to render."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T15:04:14.333Z",
     "summary": "10:00 NY run (Nov 27): no open links or requests; both Instagram carousels and all 4 site-only news slots for today are already used and no priority 1 story broke, so queued only the day's second website guide (NotebookLM prompts). No Reel video could be checked.",
     "considered": [
@@ -5214,6 +5138,55 @@
         "story": "Reel search: viral AI robot, gadget and AI video clips",
         "decision": "skipped",
         "reason": "Everything found was either already made (Futurist robot in New York, China's robot soldier) or old (Optimus running clip from December 2025, robot kicking clips from July, an AI woman clip from 2024)."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T15:01:37.567Z",
+    "summary": "10:00 New York run: no open links or requests; queued the second website guide of December 4 (how to use auto browse in Chrome). Today's 2 Instagram carousel slots and 4 site-only news slots were already used, and no new Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: How to use auto browse in Chrome (Google's help page now lists Google AI Plus as well as Pro and Ultra)",
+        "source": "https://support.google.com/chrome/answer/16821166?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-04-chrome-auto-browse-how-to-guide",
+        "priority": 2
+      },
+      {
+        "story": "OpenAI revenue miss sends Nasdaq futures, Kospi and AI stocks down (WSJ, CNBC, Reuters, Bloomberg)",
+        "decision": "covered",
+        "reason": "Same story as the site-only job 2026-12-04-openai-revenue-stalls-50-billion; today's 2 carousel slots are used and there is no video for a Reel. Mahir can send a request to move it to Instagram."
+      },
+      {
+        "story": "Anthropic to join the Nasdaq 100 (Reuters)",
+        "decision": "skipped",
+        "reason": "Index news mostly investors follow, and today's 4 site-only news slots are full."
+      },
+      {
+        "story": "Bitcoin hits a two-year low over AI encryption fears (BBC)",
+        "decision": "skipped",
+        "reason": "Follows the encryption warning already posted as 2026-12-03-big-tech-nsa-upgrade-encryption-now; no slot left today."
+      },
+      {
+        "story": "Law firm leaves a Claude prompt in a warning against AI use (RollOnFriday)",
+        "decision": "skipped",
+        "reason": "Funny, but only one small UK outlet reported it and no second source was found."
+      },
+      {
+        "story": "Bill Gates warns Congress AI will erase many jobs (Yahoo Finance)",
+        "decision": "skipped",
+        "reason": "Good jobs story but both carousel slots for today are used; worth a look tomorrow if it is still fresh."
+      },
+      {
+        "story": "Humanoid robot dances and takes selfies with New Yorkers (Euronews, AFP)",
+        "decision": "covered",
+        "reason": "Same Futurist robot as the Reel 2026-12-04-futurist-robot-fifth-avenue-reel."
+      },
+      {
+        "story": "Reel search: viral AI glasses, robot and gadget clips",
+        "decision": "skipped",
+        "reason": "Nothing new found: results were the New York robot (already made), older smart glasses chess clips and YouTube-only roundups that cannot be downloaded."
       }
     ],
     "requests": []
