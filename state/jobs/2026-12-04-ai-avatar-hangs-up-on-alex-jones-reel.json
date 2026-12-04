@@ -30,18 +30,32 @@
       "status": "render_failed",
       "at": "2026-12-04T21:06:56.987Z",
       "by": "system"
+    },
+    {
+      "status": "rendered",
+      "at": "2026-12-04T23:03:00.275Z",
+      "by": "system"
+    },
+    {
+      "status": "approved",
+      "at": "2026-12-04T23:03:00.275Z",
+      "by": "auto: reel with credited source"
     }
   ],
-  "status": "render_failed",
+  "status": "approved",
   "files": [
     "out/2026-12-04-ai-avatar-hangs-up-on-alex-jones-reel/reel.mp4"
   ],
   "image_errors": [
     "layout framed, source 1280x720, 150s"
   ],
-  "updated_at": "2026-12-04T21:06:56.987Z",
+  "updated_at": "2026-12-04T23:03:01.801Z",
   "by": "auto: reel with credited source",
   "error": "fetch failed",
   "render_attempts": 1,
-  "gave_up": false
+  "gave_up": false,
+  "tg_messages": [
+    5109,
+    5110
+  ]
 }
