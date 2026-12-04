@@ -1,147 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T15:04:14.333Z",
-    "summary": "10:00 NY run (Nov 27): no open links or requests; both Instagram carousels and all 4 site-only news slots for today are already used and no priority 1 story broke, so queued only the day's second website guide (NotebookLM prompts). No Reel video could be checked.",
-    "considered": [
-      {
-        "story": "Guide: NotebookLM prompts for notes and study guides (Tier 3 in guides/plan.md)",
-        "source": "https://support.google.com/gemininotebook/answer/16179559?hl=en",
-        "decision": "queued",
-        "job_id": "2026-11-27-notebooklm-prompts-notes-study-guides",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use Sora (Tier 1 in guides/plan.md)",
-        "decision": "skipped",
-        "reason": "Could not confirm from OpenAI's own help pages that the Sora app is still offered as described, so a how-to could be wrong; took the next line."
-      },
-      {
-        "story": "Switzerland says five cyberattacks on power, water and telecom firms used AI agents",
-        "source": "https://www.globalbankingandfinance.com/ai-agents-used-five-cyber-attacks-switzerland-government/",
-        "decision": "skipped",
-        "reason": "Seen only in a digest with one secondary source; today's site-only cap of 4 is already reached."
-      },
-      {
-        "story": "Kansas City council rejects a 20-story vertical AI data center tower (NYT)",
-        "source": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
-        "decision": "skipped",
-        "reason": "Local story with no second source read; Instagram carousels and site-only slots for today are full."
-      },
-      {
-        "story": "Bank of England puts hyperscaler AI exposure at about $4 trillion",
-        "source": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/",
-        "decision": "skipped",
-        "reason": "Finance insider story, only an aggregator read; site-only cap reached."
-      },
-      {
-        "story": "German consumer group sues OpenAI over ChatGPT cancellation and price terms",
-        "source": "https://pasqualepillitteri.it/en/news/36841/openai-sued-in-germany-over-chatgpt-cancellation-and-price",
-        "decision": "skipped",
-        "reason": "Filed Nov 23, one blog source, low US interest."
-      },
-      {
-        "story": "OS-Omni benchmark: top agents do well on Linux but collapse on iOS tasks",
-        "source": "https://huggingface.co/papers/2611.34232",
-        "decision": "skipped",
-        "reason": "Research benchmark mostly insiders follow; site-only cap reached."
-      },
-      {
-        "story": "Black Friday AI subscription deals (Google plans discounted, ChatGPT and Claude full price)",
-        "decision": "skipped",
-        "reason": "Only deal blogs found, no official price pages read; not a news event."
-      },
-      {
-        "story": "California sues OpenAI as a public nuisance",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-16-california-sues-openai-rogue-agents."
-      },
-      {
-        "story": "Nvidia halts AI server shipments to four Southeast Asian countries",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-26-nvidia-halts-servers-southeast-asia."
-      },
-      {
-        "story": "Anthropic: Claude migrated the Messages API from Python to Rust",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-anthropic-claude-rewrote-api-rust."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-27T17:01:22.717Z",
-    "summary": "12:00 NY run (Nov 27): no open links or requests, no priority 1 story found, both Instagram carousels and all 4 site-only news slots already used; the day's third guide could not be written because ChatPDF's and OpenAI's own pages could not be opened in this run, so nothing was queued.",
-    "considered": [
-      {
-        "story": "Guide: How to use ChatPDF for free (next Tool library line in guides/plan.md)",
-        "source": "https://www.chatpdf.com/",
-        "decision": "skipped",
-        "reason": "ChatPDF's own site, pricing and FAQ pages could not be opened from this run, and third-party reviews disagree on the free limits, so a guide could be wrong; left for the next run."
-      },
-      {
-        "story": "Guide: How to use ChatGPT Atlas (Tier 1 in guides/plan.md)",
-        "source": "https://help.openai.com/en/articles/12591856-chatgpt-atlas-release-notes",
-        "decision": "skipped",
-        "reason": "OpenAI's Atlas pages and help center could not be opened from this run, so no vendor facts to write from."
-      },
-      {
-        "story": "Early testers show Claude Opus 5.6 animations (X posts via Google News)",
-        "source": "https://kie.ai/blog/what-is-claude-opus-5-6",
-        "decision": "skipped",
-        "reason": "No Anthropic announcement found; only speculation about an unreleased model, so nothing to report as fact."
-      },
-      {
-        "story": "AI agents now control part of DeepMind's compute for Gemini experiments",
-        "source": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-        "decision": "skipped",
-        "reason": "Insider research story, one source, and today's 4 site-only slots are already used."
-      },
-      {
-        "story": "FDA clears DeepHealth Mammo Risk, an AI tool predicting breast cancer risk from mammograms",
-        "decision": "skipped",
-        "reason": "Seen only in a digest; health story with no second source read and site-only cap reached."
-      },
-      {
-        "story": "WSJ: effective altruists who pledged 10% of income are now AI billionaires (Anthropic staff stock)",
-        "source": "https://www.wsj.com/",
-        "decision": "skipped",
-        "reason": "Money story that could fit Instagram, but both carousels for today are queued and the WSJ article could not be read; worth a look tomorrow if still fresh."
-      },
-      {
-        "story": "Hugging Face llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "source": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-        "decision": "skipped",
-        "reason": "Developer-only news, site-only cap reached."
-      },
-      {
-        "story": "Reel videos for the day",
-        "decision": "skipped",
-        "reason": "Leads have no Reddit items and X posts could not be opened from this run, so no clip could be checked against the Reels filter."
-      },
-      {
-        "story": "FCC authorizes SpaceX to deploy 1 million AI data center satellites",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-spacex-fcc-million-satellites."
-      },
-      {
-        "story": "Google requires AI agents to use Workspace MCP servers",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-google-workspace-ai-agents-mcp-rule."
-      },
-      {
-        "story": "OpenAI cuts GPT-6.2 usage limits",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-26-chatgpt-gpt-6-2-billing-mistake-limits."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T19:06:31.461Z",
     "summary": "14:00 NY run (Nov 27): no open links or requests; queued the priority 1 Bloomberg scoop on a Nvidia Blackwell rack at Alice Huang-linked Shanghai site (sensitive, waits for Mahir) and the day's third guide (QuillBot vs Grammarly, site only). No Reel clip passed the filter.",
     "considered": [
@@ -5187,6 +5045,83 @@
         "story": "Reel search: viral AI glasses, robot and gadget clips",
         "decision": "skipped",
         "reason": "Nothing new found: results were the New York robot (already made), older smart glasses chess clips and YouTube-only roundups that cannot be downloaded."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T17:07:08.868Z",
+    "summary": "Midday run: no open links or requests; the day already has 2 carousels and 4 site-only articles, so queued 1 website guide (Gemini Live) and found no Reel video that could be downloaded from here.",
+    "considered": [
+      {
+        "story": "Gemini Live upgraded to Gemini 4 Live (guide: how to use Gemini Live)",
+        "source": "https://support.google.com/gemini/answer/15274899?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-04-how-to-use-gemini-live-guide",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic set to join the Nasdaq-100 at the annual reshuffle (Bloomberg, J.P. Morgan estimate)",
+        "source": "https://stockanalysis.com/news/anthropic-nasdaq-100-funds-december-21/",
+        "decision": "skipped",
+        "reason": "Expected since mid-November and not official until Nasdaq announces on December 11; today's 2 carousels and 4 site-only articles are already used, so it is better covered on the official announcement."
+      },
+      {
+        "story": "OpenAI revenue stalls near $50 billion, tech stocks fall",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-openai-revenue-stalls-50-billion."
+      },
+      {
+        "story": "DoorDash says hackers used AI tools",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-doordash-hackers-used-ai-tools."
+      },
+      {
+        "story": "Futurist humanoid robot on Fifth Avenue",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-04-futurist-robot-fifth-avenue-reel."
+      },
+      {
+        "story": "Warren walks away from Huang handshake (Reel render failed: X post has no downloadable video)",
+        "source": "https://x.com/thehill/status/2128591603413786842",
+        "decision": "skipped",
+        "reason": "Looked for another downloadable copy of the clip for a -v2; only a Benzinga Dailymotion upload of unclear content turned up, so no fix was queued."
+      },
+      {
+        "story": "Living rat neurons play blackjack at AWS re:Invent (The Biological Computing Co.)",
+        "source": "https://www.theneuron.ai/news/living-brain-cells-helped-play-blackjack-at-aws-reinvent-robots-could-be-next/",
+        "decision": "skipped",
+        "reason": "Strong Reel idea but the only video is on YouTube, which our servers cannot download, and no X copy was found."
+      },
+      {
+        "story": "BrainLLM EEG thought decoding demo",
+        "source": "https://x.com/rahulchhabra07/status/2128574039757365249",
+        "decision": "skipped",
+        "reason": "Could not open the X post to check what the video shows, and no news coverage confirms it."
+      },
+      {
+        "story": "Google MedGemma 2 open health model",
+        "source": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+        "decision": "skipped",
+        "reason": "Developer model news for insiders, and today's site-only slots are full."
+      },
+      {
+        "story": "DeepSeek may limit open-source releases over safety",
+        "source": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+        "decision": "skipped",
+        "reason": "Insider news and today's site-only slots are full."
+      },
+      {
+        "story": "Meta revives phone and watch plans after Muse Charm demand",
+        "source": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",
+        "decision": "skipped",
+        "reason": "Single-outlet report of plans, and today's carousel and site-only slots are full."
+      },
+      {
+        "story": "Mistral Crashtral crash physics model",
+        "source": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "decision": "skipped",
+        "reason": "Niche model news; no consumer angle."
       }
     ],
     "requests": []
