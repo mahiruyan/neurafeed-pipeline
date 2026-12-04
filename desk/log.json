@@ -1,52 +1,5 @@
 [
   {
-    "run_at": "2026-11-27T02:54:23.409Z",
-    "summary": "22:00 NY run (Nov 26, Thanksgiving): no open links or requests and nothing queued. Today already has 3 Instagram carousels (one under the priority 1 exception), 4 site-only news articles and 6 guides, the last posting window closes at 22:00, and no new priority 1 story surfaced.",
-    "considered": [
-      {
-        "story": "California sues OpenAI as a public nuisance (Mashable via RSS)",
-        "decision": "covered",
-        "reason": "Same Nov 16 lawsuit, already queued as 2026-11-16-california-sues-openai-rogue-agents."
-      },
-      {
-        "story": "Early testers showcase Claude Opus 5.6 animations (X via Google News)",
-        "decision": "skipped",
-        "reason": "No Anthropic announcement found; search shows only speculation pages about a routing signal, so there is no real launch to report."
-      },
-      {
-        "story": "They pledged to give away 10% of their income, now they are AI billionaires (WSJ)",
-        "decision": "skipped",
-        "reason": "WSJ is paywalled here and the Anthropic giving pledge angle was already covered on Oct 14; candidate for Nov 27 if a readable second source appears."
-      },
-      {
-        "story": "FCC authorizes SpaceX to deploy 1 million satellites for AI data centers in space (WBTV)",
-        "decision": "skipped",
-        "reason": "Not opened this run; today's carousel and site-only slots are full. Candidate for Nov 27 if Reuters or AP confirm."
-      },
-      {
-        "story": "AI agents now control part of DeepMind's compute for Gemini experiments (The Decoder, Hacker News)",
-        "decision": "skipped",
-        "reason": "Insider research story and today's site-only slots are full."
-      },
-      {
-        "story": "SoftBank default risk hits a four-year high over debt-funded AI bets (economy.ac)",
-        "decision": "skipped",
-        "reason": "Single small outlet; could be a money carousel on Nov 27 if Bloomberg or Reuters confirm."
-      },
-      {
-        "story": "Character.AI plans to auction user chats; 42 state AGs object (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Still held for the Nov 27 morning runs as a scandal carousel, before the Dec 1 auction."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are still empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-27T04:56:43.377Z",
     "summary": "Midnight NY run (Nov 26 to 27): no open links or requests; queued the Character.AI chat auction story as a sensitive carousel for the Nov 27 morning windows (needs Mahir's approval).",
     "considered": [
@@ -5144,6 +5097,63 @@
         "source": "https://finance.yahoo.com/",
         "decision": "skipped",
         "reason": "Jobs story worth a carousel, but the day's carousel cap is reached; candidate for December 4 if still fresh."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-04T02:54:44.317Z",
+    "summary": "21:53 New York run: no open links or requests (the four October links are already in inbox/skipped.json). Nothing queued: December 3 is full (3 Instagram carousels, 6 site-only articles, 6 of 6 guides), the last posting window closes at 22:00, and no new priority 1 story appeared since the 20:16 run.",
+    "considered": [
+      {
+        "story": "Vineland, NJ families sue Microsoft over 24/7 data center noise",
+        "source": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-center",
+        "decision": "skipped",
+        "reason": "Good lawsuit story with two sources, but December 3 is past its carousel cap and the window closes in minutes; left for the first December 4 run."
+      },
+      {
+        "story": "Big Tech and NSA urge an immediate post-quantum encryption upgrade over AI fears",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-03-big-tech-nsa-upgrade-encryption-now."
+      },
+      {
+        "story": "OpenAI struggles to close a $20 billion round",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-03-openai-struggles-20-billion-round."
+      },
+      {
+        "story": "Meta limits reach of unlabeled AI content on Instagram and Facebook",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-03-instagram-unlabeled-ai-recommendations."
+      },
+      {
+        "story": "Autonomous AI attacker targets Perplexity",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-03-perplexity-blocks-autonomous-ai-attacker."
+      },
+      {
+        "story": "Anthropic to open an applied frontier AI lab in India in early 2027",
+        "source": "https://aienews.org/digest/2026-12-03/",
+        "decision": "skipped",
+        "reason": "Insider company news and the site-only cap for December 3 is already used; candidate for a December 4 site-only article."
+      },
+      {
+        "story": "Mistral launches Crashtral, a model for car crash simulation",
+        "source": "https://aienews.org/digest/2026-12-03/",
+        "decision": "skipped",
+        "reason": "Niche industry model news; site-only cap for the day is full."
+      },
+      {
+        "story": "Character.AI reaches a deal to sell what is left of its business",
+        "source": "https://aienews.org/digest/2026-12-03/",
+        "decision": "skipped",
+        "reason": "Not verified with two sources in this run and the day is full; worth checking in the next run."
+      },
+      {
+        "story": "Flock to cut 28% of its workforce amid AI surveillance backlash",
+        "source": "https://aienews.org/digest/2026-12-03/",
+        "decision": "skipped",
+        "reason": "Layoff story fits the carousel mix, but the carousel cap for December 3 is used; check freshness in the next run."
       }
     ],
     "requests": []
