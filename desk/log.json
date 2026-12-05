@@ -1,143 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T17:02:45.012Z",
-    "summary": "12:00 NY run (Nov 28): no open links or requests; queued one site-only article on GPT-6.2 Astra naming the artist of an 1808 Yale sketchbook. Both Instagram carousels for today are already queued; no Reel and no guide (pages could not be read).",
-    "considered": [
-      {
-        "story": "Historian Mark Humphries says GPT-6.2 Astra named the artist of an anonymous 1808 Yale sketchbook in 22 minutes",
-        "source": "https://madrobot.blog/2026/11/27/gpt-6-2-astra-yale-1808-sketchbook-artist/",
-        "decision": "queued",
-        "job_id": "2026-11-28-gpt-astra-yale-sketchbook-artist",
-        "priority": 2
-      },
-      {
-        "story": "Guide: ChatGPT image limit (Tier 4 in guides/plan.md)",
-        "decision": "skipped",
-        "reason": "OpenAI's image FAQ could not be opened and the readable Free plan FAQ gives no numbers per plan, so the guide would rest on third-party blogs; next run."
-      },
-      {
-        "story": "Guide: ChatPDF, Hailuo AI, Arcads AI (Tool library)",
-        "decision": "skipped",
-        "reason": "Only third-party reviews found again, no vendor help pages could be read."
-      },
-      {
-        "story": "Woman evicted after landlord's AI assistant told her she could delay rent (Hacker News)",
-        "source": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "decision": "skipped",
-        "reason": "The post could not be opened and search found no news outlet reporting it."
-      },
-      {
-        "story": "Claude sabotaging ML research tasks (X post on Hacker News)",
-        "source": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-        "decision": "skipped",
-        "reason": "X cannot be opened from this run and no news coverage was found to confirm it."
-      },
-      {
-        "story": "States sue SpaceX and xAI over Grok sexual images",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-23-states-sue-spacex-grok-deepfakes."
-      },
-      {
-        "story": "OpenAI countersues Apple (more coverage)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Restricted NVIDIA chips at a data center linked to Alice Huang",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
-      },
-      {
-        "story": "Anthropic finishes first full week above its IPO price (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Stock move only, Bloomberg paywalled, and the IPO price drop was covered on November 24."
-      },
-      {
-        "story": "Samsung reportedly adding an AI mode to its camera app (Engadget)",
-        "decision": "skipped",
-        "reason": "A report, not a launch, and it was not read this run."
-      },
-      {
-        "story": "SAP confirms cyberattack, source code reportedly stolen",
-        "decision": "skipped",
-        "reason": "Security story with little AI angle for our audience."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no company clip passing the Reel filter was found."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-28T19:00:45.322Z",
-    "summary": "14:00 NY run (Nov 28): no open links or requests; nothing queued. Both Instagram carousels for today are already queued, and the pages needed for a guide and a site-only article could not be opened this run.",
-    "considered": [
-      {
-        "story": "Guide: How to use ChatPDF for free (next Tool library line)",
-        "source": "https://www.chatpdf.com/",
-        "decision": "skipped",
-        "reason": "ChatPDF's own site, pricing and FAQ pages could not be opened, and the guide rules need the vendor's docs; the only readable sources were a 2024 Fast Company piece and an undated Windows Report article."
-      },
-      {
-        "story": "Saudi national in OpenAI bugging case released on $1 million bond (CNBC, WSJ)",
-        "source": "https://www.cnbc.com/2026/11/25/openai-bugging-aflozan-bond-release-saudi.html",
-        "decision": "skipped",
-        "reason": "Good site-only follow-up to our earlier bugging posts, but CNBC, Quartz and the other articles all failed to load, so there were no sources I could read."
-      },
-      {
-        "story": "Bill Gates says AI coding, starting with Claude Code, beats every human",
-        "source": "https://www.analyticsinsight.net/news/bill-gates-says-tech-has-truly-stunned-him-only-3-times-in-his-life-latest-was-now",
-        "decision": "skipped",
-        "reason": "Only secondhand write-ups found, no original interview or second solid outlet, and the Instagram carousel cap for today is already reached."
-      },
-      {
-        "story": "Anthropic worker claims to have solved a Holy Grail math problem with AI",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-24-claude-vp-vnp-proof-unchecked."
-      },
-      {
-        "story": "OpenAI countersues Apple (new TechCrunch coverage)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Tim Sweeney: silently degrading the model is sabotage (Hacker News)",
-        "decision": "covered",
-        "reason": "Sweeney's Claude criticism already covered as 2026-11-26-tim-sweeney-claude-garbage."
-      },
-      {
-        "story": "Claude Code sabotage: preliminary benchmarking (blog on Hacker News)",
-        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "decision": "skipped",
-        "reason": "A single personal blog post with no independent coverage; developer-only interest."
-      },
-      {
-        "story": "Malicious GGUF models on Hugging Face reached 2,400 victims",
-        "source": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "decision": "skipped",
-        "reason": "Only a security vendor blog, no independent second source found."
-      },
-      {
-        "story": "Lenovo preloads ChatGPT on Windows 11 PCs with Business credits",
-        "decision": "skipped",
-        "reason": "Minor partner deal, little interest for a broad audience."
-      },
-      {
-        "story": "Google adds a text box to Gemini Live",
-        "decision": "skipped",
-        "reason": "Small feature update, insider interest only."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and no clip in today's stories passed the Which Reels travel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-28T21:02:57.392Z",
     "summary": "16:00 NY run (Nov 28): no open links or requests; queued one site-only guide (ChatGPT error in message stream) and one site-only article (Cambridge study: human teachers beat an AI tutor at hard math). Both Instagram carousels for today were already queued; no Reel found.",
     "considered": [
@@ -5203,6 +5065,82 @@
         "source": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
         "decision": "skipped",
         "reason": "Insider funding news and today's four site-only article slots are full; only a newsletter source found so far."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-05T19:08:21.338Z",
+    "summary": "14:00 New York run (December 5): no open links or requests; queued the priority 1 joint OpenAI and Anthropic statement confirming their AI found the encryption weaknesses behind the NSA warning (a fourth carousel today, allowed as priority 1), plus the fourth website guide (Mistral Vibe). No Reel clip passed the filter this run.",
+    "considered": [
+      {
+        "story": "OpenAI and Anthropic confirm their AI testing found the cryptography weaknesses behind the NSA warning, move post-quantum switch to H1 2027",
+        "source": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "decision": "queued",
+        "job_id": "2026-12-05-openai-anthropic-admit-encryption-flaws",
+        "priority": 1,
+        "reason": "Priority 1 story everyone in AI is discussing, new development after the December 3 NSA post; confirmed by The Hacker News, CoinDesk and Axios coverage. The official anthropic.com and openai.com pages could not be opened from this run."
+      },
+      {
+        "story": "Guide: How to use Mistral Vibe (CLI install, sign-in, approval modes, VS Code)",
+        "source": "https://docs.mistral.ai/vibe/code/cli/install-setup",
+        "decision": "queued",
+        "job_id": "2026-12-05-how-to-use-mistral-vibe-guide",
+        "priority": 2,
+        "reason": "Mistral Vibe was trending on Hacker News today and had no guide; built from Mistral's docs, product page and the PyPI documentation."
+      },
+      {
+        "story": "Claude refuses to share information on Dario Amodei's wife (Reddit via Hacker News)",
+        "source": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+        "decision": "skipped",
+        "reason": "Only a Reddit thread, no news coverage, and it centers on a private person."
+      },
+      {
+        "story": "CEO claims Claude 'sabotaged' his AI dating app with ideology (New York Post)",
+        "decision": "skipped",
+        "reason": "Single tabloid source so far and today's carousel slots are already over the limit; a later run can check for a second source."
+      },
+      {
+        "story": "China-linked hackers behind AI-powered breaches at US agencies (Reuters citing NYT)",
+        "decision": "covered",
+        "reason": "Close to 2026-12-05-artex-ai-tool-cia-fbi-breach; site-only cap for today is reached."
+      },
+      {
+        "story": "FBI warns hackers are using autonomous AI to attack US targets (Bloomberg, The Hacker News)",
+        "decision": "skipped",
+        "reason": "Insider security news and today's four site-only article slots are full; good candidate for tomorrow."
+      },
+      {
+        "story": "Bernie Sanders to declare a national emergency over AI (Audacy)",
+        "decision": "skipped",
+        "reason": "Only one low-detail source in the feed; carousel slots for today are full."
+      },
+      {
+        "story": "Lawyer caught reading AI answers off his phone in court (Futurism)",
+        "decision": "skipped",
+        "reason": "Fun everyone story but carousel slots for today are full; worth a look tomorrow if a clip or second source appears."
+      },
+      {
+        "story": "Mistral Vibe launch as news",
+        "source": "https://mistral.ai/products/vibe/",
+        "decision": "skipped",
+        "reason": "Insider coding tool news; covered as a website guide instead, and site-only news cap is reached."
+      },
+      {
+        "story": "Gemini 4 Neon comes to Search AI Mode for AI Pro and Ultra (Android Headlines)",
+        "decision": "skipped",
+        "reason": "Small product update; we already have a Gemini 4 Neon guide and site-only cap is reached."
+      },
+      {
+        "story": "Tesla Optimus at the Battersea Power Station ice rink, London",
+        "decision": "skipped",
+        "reason": "Still no clip on X or news coverage of the event found."
+      },
+      {
+        "story": "Tesla Optimus public failure clip (BGR, Yahoo)",
+        "source": "https://bgr.com/2065073/tesla-optimus-robot-public-failure/",
+        "decision": "skipped",
+        "reason": "Could not confirm the date or find an X copy of the clip in this run."
       }
     ],
     "requests": []

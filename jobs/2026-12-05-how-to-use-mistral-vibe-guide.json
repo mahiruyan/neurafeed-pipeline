@@ -1,0 +1,212 @@
+{
+  "id": "2026-12-05-how-to-use-mistral-vibe-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-05T19:25:00Z",
+  "story_time": "2026-12-05T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Mistral docs: Vibe CLI install and setup",
+      "url": "https://docs.mistral.ai/vibe/code/cli/install-setup"
+    },
+    {
+      "name": "Mistral docs: Vibe VS Code extension",
+      "url": "https://docs.mistral.ai/vibe/code/vs-code-extension"
+    },
+    {
+      "name": "Mistral Vibe product page",
+      "url": "https://mistral.ai/products/vibe/code/"
+    },
+    {
+      "name": "PyPI: mistral-vibe",
+      "url": "https://pypi.org/project/mistral-vibe/2.15.0/"
+    }
+  ],
+  "caption": "Mistral Vibe is a coding agent that runs in your terminal: it reads your project, edits files and runs commands from plain English prompts.\nIt installs with one command, and it has a plan mode that only reads your code. The full setup guide is on neurafeedai.com.\n\nWould you let an AI agent edit your code without asking first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Mistral docs · Photo: Mistral AI",
+  "threads_text": "Mistral Vibe is a coding agent for your terminal: one install command, then you type what you want changed and it reads, edits and runs things in your project. It even has a read-only plan mode. Would you let an agent edit your code without asking first?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Mistral Vibe*, the coding agent in your terminal",
+      "image": {
+        "url": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Solution-Vibe.jpg",
+        "credit": "Mistral AI",
+        "fallback_urls": [
+          "https://mistral.ai/_astro/Hero%20-%20Vibe_YsRP9.webp?dpl=6b044261a8ba1bf79a6faf36",
+          "https://mistral.ai/_astro/Thumbnail-Solution-Vibe_158SiU.webp?dpl=6b044261a8ba1bf79a6faf36"
+        ]
+      }
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Install it with *one line*",
+      "paras": [
+        "On macOS or Linux, paste this in your terminal. It sets up uv if needed and adds the vibe command."
+      ],
+      "prompt": "curl -LsSf https://mistral.ai/vibe/install.sh | bash"
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Start it in your *project*",
+      "paras": [
+        "Run it from the project root. The first launch asks you to sign in or paste an API key.",
+        "Then type what you want, like this."
+      ],
+      "prompt": "vibe \"Refactor the main function in cli/main.py to be more modular.\""
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to the AI coding tools people are switching to right now."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Mistral Vibe: install the CLI, sign in and run your first prompt",
+    "dek": "Mistral Vibe is a coding agent you run in a terminal or in VS Code. Here is how to install it, connect an account or API key, choose how much it may do on its own, and where it falls short.",
+    "summary": "Mistral Vibe is Mistral AI's coding agent that explores, edits and runs commands in a project from plain language prompts. This guide covers installing the CLI, signing in, the four approval modes, useful shortcuts, the VS Code extension and the limits to know.",
+    "seo_title": "How to use Mistral Vibe: install, setup and first prompts",
+    "seo_description": "How to use Mistral Vibe: install the CLI on Mac, Linux or Windows, sign in or add an API key, pick a safe approval mode and run your first coding prompts.",
+    "answer_summary": "Install Mistral Vibe with curl -LsSf https://mistral.ai/vibe/install.sh | bash on macOS or Linux, or with uv on Windows, then run vibe in your project folder. The first launch asks you to sign in with a Mistral account or paste an API key, and after that you type what you want changed.",
+    "tags": [
+      "Mistral",
+      "Mistral Vibe",
+      "Coding agents",
+      "Guides"
+    ],
+    "hero_alt": "Mistral Vibe promotional image from Mistral AI.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Mistral Vibe is a coding agent from the French company Mistral AI. You run it in a terminal from your project folder, describe what you want in plain English, and it reads files, edits them and runs commands across the repository. Mistral's product page lists multi-file work, references to files and shell commands, agent skills, connectors for GitHub, GitLab and Jira, and extensions for VS Code, JetBrains and Zed.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Access comes through Mistral's Pro or Team plans, or with an API key from Mistral Studio, according to the product page. The setup docs add that usage and rate limits depend on your plan and pay-as-you-go settings, and that the same API key works in Free mode, on a paid plan or with pay-as-you-go turned on. Mistral does not list prices on these pages, so check your account before heavy use.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to install Mistral Vibe"
+      },
+      {
+        "kind": "step",
+        "title": "1. Check your system",
+        "text": "macOS and Linux are the main supported platforms, and Windows is supported too. For a manual install you need Python 3.12 or later, but the uv tool can download it for you."
+      },
+      {
+        "kind": "step",
+        "title": "2. Run the installer on macOS or Linux",
+        "text": "Paste the one-line installer below into your terminal. It installs uv if needed, installs Mistral Vibe and makes the vibe and vibe-acp commands available, as long as your PATH is set up."
+      },
+      {
+        "kind": "prompt",
+        "title": "Install command for macOS and Linux",
+        "text": "curl -LsSf https://mistral.ai/vibe/install.sh | bash"
+      },
+      {
+        "kind": "step",
+        "title": "3. Or install it with uv (Windows and manual installs)",
+        "text": "On Windows, install uv first with the PowerShell command from Mistral's docs, then install Vibe with uv. The same uv command works on Mac and Linux if you prefer to skip the script."
+      },
+      {
+        "kind": "prompt",
+        "title": "Install command with uv",
+        "text": "uv tool install --python 3.14 mistral-vibe"
+      },
+      {
+        "kind": "step",
+        "title": "4. Check that it worked",
+        "text": "Run vibe --version. If it prints a version number, the install is done."
+      },
+      {
+        "kind": "heading",
+        "text": "Sign in and run your first prompt"
+      },
+      {
+        "kind": "step",
+        "title": "5. Start Vibe in your project",
+        "text": "Open a terminal in the root folder of your project and type vibe. On the first launch a setup wizard asks you to sign in with your Mistral account in the browser or to paste an API key. You can create a key in Le Chat under Code, then Vibe CLI. The key is stored in your system keyring, or in ~/.vibe/.env if there is no keyring. You can also set MISTRAL_API_KEY in your shell instead. To run the wizard again later, use vibe --setup."
+      },
+      {
+        "kind": "step",
+        "title": "6. Ask for a change",
+        "text": "Type a request in the input box, or pass it straight on the command line. Point Vibe at a file by typing @ and the path, and run a plain shell command without the agent by starting the line with an exclamation mark."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: a first refactor",
+        "text": "vibe \"Refactor the main function in cli/main.py to be more modular.\""
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: read a file before changing anything",
+        "text": "Read the file @src/[your file] and explain what it does, then list three changes you would make and why. Do not edit anything yet."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: a capped, scripted run",
+        "text": "vibe --prompt \"Analyze the codebase\" --max-turns 5 --max-price 1.0 --max-tokens 50000 --output json"
+      },
+      {
+        "kind": "tip",
+        "text": "The scripted run in Prompt 3 is useful when you want a report without babysitting the agent: the flags cap the number of turns, the spend and the tokens before it stops."
+      },
+      {
+        "kind": "heading",
+        "text": "Choose how much Vibe may do on its own"
+      },
+      {
+        "kind": "fact",
+        "text": "Vibe has four agent modes, according to its documentation on PyPI. Default asks before each tool runs. Plan is read-only and only auto-approves safe tools such as grep and read. Accept-edits auto-approves file writes and edits but still asks before other tools. Auto-approve approves every tool call, and the docs tell you to use it with caution. You pick one with a flag such as vibe --agent plan, set default_agent in the config file, or cycle through them with Shift+Tab.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Start a new project in plan mode. Let Vibe read the code and propose a plan, then switch to default or accept-edits once you trust what it suggests. Keep auto-approve for throwaway folders."
+      },
+      {
+        "kind": "fact",
+        "text": "A few shortcuts from the same documentation are worth learning on day one: Ctrl+O shows or hides tool output, Ctrl+T toggles the to-do list, Ctrl+G opens your input in an external editor, and pressing Ctrl+C or Ctrl+D twice exits. The /resume command reopens an earlier session, and AGENTS.md files in your project add standing instructions, but only in folders you have marked as trusted.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Use Mistral Vibe in VS Code"
+      },
+      {
+        "kind": "fact",
+        "text": "If you would rather stay in an editor, the VS Code extension needs VS Code 1.94.0 or later. Open the Extensions view, search for Mistral Vibe, pick the one published by Mistral AI and click Install. Open the panel from the Mistral Vibe icon in the activity bar or with the Mistral Vibe: Open Mistral Vibe command, then paste your API key in the Mistral Vibe Setup terminal when it asks. Mistral says browser sign-in is still rolling out to the extension.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "A good first test in the editor is the prompt Explain the currently open file. If it answers without asking for a key again, setup is complete."
+      },
+      {
+        "kind": "heading",
+        "text": "What Mistral Vibe is bad at"
+      },
+      {
+        "kind": "analysis",
+        "text": "The documentation is thin on limits, and that is the main weakness for a newcomer. The setup pages give no prices and no context size, so you learn your real allowance from your account, not from the docs. Auto-approve can run any command in your project, so a vague prompt there can do real damage. If the CLI starts misbehaving after you change settings, the docs suggest renaming ~/.vibe/config.toml to a backup and starting vibe again, and vibe update checks for a newer release."
+      }
+    ]
+  }
+}
