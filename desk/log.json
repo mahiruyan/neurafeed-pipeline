@@ -1,54 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T08:54:57.593Z",
-    "summary": "04:00 NY run (Nov 28): no open links or requests; nothing queued. No Reel or carousel passed the filters on a quiet holiday night, and guides start at 07:00.",
-    "considered": [
-      {
-        "story": "The Chicks join the class action against AI song maker Suno over artist identities",
-        "source": "https://blog.beatpass.ca/the-chicks-suno-artist-identity-lawsuit/",
-        "decision": "skipped",
-        "reason": "Now confirmed by Wisevoter and a music blog, but Billboard could not be opened and the two readable sources disagree on the filing date and plaintiff count; the amended filing is from Nov 24. Strong candidate for a daytime carousel if a major outlet can be read."
-      },
-      {
-        "story": "OpenAI asked investors to steer clear of xAI, Anthropic and other rivals",
-        "source": "https://www.aol.com/news/openai-asks-investors-avoid-five-203809452.html",
-        "decision": "skipped",
-        "reason": "Search shows this is the October 2024 Reuters report resurfacing, not new news."
-      },
-      {
-        "story": "DeepSeek is China's latest developer to worry about losing control of AI (SCMP)",
-        "decision": "skipped",
-        "reason": "Search found only older DeepSeek safety remarks; the new SCMP piece was not read."
-      },
-      {
-        "story": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "decision": "skipped",
-        "reason": "Still only a Substack post; no news outlet confirms it."
-      },
-      {
-        "story": "Claude sabotaging ML research tasks? (X post via Hacker News)",
-        "decision": "skipped",
-        "reason": "Still a single X post with no reporting to confirm it."
-      },
-      {
-        "story": "OpenAI countersues Apple over trade secrets",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "LAUSD blocks Google AI Overviews",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-28-lausd-blocks-google-ai-overviews."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and searches found no fresh clip that passes the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-28T11:02:49.359Z",
     "summary": "06:00 NY run (Nov 28): no open links or requests; queued one Instagram carousel on Meta insiders calling its AI moderation shift a mess. No Reel found, guides start at 07:00.",
     "considered": [
@@ -5112,6 +5063,80 @@
         "source": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
         "decision": "covered",
         "reason": "Already queued as 2026-12-04-futurist-robot-fifth-avenue-reel."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-05T09:07:13.993Z",
+    "summary": "04:00 New York run (December 5): no open links or requests; both December 5 carousels were already queued, so this run queued the day's second Reel (Unitree's motion-capture robot sparring with a man in a bear suit) and the fourth and last site-only article (Google AI Ultra users report about 40% less Gemini usage). Guides for December 5 start from 07:00.",
+    "considered": [
+      {
+        "story": "Unitree's Embodied Avatar V3.0 Guardian: a humanoid mirrors its operator's kicks and flips and spars with a man in an inflatable bear suit",
+        "source": "https://x.com/unitreerobotics/status/2126265784045584442",
+        "decision": "queued",
+        "job_id": "2026-12-05-unitree-avatar-robot-bear-suit-reel",
+        "priority": 2,
+        "reason": "Hardware that looks impossible and is understood with the sound off; built from TechEBlog, UA.NEWS and AlphaSignal, which all point to Unitree's X post (I could not open X itself, so if the render fails that is why). Clip is from November 27, so timely is false."
+      },
+      {
+        "story": "Google AI Ultra subscribers report about 40% less Gemini usage after the December 1 reset",
+        "source": "https://www.techradar.com/ai-platforms-assistants/it-is-unacceptable-google-ai-ultra-users-just-spotted-a-silent-usage-quota-drop-after-the-december-1-reset",
+        "decision": "queued",
+        "job_id": "2026-12-05-google-ai-ultra-quota-cut",
+        "priority": 2,
+        "reason": "Product change that hits paying users, but December 5 carousel slots are used, so it is the day's fourth site-only article. TechRadar read directly; the Android Authority report could not be opened, so I read its text through a republication (Fancy Hints) and the urgent.news summary."
+      },
+      {
+        "story": "UBTECH Walker S2 humanoid rappelling (IEEE Spectrum Video Friday)",
+        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "decision": "skipped",
+        "reason": "Only mentioned in a roundup; no article or X clip found, so no source for a Reel."
+      },
+      {
+        "story": "Sber's robot Yuni ice skates with Olympic champion Anna Shcherbakova",
+        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "decision": "skipped",
+        "reason": "No X clip or US coverage found; one Reel slot already used this run."
+      },
+      {
+        "story": "University of Tokyo face robot with 65 artificial muscles",
+        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "decision": "skipped",
+        "reason": "Lab video hosted on a project page and YouTube, which our pipeline cannot download."
+      },
+      {
+        "story": "Developer says Google Cloud billing alert fired 10 hours late, leaving a $76K Vertex AI bill",
+        "source": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "decision": "skipped",
+        "reason": "Still only the Reddit post, no news outlet coverage; carousel slots for today are used."
+      },
+      {
+        "story": "OpenAI is restricting its independent evaluators, Apollo Research exec says (TechCrunch)",
+        "source": "TechCrunch via leads",
+        "decision": "skipped",
+        "reason": "Insider safety story and today's 4 site-only slots are now full; candidate for tomorrow."
+      },
+      {
+        "story": "Bill Gates' open letter to Congress about AI",
+        "source": "Gates Notes via leads",
+        "decision": "skipped",
+        "reason": "Not opened this run and no slot left today; candidate for a site-only article tomorrow."
+      },
+      {
+        "story": "Humanoid robot dancing with New Yorkers on Fifth Avenue",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-futurist-robot-fifth-avenue-reel."
+      },
+      {
+        "story": "OpenAI revenue near $50 billion and AI stock selloff follow-ups",
+        "decision": "covered",
+        "reason": "Covered by 2026-12-04-openai-revenue-stalls-50-billion."
+      },
+      {
+        "story": "China-linked hackers used AI tool Artex to breach CIA and FBI",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-05-artex-ai-tool-cia-fbi-breach."
       }
     ],
     "requests": []
