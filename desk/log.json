@@ -1,78 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T07:02:40.715Z",
-    "summary": "02:00 NY run (Nov 28): no open links or requests; queued one site-only policy article on LAUSD blocking Google AI Overviews. No Instagram carousel or Reel found that passes the filters on a quiet holiday night.",
-    "considered": [
-      {
-        "story": "LAUSD blocks Google's AI Overviews on school devices despite Google's no-AI-no-Search rule",
-        "source": "https://lamag.com/education/l-a-schools-block-googles-ai-overview-despite-companys-latest-ai-policy/",
-        "decision": "queued",
-        "job_id": "2026-11-28-lausd-blocks-google-ai-overviews",
-        "priority": 2,
-        "reason": "New development in the Google schools story (covered Nov 3 and Nov 21), confirmed by NBC LA, LA Magazine and LAist; a follow-up, so site-only rather than a third Instagram post on it."
-      },
-      {
-        "story": "GPT-6 Astra decodes historical ciphers (Napoleon letter, WWI and Enigma messages)",
-        "source": "https://www.livescience.com/technology/artificial-intelligence/a-kind-of-rosetta-stone-ai-decodes-217-year-old-secret-letter-ordered-by-napoleon",
-        "decision": "skipped",
-        "reason": "The Napoleon decode is from Sept. 30 and the new Substack post could not be opened; worth a carousel only if a fresh case gets news coverage."
-      },
-      {
-        "story": "Binance says its $6.3B heist began with an engineer's vibe coding",
-        "source": "https://futurism.com/future-society/binance-heist-vibe-code-ai",
-        "decision": "skipped",
-        "reason": "Reported Nov 3 to 5, too old, and the heist was already covered on Oct 30."
-      },
-      {
-        "story": "Two California Nvidia customers were Chinese-owned fronts for export control workarounds (Tom's Hardware)",
-        "decision": "skipped",
-        "reason": "Search found only the 2025 smuggling charges, not the new report; could not confirm with a second source."
-      },
-      {
-        "story": "Switzerland says five cyberattacks used AI agents (Reuters)",
-        "decision": "skipped",
-        "reason": "From Nov 26 and still only seen in a digest; no second source read."
-      },
-      {
-        "story": "Google DeepCrossAttention trains comparable models up to 3x faster",
-        "source": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "decision": "skipped",
-        "reason": "The Google Research post could not be opened from this run, so no facts could be checked."
-      },
-      {
-        "story": "Japan to revise AI law to introduce penalties (Japan Times)",
-        "decision": "skipped",
-        "reason": "Search shows earlier proposals but the new article was not read; insider policy news."
-      },
-      {
-        "story": "The Chicks say an AI song generator uses their likeness",
-        "decision": "skipped",
-        "reason": "Still no second outlet found in search."
-      },
-      {
-        "story": "OpenAI countersues Apple (new coverage)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Dungeons & Dragons maker passes AI settlement money to authors",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-wizards-anthropic-payout-dnd-writers."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      },
-      {
-        "story": "Website guides for Nov 28",
-        "decision": "skipped",
-        "reason": "Guides start from 07:00 New York time; it is 02:00."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-28T08:54:57.593Z",
     "summary": "04:00 NY run (Nov 28): no open links or requests; nothing queued. No Reel or carousel passed the filters on a quiet holiday night, and guides start at 07:00.",
     "considered": [
@@ -5118,6 +5045,73 @@
         "story": "Claude still falls for old jailbreak exploits (IEEE Spectrum)",
         "decision": "skipped",
         "reason": "Insider security story; no second source read this run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-05T07:04:04.192Z",
+    "summary": "02:00 New York run (December 5): no open links or requests (the four October links are already in inbox/skipped.json); both December 5 carousels were already queued, so this run queued the day's first Reel (smart glasses filmed the man police say stole them, sensitive, needs Mahir's approval) and two site-only articles (Artex AI tool in CIA and FBI breaches, Raw Story suit against OpenAI revived). Guides for December 5 start from 07:00.",
+    "considered": [
+      {
+        "story": "Ontario police say a man swapped Ray-Ban Meta glasses for fakes and the glasses filmed his face in a store mirror",
+        "source": "https://www.cp24.com/local/toronto/2026/11/27/watch-suspect-leaves-video-of-his-face-on-ray-ban-meta-smart-glasses/",
+        "decision": "queued",
+        "job_id": "2026-12-05-smart-glasses-thief-filmed-himself-reel",
+        "priority": 2,
+        "reason": "Real person caught by consumer AI tech, understood with the sound off; built from CP24, PetaPixel and Gadget Review. Marked sensitive because it shows the face of an unnamed, uncharged private person accused of theft, so Mahir approves it. I could not open the South Simcoe Police X post, so I could not confirm the video is attached there; if the render fails, that is why."
+      },
+      {
+        "story": "NYT: hackers likely tied to China used the AI tool Artex to breach CIA and FBI networks",
+        "source": "https://www.koreatimes.co.kr/world/20261205/china-linked-hackers-used-ai-to-breach-us-agencies-nyt-reports",
+        "decision": "queued",
+        "job_id": "2026-12-05-artex-ai-tool-cia-fbi-breach",
+        "priority": 2,
+        "reason": "Strong carousel story, but both December 5 carousel slots are used, so it goes to the site as a policy article (Reuters plus the earlier NYT report and Silicon UK)."
+      },
+      {
+        "story": "Second Circuit revives Raw Story and AlterNet copyright suit against OpenAI",
+        "source": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "decision": "queued",
+        "job_id": "2026-12-05-court-revives-raw-story-openai-suit",
+        "priority": 2,
+        "reason": "Legal story mostly insiders follow: site-only policy article from TheWrap, Wisevoter (Bloomberg Law) and Chip Dispatch."
+      },
+      {
+        "story": "Gods Don't Give Gifts, billed as the first AI animated feature, opens in theaters December 4",
+        "source": "https://cosmicbook.news/gods-dont-give-gifts",
+        "decision": "skipped",
+        "reason": "AI film with no famous characters; the Reel filter says these rarely travel, and I found no clip on X."
+      },
+      {
+        "story": "Developer says Google Cloud billing alert fired 10 hours late, leaving a $76K Vertex AI bill",
+        "source": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+        "decision": "skipped",
+        "reason": "Good money story but only a Reddit post so far and today's carousels are used; candidate for tomorrow if a news outlet covers it."
+      },
+      {
+        "story": "Gemini 4 Neon passes 100 trillion API tokens, Pichai says usage at all time highs",
+        "source": "9to5Google via leads",
+        "decision": "skipped",
+        "reason": "Insider usage metric and a Gemini 4 Neon guide already exists; may be a site-only article in a later run."
+      },
+      {
+        "story": "San Francisco schools block Google's AI tools on student Chromebooks",
+        "source": "San Francisco Chronicle via leads",
+        "decision": "skipped",
+        "reason": "Local story, not opened this run; similar school stories ran in November."
+      },
+      {
+        "story": "Rumor that OpenAI proved P=BQP, bitcoin drops",
+        "source": "Yahoo Finance via leads",
+        "decision": "skipped",
+        "reason": "Unverified rumor an OpenAI researcher reportedly denied."
+      },
+      {
+        "story": "Humanoid robot dancing with New Yorkers",
+        "source": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-futurist-robot-fifth-avenue-reel."
       }
     ],
     "requests": []
