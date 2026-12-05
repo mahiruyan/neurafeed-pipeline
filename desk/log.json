@@ -1,58 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T04:54:26.916Z",
-    "summary": "00:00 NY run (Nov 27 late): no open links or requests; nothing queued. Today's carousel, site-only news and guide slots are full, no new priority 1 story broke since 22:00, and the new leads could not be confirmed.",
-    "considered": [
-      {
-        "story": "OpenAI countersues Apple over trade secrets and suppliers (new Guardian, Al Jazeera, NY Post coverage)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "The Chicks say an AI song generator is illegally using their likeness",
-        "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGJkVjhIcS1PT3dsMmY1NU5RbmF2QkVzZ18yMFV5alJvbEMyN0IxQ0NPYXZ1SC1Gb19PUi1lOGFuaW85U2NRRDN3eVV4TDhRRXRqc2M5SW9qNEpESHZ5Y21aM0V0YkFHWHQwRTJ1aW56UTVuY3JJbUNmYXZNREs4YnZOWTR5eDhaSnFz?oc=5",
-        "decision": "skipped",
-        "reason": "A web search still found no second outlet with the details (only older Suno lawsuits by other artists); candidate for Nov 28 if confirmed."
-      },
-      {
-        "story": "DeepSeek is the latest Chinese developer to worry about losing control of AI (SCMP)",
-        "decision": "skipped",
-        "reason": "Only the SCMP headline seen, a follow-up to earlier DeepSeek safety comments, and today's slots are full."
-      },
-      {
-        "story": "Anthropic finishes first full week above IPO price (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Stock move follow-up already skipped in earlier runs today."
-      },
-      {
-        "story": "Japan to revise AI law to introduce penalties",
-        "decision": "skipped",
-        "reason": "Policy news mostly insiders follow, and all 4 site-only news slots for today are used."
-      },
-      {
-        "story": "ChatGPT for Android may get calls, texts and screen context",
-        "decision": "skipped",
-        "reason": "Unconfirmed app code finding from one blog, not an announcement."
-      },
-      {
-        "story": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "decision": "skipped",
-        "reason": "Still only a Substack post; no news outlet confirms it."
-      },
-      {
-        "story": "Oregon and Virginia sue SpaceX over Grok sexual images",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-23-states-sue-spacex-grok-deepfakes."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X posts cannot be opened from this run, so no clip could be checked against the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-28T07:02:40.715Z",
     "summary": "02:00 NY run (Nov 28): no open links or requests; queued one site-only policy article on LAUSD blocking Google AI Overviews. No Instagram carousel or Reel found that passes the filters on a quiet holiday night.",
     "considered": [
@@ -5100,6 +5047,77 @@
         "story": "Tech giants agree to 10 rules for AI after meeting King Charles (BBC)",
         "decision": "skipped",
         "reason": "Could not open the BBC piece; searches only returned the September meeting, so I could not confirm what is new."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-05T05:07:45.400Z",
+    "summary": "00:00 New York run (December 5): no open links or requests; queued the second December 5 carousel (Nvidia's late SEC filing blaming its own senior management, priority 1) and one site-only article on OpenAI's smooth 4D Poincare claim. No Reel found that passes the filter; guides for December 5 start from 07:00.",
+    "considered": [
+      {
+        "story": "Nvidia misses its 10-Q deadline and blames senior management for material weaknesses as the Huang probe continues",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm",
+        "decision": "queued",
+        "job_id": "2026-12-05-nvidia-late-filing-blames-bosses",
+        "priority": 1
+      },
+      {
+        "story": "OpenAI posts six papers claiming to disprove the smooth 4D Poincare conjecture",
+        "source": "https://www.unite.ai/openai-reports-six-manuscripts-disprove-4d-smooth-poincare-conjecture/",
+        "decision": "queued",
+        "job_id": "2026-12-05-openai-smooth-poincare-4d-claim",
+        "priority": 2,
+        "reason": "Site-only: insider science story, unverified claim."
+      },
+      {
+        "story": "Rumor that OpenAI proved P=BQP, bitcoin drops below $42,000",
+        "source": "https://news.google.com (Yahoo Finance via leads)",
+        "decision": "skipped",
+        "reason": "Unverified rumor that an OpenAI researcher reportedly denied; could not read a solid source this run."
+      },
+      {
+        "story": "China-linked hackers used AI to breach US agencies, NYT reports",
+        "source": "Reuters via leads",
+        "decision": "skipped",
+        "reason": "Could not open the Reuters or NYT reporting this run; AI hacking stories already ran December 3 and 4 (Canada, DoorDash). Next run can pick it up as site-only."
+      },
+      {
+        "story": "OpenAI revenue stuck near $50 billion triggers tech selloff",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-openai-revenue-stalls-50-billion."
+      },
+      {
+        "story": "EU to open formal probes into OpenAI and Anthropic",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-04-eu-ai-act-probes-openai-anthropic."
+      },
+      {
+        "story": "First fully AI-generated movie hits theaters (CBS)",
+        "source": "https://www.joblo.com/gods-dont-give-gifts-theatrical/",
+        "decision": "skipped",
+        "reason": "AI film with no famous characters fails the Reels filter; no strong carousel angle with 2 sources read this run."
+      },
+      {
+        "story": "Google Cloud budget alert fired 10 hours late, $76K Vertex AI bill",
+        "source": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/",
+        "decision": "skipped",
+        "reason": "Single Reddit account with no news confirmation yet."
+      },
+      {
+        "story": "Gemini 4 Neon pushes usage to all-time highs, Pichai says",
+        "decision": "skipped",
+        "reason": "Insider metrics; Gemini 4 Neon guide already exists, December 5 carousel slots are full."
+      },
+      {
+        "story": "Appeals court reopens news outlets' copyright suit against OpenAI",
+        "decision": "skipped",
+        "reason": "Could not read the ruling coverage this run; candidate for a later site-only article."
+      },
+      {
+        "story": "Claude still falls for old jailbreak exploits (IEEE Spectrum)",
+        "decision": "skipped",
+        "reason": "Insider security story; no second source read this run."
       }
     ],
     "requests": []
