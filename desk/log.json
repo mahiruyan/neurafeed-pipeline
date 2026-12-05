@@ -5142,5 +5142,60 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-05T15:00:51.741Z",
+    "summary": "10:00 New York run (December 5): no open links or requests; today's carousels and site-only articles are already queued, so this run queued the second website guide (how to cancel Google AI Pro). No new Reel clip passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: how to cancel Google AI Pro (web, Android, iPhone)",
+        "source": "https://support.google.com/googleone/answer/16476811?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-05-how-to-cancel-google-ai-pro-guide",
+        "priority": 2,
+        "reason": "Tool library in guides/plan.md is covered; a cancel guide is a common search and fits the Google AI Ultra quota cut news. Built from two Google One help pages plus The Droid Guy."
+      },
+      {
+        "story": "Tesla Optimus at the Glide ice rink, Battersea Power Station, London, December 5 and 6",
+        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
+        "decision": "skipped",
+        "reason": "Still no clip or news coverage from the event; later runs should look for a visitor or Tesla UK clip on X."
+      },
+      {
+        "story": "Unitree H1 flails on a crane in a factory (Interesting Engineering)",
+        "source": "https://interestingengineering.com/culture/humanoid-robot-freaks-out-in-viral-video",
+        "decision": "skipped",
+        "reason": "Clip is from July 2025, old and already widely shared."
+      },
+      {
+        "story": "Man pushes a Russian humanoid robot in a store and it kicks back",
+        "source": "https://www.wionews.com/trending/man-pushes-russian-humanoid-robot-watch-what-happens-next-1788348702354",
+        "decision": "skipped",
+        "reason": "From September 2026 and the original X post is not named."
+      },
+      {
+        "story": "Humanoid robot dances and takes selfies with New Yorkers (Euronews)",
+        "source": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
+        "decision": "covered",
+        "reason": "Same robot as 2026-12-04-futurist-robot-fifth-avenue-reel."
+      },
+      {
+        "story": "China shows a humanoid robot soldier (NBC News video)",
+        "source": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534",
+        "decision": "skipped",
+        "reason": "NBC page could not be read and no X clip or second source found this run."
+      },
+      {
+        "story": "Google Cloud billing alert fired 10 hours late, $76K Vertex AI bill",
+        "decision": "skipped",
+        "reason": "Still only the Reddit post and Hacker News thread, no news coverage."
+      },
+      {
+        "story": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+        "decision": "covered",
+        "reason": "Covered by 2026-12-04-openai-revenue-stalls-50-billion."
+      }
+    ],
+    "requests": []
   }
 ]
