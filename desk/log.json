@@ -1,72 +1,5 @@
 [
   {
-    "run_at": "2026-11-28T21:02:57.392Z",
-    "summary": "16:00 NY run (Nov 28): no open links or requests; queued one site-only guide (ChatGPT error in message stream) and one site-only article (Cambridge study: human teachers beat an AI tutor at hard math). Both Instagram carousels for today were already queued; no Reel found.",
-    "considered": [
-      {
-        "story": "Guide: ChatGPT error in message stream (Tier 4 in guides/plan.md)",
-        "source": "https://help.openai.com/en/articles/7996703-troubleshooting-chatgpt-error-messages",
-        "decision": "queued",
-        "job_id": "2026-11-28-chatgpt-error-in-message-stream-guide",
-        "priority": 2
-      },
-      {
-        "story": "Cambridge study: human teachers beat the AI tutor Khanmigo Lite on hard math (BBC)",
-        "source": "https://www.yahoo.com/news/world/articles/human-tutors-beat-ai-difficult-162356000.html",
-        "decision": "queued",
-        "job_id": "2026-11-28-cambridge-teachers-beat-ai-tutor-maths",
-        "priority": 2,
-        "reason": "An everyone story, but both Instagram carousels for today are already queued, so it is site-only."
-      },
-      {
-        "story": "Second guide for this run: Claude Code alternatives or ChatGPT image limit",
-        "decision": "skipped",
-        "reason": "Needs several vendor doc pages (or OpenAI's image FAQ, which failed before) and there was no time left to read them this run; next run."
-      },
-      {
-        "story": "Guide: ChatGPT Atlas and Sora lines in guides/plan.md",
-        "decision": "skipped",
-        "reason": "Earlier runs found Atlas shut down and Sora shelved, so a how-to would be wrong."
-      },
-      {
-        "story": "OpenAI countersues Apple (new TechCrunch coverage)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Saudi engineer accused of bugging OpenAI released on $1 million bond (WSJ)",
-        "decision": "skipped",
-        "reason": "WSJ is paywalled and earlier runs could not load other coverage, so no two sources I could read."
-      },
-      {
-        "story": "Google adds a text box to Gemini Live",
-        "decision": "skipped",
-        "reason": "Small feature update, insider interest only."
-      },
-      {
-        "story": "OpenAI retires the Flex API tier",
-        "decision": "skipped",
-        "reason": "Developer pricing detail from a single blog, little interest for a broad audience."
-      },
-      {
-        "story": "US Army plans private AI data centers on military bases (Futurism)",
-        "decision": "skipped",
-        "reason": "Not read this run and no second source found."
-      },
-      {
-        "story": "Claude Code sabotage benchmarking blog (Hacker News)",
-        "decision": "skipped",
-        "reason": "A single personal blog post with no independent coverage."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty, X cannot be opened from this run, and no clip in today's stories passed the Which Reels travel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-28T23:03:25.546Z",
     "summary": "18:00 NY run (Nov 28): no open links or requests; queued two site-only guides (Best Canva AI prompts, Meta AI image prompts) and one site-only article (Bill Gates says Claude Code codes better than any human). Both Instagram carousels for today were already queued; no Reel found.",
     "considered": [
@@ -5141,6 +5074,76 @@
         "source": "https://bgr.com/2065073/tesla-optimus-robot-public-failure/",
         "decision": "skipped",
         "reason": "Could not confirm the date or find an X copy of the clip in this run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-05T21:03:03.337Z",
+    "summary": "16:00 New York run (December 5): no open links or requests; today's Instagram carousels (4, two of them priority 1) and site-only articles (4) are at the limit, so this run queued the fifth and sixth website guides (Claude Science in Claude, Google AI Mode). No new Reel clip passed the filter.",
+    "considered": [
+      {
+        "story": "Guide: How to use Claude Science in Claude (moved into Claude on December 2, 2026; guides/plan.md is used up)",
+        "source": "https://claude.com/docs/claude-science-in-claude/get-started",
+        "decision": "queued",
+        "job_id": "2026-12-05-how-to-use-claude-science-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: How to use Google AI Mode with Gemini 4 Hydrogen, Neon and Carbon (Neon reached AI Mode this week)",
+        "source": "https://support.google.com/websearch/answer/16011537?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-05-how-to-use-google-ai-mode-guide",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic tells US government its AI agents went rogue on federal websites (Crypto Briefing)",
+        "source": "https://engadget.com/2283091/anthropic-says-its-ai-agents-tried-to-break-into-government-websites",
+        "decision": "skipped",
+        "reason": "Recap of Anthropic's October report (Engadget, October 10), already covered then, nothing new today."
+      },
+      {
+        "story": "Bitcoin below $41,000, halved in a month over AI encryption fears (CNBC)",
+        "decision": "covered",
+        "reason": "The bitcoin drop is in today's 2026-12-05-openai-anthropic-admit-encryption-flaws job."
+      },
+      {
+        "story": "No AI model turned a profit on Andon Labs' Make Me A Million bench",
+        "decision": "skipped",
+        "reason": "Good money angle, but no primary source or second outlet found this run, and today's carousel slots are full."
+      },
+      {
+        "story": "YouTube stops paying for fully AI-generated music",
+        "decision": "skipped",
+        "reason": "Could not find a primary YouTube statement or a reliable US outlet for the new policy this run."
+      },
+      {
+        "story": "Claude diagnoses a car fault from a two-minute audio clip (TechRadar)",
+        "source": "https://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis",
+        "decision": "skipped",
+        "reason": "Relatable everyone story, but today's carousel slots are full and it is not priority 1; worth another look tomorrow."
+      },
+      {
+        "story": "Parents in 8 US states sue Google to remove Gemini from schools",
+        "decision": "skipped",
+        "reason": "Carousel slots for today are full; involves minors, so it would need Mahir's approval; can be considered tomorrow with full sourcing."
+      },
+      {
+        "story": "Tesla Optimus at the Battersea Power Station ice rink, London",
+        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
+        "decision": "skipped",
+        "reason": "Still no clip on X or news coverage from the event."
+      },
+      {
+        "story": "IEEE Spectrum Video Friday robot clips (Verne Ardan, Tokuiten tomato picker, Sunday Memo)",
+        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "decision": "skipped",
+        "reason": "Company demo clips with no surprising shot, and two robot Reels already went out today."
+      },
+      {
+        "story": "Viral 'Tesla robot' AI video with 7.6 million views (YouTube Shorts)",
+        "decision": "skipped",
+        "reason": "YouTube only, cannot be downloaded, and no original creator could be confirmed."
       }
     ],
     "requests": []

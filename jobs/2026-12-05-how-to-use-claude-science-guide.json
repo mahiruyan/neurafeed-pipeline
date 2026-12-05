@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-05-how-to-use-claude-science-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-05T21:20:00Z",
+  "story_time": "2026-12-02T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Claude Docs: Get started with Claude Science in Claude", "url": "https://claude.com/docs/claude-science-in-claude/get-started" },
+    { "name": "Claude Docs: Claude Science in Claude overview", "url": "https://claude.com/docs/claude-science-in-claude/overview" },
+    { "name": "Claude Docs: Troubleshoot Claude Science in Claude", "url": "https://claude.com/docs/claude-science-in-claude/troubleshooting" },
+    { "name": "Claude changelog", "url": "https://claude.com/changelog/claude-science-moving-into-claude" },
+    { "name": "Anthropic", "url": "https://www.anthropic.com/news/claude-science-ai-workbench" },
+    { "name": "TechRadar", "url": "https://www.techradar.com/au/pro/anthropic-launches-ai-workbench-for-scientists-using-claude" }
+  ],
+  "caption": "Claude Science now lives inside Claude: add it at claude.ai/science, attach a data file and Claude runs the analysis and hands you the figures.\nIt works on Pro, Max and Ultra today. The full setup guide, with 5 prompts to copy, is on neurafeedai.com.\n\nWould you trust an AI to run your stats?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Docs, TechRadar · Photo: Anthropic",
+  "threads_text": "Claude Science moved into the regular Claude app this week. Turn it on at claude.ai/science, attach a CSV, and Claude writes and runs the analysis, then sends back figures and tables. Would you trust an AI to run your stats?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude Science*, now built into Claude",
+      "image": {
+        "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://cdn.mos.cms.futurecdn.net/gVH9TNLKpwize9yNGgKouT.jpg"]
+      },
+      "badges": [{ "url": "assets/logos/claude.png", "shape": "free" }]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Turn it on at *claude.ai/science*",
+      "paras": [
+        "On a Pro, Max or Ultra plan, open claude.ai/science on a computer and select Turn on Claude Science.",
+        "Pick the Research and analysis set. Life sciences adds genetics, protein and drug research tools."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/88a053ec7d647c12803712d0105d614ce7444c64.jpg?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://cdn.mos.cms.futurecdn.net/gVH9TNLKpwize9yNGgKouT.jpg"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Attach data and *name it*",
+      "paras": [
+        "Start a normal chat, attach a CSV and begin with Use Claude Science.",
+        "Claude writes and runs the code, then sends back figures and tables you can click to change."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/b79bd79ec4e9d31661ddbae3d528d14c35029f67.jpg?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://assets.claude.com/9fedcd82eedb55ebb4ee122751f31e328f95ed32.jpg?w=2560&q=70&fm=webp&fit=max"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to the new AI tools the day they reach your account."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude Science in Claude: setup, first analysis and 5 prompts",
+    "dek": "Anthropic's research workbench now runs inside the regular Claude app as a set of plugins. Here is how to turn it on, run your first analysis on your own data, and fix it when Claude ignores it.",
+    "summary": "Claude Science, Anthropic's beta workbench for scientific analysis, moved into Claude on the web and the desktop app in December 2026. This guide covers who can use it, the four setup steps, how to run a first analysis on a data file, five prompts to copy and the common fixes.",
+    "seo_title": "How to use Claude Science in Claude: setup and 5 prompts",
+    "seo_description": "How to turn on Claude Science at claude.ai/science, run your first analysis on a CSV, five prompts to copy, and fixes for when Claude does not use it.",
+    "answer_summary": "On a Pro, Max or Ultra plan, go to claude.ai/science on a computer, select Turn on Claude Science and add the Research and analysis plugins. Then start a normal chat, attach a data file and begin your message with \"Use Claude Science\".",
+    "tags": ["Claude", "Anthropic", "Claude Science", "Guides"],
+    "hero_alt": "Claude Science interface on a desktop screen showing a research workspace.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Claude Science is Anthropic's AI workbench for research: literature review, data analysis, figures and manuscript drafts in one place. It launched on June 30, 2026, as a separate desktop app. On December 2, 2026, Anthropic said access is moving into Claude itself, on the web and in the desktop app, starting with Pro, Max and Ultra plans, with Team and Enterprise following later. So if you search for how to use Claude Science today, the answer is mostly: inside a normal Claude chat.",
+        "sources": [3, 4]
+      },
+      {
+        "kind": "fact",
+        "text": "In Claude it comes as plugins. You describe a research question in plain language, Claude writes and runs the code, and it sends back the files it made, such as figures and tables. Anthropic's docs say it can run on your own computer and your own compute clusters, and that it offers interactive viewers for proteins, molecules, genome tracks and sequence alignments. It is in beta, and Anthropic says it is a research tool, not meant for clinical or diagnostic use.",
+        "sources": [1]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use Claude Science"
+      },
+      {
+        "kind": "fact",
+        "text": "You need a paid plan: Pro, Max, Ultra, Team or Enterprise. On Team and Enterprise, an Owner has to turn it on first in Organization settings, under Claude Science. Some Enterprise organizations do not have it yet. The standalone Claude Science app keeps working until December 16, 2026, or January 8, 2027, on Enterprise plans, and work in it does not move over by itself.",
+        "sources": [1, 3]
+      },
+      {
+        "kind": "heading",
+        "text": "How to turn on Claude Science"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open claude.ai/science on a computer",
+        "text": "Sign in to the account you want and go to claude.ai/science. Select Turn on Claude Science. You cannot add it on a phone or tablet. Claude may also offer to set it up in a chat when your question fits."
+      },
+      {
+        "kind": "step",
+        "title": "2. Choose the plugin sets",
+        "text": "Add Claude Science: Research and analysis. That one holds the Claude Science plugin that runs analyses, and the other set needs it. Add Claude Science: Life sciences too if you work in genetics, proteins or drug research. It connects Claude to sources such as PubMed, ChEMBL, bioRxiv and Clinical Trials."
+      },
+      {
+        "kind": "step",
+        "title": "3. Check three settings",
+        "text": "Setup normally turns these on for your whole account. Create and edit files (called Code execution and file creation in some accounts) lets Claude run code; without it, no analysis runs. Allow plugin-listed web requests lets the plugins look things up. Use the internet while making files lets Claude install packages."
+      },
+      {
+        "kind": "step",
+        "title": "4. Start a new chat",
+        "text": "Send a message. If lookups do not work yet, Anthropic says to wait a few minutes and start a new chat."
+      },
+      {
+        "kind": "heading",
+        "text": "Run your first analysis"
+      },
+      {
+        "kind": "step",
+        "title": "1. Attach a data file",
+        "text": "Open a new chat that is not Incognito and attach a file, such as a CSV. Incognito chats cannot create files or run code."
+      },
+      {
+        "kind": "step",
+        "title": "2. Ask, and name Claude Science",
+        "text": "Claude decides when to use the plugins, so start with \"Use Claude Science\". If you see Science when you select the plus button in the message box, select it before your first message."
+      },
+      {
+        "kind": "step",
+        "title": "3. Approve the code and refine",
+        "text": "If Claude asks before running code, read it and approve it. You get figures and tables in the chat. Click the part of a figure you want changed and say what you want. If data in memory was cleared while the chat sat idle, Claude can load it again."
+      },
+      {
+        "kind": "heading",
+        "text": "Five prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Compare two groups",
+        "text": "Use Claude Science. This file has measurements from two groups. Compare them, make a figure, and tell me which test you used and why."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: First look at a new dataset",
+        "text": "Use Claude Science. Describe this dataset: columns, missing values, outliers and the distribution of [column]. Make one summary table and the two most useful plots."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Publication figure",
+        "text": "Use Claude Science. Turn this result into a figure for a paper: [figure type], labeled axes with units, colorblind safe colors, and a short caption that says n and the test used."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Literature check",
+        "text": "Use Claude Science. Find recent papers on [topic] in PubMed and bioRxiv. List the 5 most relevant with one line on what each found, and link every one."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Methods draft",
+        "text": "Use Claude Science. Write a methods paragraph for the analysis you just ran: software, versions, tests and settings. Do not add anything you did not actually run."
+      },
+      {
+        "kind": "heading",
+        "text": "When Claude does not use it"
+      },
+      {
+        "kind": "tip",
+        "text": "Projects that have threads cannot run Claude Science analyses yet. Start a new chat outside the project."
+      },
+      {
+        "kind": "tip",
+        "text": "If you cannot find the plugin, reload the page (View, then Reload in the desktop app) and check Settings, Capabilities, Claude Science. On Team and Enterprise, ask an Owner whether Claude Science and Artifacts are both on."
+      },
+      {
+        "kind": "tip",
+        "text": "If Claude asks for approval too often, the permission setting in the message box has Auto, which keeps working with automated safety checks, and Manual, which asks before new tools or sites."
+      },
+      {
+        "kind": "analysis",
+        "text": "What it is bad at: it is still a beta, and Anthropic's own docs tell you to check results before you rely on them. The Reviewer, which you run from the chat's activity panel after an analysis, asks Claude to check its own work. It does not replace someone who knows the statistics. Use it to get to a first figure fast, then verify the test, the numbers and every citation yourself."
+      }
+    ]
+  }
+}
