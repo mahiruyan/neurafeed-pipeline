@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-05-how-to-use-gemini-scheduled-actions-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-05T17:10:00Z",
+  "story_time": "2026-12-05T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Gemini Apps Help: Schedules in Gemini Apps",
+      "url": "https://support.google.com/gemini/answer/16316416?hl=en-GB"
+    },
+    {
+      "name": "Google blog",
+      "url": "https://blog.google/products/gemini/scheduled-actions-gemini-app/"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2025/06/18/gemini-app-scheduled-actions-android/"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/create-gemini-scheduled-actions-android-3646816"
+    }
+  ],
+  "caption": "Gemini can run a prompt for you every morning: a calendar and email digest, a news roundup, a daily quiz.\nYou can keep up to 10 schedules running. The full setup guide, with 6 prompts to copy, is on neurafeedai.com.\n\nWhat would you have Gemini send you every morning?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Gemini Apps Help, 9to5Google · Photo: 9to5Google",
+  "threads_text": "Gemini can run a prompt on a schedule: a morning digest of your calendar and email, a weekly news roundup, a daily practice quiz. Up to 10 at once, and you set them up by just saying when. What would you have it send you every morning?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Make *Gemini* send you a briefing every morning",
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2025/02/Gemini-Utilities.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2025/02/Gemini-Utilities.jpg?quality=82&strip=all&resize=1200,628"
+        ]
+      },
+      "badges": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/500px-Google_%22G%22_logo.svg.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Just say *when*",
+      "paras": [
+        "Type a prompt with the time and how often, like every weekday at 7 a.m. Gemini replies with a summary of the schedule.",
+        "You can keep up to 10 schedules active."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_SS.max-1440x810.png",
+        "credit": "Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Manage it in *Scheduled*",
+      "paras": [
+        "Open Scheduled in the sidebar to pause, resume, edit or delete a schedule.",
+        "Results are made in the hour before delivery, so live prices can be out of date."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Gemini-4-Carbon-cover.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Gemini-desktop-app-Windows.jpg?quality=82&strip=all&w=1600"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides that make the AI apps you already have do more work for you."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Gemini scheduled actions: daily briefings, prompts and limits",
+    "dek": "Gemini can run a prompt for you on a schedule, from a morning digest of your calendar and inbox to a weekly news roundup. Here is how to set one up, manage it, and what it is bad at.",
+    "summary": "Scheduled actions, now called Schedules in Google's help center, let Gemini run a prompt at a set time, once or on repeat. This guide covers setup on the web and phone, how to pause, edit and delete schedules, six prompts to copy, and the limits to know.",
+    "seo_title": "How to use Gemini scheduled actions (with 6 prompts)",
+    "seo_description": "How to set up Gemini scheduled actions for daily briefings, manage up to 10 schedules, plus six prompts to copy and the limits Google lists in its help center.",
+    "answer_summary": "Type a prompt in Gemini that says what you want and when, such as every weekday at 7 a.m. Gemini confirms the schedule, and you manage it under Scheduled, where you can pause, edit or delete it. You can keep up to 10 active at once.",
+    "tags": [
+      "Gemini",
+      "Google",
+      "Scheduled actions",
+      "Guides"
+    ],
+    "hero_alt": "Gemini app interface on a phone screen with the Gemini logo.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gemini can do a task for you at a set time without you opening the app. Google calls the feature Schedules in its current help center, and it launched in the Gemini app as scheduled actions. You write a normal prompt, add when and how often it should run, and Gemini delivers the answer on that schedule. Google's help page lists up to 10 active schedules at a time.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Google rolled the feature out on June 6, 2025, for Google AI Pro and Ultra subscribers and qualifying Google Workspace business and education plans. Google's current help page says it works with a personal Google Account or a qualifying Workspace account, that access is rolling out gradually, and that your Gemini activity history setting must be turned on.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Before you start"
+      },
+      {
+        "kind": "tip",
+        "text": "Check that your Gemini activity history is on. Google says the feature is not available when that setting is off, so a schedule prompt that just gets a normal answer back is often this."
+      },
+      {
+        "kind": "tip",
+        "text": "If you want a digest of your email or calendar, connect those apps first. Google notes that schedules that use another app, such as Google Workspace, need that app to be connected."
+      },
+      {
+        "kind": "heading",
+        "text": "How to create a schedule in Gemini"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Gemini",
+        "text": "Go to gemini.google.com on a computer, or open the Gemini app on Android, iPhone or iPad."
+      },
+      {
+        "kind": "step",
+        "title": "2. Write the task and the timing in one prompt",
+        "text": "Say what you want and when: a time, a day, and how often. For example, every weekday at 7 a.m., or every Monday morning. A one time task works too, such as a summary the day after an event."
+      },
+      {
+        "kind": "step",
+        "title": "3. Send it and read the confirmation",
+        "text": "Gemini replies with a summary of the schedule. Check the time and the repeat before you move on. When the feature rolled out on Android, 9to5Google reported that Gemini turns the action on right away and shows a Pause button in the reply."
+      },
+      {
+        "kind": "fact",
+        "text": "Android Authority reported that Google is building a separate form in the Android app for creating scheduled actions, with a plus button and fields for a name, a description and the schedule. Until that arrives, the prompt is how you create one on a phone.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Six prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Morning briefing",
+        "text": "Every weekday at 7 a.m., give me a short briefing: today's calendar events with times, unread emails that need a reply from me, and anything due today. Keep it under 150 words."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Topic tracker",
+        "text": "Every day at 6 p.m., summarize the most important news from the past 24 hours about [topic]. Give me 5 bullet points and say which one matters most."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Weather and outfit",
+        "text": "Every morning at 6:30, tell me today's weather for [city] and suggest an outfit from this list of clothes I own: [your list]."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Daily practice quiz",
+        "text": "Every day at 8 p.m., give me a 5 question quiz to practice [language or skill] at [beginner, intermediate or advanced] level. Put the answers at the end."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Weekly ideas",
+        "text": "Every Monday at 9 a.m., give me 5 new ideas for [blog posts, videos, dinner recipes] for this week, each with a one line reason it could work."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 6: One time event recap",
+        "text": "The morning after [event name and date], send me a summary of what happened: the results, the big moments and what people are talking about."
+      },
+      {
+        "kind": "fact",
+        "text": "These follow the kinds of uses Google lists: daily digests of your calendar, to-dos and email, topic tracking, weather with outfit ideas based on a wardrobe list, practice quizzes, creative prompts, weekly roundups of new local restaurants and one time summaries of an award show.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to pause, edit or delete a schedule"
+      },
+      {
+        "kind": "step",
+        "title": "1. Find your schedules",
+        "text": "On the web, click Scheduled in the sidebar. In the mobile app, Google says your schedules are listed on the Scheduled page in the menu."
+      },
+      {
+        "kind": "step",
+        "title": "2. Pause or resume",
+        "text": "Hover over the schedule, click More, then Pause or Resume. A paused schedule does not run until you resume it."
+      },
+      {
+        "kind": "step",
+        "title": "3. Edit",
+        "text": "Click the schedule, change it in the form and click Save, or click Go to chat and ask Gemini to change it. Changes apply to future runs."
+      },
+      {
+        "kind": "step",
+        "title": "4. Delete",
+        "text": "Hover over the schedule, click More, then Delete."
+      },
+      {
+        "kind": "tip",
+        "text": "On the phone app, Android Authority reported that you could only pause or delete actions, not edit them directly. If you cannot find an edit option, open the schedule's chat and ask Gemini to change the time or the task."
+      },
+      {
+        "kind": "heading",
+        "text": "Where the results show up"
+      },
+      {
+        "kind": "fact",
+        "text": "On the web, the schedule's chat appears in the sidebar marked as unread, and it also stays on the Scheduled page. On a phone you get a notification, which can show on a locked screen depending on your settings. You can turn Gemini notifications on or off in your phone's app notification settings.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What scheduled actions are bad at"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says Gemini prepares each response in the hour before the delivery time. That means fast changing data, such as stock or crypto prices, can be out of date by the time you read it. Treat a market recap as a summary of the past day, not a live quote.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Location is fixed. A schedule that depends on where you are uses the location from when you created it. If you move or travel, edit the schedule to name the place or make a new one. Google also says a schedule can be turned off automatically for inactivity, and you can turn it back on at any time.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The feature works best for exactly what Google says: daily summaries and wrap ups. Keep each prompt short, give it a word limit, and start with one morning briefing. If you still read it after a week, add a second one. Ten slots fill up faster than you think, and a digest you skip is just another notification."
+      }
+    ]
+  }
+}
