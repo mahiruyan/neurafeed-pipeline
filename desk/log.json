@@ -5125,5 +5125,52 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-06T00:55:29.911Z",
+    "summary": "20:00 New York run (December 5): no open links or requests; carousels (4), site-only articles (4) and website guides (6) are at the limit, and the only remaining gap is Reels, but no fresh clip passed the Reel filter, so nothing was queued.",
+    "considered": [
+      {
+        "story": "AI avatar Emma (Nuance Labs) melts into screams when asked to say the letter A 100 times (IBTimes)",
+        "source": "https://www.ibtimes.co.uk/emma-ai-avatar-eerie-screams-letter-1836354",
+        "decision": "skipped",
+        "reason": "The clip is from November 29, a week old, and Nuance Labs' avatar was already a Reel this week (2026-12-04-ai-avatar-hangs-up-on-alex-jones-reel), so it would be a sequel."
+      },
+      {
+        "story": "BBC profiles actor Courtney Goffney, the face behind the viral Emma chatbot (The Brief, citing BBC)",
+        "source": "https://thebrief.news/en/standard/article/50586/ai-chatbot-modelled-on-actor-courtney-goffney-goes-viral",
+        "decision": "skipped",
+        "reason": "Interview clip, a talking head the Reel filter excludes, and carousel slots are full."
+      },
+      {
+        "story": "A 13-year-old's fake AI bear image set off a three-day wildlife search in Punjab (aienews digest)",
+        "source": "https://aienews.org/digest/2026-12-05/",
+        "decision": "skipped",
+        "reason": "Image story, not a video, and today's carousel slots are full; not yet confirmed by two outlets I read."
+      },
+      {
+        "story": "Meta is exploring an AI smartphone-like device",
+        "source": "https://aienews.org/digest/2026-12-05/",
+        "decision": "skipped",
+        "reason": "Insider product news for a site-only article, and the site-only cap for today is reached."
+      },
+      {
+        "story": "Viral Tesla robot video is AI-generated, 7.6 million views (YouTube Shorts)",
+        "source": "https://www.youtube.com/shorts/rXh8U-rDVdc",
+        "decision": "skipped",
+        "reason": "Already skipped this afternoon: YouTube clips fail to render and it is a fact-check, not a surprising real shot."
+      },
+      {
+        "story": "CEO claims Claude 'sabotaged' his AI dating app (New York Post)",
+        "decision": "skipped",
+        "reason": "Still a single tabloid source, and today's carousel slots are full."
+      },
+      {
+        "story": "FBI warns hackers use autonomous AI against US targets (Bloomberg, The Hacker News)",
+        "decision": "skipped",
+        "reason": "Site-only cap for today reached; candidate for tomorrow."
+      }
+    ],
+    "requests": []
   }
 ]
