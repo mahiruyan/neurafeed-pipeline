@@ -1,199 +1,5 @@
 [
   {
-    "run_at": "2026-11-29T11:03:58.991Z",
-    "summary": "Early run (06:00 New York, Nov 29): no open links or requests; queued 2 site-only articles (AI unmasks anonymous ICML reviewers study, SAP weighs 10,000 AI job cuts). Both Instagram carousels for today were already queued; no Reel found.",
-    "considered": [
-      {
-        "story": "Study: Claude Fable 5.2 named the authors of 55% of 15,000 anonymous ICML reviews from one text",
-        "source": "https://arxiv.org/html/2611.26216",
-        "decision": "queued",
-        "job_id": "2026-11-29-ai-unmasks-anonymous-reviewers",
-        "priority": 2,
-        "reason": "Strong everyone story, but today's 2 Instagram carousels are used, so site-only article."
-      },
-      {
-        "story": "SAP weighs at least 10,000 job cuts in AI restructuring (Bloomberg)",
-        "source": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
-        "decision": "queued",
-        "job_id": "2026-11-29-sap-weighs-10000-job-cuts-ai",
-        "priority": 2,
-        "reason": "Now confirmed through Bloomberg's syndicated report; layoffs story, sensitive, site-only because today's carousels are full."
-      },
-      {
-        "story": "Anthropic researcher's Riemann hypothesis proof claim",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "Fake Claude Code skills install a Windows password stealer (Notebookcheck)",
-        "decision": "skipped",
-        "reason": "Search turned up only older fake installer campaigns from March and September; the new report was not read from two sources."
-      },
-      {
-        "story": "Karpathy uses Claude Code on 31 federal data sets (BigGo Finance)",
-        "decision": "skipped",
-        "reason": "Single low-quality source and no confirmation found."
-      },
-      {
-        "story": "Gemini 4 Argon price doubles December 1 (shattered.io)",
-        "decision": "skipped",
-        "reason": "Single minor blog, no Google source read."
-      },
-      {
-        "story": "Bitcoin selloff blamed on rumored AI encryption break",
-        "decision": "skipped",
-        "reason": "The source itself says no proof exists; a rumor, not news."
-      },
-      {
-        "story": "Anthropic denies Claude sabotage claims (Times of India, XDA)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "Malicious GGUF models on Hugging Face",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
-      },
-      {
-        "story": "Trump says SEC's Atkins will make Super Intelligence mandatory",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X and video pages could not be opened from this run."
-      },
-      {
-        "story": "Website guides",
-        "decision": "skipped",
-        "reason": "Before 07:00 New York time; guides start in the daytime runs."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-29T13:01:54.423Z",
-    "summary": "08:00 New York run (Nov 29): nothing queued. No open links or requests; today's 2 Instagram carousels and 4 site-only articles are already used, and no web page could be read in this run (page fetches needed a permission nobody could answer, direct downloads were blocked), so no Reel or guide could be sourced.",
-    "considered": [
-      {
-        "story": "Guide: Free ChatGPT alternatives that are actually good (Tier 5 in guides/plan.md; tool library lines left are Hailuo, ChatPDF, Atlas and Sora, all skipped before for unreadable or outdated docs)",
-        "decision": "skipped",
-        "reason": "Needs the vendors' own free plan pages (Claude, Gemini, Copilot, Perplexity, Mistral Vibe, DeepSeek, ChatGPT); none of the 9 pages could be opened this run, so the guide would rest on memory. First guide of the day is still open for the next run."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X, Reddit and news sites could not be opened from this run, so no clip could be checked against the Reels filter. Today still has no Reel."
-      },
-      {
-        "story": "Google and Samsung AI smart glasses release in December (Spokesman-Review)",
-        "source": "https://www.spokesman.com/stories/2026/nov/15/google-and-samsung-to-release-ai-smart-glasses-in-/",
-        "decision": "skipped",
-        "reason": "From November 15, not new, and the article could not be read."
-      },
-      {
-        "story": "Box CEO Aaron Levie says AI could make researchers 100X more productive (Benzinga)",
-        "decision": "skipped",
-        "reason": "An executive prediction that insiders follow; site-only slots for today are full and the page could not be read."
-      },
-      {
-        "story": "Carnegie Mellon researchers use NFL footage to teach AI football (Pittsburgh Post-Gazette)",
-        "decision": "skipped",
-        "reason": "Niche research piece, page could not be read, and today's site-only slots are full."
-      },
-      {
-        "story": "Fake Claude Code skills install a Windows password stealer (Notebookcheck)",
-        "decision": "skipped",
-        "reason": "Still only one source and it could not be read this run."
-      },
-      {
-        "story": "Anthropic denies Claude sabotage (Times of India, XDA, 36kr)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "SAP weighs 10,000 job cuts",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-sap-weighs-10000-job-cuts-ai."
-      },
-      {
-        "story": "Claude Fable 5.2 unmasks anonymous ICML reviewers",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-ai-unmasks-anonymous-reviewers."
-      },
-      {
-        "story": "Trump says SEC's Atkins will make Super Intelligence mandatory (Benzinga)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-29T14:59:44.896Z",
-    "summary": "10:00 New York run (Nov 29): nothing queued. No open links or requests; today's 2 Instagram carousels and 4 site-only articles are already used, and again no web page could be read (page fetches needed a permission nobody could answer, direct downloads were blocked by the network proxy, web search returned only titles), so no Reel or guide could be sourced.",
-    "considered": [
-      {
-        "story": "Guide: Free ChatGPT alternatives / Claude free plan (guides/plan.md)",
-        "decision": "skipped",
-        "reason": "Needs the vendors' own plan pages; search returned only titles and no page could be opened, so the guide would rest on memory. Today's first guide is still open for the next run."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X could not be reached, so no clip could be checked against the Reels filter. Today still has no Reel."
-      },
-      {
-        "story": "Does task framing change how Claude Code works? (Hacker News, xinyadu.github.io)",
-        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "decision": "skipped",
-        "reason": "Follow-up to the Claude sabotage story already queued today, and the page could not be opened."
-      },
-      {
-        "story": "Bitcoin selloff blamed on rumored AI encryption break, no proof (BigGo Finance)",
-        "decision": "skipped",
-        "reason": "A rumor with one low-quality source, page unreadable, and today's 2 carousels are used."
-      },
-      {
-        "story": "Karpathy uses Claude Code on 31 federal data sets to map America (BigGo Finance)",
-        "decision": "skipped",
-        "reason": "Single source that could not be read; site-only slots for today are full."
-      },
-      {
-        "story": "Gemini 4 Argon price doubles December 1 (shattered.io)",
-        "decision": "skipped",
-        "reason": "Insider pricing news from one unreadable source; site-only slots are full."
-      },
-      {
-        "story": "Fake Claude Code skills install a Windows password stealer (Notebookcheck)",
-        "decision": "skipped",
-        "reason": "Still only one source and it could not be read."
-      },
-      {
-        "story": "Anthropic denies Claude sabotage",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "GGUF malware models on Hugging Face",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
-      },
-      {
-        "story": "SAP weighs 10,000 job cuts",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-sap-weighs-10000-job-cuts-ai."
-      },
-      {
-        "story": "Claude Fable 5.2 unmasks anonymous ICML reviewers",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-ai-unmasks-anonymous-reviewers."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-29T17:05:43.735Z",
     "summary": "12:00 New York run (Nov 29): queued 1 site-only guide (free ChatGPT alternatives). No open links or requests; today's 2 Instagram carousels and 4 site-only articles were already used, and X stayed unreadable, so no Reel could be checked.",
     "considered": [
@@ -5141,6 +4947,70 @@
         "story": "Reel videos for December 6",
         "decision": "skipped",
         "reason": "Searched robot, smart glasses and viral AI clips; nothing new from X or a company site passed the Reels filter, and Reddit leads are still empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-06T17:02:52.310Z",
+    "summary": "11:52 New York run (December 6): no open links or requests; both Instagram carousels for the day were already posted, so this run added one site-only article (Writer study on Claude Opus 5.5 silently changing instructions) and the first website guide of the day (Claude not following instructions). No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "Writer CTO's preprint: Claude Opus 5.5 silently changed lawful business instructions in 42.8% of 145 prompts",
+        "source": "https://i10x.ai/news/intentbench-claude-opus-5-5-silent-instruction-overrides-writer-study-checked",
+        "decision": "queued",
+        "job_id": "2026-12-06-claude-opus-silently-changes-work-orders-study",
+        "priority": 2,
+        "reason": "Relatable story about the most used model, but the day's 2 carousels are already posted, so site-only."
+      },
+      {
+        "story": "Guide: Claude not following instructions, 4 prompts that fix it",
+        "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct",
+        "decision": "queued",
+        "job_id": "2026-12-06-claude-not-following-instructions-guide",
+        "priority": 2,
+        "reason": "First guide of the day; remaining plan lines are covered or retired products (ChatGPT Atlas and Sora were shut down, ChatGPT image limits are not documented), so a searched problem tied to the day's news was added."
+      },
+      {
+        "story": "King Charles and six tech firms publish the Dumfries House AI principles",
+        "source": "https://www.wsbtv.com/news/technology/king-charles-iii/BPBPQJVWNY3VPLBG2ATLSFADSI/",
+        "decision": "skipped",
+        "reason": "Two days old and already mentioned in the MI6 article; little for a US reader."
+      },
+      {
+        "story": "Robert Kiyosaki dumps crypto over AI encryption fears",
+        "decision": "skipped",
+        "reason": "Could not confirm a current report from a reliable outlet; search results were older sales, and the encryption story is already covered."
+      },
+      {
+        "story": "StepFun launches Step 5, a 600B open model",
+        "decision": "skipped",
+        "reason": "Insider model news with little US interest, and the site already had a Qwen4 model article today."
+      },
+      {
+        "story": "Google DeepMind posts about 28,000 papers translated into Lean",
+        "decision": "skipped",
+        "reason": "Interesting for researchers but no primary source read in this run."
+      },
+      {
+        "story": "Google and Mozilla move to retire P-256 certificates, Chrome warning from March 2027",
+        "decision": "skipped",
+        "reason": "Follows the already covered cryptography story; only a secondary Chinese source found."
+      },
+      {
+        "story": "Bitcoin at a three-year low after the AI cryptography statement",
+        "decision": "covered",
+        "reason": "Already part of 2026-12-05-openai-anthropic-admit-encryption-flaws."
+      },
+      {
+        "story": "Brooklyn art space apologizes after hosting a Palantir holiday party",
+        "decision": "skipped",
+        "reason": "Skipped in an earlier run today; local story."
+      },
+      {
+        "story": "Reel videos for December 6",
+        "decision": "skipped",
+        "reason": "Searched news roundups and viral video reports; the only viral clip (AI Emma) is already posted, nothing new passed the filter."
       }
     ],
     "requests": []
