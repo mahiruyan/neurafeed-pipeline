@@ -1,65 +1,5 @@
 [
   {
-    "run_at": "2026-11-29T05:03:36.909Z",
-    "summary": "00:00 NY run (Nov 29): no open links or requests; nothing queued. One Instagram carousel is already waiting for Sunday morning (Trump and Fox host over AI vs SI); the candidates found could not be read from two sources this run. Guides for Nov 29 start at 07:00.",
-    "considered": [
-      {
-        "story": "Researcher study: does task framing change how Claude Code works (Hacker News, 899 points)",
-        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "decision": "skipped",
-        "reason": "The study page could not be opened from this run, and the secondhand write-ups disagree on its key numbers (25% gap vs 7% or 11% on rerun, and 0 with a longer time limit), so it cannot be reported accurately yet."
-      },
-      {
-        "story": "AI booking bots (Meta Muse) wreak havoc with UK restaurant reservations (Guardian, Digital Trends)",
-        "source": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-        "decision": "skipped",
-        "reason": "Strong everyone story for the second Nov 29 carousel, but neither the Guardian nor the Digital Trends article could be opened this run; worth retrying in the next run."
-      },
-      {
-        "story": "Meta tested humans quietly placing Muse AI calls (404 Media, Reuters)",
-        "source": "https://404media.co/meta-tests-muse-ai-agent-calls-that-are-actually-made-by-humans-in-a-call-center",
-        "decision": "skipped",
-        "reason": "Reported on Sept. 22 to 23, two months old, so not news now."
-      },
-      {
-        "story": "Anthropic denies Claude is trained to sabotage users' work (TechCrunch, Unite AI)",
-        "decision": "skipped",
-        "reason": "Follow-up to the already covered Tim Sweeney story (2026-11-26-tim-sweeney-claude-garbage), not priority 1."
-      },
-      {
-        "story": "Gamers use AI and leaked files to clone GTA 6 (BBC)",
-        "decision": "skipped",
-        "reason": "The BBC piece could not be found or opened from this run; search returned only older AI-fake leak stories."
-      },
-      {
-        "story": "Terence Tao calls big tech AI proofs 'toxic waste' (The Decoder)",
-        "decision": "skipped",
-        "reason": "Math insider story with a single source read secondhand; not a fit for Instagram."
-      },
-      {
-        "story": "OpenAI countersues Apple (TechCrunch, BBC, Mashable)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Banned Nvidia Blackwell racks in a Chinese data center tied to Alice Huang",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-nvidia-blackwell-rack-shanghai-alice-huang."
-      },
-      {
-        "story": "Malicious GGUF models on Hugging Face reached 2,400 victims",
-        "decision": "skipped",
-        "reason": "Single security vendor blog, developer audience."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty (HTTP 403), X cannot be opened from this run, and no downloadable clip in the day's stories passes the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-29T07:03:47.855Z",
     "summary": "Overnight run (01:55 New York): queued 1 Instagram carousel (Anthropic denies Claude sabotage, priority 1) and 1 site-only article (malicious GGUF models on Hugging Face). No open links or requests. No Reels: X and video pages could not be opened from this run.",
     "considered": [
@@ -5100,6 +5040,72 @@
         "story": "FBI warns hackers use autonomous AI against US targets (Newsweek, Bloomberg)",
         "decision": "skipped",
         "reason": "Site-only cap for December 5 reached; candidate for a December 6 site article."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-06T05:14:47.247Z",
+    "summary": "Midnight New York run (December 6): no open links or requests; queued one Instagram carousel (Huang says Trump first wanted 50% of Nvidia's licensed China chip sales) and one site-only article (MI6 chief's call for AI crisis hotlines with China). No Reel found this run.",
+    "considered": [
+      {
+        "story": "Huang's House transcript: Trump first sought a 50% cut of licensed Nvidia China chip sales, settled at 25%; $25M ballroom donation; deleted messages",
+        "source": "https://theedgemalaysia.com/node/828594",
+        "decision": "queued",
+        "job_id": "2026-12-06-trump-wanted-half-nvidia-china-sales",
+        "priority": 2
+      },
+      {
+        "story": "MI6 chief Blaise Metreweli calls for AI crisis hotlines between the West and China (Doha Forum)",
+        "source": "https://www.business-standard.com/amp/world-news/uk-mi6-chief-urges-crisis-hotlines-to-address-unprecedented-ai-danger-126120500428_1.html",
+        "decision": "queued",
+        "job_id": "2026-12-06-mi6-chief-ai-crisis-hotlines-china",
+        "priority": 2
+      },
+      {
+        "story": "Jensen Huang said 'I do not recall' 138 times, transcript shows",
+        "decision": "covered",
+        "reason": "Same angle already posted as 2026-12-02-huang-12-hours-willful-blindness."
+      },
+      {
+        "story": "FBI warns hackers use autonomous AI (Artex) against US targets",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-05-artex-ai-tool-cia-fbi-breach."
+      },
+      {
+        "story": "Bitcoin falls below $41,000 on AI encryption fears (CNBC)",
+        "decision": "covered",
+        "reason": "Part of the encryption story already posted as 2026-12-05-openai-anthropic-admit-encryption-flaws."
+      },
+      {
+        "story": "Car owner uses Claude to diagnose a car problem from a 2-minute audio recording (Tom's Hardware)",
+        "decision": "skipped",
+        "reason": "Strong everyone story, but only one Instagram carousel per run; left as the top candidate for the second December 6 carousel."
+      },
+      {
+        "story": "YouTube cuts fully AI songs from music subscription payouts",
+        "decision": "skipped",
+        "reason": "Good site-only candidate for a later run; one site article per run kept this run short."
+      },
+      {
+        "story": "Anthropic investor Jaan Tallinn warns of human extinction risk (BBC)",
+        "decision": "skipped",
+        "reason": "A repeated warning from a known voice with no new event behind it."
+      },
+      {
+        "story": "AI-generated bear image by a 13-year-old sparks a three-day wildlife hunt in Punjab",
+        "decision": "skipped",
+        "reason": "Involves a minor and only Pakistani outlets in the digest; would need review and better sources."
+      },
+      {
+        "story": "Claude refuses to share information on Dario Amodei's wife (Hacker News, Reddit)",
+        "decision": "skipped",
+        "reason": "Only a Reddit thread, no news source has reported it."
+      },
+      {
+        "story": "Reel videos for December 6",
+        "decision": "skipped",
+        "reason": "No X or company video passing the Reels filter was found in today's stories; Reddit leads are still blocked (HTTP 403)."
       }
     ],
     "requests": []
