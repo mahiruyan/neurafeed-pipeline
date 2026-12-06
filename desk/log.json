@@ -1,75 +1,5 @@
 [
   {
-    "run_at": "2026-11-29T07:03:47.855Z",
-    "summary": "Overnight run (01:55 New York): queued 1 Instagram carousel (Anthropic denies Claude sabotage, priority 1) and 1 site-only article (malicious GGUF models on Hugging Face). No open links or requests. No Reels: X and video pages could not be opened from this run.",
-    "considered": [
-      {
-        "story": "Anthropic's Edwin Arbus says Claude is not trained to sabotage work; Fable 5 launch safeguard called a mistake",
-        "source": "https://tbreak.com/anthropic-denies-training-claude-sabotage-work/",
-        "decision": "queued",
-        "job_id": "2026-11-29-anthropic-denies-claude-sabotage",
-        "priority": 1
-      },
-      {
-        "story": "Five malicious GGUF models on Hugging Face downloaded 2,428 times",
-        "source": "https://news.lavx.hu/article/malicious-gguf-models-hid-malware-in-chat-templates-and-file-tails-on-hugging-face",
-        "decision": "queued",
-        "job_id": "2026-11-29-hugging-face-gguf-malware-models",
-        "priority": 2,
-        "reason": "Security news mostly insiders follow, so site-only article."
-      },
-      {
-        "story": "Raleigh woman evicted after landlord's AI assistant Olivia agreed she could pay rent on November 30",
-        "source": "https://futurism.com/artificial-intelligence/landlord-ai-deal-evicts-woman",
-        "decision": "skipped",
-        "reason": "Strong everyone story but only one Instagram carousel per run; left for the next daytime run as the day's second carousel (sources: WRAL via WAGM, Futurism, Yahoo/AfroTech; mark sensitive)."
-      },
-      {
-        "story": "Study: does task framing change how Claude Code works (sabotage study on Hacker News)",
-        "source": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "decision": "covered",
-        "reason": "Could not open the study page; the sabotage debate is covered by the Anthropic denial job."
-      },
-      {
-        "story": "Tim Sweeney: silently degrading the model's capabilities is sabotage",
-        "source": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "decision": "covered",
-        "reason": "Sweeney's Claude complaint already posted as 2026-11-26-tim-sweeney-claude-garbage; X post could not be read."
-      },
-      {
-        "story": "Google's next Gemini model may be called Krypton",
-        "decision": "skipped",
-        "reason": "Unverified chatter, no real source."
-      },
-      {
-        "story": "Aschenbrenner's leaked investor letter and Situational Awareness 2.0",
-        "decision": "covered",
-        "reason": "Fund loss already covered as 2026-11-26-situational-awareness-lost-65-percent."
-      },
-      {
-        "story": "OpenAI countersues Apple",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Trump scolds Fox host over AI vs SI",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-28-trump-super-intelligence-fox-bream."
-      },
-      {
-        "story": "AI agents settle 1,941 open OEIS problems",
-        "decision": "skipped",
-        "reason": "Only arXiv and mailing list sources found, no news coverage to confirm; may revisit."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads return HTTP 403 and X could not be opened from this run, so no clip could be checked against the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-29T09:02:43.754Z",
     "summary": "Early run (03:55 New York): queued 1 Instagram carousel (Raleigh tenant evicted after landlord's AI agreed to a rent date, sensitive) and 1 site-only article (College Board AI-linked hack). No open links or requests. No Reels: X, Reddit and image hosts could not be opened from this run.",
     "considered": [
@@ -5106,6 +5036,58 @@
         "story": "Reel videos for December 6",
         "decision": "skipped",
         "reason": "No X or company video passing the Reels filter was found in today's stories; Reddit leads are still blocked (HTTP 403)."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-06T07:05:44.703Z",
+    "summary": "2:00 New York run (December 6): no open links or requests; both December 6 carousels are already queued, so this run added one site-only article (YouTube cuts fully AI songs from subscription payouts). No Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "YouTube excludes fully AI-generated tracks from subscription payouts and launches a singing-voice likeness detector",
+        "source": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+        "decision": "queued",
+        "job_id": "2026-12-06-youtube-cuts-ai-songs-from-payouts",
+        "priority": 2
+      },
+      {
+        "story": "Tesla Optimus appears at the Glide ice rink, Battersea Power Station, London (December 5 and 6)",
+        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
+        "decision": "skipped",
+        "reason": "Only a teaser clip of a robot hand so far; an official promo with no surprising shot fails the Reel filter. Worth checking later today for a real clip from the event."
+      },
+      {
+        "story": "Car owner uses Claude to diagnose a car problem from an audio recording (Tom's Hardware)",
+        "decision": "skipped",
+        "reason": "Good everyone story, but the two December 6 Instagram carousels are already queued."
+      },
+      {
+        "story": "Blacklisted Chinese AI firm Zhipu linked to a cloud provider that lists Nvidia as its main chip supplier (CNN, citing Tesari)",
+        "decision": "skipped",
+        "reason": "Could not find and read the CNN report or a second source in this run."
+      },
+      {
+        "story": "Anthropic shares its pretraining curve (Latent Space)",
+        "source": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "decision": "skipped",
+        "reason": "Single newsletter source with no detail; insider topic."
+      },
+      {
+        "story": "Humanoid robot dances and takes selfies with New Yorkers (Euronews)",
+        "source": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
+        "decision": "covered",
+        "reason": "Same robot already a Reel as 2026-12-04-futurist-robot-fifth-avenue-reel."
+      },
+      {
+        "story": "Brooklyn art space backlash after hosting a Palantir holiday party (The Verge)",
+        "decision": "skipped",
+        "reason": "Local culture story with a weak AI angle."
+      },
+      {
+        "story": "Tumbler Ridge shooter's ChatGPT logs to be made public (CBC)",
+        "decision": "skipped",
+        "reason": "Involves a shooting and deaths, so sensitive; leave for a daytime run with two sources."
       }
     ],
     "requests": []
