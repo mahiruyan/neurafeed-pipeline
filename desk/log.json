@@ -1,87 +1,5 @@
 [
   {
-    "run_at": "2026-11-29T09:02:43.754Z",
-    "summary": "Early run (03:55 New York): queued 1 Instagram carousel (Raleigh tenant evicted after landlord's AI agreed to a rent date, sensitive) and 1 site-only article (College Board AI-linked hack). No open links or requests. No Reels: X, Reddit and image hosts could not be opened from this run.",
-    "considered": [
-      {
-        "story": "Raleigh tenant evicted after Colony Townhome's AI assistant Olivia agreed she could pay rent on November 30",
-        "source": "https://www.wral.com/news/investigates/apartment-response-ai-bot-raleigh-eviction-november-2026/",
-        "decision": "queued",
-        "job_id": "2026-11-29-landlord-ai-olivia-rent-eviction",
-        "priority": 2,
-        "reason": "Day's second and last Instagram carousel; strange AI behavior plus money that anyone would share. Sensitive (eviction), so it waits for Mahir. Photos taken from the articles but could not be viewed from this run, please check the cover in the preview."
-      },
-      {
-        "story": "College Board says hackers used sophisticated AI tools to reach account and CSS Profile systems",
-        "source": "https://wghn.com/2026/11/28/college-board-says-it-hit-by-cyberattack-during-college-applications-season/",
-        "decision": "queued",
-        "job_id": "2026-11-29-college-board-ai-hack-css-profile",
-        "priority": 2,
-        "reason": "Strong story but today's 2 Instagram carousels are used, so site-only article. Washington Post and MLQ pages could not be opened."
-      },
-      {
-        "story": "Musk says Google wants to rent more compute from SpaceX beyond the $920M a month deal",
-        "source": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-        "decision": "skipped",
-        "reason": "The $920M deal is from June; the new part is only a Musk post with no numbers, and Bloomberg could not be read."
-      },
-      {
-        "story": "Claude.ai training opt-out toggle reportedly disappears",
-        "source": "https://emergent.sh/news/claude-ai-removes-training-opt-out-sparking",
-        "decision": "skipped",
-        "reason": "Status disputed and only one minor source; Anthropic docs still describe the toggle. Worth checking in a daytime run."
-      },
-      {
-        "story": "UK Commons committee demands unredacted METR report from Anthropic by December 4",
-        "source": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-        "decision": "skipped",
-        "reason": "Not read in full this run; insider safety story, candidate for a site-only article later."
-      },
-      {
-        "story": "Over 90% of new Chinese micro dramas are AI-generated",
-        "source": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-        "decision": "skipped",
-        "reason": "Not read this run; possible site-only article later."
-      },
-      {
-        "story": "Wizards of the Coast passes Anthropic settlement money to D&D authors",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-22-wizards-anthropic-payout-dnd-writers."
-      },
-      {
-        "story": "Wells Fargo shifts AI-agent liability onto customers",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-23-wells-fargo-ai-agents-own-risk."
-      },
-      {
-        "story": "Developers accuse Claude of sabotage; Anthropic responds",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "Malicious GGUF models on Hugging Face",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-hugging-face-gguf-malware-models."
-      },
-      {
-        "story": "Google's next Gemini model may be called Krypton",
-        "decision": "skipped",
-        "reason": "Unverified chatter, no real source."
-      },
-      {
-        "story": "Reel videos (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X and video pages could not be opened from this run."
-      },
-      {
-        "story": "Website guides",
-        "decision": "skipped",
-        "reason": "Before 07:00 New York time; guides start in the daytime runs."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-29T11:03:58.991Z",
     "summary": "Early run (06:00 New York, Nov 29): no open links or requests; queued 2 site-only articles (AI unmasks anonymous ICML reviewers study, SAP weighs 10,000 AI job cuts). Both Instagram carousels for today were already queued; no Reel found.",
     "considered": [
@@ -5088,6 +5006,74 @@
         "story": "Tumbler Ridge shooter's ChatGPT logs to be made public (CBC)",
         "decision": "skipped",
         "reason": "Involves a shooting and deaths, so sensitive; leave for a daytime run with two sources."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-06T09:08:00.051Z",
+    "summary": "Early Sunday run: no open links or requests; queued 1 Reel (Emma avatar glitch) and 1 site-only model article (Qwen4-35B-A3B). The day's 2 Instagram carousels were already queued.",
+    "considered": [
+      {
+        "story": "AI avatar Emma (Nuance Labs) warps voice and face when asked to say the letter A 100 times",
+        "source": "https://www.ibtimes.co.uk/emma-ai-avatar-eerie-screams-letter-1836354",
+        "decision": "queued",
+        "job_id": "2026-12-06-emma-ai-avatar-letter-a-glitch-reel",
+        "priority": 2
+      },
+      {
+        "story": "Alibaba releases Qwen4-35B-A3B, first open-weight Qwen4 model",
+        "source": "https://thenewstack.io/?p=22845468",
+        "decision": "queued",
+        "job_id": "2026-12-06-qwen4-35b-open-model-one-gpu",
+        "priority": 2
+      },
+      {
+        "story": "MiniMax M4, 2.74T model built for Chinese chips",
+        "source": "https://aibriefs.news/card/723e1a75-10c6-4785-87af-6e917f27a9e6",
+        "decision": "skipped",
+        "reason": "Insider model news; could not open a primary report in this run. Candidate for a later site-only slot."
+      },
+      {
+        "story": "Tesla Optimus at Glide, Battersea Power Station, London",
+        "source": "https://api.finexus.net/api/news/events/58e5aaa5-01f2-4186-b466-ae4f3bae7d86/html",
+        "decision": "skipped",
+        "reason": "Still no surprising clip, only a promo display; fails the Reel filter."
+      },
+      {
+        "story": "ChatGPT merges Chat and Work under one shared usage allowance",
+        "source": "https://www.androidheadlines.com/2026/11/openai-merges-chatgpt-chat-work-shared-limits.html",
+        "decision": "skipped",
+        "reason": "Reported November 25 with no new date for the December rollout; nothing fresh to add."
+      },
+      {
+        "story": "Claude refuses to share information about Dario Amodei's wife (Reddit, HN)",
+        "source": "https://cybernews.com/entertainment/anthropic-ceos-wife-mystery/",
+        "decision": "skipped",
+        "reason": "Centers on a private person; carousel slots for the day are already filled."
+      },
+      {
+        "story": "OpenAI CFO says ad business hit a $3B run rate",
+        "source": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "decision": "covered",
+        "reason": "Same TechCrunch report as 2026-12-04-openai-revenue-stalls-50-billion."
+      },
+      {
+        "story": "Meta's $299 Muse Charm goes on sale",
+        "source": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+        "decision": "covered",
+        "reason": "Already covered by 2026-12-03-muse-charm-how-to-guide."
+      },
+      {
+        "story": "Humanoid robot chases wild boars in Warsaw (ABC News)",
+        "source": "https://abcnews.com/video/132039369/",
+        "decision": "skipped",
+        "reason": "Clip appears to be from April 2026, not new."
+      },
+      {
+        "story": "Trump posts AI It's a Wonderful Life video of himself",
+        "decision": "skipped",
+        "reason": "Could not open the report; political AI video with no clear date."
       }
     ],
     "requests": []

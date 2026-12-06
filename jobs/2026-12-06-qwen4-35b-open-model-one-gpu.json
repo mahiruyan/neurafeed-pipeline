@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-06-qwen4-35b-open-model-one-gpu",
+  "created_at": "2026-12-06T09:30:00Z",
+  "story_time": "2026-12-04T14:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "The New Stack", "url": "https://thenewstack.io/?p=22845468" },
+    { "name": "AlphaSignal", "url": "https://alphasignal.ai/news/alibaba-s-qwen4-35b-a3b-packs-a-1m-token-window-into-one-gpu" },
+    { "name": "Let's Data Science", "url": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350" }
+  ],
+  "caption": "Alibaba released Qwen4-35B-A3B, the first open-weight model of its Qwen4 family, under the Apache 2.0 license.\nIt reads text, images and video, holds 1 million tokens of context and, Alibaba says, runs on one GPU when quantized.\nIndependent tests rank it first in its size class, but it uses far more tokens per task than rivals.\n\nWould you run an AI model on your own machine instead of paying for one?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: The New Stack",
+  "threads_text": "Alibaba just put out Qwen4-35B-A3B as open weights: 1 million tokens of context, images and video in, and a claim that it runs on one GPU. Independent tests rank it first in its size class, but it talks a lot, using far more tokens per task than rivals. Would you run your AI locally?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Alibaba's new open AI model reads 1 million tokens and, it says, fits on *a single GPU*",
+      "image": {
+        "url": "https://runtimewire.com/api/storage/uploads/inline-images/alibaba-qwen4-max-launch-1m-context-pricing-5559c948.png?w=1600&fmt=webp",
+        "credit": "Alibaba / Qwen",
+        "fallback_urls": [
+          "https://alphasignal.ai/api/news/preview/alibaba-s-qwen4-35b-a3b-packs-a-1m-token-window-into-one-gpu/v2/card.jpg"
+        ]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "35 billion parameters, *3 billion at work*",
+      "paras": [
+        "Qwen4-35B-A3B is the first open-weight Qwen4 model, free to use under Apache 2.0.",
+        "It takes text, images and video, and holds up to 1 million tokens of context."
+      ],
+      "image": {
+        "url": "https://alphasignal.ai/api/news/preview/alibaba-s-qwen4-35b-a3b-packs-a-1m-token-window-into-one-gpu/v2/card.jpg",
+        "credit": "AlphaSignal",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Smart, but *wordy*",
+      "paras": [
+        "Artificial Analysis ranks it first of 17 open models between 4 and 40 billion parameters.",
+        "It also used about 82 percent more output tokens than the class median in those tests."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/f326198c-tri-wiranto-xswcikrtzre-unsplash-scaled.png",
+        "credit": "Tri Wiranto / Unsplash via The New Stack"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know which AI models you can run yourself, for free."
+    }
+  ],
+  "site_article": {
+    "headline": "Alibaba releases Qwen4-35B-A3B, its first open-weight Qwen4 model",
+    "dek": "The mixture-of-experts model reads text, images and video, holds 1 million tokens of context and ships under Apache 2.0, but independent tests show it uses many tokens per task.",
+    "summary": "Alibaba released Qwen4-35B-A3B on Hugging Face on December 4, 2026, the first open-weight model in its Qwen4 series. It has 35 billion total parameters with about 3 billion active per token and a context window of 1,048,576 tokens.",
+    "seo_title": "Qwen4-35B-A3B: Alibaba's first open-weight Qwen4 model",
+    "seo_description": "Alibaba's Qwen4-35B-A3B is open under Apache 2.0, with 35B parameters, 3B active, a 1M token context and image and video input. Specs, tests and costs.",
+    "answer_summary": "Qwen4-35B-A3B is an open-weight Alibaba model released December 4, 2026 under Apache 2.0. It has 35 billion parameters with about 3 billion active per token, accepts text, images and video, and has a 1 million token context window.",
+    "tags": ["Alibaba", "Qwen", "Qwen4", "Open-weight models", "China AI"],
+    "hero_alt": "A Qwen logo and the words Qwen 4 Is Now Available beside a sketch of a tiered pavilion.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Alibaba's Qwen team released Qwen4-35B-A3B on December 4, 2026, the first open-weight model in the Qwen4 series, according to The New Stack and AlphaSignal. The weights are published on Hugging Face and ModelScope under the Apache 2.0 license, which allows commercial use, modification and redistribution.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The release came weeks after Alibaba introduced Qwen4-Max, its proprietary flagship, which arrived with a commitment to publish smaller Qwen4 weights later, The New Stack reported.", "sources": [0] },
+      { "kind": "heading", "text": "How the model is built" },
+      { "kind": "fact", "text": "Qwen4-35B-A3B is a mixture-of-experts model with about 35 billion total parameters, of which Alibaba says about 3 billion are active for each token. Hugging Face puts the active figure closer to 3.8 billion. The model card also lists about 20 billion parameters for n-gram embeddings and 2 billion for a multi-token prediction head, counted separately, for an overall total of roughly 56 to 57 billion.", "sources": [0, 2] },
+      { "kind": "fact", "text": "According to AlphaSignal and Let's Data Science, the network has 40 layers and 256 experts, with eight routed experts and one shared expert used for each token. Its attention mixes Gated DeltaNet linear attention with Qwen Sparse Attention, and its native context window is 1,048,576 tokens.", "sources": [1, 2] },
+      { "kind": "fact", "text": "The model accepts text, images and video as input and produces text. Video is sampled at two frames per second. Users can set a reasoning effort of xhigh, high, low or off, with high as the default.", "sources": [1, 2] },
+      { "kind": "heading", "text": "Hardware and availability" },
+      { "kind": "fact", "text": "Alibaba says the model can run on a single GPU when quantized. AlphaSignal estimated the raw weights at about 70 GB in 16-bit form, 35 GB at 8-bit and 17.5 GB at 4-bit, before the vision encoder, caches and other runtime overhead, and noted that the one-GPU claim depends on the setup.", "sources": [1] },
+      { "kind": "fact", "text": "Checkpoints are available in BF16, FP8 and GGUF formats, with day-one support in Transformers, llama.cpp, vLLM, SGLang and MLX, according to Let's Data Science. AlphaSignal also listed Ollama and LM Studio. The model is offered through Vercel's AI Gateway, and the model card says an official Qwen API will serve it soon, without giving a date or price.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "What the tests show" },
+      { "kind": "fact", "text": "On Alibaba's own numbers, Qwen4-35B-A3B scored 61.8 on the DeepSWE v1.1 software engineering benchmark, ahead of 58.7 for Qwen3.8-Flash-Next and 42.2 for the dense Qwen3.8-27B. Alibaba says it roughly matches Qwen3.8-Flash-Next at about one third of the size, though the larger model still leads on Terminal-Bench 4.1 and FrontierCode-AA 2.0, The New Stack reported.", "sources": [0] },
+      { "kind": "fact", "text": "Independent testing by Artificial Analysis gave the model a score of 25 on its Intelligence Index at the highest reasoning setting, first among 17 open-weight models with 4 billion to 40 billion parameters, where the median score is 11, according to The New Stack.", "sources": [0] },
+      { "kind": "fact", "text": "The same tests found the model verbose. It produced about 175 million output tokens across the evaluations, about 82 percent above the class median, and averaged about 205,000 output tokens per task, including about 160,000 reasoning tokens. That is nearly twice Qwen4-Max and five times OpenAI's GPT-6.2 Astra at its highest setting. At $0.06 per million input tokens and $0.36 per million output tokens, a task cost about $0.55, compared with $3.27 for Qwen4-Max. OpenAI's GPT-6 Luna and Xiaomi's MiMo-V2.6-Pro scored higher at a lower cost per task.", "sources": [0] },
+      { "kind": "analysis", "text": "For developers, the appeal is a permissive license, long context and a size that fits on hardware many teams already own. The weak spot is token use: a model that thinks at length can lose on speed and total cost even when its price per token is low, so the real cost depends on the reasoning setting and the workload." },
+      { "kind": "why_it_matters", "text": "The next signal is whether Alibaba follows with more open Qwen4 sizes, including the dense Qwen4-27B referenced in Hugging Face documentation, and when the official Qwen API pricing for this model appears." }
+    ]
+  }
+}
