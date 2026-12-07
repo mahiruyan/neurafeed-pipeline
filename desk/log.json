@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-11-30T19:03:24.766Z",
-    "summary": "Afternoon run (14:00 New York, Nov 30): no open links or requests. Queued the priority 1 story of the day (Anthropic delays pretraining its next model, Amodei essay) as an Instagram carousel above the 2 carousel mix because it is priority 1, plus a site-only article on Google's new Search history AI training opt-out. No Reel and no guide: X, vendor pages and Google's help pages were blocked from this run.",
-    "considered": [
-      {
-        "story": "Anthropic delays pretraining of its next model by at least six weeks; Amodei essay 'We Must Pace the Frontier, Part 2'",
-        "source": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
-        "decision": "queued",
-        "job_id": "2026-11-30-anthropic-delays-next-model-amodei",
-        "priority": 1,
-        "reason": "Priority 1 Anthropic story; posted as a third Instagram carousel today under the priority 1 exception. The essay itself and CNBC could not be opened, so it is built from Gizmodo, Forbes and Developers Digest."
-      },
-      {
-        "story": "Google lets users keep Search history but opt out of AI training",
-        "source": "https://www.unite.ai/google-adds-ai-training-opt-out-for-search-services-history/",
-        "decision": "queued",
-        "job_id": "2026-11-30-google-search-history-ai-training-opt-out",
-        "priority": 2,
-        "reason": "Site-only article. Planned as a how-to guide, but Google's blog and help pages were blocked, so no exact steps could be confirmed."
-      },
-      {
-        "story": "Nvidia expands export control compliance, requires Fleet Intelligence on non-US neocloud customers",
-        "source": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-        "decision": "skipped",
-        "reason": "Nvidia newsroom, TechCrunch and The Verge all blocked from this run, so no source could be read."
-      },
-      {
-        "story": "Jensen Huang to testify before Congress this week",
-        "source": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-        "decision": "skipped",
-        "reason": "Could not open The Verge; better covered when the testimony happens."
-      },
-      {
-        "story": "Claude and I found a dwarf planet candidate (blog post, Hacker News)",
-        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "decision": "skipped",
-        "reason": "The blog could not be opened and no independent coverage was found."
-      },
-      {
-        "story": "Google DeepMind researchers quit over Pentagon contracts",
-        "decision": "skipped",
-        "reason": "Older story recirculating (resignations reported months ago), nothing new today."
-      },
-      {
-        "story": "Rocket, an Indian rival to Lovable and Replit, shuts down",
-        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-        "decision": "skipped",
-        "reason": "Small startup with little US interest, and TechCrunch was blocked."
-      },
-      {
-        "story": "OpenAI countersues Apple",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Amazon to sell Trainium chips outside AWS",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-amazon-trainium-sales-outside-aws."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "X and video sites are unreachable from this run, so no clip could be found or checked."
-      },
-      {
-        "story": "Website guide (second of the day)",
-        "decision": "skipped",
-        "reason": "Vendor documentation pages were blocked; a guide needs the vendor's own docs, so none was written. Today has 1 of 6 guides."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-30T21:01:35.746Z",
     "summary": "Late afternoon run (16:00 New York, Nov 30): no open links or requests, nothing queued. Today already has 4 Instagram carousels and 5 site-only articles (both above the daily mix), Anthropic's expected post-quantum announcement has not landed yet, and the two planned guides could not be written because vendor documentation pages (OpenAI, Anthropic) were blocked from this run.",
     "considered": [
@@ -4391,6 +4319,66 @@
         "story": "Reel videos for the midday run",
         "decision": "skipped",
         "reason": "Searched for fresh smart glasses, robot and gadget clips on X and news; none passed the Reel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-07T20:07:07.137Z",
+    "summary": "14:52 New York run (December 7): no open links or requests; queued the Dario Amodei global AI pause carousel (priority 1, second carousel of the day). No Reel video passed the filter, no site-only news story had two readable sources, and the planned guide was dropped because OpenAI's help page could not be read.",
+    "considered": [
+      {
+        "story": "Dario Amodei says the US should pause AI only if China joins a global, verifiable pause, and rates the odds very low",
+        "source": "https://www.foxnews.com/live-news/ai-tech-race-boom-innovation-us-china-december-7",
+        "decision": "queued",
+        "job_id": "2026-12-07-amodei-pause-only-if-china-joins",
+        "priority": 1,
+        "reason": "Anthropic CEO statement the AI world is discussing (Bloomberg, Fox, New York Post); a person plus politics story that fits the carousel rules, confirmed by Fox News and the New York Post. timely false because the X post is from late Sunday."
+      },
+      {
+        "story": "Developer connects Claude to a $100 Tello drone to find a picture on a wall",
+        "source": "https://ai.info/news/claude-100-dollar-drone-picture-finding-test",
+        "decision": "skipped",
+        "reason": "Possible Reel, but no video link was found and the developer's blog could not be opened; only one secondary source."
+      },
+      {
+        "story": "Vibe coding startup Anything shuts down its app builder a year after a $100M valuation",
+        "source": "https://ai.info/news/anything-winds-down-ai-app-builder-skydive",
+        "decision": "skipped",
+        "reason": "Good site-only article, but the TechCrunch story and Anything's closure notice could not be opened in this run, so only one readable source."
+      },
+      {
+        "story": "Rocket, an Indian vibe coding startup, shuts down December 31",
+        "source": "https://techcrunch.com/?p=3192870",
+        "decision": "skipped",
+        "reason": "TechCrunch report is from November 29; too old and small for US readers."
+      },
+      {
+        "story": "Meta reportedly took down a critical video about its AI glasses",
+        "decision": "skipped",
+        "reason": "Only a Hacker News thread surfaced and it could not be opened; no readable source."
+      },
+      {
+        "story": "Sber robot Yuni skates in an ice show with Olympic champion Anna Shcherbakova",
+        "decision": "skipped",
+        "reason": "Reel idea, but the show was November 26 and no downloadable X clip was found."
+      },
+      {
+        "story": "University of Tokyo face robot with 65 artificial muscles (IEEE Video Friday)",
+        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "decision": "skipped",
+        "reason": "Reel idea, but the coverage is from late November and no X or company video file was found."
+      },
+      {
+        "story": "OpenAI and Anthropic say cryptography weaknesses are not an immediate threat",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-05-openai-anthropic-admit-encryption-flaws and 2026-12-06-nsa-wants-clearances-ai-code-breaking."
+      },
+      {
+        "story": "Guide: How to use ChatGPT custom instructions",
+        "source": "https://help.openai.com/en/articles/8096356-custom-instructions-in-chatgpt",
+        "decision": "skipped",
+        "reason": "Guides need the vendor's own documentation and OpenAI's help article failed to load (the Yahoo how-to was rate limited); try again next run."
       }
     ],
     "requests": []
