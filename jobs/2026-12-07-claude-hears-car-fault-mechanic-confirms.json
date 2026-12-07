@@ -1,0 +1,172 @@
+{
+  "id": "2026-12-07-claude-hears-car-fault-mechanic-confirms",
+  "created_at": "2026-12-07T17:20:00Z",
+  "story_time": "2026-12-03T17:15:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "models",
+  "ab": {
+    "headline": "long",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "TechRadar",
+      "url": "https://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis"
+    },
+    {
+      "name": "GadgetReview",
+      "url": "https://www.gadgetreview.com/?p=435931"
+    }
+  ],
+  "caption": "A Reddit user with no car knowledge recorded about two minutes of a strange throbbing noise while driving at 20 mph and gave the audio to Claude.\nClaude built a spectrogram, isolated the noise and said a rear wheel bearing was failing. A mechanic confirmed it the next day. Commenters warn AI can sound confident and still be wrong.\n\nWould you trust an AI to diagnose your car before a mechanic?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: TechRadar · Photo: Shutterstock via TechRadar",
+  "threads_text": "Someone recorded two minutes of a weird noise in their car, gave it to Claude, and it named a failing rear wheel bearing. The mechanic said the same thing the next day. Would you ask an AI before you ask a mechanic?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "A driver gave Claude 2 minutes of car noise. It named the *broken part* and the mechanic agreed",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/Bp9EBYsaP7g53JhA6Cfe5e-1920-80.jpg",
+        "credit": "Shutterstock via TechRadar",
+        "fallback_urls": [
+          "https://cdn.mos.cms.futurecdn.net/Bp9EBYsaP7g53JhA6Cfe5e.jpg"
+        ]
+      },
+      "pos": "78% center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ],
+      "badge_side": "left"
+    },
+    {
+      "kind": "card",
+      "heading": "A noise *nobody could name*",
+      "paras": [
+        "A Reddit user with no technical car knowledge heard a low throbbing while driving, like someone tuning a motorbike next to them.",
+        "They recorded about two minutes of cabin audio at a steady 20 mph and gave it to Claude."
+      ],
+      "image": {
+        "url": "https://www.gadgetreview.com/wp-content/uploads/Mechanic-Claude-AI.jpg",
+        "credit": "Shutterstock via GadgetReview"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "18 minutes, one *spectrogram*",
+      "paras": [
+        "Claude worked for about 18 minutes, built a spectrogram and used the 20 mph speed to isolate the noise's frequency.",
+        "Its answer: a failing rear wheel bearing. A mechanic inspected the car the next day and reached the same diagnosis."
+      ],
+      "image": {
+        "url": "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg",
+        "credit": "WinCentral"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the strangest real things people are getting AI to do, every day."
+    }
+  ],
+  "site_article": {
+    "headline": "Claude identifies a failing wheel bearing from a two minute car recording",
+    "dek": "A Reddit user with no car knowledge says a mechanic confirmed the diagnosis Claude made from cabin audio recorded at 20 mph.",
+    "summary": "A Reddit user recorded about two minutes of a throbbing noise in their car and gave the audio to Anthropic's Claude, which diagnosed a failing rear wheel bearing. A mechanic who inspected the car the next day reached the same conclusion, according to TechRadar and GadgetReview.",
+    "seo_title": "Claude diagnoses a car fault from a 2 minute audio recording",
+    "seo_description": "A driver gave Claude two minutes of car noise recorded at 20 mph. It built a spectrogram, named a failing rear wheel bearing, and a mechanic agreed.",
+    "answer_summary": "Claude analyzed a two minute recording of a car noise, built a spectrogram and pointed to a failing rear wheel bearing, and a mechanic confirmed that diagnosis the next day, according to the Reddit post the reports describe.",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Car repair",
+      "Audio analysis"
+    ],
+    "hero_alt": "A gloved mechanic's hands inspecting a car brake disc and caliper, next to a phone showing the Claude logo.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "A car owner who posted in the r/ClaudeAI community on Reddit says Anthropic's Claude correctly diagnosed a fault in their car from about two minutes of audio. TechRadar and GadgetReview reported the post on December 3, 2026. According to both outlets, the model named a failing rear wheel bearing, and a mechanic who inspected the car the next day reached the same diagnosis.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How the recording was made"
+      },
+      {
+        "kind": "fact",
+        "text": "The owner told other Reddit users they had no technical knowledge of cars. They had noticed a low throbbing sound while driving and compared it to someone tuning a motorbike next to them. To capture it, they recorded roughly two minutes of audio inside the car while driving at a steady 20 miles per hour, then gave the file to Claude.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "TechRadar reports that the model used was Claude Opus 5.5 Max. GadgetReview gives the same model in its article body. Neither outlet names the make, model or year of the car.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Claude did with the audio"
+      },
+      {
+        "kind": "fact",
+        "text": "According to TechRadar, Claude spent about 18 minutes processing the recording and produced a full spectrogram analysis, a visual breakdown of the sound by frequency over time. Because the car was moving at a known, constant speed, the model could isolate the specific frequency of the noise and link it to a part that rotates at a matching rate. Its conclusion was that a rear wheel bearing was showing signs of failure.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "GadgetReview describes the same sequence: a low frequency noise tied to road speed, a spectrogram based analysis and a diagnosis of a failing rear wheel bearing. The outlet notes that wheel bearing noise can be mistaken for problems in the transmission, the differential or other drivetrain parts.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The owner took the car in for an inspection the following day, and the mechanic confirmed the bearing diagnosis, according to the post as reported by both outlets. GadgetReview points out that the confirmation comes only from the Reddit post, not from an independent inspection report, and that the mechanic is not named.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Why experts urge caution"
+      },
+      {
+        "kind": "fact",
+        "text": "Commenters on the thread said the approach resembles noise, vibration and harshness analysis, a method automotive technicians use. At a set speed, each rotating component produces a predictable frequency, which helps point to the source of a vibration. Other commenters warned that AI tools can give confident answers that turn out to be wrong, TechRadar reported.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "TechRadar advises treating AI as a starting point that helps people describe a problem more precisely to an expert. GadgetReview stresses that one correct result does not make an AI system a reliable diagnostic tool and that a physical inspection by a professional remains essential. The owner reportedly said the main value was learning which terms to use with the mechanic.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The case is a single anecdote, but it shows how general purpose chat models are being used for problems that once required a specialist tool or a trip to the shop. The useful part was not a replacement for the mechanic. It was a clearer description of the fault, built from a known speed and a recording any phone can make, which gave the owner a specific question to bring to a professional."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "Watch whether car makers, repair chains or diagnostic app makers start offering audio based checks built on large language models, and whether any of them publish accuracy figures that go beyond single user reports."
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "2026-12-07-chatgpt-temporary-chat-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-07T17:40:00Z",
+  "story_time": "2026-12-07T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "OpenAI Help Center: Temporary chat in ChatGPT", "url": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt" },
+    { "name": "Notebookcheck", "url": "https://www.notebookcheck.net/ChatGPT-Temporary-chat-can-now-use-your-saved-memories.1382374.0.html" }
+  ],
+  "caption": "ChatGPT's Temporary chat keeps a conversation out of your history and out of model training.\nYou now pick Personalized or Unpersonalized before the first message, and you can save a good one as a normal chat.\nThe full guide is on neurafeedai.com.\n\nWhat would you only ask ChatGPT in a temporary chat?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI · Photo: Notebookcheck",
+  "threads_text": "ChatGPT's Temporary chat stays out of your history and is not used for training, but OpenAI can still keep a copy for up to 30 days. You can now let it use your memories without adding new ones. Do you use temporary chats?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *ChatGPT Temporary chat*, and what it still keeps",
+      "image": {
+        "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/chatgpt-temporaerer-chat-personalisiert.jpg",
+        "credit": "Notebookcheck",
+        "fit": "contain",
+        "fallback_urls": ["https://media.thenextweb.com/2026/09/openai-logo-smartphone-laptop-zac-wolff-unsplash.jpg"]
+      },
+      "badges": [{ "url": "assets/logos/openai.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "Pick your mode *first*",
+      "paras": [
+        "Open a new chat, select Temporary, then choose Personalized or Unpersonalized before your first message.",
+        "Neither mode creates new memories, and the choice cannot be changed later."
+      ],
+      "image": { "url": "https://media.thenextweb.com/2026/09/openai-logo-smartphone-laptop-zac-wolff-unsplash.jpg", "credit": "Zac Wolff / Unsplash" }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the settings that decide what the AI apps you use every day remember about you."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use ChatGPT Temporary chat: Personalized vs Unpersonalized, saving, and what OpenAI keeps",
+    "dek": "Temporary chat keeps a conversation out of your ChatGPT history and out of model training. Here is how to start one, which mode to pick, and what it does not hide.",
+    "summary": "ChatGPT's Temporary chat stays out of your chat history and is not used to improve OpenAI's models while it stays temporary. This guide shows how to start one, the difference between the Personalized and Unpersonalized modes, how saving works and what OpenAI may still keep for 30 days.",
+    "seo_title": "How to use ChatGPT Temporary chat (and what it keeps)",
+    "seo_description": "How to use ChatGPT Temporary chat: start one, pick Personalized or Unpersonalized, save a chat you want to keep, and what OpenAI still keeps for 30 days.",
+    "answer_summary": "Open a new chat, select Temporary and choose Personalized or Unpersonalized before your first message. The chat stays out of your history, creates no memories and is not used for training, but OpenAI may keep a copy for up to 30 days for safety.",
+    "tags": ["ChatGPT", "OpenAI", "Temporary chat", "Privacy", "Guides"],
+    "hero_alt": "A ChatGPT screenshot showing a temporary chat menu with Personalized and Non-personalized options.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Temporary chat is ChatGPT's off-the-record mode. A temporary chat does not appear in your chat history and, while it stays temporary, is not used to improve OpenAI's models, according to OpenAI's help center. Since late August 2026 you also choose whether it may use your memories, Notebookcheck reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "It is useful for one-off questions you do not want shaping later answers: a gift you are planning, a health or money question you would rather not keep, a test of how ChatGPT answers without your custom instructions, or a quick task on a shared computer. It is not a privacy vault, and the sections below say exactly what it still keeps.", "sources": [0] },
+      { "kind": "heading", "text": "How to start a temporary chat" },
+      { "kind": "step", "title": "1. Open a new chat", "text": "Start from a fresh conversation, as OpenAI's steps describe." },
+      { "kind": "step", "title": "2. Select Temporary", "text": "OpenAI's help article says to select Temporary in the new chat. The chat then stays out of your history unless you save it." },
+      { "kind": "step", "title": "3. Choose Personalized or Unpersonalized", "text": "Pick the mode before you send anything. OpenAI says this setting cannot be changed after the conversation starts. Notebookcheck found the choice in a menu at the top right of an empty temporary chat." },
+      { "kind": "step", "title": "4. Type your message", "text": "Use it like any other chat. When you leave without saving, the conversation is gone from your side: an unsaved temporary chat cannot be reopened." },
+      { "kind": "tip", "text": "Decide what you want before you start. If you pick the wrong mode, the only fix is to leave and open a new temporary chat." },
+      { "kind": "heading", "text": "Personalized vs Unpersonalized" },
+      { "kind": "fact", "text": "Unpersonalized ignores your memories, your custom instructions and your plugins. ChatGPT answers as if it does not know you. Notebookcheck reports this is the default choice.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Personalized can read your existing memories, custom instructions and plugins, so the answers still fit you. The key limit: in either mode, a temporary chat does not create or update memories. Nothing you say there is added to what ChatGPT remembers about you.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Account and workspace restrictions override your choice. If your company workspace turns something off, Personalized will not turn it back on.", "sources": [0] },
+      { "kind": "tip", "text": "Use Unpersonalized when you want a clean answer, for example to see how ChatGPT handles a question for someone who is not you. Use Personalized when you want your usual context but do not want this conversation remembered." },
+      { "kind": "heading", "text": "How to keep a temporary chat you want" },
+      { "kind": "fact", "text": "You can save a temporary chat. Saving turns it into a regular chat, even if it started Unpersonalized. From that moment your normal Memory and model improvement settings apply to it, and files you uploaded may be saved to your Library, subject to availability and storage limits.", "sources": [0] },
+      { "kind": "fact", "text": "Notebookcheck points out the side effect: once saved, the chat follows your account settings, including whether your content is used for training, and with memory on it can influence later answers.", "sources": [1] },
+      { "kind": "tip", "text": "Only save when you are sure. If you saved a chat by mistake, it is now a normal chat, so delete it from your history like any other conversation." },
+      { "kind": "heading", "text": "What Temporary chat does not hide" },
+      { "kind": "fact", "text": "OpenAI may keep a copy of a temporary chat for up to 30 days for safety purposes. It is not used for model improvement while it stays temporary, whichever mode you chose.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Even with memory and personalization off, ChatGPT may use information from earlier conversations for limited safety and security purposes, OpenAI says. Notebookcheck describes this as limited context in rare, high risk situations.", "sources": [0, 1] },
+      { "kind": "fact", "text": "You can use temporary chat with GPTs. But if a GPT sends data to an outside service through an action, that service's own privacy policy applies, and it may keep the data longer than 30 days or use it in other ways.", "sources": [0] },
+      { "kind": "fact", "text": "For eligible Enterprise customers, temporary chats are available through the Compliance API for 30 days, including when the workspace has a different custom retention period.", "sources": [0] },
+      { "kind": "heading", "text": "Temporary chat vs a regular chat" },
+      { "kind": "fact", "text": "History: a temporary chat is left out unless you save it, while a regular chat stays until you delete it. Coming back later: only possible for a temporary chat you saved. Memory: a temporary chat can read memories in Personalized mode but never creates them, while a regular chat can do both when memory is on. Training: a temporary chat is not used, while a regular chat follows your model improvement setting.", "sources": [0] },
+      { "kind": "fact", "text": "On plans, OpenAI's release notes named Plus, Pro and Business for the personalization choice, according to Notebookcheck, which also saw the menu on a free account in Germany. OpenAI's current help article does not list plans.", "sources": [1] },
+      { "kind": "analysis", "text": "The honest summary: Temporary chat is good at keeping a conversation out of your own history, out of your memories and out of training. It is not deletion on OpenAI's side, because a copy can exist for up to 30 days. Treat it as a way to keep your ChatGPT tidy, not as a way to say things you would not say in a normal chat." }
+    ]
+  }
+}

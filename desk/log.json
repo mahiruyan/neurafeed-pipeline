@@ -1,224 +1,5 @@
 [
   {
-    "run_at": "2026-11-30T13:05:07.516Z",
-    "summary": "Queued one site-only article (OpenAI preprint against the polynomial Hirsch conjecture). No Reel, carousel or guide: this run's network blocked most sites (X, vendor pricing pages, Wikimedia Commons, Kalai's blog), so I could not read enough sources or view any images.",
-    "considered": [
-      {
-        "story": "OpenAI preprint claims to disprove the polynomial Hirsch conjecture",
-        "source": "https://pasqualepillitteri.it/en/news/37802/openai-polynomial-hirsch-conjecture-false",
-        "decision": "queued",
-        "job_id": "2026-11-30-openai-disproves-polynomial-hirsch-conjecture",
-        "priority": 2,
-        "reason": "Site-only: insider research story. Gil Kalai's own blog post and the OpenAI GitHub repo could not be opened, so the article cites Pillitteri, the cslib-frontier GitHub issue and Wikipedia. The cover and card images were not viewed (image hosts blocked), so please check them in the preview."
-      },
-      {
-        "story": "Claude and I found a dwarf planet candidate (Hacker News)",
-        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "decision": "skipped",
-        "reason": "Good 'everyone' story for a carousel, but the page could not be opened in this run and no second source was found; worth retrying in the next run."
-      },
-      {
-        "story": "OpenAI countersues Apple over trade secrets and suppliers",
-        "decision": "covered",
-        "reason": "Already posted as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Google account bans blamed on Gemini, Musk reacts, Google admits error",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-google-account-ban-gemini-mistake."
-      },
-      {
-        "story": "Anthropic cryptanalysis rumors and MIT workshop panel",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-29-ai-encryption-rumors-coinbase-cryptographers."
-      },
-      {
-        "story": "Aschenbrenner's leaked Situational Awareness investor letter (predictions on gold, Nvidia, Anthropic)",
-        "decision": "covered",
-        "reason": "Same letter as 2026-11-26-situational-awareness-lost-65-percent."
-      },
-      {
-        "story": "Nvidia shared pirated books with Adobe, authors allege",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-nvidia-pirated-books-adobe."
-      },
-      {
-        "story": "Fake Claude Code skills spread malware to 480 GitHub repos including GTA 6 PC ports",
-        "decision": "skipped",
-        "reason": "Search found only older FakeGit and AgentBaiting coverage, not the GTA 6 report itself, so I could not confirm it with 2 sources."
-      },
-      {
-        "story": "Google DeepMind chief says AI now helps build better Gemini models",
-        "decision": "skipped",
-        "reason": "Pages I could read were from August to October 2026; I could not open today's Business Standard report to see what is new."
-      },
-      {
-        "story": "Sakana AI CEO calls foundation models fast-depreciating assets (CNBC)",
-        "decision": "skipped",
-        "reason": "Could not find or open the CNBC report."
-      },
-      {
-        "story": "Anthropic in talks to anchor GS Group's 2.4 GW data center in Korea",
-        "decision": "skipped",
-        "reason": "Only older GS data center coverage came up; no readable report of the Anthropic talks."
-      },
-      {
-        "story": "Man asked an AI chatbot how to kill his wife (Ynetnews)",
-        "decision": "skipped",
-        "reason": "Crime story about a private person, sensitive, and only one source."
-      },
-      {
-        "story": "Guide: Free Canva AI alternatives (next line in guides/plan.md)",
-        "decision": "skipped",
-        "reason": "Vendor pricing pages for Canva, Adobe Express, Microsoft Designer and Clipchamp could not be opened in this run, and guides need the vendor's own docs. Next run should write it."
-      },
-      {
-        "story": "Reel search",
-        "decision": "skipped",
-        "reason": "X and video sites could not be reached from this run, so no Reel video could be checked."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-30T15:05:24.368Z",
-    "summary": "Morning run (10:00 New York, Nov 30): no open links or requests; queued one site-only guide (Midjourney prompts for realistic photos, first guide of the day). No Reel, carousel or news article: Instagram carousels for Nov 30 are full, and this run's network blocked X, most news sites and vendor pages, so I could not confirm news with two sources or find a usable video.",
-    "considered": [
-      {
-        "story": "Guide: Midjourney prompts for realistic photos (guides/plan.md)",
-        "source": "https://docs.midjourney.com/docs/style",
-        "decision": "queued",
-        "job_id": "2026-11-30-midjourney-prompts-realistic-photos-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use Hailuo AI (first uncovered tool library line)",
-        "source": "https://hailuoai.video",
-        "decision": "skipped",
-        "reason": "Official Hailuo and MiniMax pages were blocked this run and third-party pages disagree on credits and prices, so the guide would rest on unverified numbers."
-      },
-      {
-        "story": "Guide: How to use ChatGPT Atlas / Atlas for Windows",
-        "source": "https://winfuture.de/news,159897.html",
-        "decision": "skipped",
-        "reason": "Atlas was announced as shut down in August 2026 and folded into ChatGPT Work, which already has a guide."
-      },
-      {
-        "story": "Claude and I found a dwarf planet candidate (Hacker News)",
-        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "decision": "skipped",
-        "reason": "Could not open the blog post this run and found no second source; worth a look in a later run."
-      },
-      {
-        "story": "Google DeepMind researchers quit over Pentagon AI contract",
-        "source": "https://www.wdbo.com/news/local/google-deepmind-employees-resign-protest-over-ai-deal-with-trumps-pentagon/CKPKVYVZTZC5VJWGRWUNPE7JZY/",
-        "decision": "skipped",
-        "reason": "The resignations were reported on October 21 and 22, 2026; no new development found."
-      },
-      {
-        "story": "UK committee asks Anthropic for the unredacted METR report",
-        "source": "https://committees.parliament.uk/publications/56062/standard/pdf/",
-        "decision": "skipped",
-        "reason": "The committee letter was blocked and no readable source ties the METR redactions to it, so only one secondhand summary."
-      },
-      {
-        "story": "OpenAI countersues Apple over trade secrets",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-27-openai-countersues-apple-suppliers."
-      },
-      {
-        "story": "Google account bans blamed on Gemini, Musk reacts",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-google-account-ban-gemini-mistake."
-      },
-      {
-        "story": "Anthropic cryptanalysis results and MIT workshop panel",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-29-ai-encryption-rumors-coinbase-cryptographers."
-      },
-      {
-        "story": "Nvidia reportedly cuts gaming GPU supply by 20 to 30 percent for Q4",
-        "source": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-        "decision": "skipped",
-        "reason": "A single rumor report, and the site was not reachable this run."
-      },
-      {
-        "story": "Four federal cases trace $974M in Nvidia chips to China",
-        "source": "https://ailately.com/articles/chip-smuggling-route-to-china",
-        "decision": "skipped",
-        "reason": "Little-known aggregator; could not read the court records or a major outlet to confirm."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-30T17:05:14.679Z",
-    "summary": "Noon run (12:00 New York, Nov 30): no open links or requests. Queued the second Instagram carousel of the day (hedge fund manager who secretly recorded dates for Claude feedback, banned by Hinge) and a site-only article on Reuters' report that Anthropic plans a post-quantum encryption announcement. No Reel (X and video sites unreachable from this run) and no guide (next plan lines are discontinued products or lack current vendor docs).",
-    "considered": [
-      {
-        "story": "Hedge fund manager secretly recorded dates with Granola, asked Claude to critique them, then was banned from Hinge (NYT profile)",
-        "source": "https://www.techtimes.co.uk/man-secretly-recorded-dates-used-ai-1810551",
-        "decision": "queued",
-        "job_id": "2026-11-30-man-recorded-dates-asked-claude",
-        "priority": 2,
-        "reason": "A person plus strange AI use that people send to friends; 3 outlets read; the man is unnamed beyond the middle name the Times used, so not sensitive."
-      },
-      {
-        "story": "Reuters exclusive: Anthropic plans an announcement on post-quantum encryption security",
-        "source": "https://whbl.com/2026/11/30/anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-sources-say/",
-        "decision": "queued",
-        "job_id": "2026-11-30-anthropic-post-quantum-announcement-reuters",
-        "priority": 2,
-        "reason": "Site-only: the encryption rumors carousel already posted this morning, so Instagram waits for Anthropic's actual announcement, which should get a priority 1 carousel when it lands."
-      },
-      {
-        "story": "Jensen Huang and Nvidia general counsel to testify before Congress this week",
-        "source": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-        "decision": "skipped",
-        "reason": "Testimony starts Tuesday; better covered when it happens."
-      },
-      {
-        "story": "Indian vibe coding startup Rocket shuts down after a funding round collapsed",
-        "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-        "decision": "skipped",
-        "reason": "Little US interest and the carousel slots are used; could not read TechCrunch from this run."
-      },
-      {
-        "story": "UK committee asks Anthropic for the unredacted METR report",
-        "source": "https://committees.parliament.uk/publications/56062/standard/pdf/",
-        "decision": "skipped",
-        "reason": "Only one source found; insider policy story."
-      },
-      {
-        "story": "Claude and I found a dwarf planet candidate (Hacker News)",
-        "source": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-        "decision": "skipped",
-        "reason": "Personal blog post with no independent second source yet."
-      },
-      {
-        "story": "OpenAI countersues Apple; Google account ban; Nvidia pirated books; OpenAI India copyright case",
-        "decision": "covered",
-        "reason": "Already queued or posted in the last two days."
-      },
-      {
-        "story": "Guide: How to use Hailuo AI for free (guides/plan.md)",
-        "decision": "skipped",
-        "reason": "MiniMax's own pages are from June 2025 and third party sources conflict on models, free credits and prices, so the guide could not be written from vendor docs."
-      },
-      {
-        "story": "Guides: ChatGPT Atlas, Atlas for Windows, Atlas vs Comet, How to use Sora (guides/plan.md)",
-        "decision": "skipped",
-        "reason": "OpenAI discontinued Atlas in July 2026 and the Sora app in March 2026; these plan lines should be removed."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "X, YouTube and most news sites were blocked by this run's network, so no video could be found or checked."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-11-30T19:03:24.766Z",
     "summary": "Afternoon run (14:00 New York, Nov 30): no open links or requests. Queued the priority 1 story of the day (Anthropic delays pretraining its next model, Amodei essay) as an Instagram carousel above the 2 carousel mix because it is priority 1, plus a site-only article on Google's new Search history AI training opt-out. No Reel and no guide: X, vendor pages and Google's help pages were blocked from this run.",
     "considered": [
@@ -4549,6 +4330,67 @@
         "story": "Reel videos for the morning",
         "decision": "skipped",
         "reason": "Searched X and news for fresh robot, smart glasses and AI clips; none from an X or company post passed the Reel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-07T17:13:36.168Z",
+    "summary": "11:52 New York run (December 7): no open links or requests; queued the Claude car noise diagnosis carousel (second carousel of the day) and one website guide on ChatGPT Temporary chat. No Reel video passed the filter and no site-only news story had two readable fresh sources.",
+    "considered": [
+      {
+        "story": "Claude diagnosed a failing rear wheel bearing from a two minute car recording and a mechanic confirmed it",
+        "source": "https://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis",
+        "decision": "queued",
+        "job_id": "2026-12-07-claude-hears-car-fault-mechanic-confirms",
+        "priority": 2,
+        "reason": "Strong 'everyone' story about a familiar product, confirmed by TechRadar and GadgetReview; queued as timely false because the reports are from December 3."
+      },
+      {
+        "story": "Guide: ChatGPT Temporary chat, Personalized vs Unpersonalized, saving and 30 day retention",
+        "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-07-chatgpt-temporary-chat-guide",
+        "priority": 2,
+        "reason": "First guide of the day; guides/plan.md is fully covered, so picked a common search phrase not yet covered, built from OpenAI's help center plus Notebookcheck."
+      },
+      {
+        "story": "Lutnick and deputies stalled Nvidia smuggling probes; investigators went to the FBI (CBS News, New Republic)",
+        "source": "https://www.ibtimes.com/commerce-investigators-referred-nvidia-chip-cases-fbi-3810518",
+        "decision": "skipped",
+        "reason": "The CBS report is from December 3 and the New Republic piece recaps it; too old for a carousel and the day's carousel slots are used."
+      },
+      {
+        "story": "House releases Huang transcript: 'I do not recall' 138 times",
+        "source": "https://ai.info/daily/2026-12-07",
+        "decision": "covered",
+        "reason": "The House interview and his memory lapses were covered in 2026-12-02-huang-12-hours-willful-blindness; only the count is new."
+      },
+      {
+        "story": "Clay Institute says the Claude-aided Riemann proof faces an arduous road to human understanding",
+        "source": "https://ai.info/news/clay-riemann-proof-human-understanding-ai",
+        "decision": "skipped",
+        "reason": "Follow-up to 2026-11-20-anthropic-mathematician-riemann-proof-claude; the Clay statement itself, Nature and WIRED could not be opened in this run, so only one readable source."
+      },
+      {
+        "story": "OpenAI's first device will be built around ChatGPT Dots (Gurman via Gizmodo)",
+        "decision": "skipped",
+        "reason": "Still only one readable source."
+      },
+      {
+        "story": "Pipedream goes offline after API key theft; Perplexity disables connectors",
+        "decision": "skipped",
+        "reason": "Developer infrastructure story with little US consumer interest."
+      },
+      {
+        "story": "Google commits $17 billion to a Georgia data center campus",
+        "decision": "skipped",
+        "reason": "Insider infrastructure news; not read in full this run."
+      },
+      {
+        "story": "Reel videos for the midday run",
+        "decision": "skipped",
+        "reason": "Searched for fresh smart glasses, robot and gadget clips on X and news; none passed the Reel filter."
       }
     ],
     "requests": []
