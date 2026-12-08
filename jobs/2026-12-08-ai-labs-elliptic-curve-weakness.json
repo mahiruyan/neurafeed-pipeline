@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-08-ai-labs-elliptic-curve-weakness",
+  "created_at": "2026-12-08T17:30:00Z",
+  "story_time": "2026-12-08T10:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "format": "carousel",
+  "site_only": true,
+  "site_category": "companies",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Decrypt", "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report" },
+    { "name": "Unchained", "url": "https://unchainedcrypto.com/anthropic-and-openais-encryption-finding-involves-elliptic-curves-new-york-times-reports/" }
+  ],
+  "caption": "The encryption weakness found by Anthropic's and OpenAI's AI models is in elliptic curve cryptography, The New York Times reports.\nSources say Anthropic found it in October and OpenAI largely reproduced it in November. No specific curve has been named.\n\nShould AI labs say exactly which encryption is at risk?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Decrypt, Unchained · Photo: Apple Scoop",
+  "threads_text": "The New York Times says the encryption flaw found by Anthropic's and OpenAI's models is in elliptic curve cryptography, the math that also signs Bitcoin transactions. Nobody has named the curve yet. Should the labs say exactly what is affected?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "The AI-found encryption flaw is in *elliptic curves*, the math behind Bitcoin signatures, NYT reports",
+      "image": {
+        "url": "https://applescoop.org/image/story/ai-encryption-2048-padlock-centered-apple-scoop-cover-2026-11-26.jpg",
+        "credit": "Apple Scoop",
+        "fallback_urls": ["https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg"]
+      },
+      "badges": [
+        { "url": "assets/logos/anthropic.png", "fit": "contain" },
+        { "url": "assets/logos/openai.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Anthropic first, *OpenAI second*",
+      "paras": [
+        "Sources told The New York Times that Anthropic's model found the weakness in October and OpenAI's largely reproduced it in November.",
+        "One source said it seemed to hit only a weaker version of elliptic curve cryptography."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg",
+        "credit": "Sulat"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The NSA wants a *small team*",
+      "paras": [
+        "The NSA asked both labs to keep further work to a small team in close contact with the agency.",
+        "One US official told the Times the NSA does not think it has legal power to make that binding."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg",
+        "credit": "Wikimedia Commons / public domain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know the moment the labs name which encryption is actually affected."
+    }
+  ],
+  "site_article": {
+    "headline": "AI-found encryption weakness involves elliptic curve cryptography, New York Times reports",
+    "dek": "People familiar with the findings said Anthropic's model found the weakness in October and OpenAI's model largely reproduced it in November, but no specific curve has been named.",
+    "summary": "The New York Times reported that the cryptographic weakness found by Anthropic and OpenAI models involves elliptic curve cryptography, according to accounts by Decrypt and Unchained on December 8, 2026. Neither lab has confirmed the detail, and no official has named an affected curve.",
+    "seo_title": "AI encryption flaw involves elliptic curves, NYT reports",
+    "seo_description": "Anthropic and OpenAI models found a weakness in elliptic curve cryptography, the New York Times reports. No curve is named and Bitcoin's exposure is unclear.",
+    "answer_summary": "According to The New York Times, the weakness is in elliptic curve cryptography, possibly only a weaker version of it. It reportedly runs on today's computers rather than a quantum machine. Which curves are affected, including Bitcoin's secp256k1, has not been disclosed.",
+    "tags": ["Anthropic", "OpenAI", "Encryption", "Elliptic curve cryptography", "NSA", "Bitcoin"],
+    "hero_alt": "A padlock illustration used to represent encryption.",
+    "paragraphs": [
+      { "kind": "fact", "text": "The cryptographic weakness that Anthropic and OpenAI said their AI models had found involves elliptic curve cryptography, The New York Times reported, citing people familiar with the matter. Decrypt and Unchained summarized the report on December 8, 2026. Neither company has confirmed which kind of cryptography is affected.", "sources": [0, 1] },
+      { "kind": "fact", "text": "According to the report, Anthropic's model found the weakness first, in October, and OpenAI's model reached largely the same finding in November. Sources described it as a serious mathematical attack on elliptic curve cryptography. The Times said it could not determine how severe it is.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What is and is not known" },
+      { "kind": "fact", "text": "Some of the people who spoke to the Times said the attack is not merely theoretical and does not require a quantum computer, meaning it would run on today's machines. One source said it appeared to affect only a weaker version of elliptic curve cryptography. No official has named a specific curve.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The labs referred questions to their joint statement from Saturday, December 5, which said they had found weaknesses in some of the cryptography that protects the internet. The statement said the findings do not affect the post-quantum standards published by NIST and are not an immediate threat to the public. Decrypt noted that the findings did not break RSA-2048 and are unrelated to Anthropic's separate research on lattice cryptography.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Bitcoin and most blockchains use elliptic curves to sign transactions, and Bitcoin relies on a curve called secp256k1. Unchained said it is not established whether that curve is affected, and Decrypt likewise reported nothing indicating that it is. Ethereum co-founder Vitalik Buterin has urged researchers to say which algorithms are affected and by how much.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Government response" },
+      { "kind": "fact", "text": "The Times reported that the National Security Agency asked OpenAI and Anthropic to limit further cryptography research to small teams working in close contact with the agency. One US official told the newspaper that the NSA does not believe it has the legal authority to make such restrictions binding. Officials are reportedly concerned that a nation state such as China could find the same weakness with large amounts of computing power and decrypt data collected over roughly 15 years.", "sources": [0, 1] },
+      { "kind": "fact", "text": "In the United Kingdom, Ollie Whitehouse of the National Cyber Security Centre said there was no current concern that cybercriminals using AI could carry out such an attack. Separately, Google has said Chrome will stop trusting P-256 certificate authority keys from March 15, 2027, Decrypt reported, without linking that decision to this finding.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Markets have reacted to the uncertainty. Using CoinGecko data, Unchained reported that bitcoin fell from about $58,890 on December 3 to about $41,000 on December 5, and traded near $47,600 early on December 8.", "sources": [1] },
+      { "kind": "analysis", "text": "The new detail narrows a question the labs have left open since their joint statement, but it does not answer the one that matters most to users and investors: which curves, and how practical the attack is. Until a curve is named, the uncertainty itself is doing most of the damage." },
+      { "kind": "why_it_matters", "text": "Watch for the first official statement that names an affected curve, or rules out secp256k1 and P-256, from either lab, the NSA or NIST." }
+    ]
+  }
+}

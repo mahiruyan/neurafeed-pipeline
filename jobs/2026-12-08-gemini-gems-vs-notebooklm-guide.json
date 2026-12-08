@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-08-gemini-gems-vs-notebooklm-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-08T17:35:00Z",
+  "story_time": "2026-12-08T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Gemini Apps Help: Get started with Gems", "url": "https://support.google.com/gemini/answer/15235603?hl=en" },
+    { "name": "Gemini Notebook Help: Create a notebook", "url": "https://support.google.com/notebooklm/answer/16206563" },
+    { "name": "Gemini Notebook Help: Frequently asked questions", "url": "https://support.google.com/notebooklm/answer/16269187?hl=en" },
+    { "name": "Boston College CDIL: Gemini Gems vs. NotebookLM", "url": "https://cdil.bc.edu/resources/google-ai/gems-vs-notebooklm/" },
+    { "name": "9to5Google", "url": "https://9to5google.com/2024/11/12/gemini-advanced-gems-files/" }
+  ],
+  "caption": "Gems and NotebookLM both read your files, but they answer in very different ways.\nA Gem mixes your files with Gemini's general knowledge. NotebookLM answers only from your sources.\nThe full guide is on neurafeedai.com.\n\nWhich one do you use more?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google · Photo: 9to5Google",
+  "threads_text": "Gemini Gems and NotebookLM both take your files. A Gem fills the gaps with general knowledge, NotebookLM sticks to your sources and cites them. Which one do you reach for?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Gemini Gems vs *NotebookLM*: which one to use for your files",
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2024/11/Gemini-Gems-files.jpg?quality=82&strip=all&w=1280",
+        "credit": "9to5Google",
+        "fallback_urls": ["https://images.ctfassets.net/lzny33ho1g45/5D2keAX5O9MHkCVe9FfD5m/84f80c43c9900557a275953102f93ccb/gemini-gems-image09.png"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Gems: your *instructions*, saved",
+      "paras": [
+        "A Gem is Gemini with saved instructions and optional files under Knowledge.",
+        "It can still use general knowledge, so it is best for drafting and brainstorming."
+      ],
+      "image": {
+        "url": "https://images.ctfassets.net/lzny33ho1g45/5D2keAX5O9MHkCVe9FfD5m/84f80c43c9900557a275953102f93ccb/gemini-gems-image09.png",
+        "credit": "Zapier",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "NotebookLM: *only your sources*",
+      "paras": [
+        "NotebookLM, now called Gemini Notebook in Google's help pages, answers only from the sources you add.",
+        "It is the safer pick for studying, research and checking documents."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Audio_Overview-UI.width-1200.format-webp.webp",
+        "credit": "Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for one clear guide a day to the Google AI tools you already have."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Gemini Gems vs NotebookLM: which one to use for your files",
+    "dek": "Both Google tools read the documents you give them. A Gem blends them with Gemini's general knowledge, while NotebookLM answers only from your sources. Here is how to set up each and when to pick which.",
+    "summary": "Gemini Gems are saved versions of Gemini with your own instructions and optional knowledge files. NotebookLM, now called Gemini Notebook in Google's help pages, answers only from the sources you add. This guide explains the difference, how to set up each one and which jobs suit which tool.",
+    "seo_title": "Gemini Gems vs NotebookLM: which one to use for your files",
+    "seo_description": "Gemini Gems vs NotebookLM compared: how each uses your files, how to set them up step by step, source limits, citations, and which one to pick for which task.",
+    "answer_summary": "Use a Gemini Gem when you want a reusable assistant that follows your instructions and can draw on general knowledge, such as for drafting. Use NotebookLM when answers must come only from your own documents, with citations, such as for studying or research.",
+    "tags": ["Gemini", "Gemini Gems", "NotebookLM", "Gemini Notebook", "Google", "Guides"],
+    "hero_alt": "Gemini Gems screen showing files added to a custom Gem.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Gemini Gems vs NotebookLM comes down to one choice: an AI that answers only from your files, or one that uses them as a starting point. A Gem is a saved version of Gemini with your own instructions and, optionally, files you add under Knowledge. NotebookLM, which Google's help pages now call Gemini Notebook, is built around the sources you upload and answers from them.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Google's NotebookLM FAQ is blunt about this. Answers are based only on the uploaded sources, and if the answer is not in them, no response is given. Boston College's Center for Digital Innovation in Learning, which compared the two tools, describes Gems the opposite way: they use your files but fill the gaps with Gemini's broader knowledge, and they can browse the web.", "sources": [2, 3] },
+      { "kind": "heading", "text": "Gemini Gems vs NotebookLM at a glance" },
+      { "kind": "fact", "text": "Boston College's comparison puts the trade off plainly. Gems are better for brainstorming, drafting and role play, where a good enough answer is fine and outside ideas help. NotebookLM is better for study guides, research synthesis and checking contracts for contradictions, where accuracy matters more than creativity, because it attaches citations to its answers and tends to refuse questions its sources do not cover.", "sources": [3] },
+      { "kind": "fact", "text": "The outputs differ too. NotebookLM's Studio panel can turn your sources into notes, Audio Overviews, Video Overviews, mind maps, reports, data tables, flashcards, quizzes, slide decks and infographics, according to Google. A Gem is a chat partner: it follows your instructions in every conversation, and you can talk to it on mobile.", "sources": [1, 3] },
+      { "kind": "heading", "text": "How to make a Gem" },
+      { "kind": "step", "title": "1. Open Gems on the web", "text": "Go to gemini.google.com on a computer. At the bottom, click Settings, then Gems, then New Gem. Google's help page describes creating custom Gems in the Gemini web app." },
+      { "kind": "step", "title": "2. Name it and write the instructions", "text": "Google suggests covering four things, though you do not need all of them: the persona, the task, the context and the format. If you get stuck, write one or two sentences about your goal and click Use Gemini to re-write instructions, then edit what it gives you." },
+      { "kind": "prompt", "title": "Prompt 1: Instructions for an email editor Gem", "text": "You are an editor for my work emails. Task: rewrite any draft I paste so it is shorter, clearer and polite. Context: I write to clients and my manager, in American English. Format: give the rewritten email first, then a list of what you changed in no more than three bullet points." },
+      { "kind": "step", "title": "3. Add knowledge files", "text": "Under Knowledge, click Add files, then pick Upload files or Drive. Drive needs History turned on and Google Workspace connected to Gemini Apps. If you do not want the Gem to cite these files, select Disable knowledge citations." },
+      { "kind": "step", "title": "4. Test, then save", "text": "Type a test request in the preview on the right. The preview does not save the Gem, so adjust the instructions until the answers look right, then click Save." },
+      { "kind": "tip", "text": "When Google added files to Gems in November 2024, 9to5Google reported a limit of 10 files per Gem, covering documents such as PDF, DOCX and Google Docs and data files such as XLSX, CSV and Google Sheets. It also reported that Gems pick up later edits to linked Docs and Sheets automatically. Check the current limits in Gemini before you build around them." },
+      { "kind": "heading", "text": "How to make a notebook in NotebookLM" },
+      { "kind": "step", "title": "1. Create the notebook", "text": "Open the NotebookLM site, select Create new notebook, then Upload a source in the window that appears. You can also choose to discover new sources instead of uploading your own." },
+      { "kind": "step", "title": "2. Ask questions in Chat", "text": "The Chat panel shows a summary of your sources. Ask questions or give instructions there. Use + Add in the Sources panel to add more material, or untick a source to leave it out of answers." },
+      { "kind": "prompt", "title": "Prompt 2: Quiz me from my sources", "text": "Using only the selected sources, write 10 quiz questions about the most important ideas. After each question, give the answer and cite where it appears in the sources. If a topic is not covered, say so instead of guessing." },
+      { "kind": "step", "title": "3. Turn it into something you can use", "text": "Open the Studio panel to create a report, flashcards, a quiz, a slide deck or an Audio Overview from the same sources. Reports can be sent to Google Docs with Export to Docs from the three dots menu." },
+      { "kind": "tip", "text": "Watch the limits. Google's FAQ says each source can be up to 500,000 words, or 200MB for a local upload, and copy protected PDFs will not import. Boston College's guide lists up to 50 sources per notebook. Each notebook is separate, so the tool cannot look across two notebooks at once." },
+      { "kind": "heading", "text": "Which one should you use" },
+      { "kind": "analysis", "text": "Pick a Gem for a job you repeat with the same instructions: rewriting emails, drafting posts in your style, planning trips or brainstorming. Pick NotebookLM when being wrong is costly and every answer should point back to a page: class readings, research papers, contracts, policies or a manual. Many people use both, building a notebook to understand the material and a Gem to write with it." },
+      { "kind": "analysis", "text": "Neither tool is perfect. A Gem can sound confident while filling a gap with something plausible that is not in your files. NotebookLM can miss citations on very short sources, its FAQ says, and it will simply not answer questions outside your documents, which is frustrating when you want outside context." }
+    ]
+  }
+}
