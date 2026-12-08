@@ -1,73 +1,5 @@
 [
   {
-    "run_at": "2026-12-01T19:18:15.481Z",
-    "summary": "Afternoon run (13:55 NY): no open links or requests. Queued today's first Reel (Zuckerberg lets Meta's Muse watch his Thanksgiving turkey) and the third website guide (Otter AI vs Fireflies). Both Instagram carousels for today are already posted and the site-only news cap is passed.",
-    "considered": [
-      {
-        "story": "Mark Zuckerberg plays a video game while Meta's Muse, via Muse Charm, monitors his Thanksgiving turkey (his own promo video)",
-        "source": "https://gsmglobalnews.com/article/d20261130-zuckturkey1.html",
-        "decision": "queued",
-        "job_id": "2026-12-01-zuckerberg-muse-thanksgiving-turkey-reel",
-        "priority": 2,
-        "reason": "Famous person using a consumer AI gadget in a funny everyday scene, readable with the sound off. Video taken from the @RoundtableSpace repost on X because Zuckerberg's original Facebook post URL was not found; credited to Zuckerberg. Could not open X from here to check the clip itself, so the hook only states what two articles describe."
-      },
-      {
-        "story": "Guide: Otter AI vs Fireflies (guides/plan.md 'vs' list)",
-        "source": "https://fireflies.ai/pricing",
-        "decision": "queued",
-        "job_id": "2026-12-01-otter-ai-vs-fireflies-guide",
-        "priority": 2,
-        "reason": "Third guide of the day. Fireflies facts from its pricing page and Help Center; Otter's own pricing page could not be opened this run, so Otter numbers come from Castmagic and Dupple, which both checked it (Aug and Oct 2026)."
-      },
-      {
-        "story": "Meta Muse Charm goes on sale (The Verge)",
-        "source": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-        "decision": "skipped",
-        "reason": "Could not open the Verge article and found no second source for today's sale date; product news, and today's carousel slots are used."
-      },
-      {
-        "story": "Humanoid robot falls while dancing to Billie Jean in Shenzhen",
-        "source": "https://www.theblaze.com/tech/humanoid-robot-fail-michael-jackson",
-        "decision": "skipped",
-        "reason": "Clip is from May 2026, too old and already widely seen."
-      },
-      {
-        "story": "Store robot kicks at a man who pushed it in Russia",
-        "source": "https://www.tomsguide.com/ai/humanoid-robot-fights-back-after-man-pushes-it-in-store-is-the-beginning-of-the-uprising",
-        "decision": "skipped",
-        "reason": "From September 2026 and likely staged, per Tom's Guide."
-      },
-      {
-        "story": "Amazon releases open-weight model Ergo",
-        "source": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "decision": "skipped",
-        "reason": "Insider model news and today's site-only news cap is already passed."
-      },
-      {
-        "story": "OpenAI brings GPT-6 Cyber to AWS with $25M in credits",
-        "decision": "skipped",
-        "reason": "Enterprise partnership news for insiders; site-only cap passed."
-      },
-      {
-        "story": "Oxford names 'slopaganda' its 2026 word of the year",
-        "decision": "skipped",
-        "reason": "Fun but no carousel slot left today and no video for a Reel; worth a look tomorrow if still fresh."
-      },
-      {
-        "story": "Anthropic suspended a startup's account (Hacker News)",
-        "source": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-        "decision": "skipped",
-        "reason": "Single company blog post with no independent coverage."
-      },
-      {
-        "story": "Huang tells Congress he does not believe he gave secrets to a suspected Chinese spy",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-01-huang-congress-closed-door-interview, posted today; both carousel slots used."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-01T21:04:14.290Z",
     "summary": "Late afternoon run (15:55 NY): no open links or requests. Queued the fourth and fifth website guides of the day (HeyGen vs Synthesia, Replit vs Lovable). Today's 2 Instagram carousels and the site-only news cap are already used, and no Reel video passed the filter.",
     "considered": [
@@ -3979,6 +3911,80 @@
         "story": "Reel search (robots, smart glasses, gadgets on X)",
         "decision": "skipped",
         "reason": "No clip with a readable X or company video passed the Reel filter; X pages cannot be opened from here."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-08T20:08:41.034Z",
+    "summary": "Afternoon run (14:53 New York): no open links or requests; queued the Apple Watch always-listening state review as today's second Instagram carousel (priority 1) and two website guides (Apple Watch Live Rewind and Siri Recap, GitHub Copilot Fusion); site-only news cap of 4 already reached; no Reel video passed the filter.",
+    "considered": [
+      {
+        "story": "New Hampshire reviews Apple Watch Live Rewind and Siri Recap over recording consent; Illinois invites complaints",
+        "source": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+        "decision": "queued",
+        "job_id": "2026-12-08-apple-watch-always-listening-states",
+        "priority": 1,
+        "reason": "Everyone story about a product millions wear, plus a government review; 404 Media and 9to5Mac as sources, timely false because the reports are from December 7."
+      },
+      {
+        "story": "Website guide: Apple Watch Live Rewind and Siri Recap",
+        "source": "https://support.apple.com/148354",
+        "decision": "queued",
+        "job_id": "2026-12-08-apple-watch-live-rewind-siri-recap-guide",
+        "priority": 2,
+        "reason": "Second guide of the day, tied to the news; guides/plan.md lines are all covered."
+      },
+      {
+        "story": "Website guide: GitHub Copilot Fusion",
+        "source": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion",
+        "decision": "queued",
+        "job_id": "2026-12-08-how-to-use-github-copilot-fusion-guide",
+        "priority": 2,
+        "reason": "Third guide of the day; Copilot Fusion is in today's news after topping a coding agent index."
+      },
+      {
+        "story": "Amazon engineers tag AI-written six-pagers 'AI;DR' (Pragmatic Engineer)",
+        "source": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+        "decision": "skipped",
+        "reason": "Fun workplace story but from December 3 and the 'AI;DR' detail has only one source; the Apple Watch story was stronger for the last carousel slot."
+      },
+      {
+        "story": "Senator Slotkin proposes a frontier AI pause and an AI safety agency",
+        "source": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf",
+        "decision": "skipped",
+        "reason": "Both Instagram carousel slots for today are used, and the site-only cap of 4 is reached; a later run can take it if it grows."
+      },
+      {
+        "story": "Nvidia general counsel's House transcript contradicts Jensen Huang on the Megaspeed block (CBS)",
+        "decision": "skipped",
+        "reason": "Huang hearings already had five posts this week; only a summary was found this run."
+      },
+      {
+        "story": "WSJ: Tumbler Ridge shooter got past ChatGPT refusals hundreds of times",
+        "decision": "skipped",
+        "reason": "Involves deaths (sensitive) and the WSJ review could not be read; only a summary was available."
+      },
+      {
+        "story": "Kawasaki Home LEO eldercare robot trial in Kobe",
+        "source": "https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/",
+        "decision": "skipped",
+        "reason": "Would fit a Reel, but no video of the trial was found on X or the company site."
+      },
+      {
+        "story": "Meta launches Muse AI agent in the EU",
+        "decision": "skipped",
+        "reason": "EU-only launch with little interest for a US audience."
+      },
+      {
+        "story": "Blue Origin raises over $10 billion with OpenAI and Nvidia among investors",
+        "decision": "skipped",
+        "reason": "Only a summary found; AI angle is thin and the carousel slots are full."
+      },
+      {
+        "story": "Reel search (robots, gadgets, viral AI clips)",
+        "decision": "skipped",
+        "reason": "No readable X or company video passed the Reel filter this run; X pages cannot be opened from here."
       }
     ],
     "requests": []

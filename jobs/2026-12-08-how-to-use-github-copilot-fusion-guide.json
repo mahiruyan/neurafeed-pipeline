@@ -1,0 +1,227 @@
+{
+  "id": "2026-12-08-how-to-use-github-copilot-fusion-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-08T20:35:00Z",
+  "story_time": "2026-12-08T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion"
+    },
+    {
+      "name": "Unite.AI",
+      "url": "https://www.unite.ai/github-makes-copilot-fusion-generally-available-at-universe-2026/"
+    }
+  ],
+  "caption": "Copilot Fusion lets GitHub Copilot pick and combine models for each task instead of you choosing one.\nIt has three effort levels and works on all Copilot plans.\nThe full guide is on neurafeedai.com.\n\nDo you pick your coding model by hand?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: GitHub · Photo: GitHub",
+  "threads_text": "GitHub Copilot Fusion routes each coding task across several models, with Standard, High and Max effort levels. GitHub says Max comes within two points of Claude Code on one coding index at about half the cost. Would you let Copilot pick the model for you?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *GitHub Copilot Fusion*, and which effort level to pick",
+      "image": {
+        "url": "https://github.blog/wp-content/uploads/2026/11/683297831-90d4b889-b7d4-4473-93fc-e75bb8595652.png",
+        "credit": "GitHub",
+        "fallback_urls": [
+          "https://www.unite.ai/wp-content/uploads/2026/10/github-makes-copilot-fusion-generally-available-at-universe-2026.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Pick *Fusion* in the model picker",
+      "paras": [
+        "Update VS Code, the Copilot app, Copilot CLI or your JetBrains IDE, open the model picker and select Copilot Fusion.",
+        "Then choose Standard, High or Max."
+      ],
+      "image": {
+        "url": "https://github.blog/wp-content/uploads/2026/11/683299408-b1d020a6-0c6d-49a5-ab57-5434d64fb7f9.png",
+        "credit": "GitHub",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://www.unite.ai/wp-content/uploads/2026/10/github-makes-copilot-fusion-generally-available-at-universe-2026.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Know *how it bills*",
+      "paras": [
+        "You pay for each model Fusion uses, at that model's standard rate.",
+        "Paid plans get 30% off model costs for a limited time, GitHub says."
+      ],
+      "image": {
+        "url": "https://github.com/user-attachments/assets/1eeffdb5-0c21-4697-8007-bb6df0e70e8b",
+        "credit": "GitHub",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://www.unite.ai/wp-content/uploads/2026/10/github-makes-copilot-fusion-generally-available-at-universe-2026.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for practical guides to the AI coding tools developers are switching to."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use GitHub Copilot Fusion: turn it on, pick an effort level and keep costs in check",
+    "dek": "Copilot Fusion routes each coding task across several models instead of one. Here is where to find it, what Standard, High and Max mean, and how billing works.",
+    "summary": "GitHub Copilot Fusion is a model option that picks and combines models for each task. It is generally available on all Copilot plans in VS Code, the GitHub Copilot app, Copilot CLI and JetBrains IDEs, with three effort levels and per-model billing.",
+    "seo_title": "How to use GitHub Copilot Fusion: setup, effort levels, cost",
+    "seo_description": "How to use GitHub Copilot Fusion: select it in the model picker, choose Standard, High or Max, understand per-model billing and the admin controls.",
+    "answer_summary": "Update your Copilot client, open the model picker, select Copilot Fusion and choose an effort level: Standard, High or Max. It works on all Copilot plans in VS Code, the Copilot app, Copilot CLI and JetBrains IDEs.",
+    "tags": [
+      "GitHub Copilot",
+      "Copilot Fusion",
+      "AI coding",
+      "Guides"
+    ],
+    "hero_alt": "GitHub announcement graphic for Copilot Fusion.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "GitHub Copilot Fusion is a model option in Copilot that chooses and combines models for each task, so you do not have to pick one model yourself. GitHub made it generally available on October 28, 2026, and it works on all Copilot plans, according to the GitHub changelog.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Fusion is not a single model. For each task it runs one of three workflows. Single sends the task to one model. Cascade has a fast model write a draft, then a quality check decides whether to escalate to a stronger model. Critique has one model draft, a second model review, and the first model revise.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Where GitHub Copilot Fusion works"
+      },
+      {
+        "kind": "fact",
+        "text": "Fusion is available in Visual Studio Code, the GitHub Copilot app, GitHub Copilot CLI and JetBrains IDEs. GitHub says other clients are coming soon, so if you use another editor you may not see it yet.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to turn on Copilot Fusion"
+      },
+      {
+        "kind": "step",
+        "text": "Update VS Code and the Copilot extension, the Copilot app, Copilot CLI or your JetBrains plugin. Fusion needs a current client.",
+        "title": "1. Update your client"
+      },
+      {
+        "kind": "step",
+        "text": "Open the model picker in your Copilot chat or agent session and select Copilot Fusion.",
+        "title": "2. Open the model picker"
+      },
+      {
+        "kind": "step",
+        "text": "Pick Standard, High or Max. If you used auto, HydraFusion or HydraFusion Max during the preview, GitHub moves you to the matching Fusion level automatically.",
+        "title": "3. Choose an effort level"
+      },
+      {
+        "kind": "heading",
+        "text": "Which effort level to pick"
+      },
+      {
+        "kind": "fact",
+        "text": "GitHub describes Standard as versatile models for everyday coding, High as more capable models for harder tasks, and Max as the most capable models for the most demanding tasks and complex reasoning.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Start on Standard for routine edits, tests and small fixes. Move to High for a bug you cannot pin down or a change across several files, and save Max for large refactors or design work where a wrong answer costs you more time than the extra spend."
+      },
+      {
+        "kind": "heading",
+        "text": "Prompts that make the most of Fusion"
+      },
+      {
+        "kind": "analysis",
+        "text": "Fusion decides how much work a task needs from what you ask. Clear, scoped requests let it stay on a cheap path when that is enough, and give the review step in Critique something concrete to check. These three prompts follow that idea."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: A scoped bug fix",
+        "text": "The test [test name] fails with this error: [paste error]. Find the cause in [file or folder], fix it with the smallest change possible, and explain in two sentences why it failed."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: A change across files",
+        "text": "Rename [old function] to [new function] everywhere in this repository, update every call site and import, and list the files you changed. Do not change behavior."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: A review before you merge",
+        "text": "Review the changes in [branch or files] for bugs, missing error handling and missing tests. List each problem with the file and line, most serious first, and do not rewrite the code yet."
+      },
+      {
+        "kind": "tip",
+        "text": "Keep one task per request. A prompt that mixes a refactor, a bug fix and new tests gives Fusion no clean way to choose a workflow, and a long mixed task is where per-model billing adds up fastest."
+      },
+      {
+        "kind": "heading",
+        "text": "How billing works"
+      },
+      {
+        "kind": "fact",
+        "text": "Fusion bills you for each model it uses, at that model's standard rate. Because Cascade and Critique can call more than one model on a task, one request can be billed for several models. Users on paid Copilot plans get a 30 percent discount on model costs for a limited time, GitHub says. The changelog does not say when the discount ends.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "GitHub also said that from October 28, 2026, GitHub Enterprise customers can use all Copilot features without a separate subscription and pay for AI credits instead, available through GitHub Sales first.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Controls for admins"
+      },
+      {
+        "kind": "fact",
+        "text": "Fusion only uses models that are enabled in your enterprise and organization model policies. Enterprise admins can disable specific models for Fusion only, and can make Fusion at any effort level the default model through Enterprise managed settings.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How good is it"
+      },
+      {
+        "kind": "fact",
+        "text": "GitHub says Fusion Max scored 60 on the Artificial Analysis Coding Agent Index, within two points of Claude Code with Opus 5.5 Max, at about half the average API cost per task, about half the tokens and about 40 percent less time. These are GitHub's own figures.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The trade-off is control. With a single model you know exactly what you are paying and how it behaves. With Fusion, Copilot decides when to escalate, so results and costs can vary from one task to the next. Watch your usage for the first week before you make it the default for a team."
+      }
+    ]
+  }
+}
