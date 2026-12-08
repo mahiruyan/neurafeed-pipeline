@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-07-ai-agents-context-consortium",
+  "created_at": "2026-12-08T02:30:00Z",
+  "story_time": "2026-12-07T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "format": "carousel",
+  "site_only": true,
+  "site_category": "companies",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "Techstrong.ai", "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/" },
+    { "name": "AI Affairs", "url": "https://www.aiaffairs.com/corporate/nvidia-microsoft-openai-notion-ai-agent-consortium/" }
+  ],
+  "caption": "Nvidia, OpenAI, Microsoft and Notion formed a group so AI agents can share your files, skills and instructions.\nThe goal: switch AI tools without setting everything up again.\nYour chat history and memories may still stay locked to each app.\n\nWould you switch AI apps more often if your setup came with you?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Techstrong.ai, AI Affairs · Photo: Anders Eidesvik / CC BY 4.0",
+  "threads_text": "Nvidia, OpenAI, Microsoft and Notion just teamed up so your AI agents can carry the same files, skills and instructions from one platform to another. Your chat history and memories are not part of it. Would that make you switch AI apps more?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Nvidia, OpenAI and Microsoft want your *AI agents to move freely*",
+      "image": {
+        "url": "https://www.aiaffairs.com/wp-content/uploads/2026/12/nvidia-microsoft-openai-notion-ai-agent-consortium.jpg",
+        "credit": "Anders Eidesvik / CC BY 4.0",
+        "fallback_urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/3/36/Jensen_Huang_20231109_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+        ]
+      },
+      "pos": "center 25%",
+      "badges": [
+        { "url": "assets/logos/nvidia.png", "fit": "contain" },
+        { "url": "assets/logos/openai.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Meet *Interoperable Context*",
+      "paras": [
+        "Nvidia, OpenAI, Microsoft and Notion published an open letter on December 7 launching a working group on how AI agents share context.",
+        "The aim is to keep knowledge bases, skills and instructions independent of any one platform."
+      ],
+      "image": {
+        "url": "https://techstrong.ai/wp-content/uploads/2026/12/AI_Interoperability_Knowledge_Hub.jpg",
+        "credit": "Techstrong.ai"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What it *leaves out*",
+      "paras": [
+        "The group builds on existing standards, including Anthropic's Model Context Protocol and Agent Skills.",
+        "Conversation histories, memories and personalization data may stay tied to each platform, Techstrong reports."
+      ],
+      "image": {
+        "url": "https://theaiinsider.tech/wp-content/uploads/2026/01/Screenshot-2026-01-06-at-11.10.20.png",
+        "credit": "via theaiinsider.tech",
+        "fallback_urls": ["https://cdn.mos.cms.futurecdn.net/jRBsfeWNzH3dTMNh7yWdt8-1920-80.jpg"]
+      },
+      "pos": "center 30%"
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know which AI tools let you leave with your data, before you commit to one."
+    }
+  ],
+  "site_article": {
+    "headline": "Nvidia, OpenAI, Microsoft and Notion form a group to let AI agents share context across platforms",
+    "dek": "The Interoperable Context working group wants knowledge bases, agent skills and instructions to move between AI vendors, but chat histories and memories may stay where they are.",
+    "summary": "Nvidia, OpenAI, Microsoft and Notion launched a working group called Interoperable Context on December 7, 2026, through an open letter. It aims to standardize how AI agents share context so companies can switch AI suppliers without rebuilding their setup.",
+    "seo_title": "Nvidia, OpenAI, Microsoft and Notion team up on AI agent context",
+    "seo_description": "Nvidia, OpenAI, Microsoft and Notion launched Interoperable Context, a group to let AI agents share knowledge, skills and instructions across vendors.",
+    "answer_summary": "Interoperable Context is a working group of Nvidia, OpenAI, Microsoft and Notion, announced December 7, 2026, that wants AI agents from different vendors to share the same knowledge bases, skills and instructions. Chat histories and memories may stay tied to each platform.",
+    "tags": ["Nvidia", "OpenAI", "Microsoft", "Notion", "AI agents", "Model Context Protocol"],
+    "hero_alt": "A man in a black jacket speaking on a stage between two other men.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Nvidia, OpenAI, Microsoft and Notion launched a working group on December 7, 2026, to standardize how context is shared between AI agents built by different companies. The group, called Interoperable Context, was announced through an open letter that invites other technology companies to join, Techstrong.ai reported.", "sources": [0] },
+      { "kind": "fact", "text": "Reuters reported the effort the same day, citing Bloomberg News, according to AI Affairs. The stated problem is a familiar one for companies that use more than one AI supplier: when they switch, they often have to give a new system the same instructions and documents all over again.", "sources": [1] },
+      { "kind": "heading", "text": "What the group wants to standardize" },
+      { "kind": "fact", "text": "According to Techstrong.ai, the letter is aimed at enterprise vendor lock-in. It calls for organizations to keep their knowledge bases, agent skills and instructions independent of any single AI platform, so the same setup can work with agents from different vendors.", "sources": [0] },
+      { "kind": "fact", "text": "The group says it will build on standards that already exist rather than start from zero. Techstrong.ai lists four: the Model Context Protocol, which Anthropic created; AGENTS.md; Agent Skills, also from Anthropic; and Agent Plugins. The members also plan to collaborate on new standards. Companies outside the group can still make their agents compatible through an API, AI Affairs reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The scope has limits. Conversation histories, accumulated memories and personalization data may stay tied to individual platforms, Techstrong.ai reported. The letter also does not say how the group will be governed or whether it will work with the Linux Foundation's Agentic AI Foundation, which already hosts three of the four standards it names.", "sources": [0] },
+      { "kind": "heading", "text": "How the four companies came together" },
+      { "kind": "fact", "text": "Notion started the effort and brought in Microsoft, according to AI Affairs. Notion founder Ivan Zhao said the company's agents now generate more data than its human users, a threshold it crossed in November. Charles Lamanna, Microsoft's executive vice president for its agent and Copilot businesses, had been looking at similar problems.", "sources": [1] },
+      { "kind": "fact", "text": "Kari Briski, Nvidia's vice president of generative AI software for enterprise, said Nvidia joined because it was already working with Microsoft on an open model risk framework, AI Affairs reported. Notion had already moved in this direction in October with a Skills API that syncs skills between Notion and GitHub for use with ChatGPT, Claude and other platforms, according to Techstrong.ai.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "In NeuraFeed's reading, the line between what moves and what stays is the most important detail. Files, skills and written instructions are the parts a company can already export with some effort. Memories and conversation history are what make an assistant feel personal, and leaving them out means each vendor keeps the part of the relationship that is hardest to rebuild. The member list is also notable: the group leans on two standards that Anthropic created, while Anthropic and Google are not among the four companies named in the reports." },
+      { "kind": "analysis", "text": "For businesses that run agents from several vendors, a shared format for skills and instructions could cut the setup work each time a new tool is added. Whether that happens depends on how many other companies sign the letter and whether the group settles its governance." },
+      { "kind": "why_it_matters", "text": "Watch which companies sign the letter next, and whether the group joins the Linux Foundation's Agentic AI Foundation, which already hosts most of the standards it plans to use." }
+    ]
+  }
+}

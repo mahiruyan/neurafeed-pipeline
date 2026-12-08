@@ -1,182 +1,5 @@
 [
   {
-    "run_at": "2026-11-30T21:01:35.746Z",
-    "summary": "Late afternoon run (16:00 New York, Nov 30): no open links or requests, nothing queued. Today already has 4 Instagram carousels and 5 site-only articles (both above the daily mix), Anthropic's expected post-quantum announcement has not landed yet, and the two planned guides could not be written because vendor documentation pages (OpenAI, Anthropic) were blocked from this run.",
-    "considered": [
-      {
-        "story": "Anthropic post-quantum / cryptanalysis announcement (Reuters exclusive)",
-        "source": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement",
-        "decision": "skipped",
-        "reason": "Still only the expected announcement; search found no Anthropic publication yet. The July Mythos HAWK and AES results are old. Should get a priority 1 carousel when Anthropic publishes."
-      },
-      {
-        "story": "AWS Quick Docs, Sheets and Slides take on Microsoft 365 and Google Workspace ($20 and $40 per user)",
-        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
-        "decision": "skipped",
-        "reason": "Enterprise insider news for site-only, but today already has 5 site-only articles (cap 4) and the Fox live blog cites GeekWire without a second independent source read."
-      },
-      {
-        "story": "Gartner: 54% of enterprises plan to fund 2027 AI spend by cutting SG&A headcount",
-        "decision": "skipped",
-        "reason": "Only seen in a newsletter digest with no link to Gartner; Instagram carousel slots for the day are already used."
-      },
-      {
-        "story": "Leopold Aschenbrenner fund leaked Q3 letter (65% Q3 net loss, up 88.5% for the year)",
-        "decision": "skipped",
-        "reason": "Money story, but only newsletter summaries found and the day's carousels are full; can be reconsidered tomorrow with two real sources."
-      },
-      {
-        "story": "OpenAI internal document: about 15% of ChatGPT chats seek life advice (NYT)",
-        "decision": "skipped",
-        "reason": "Could not read the NYT piece; only digest summaries."
-      },
-      {
-        "story": "Rep. Ro Khanna to press Jensen Huang on China chips before his Dec 1 House interview",
-        "decision": "skipped",
-        "reason": "Better covered when the testimony happens on Dec 1."
-      },
-      {
-        "story": "Anthropic delays next model; OpenAI countersues Apple; Google account bans; Amazon Trainium; Google Search AI training opt-out",
-        "decision": "covered",
-        "reason": "Already queued or posted in the last two days."
-      },
-      {
-        "story": "Guide: ChatGPT image limit per plan (guides/plan.md)",
-        "decision": "skipped",
-        "reason": "openai.com pricing and help.openai.com could not be opened from this run, so plan limits could not be confirmed from vendor docs."
-      },
-      {
-        "story": "Guide: Claude Cowork vs Claude Code (guides/plan.md vs list)",
-        "decision": "skipped",
-        "reason": "claude.com, code.claude.com and support.claude.com could not be opened from this run. Today has 1 of 6 guides."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "X and video sites are unreachable from this run and the day's digests linked no clip that passes the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-11-30T23:02:06.709Z",
-    "summary": "Evening run (18:00 New York, Nov 30): no open links or requests. Queued the priority 1 OpenAI story (Altman and Brockman propose limits on superintelligence and reveal a September training pause) as a fifth Instagram carousel, above the 2 carousel mix because it is priority 1. No Reel and no guide.",
-    "considered": [
-      {
-        "story": "OpenAI says it paused training its most capable models in September; Altman and Brockman propose limits on superintelligence",
-        "source": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-        "decision": "queued",
-        "job_id": "2026-11-30-openai-paused-training-superintelligence-limits",
-        "priority": 1
-      },
-      {
-        "story": "Anthropic delays its next model, Amodei calls for laws to pace AI (Al Jazeera, Bloomberg follow ups)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei; Al Jazeera used only as context in the OpenAI job."
-      },
-      {
-        "story": "Amazon launches Quick Docs, Sheets and Slides and will sell Trainium outside AWS",
-        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
-        "decision": "covered",
-        "reason": "Trainium part already queued as 2026-11-30-amazon-trainium-sales-outside-aws; the office apps are insider news and today already has 5 site-only articles."
-      },
-      {
-        "story": "Cleveland Clinic AI co-pilot for stroke care",
-        "source": "https://www.foxnews.com/live-news/ai-news-amazon-nvidida-microsoft-google-11-30-26",
-        "decision": "skipped",
-        "reason": "Health research with one source only, and the day is already above the carousel and site-only mix."
-      },
-      {
-        "story": "Guide: ChatGPT image limit",
-        "source": "https://help.openai.com/en/articles/9275245",
-        "decision": "skipped",
-        "reason": "OpenAI's help center gives no image counts per plan, and the only numbers found are from April 2025, so the guide would rest on outdated figures."
-      },
-      {
-        "story": "Guides: Otter vs Fireflies, HeyGen vs Synthesia, Windsurf vs Cursor, NotebookLM alternatives",
-        "decision": "skipped",
-        "reason": "Vendor pricing pages could not be opened from this run, and guides need the vendor's own docs. Today has 1 of 6 guides."
-      },
-      {
-        "story": "Reel videos (viral robot and AI clips)",
-        "decision": "skipped",
-        "reason": "Search only turned up clips from earlier months, and X could not be opened from this run to find a fresh video."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-01T01:06:18.353Z",
-    "summary": "Evening run (20:00 NY): queued the Apple amended complaint against OpenAI's hardware chief as a priority 1 carousel, plus two site-only guides (Hailuo AI, Zapier alternatives). No open links or requests. No Reel queued.",
-    "considered": [
-      {
-        "story": "Apple's amended complaint says OpenAI hardware chief Tang Tan cloned his work Mac before leaving",
-        "source": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
-        "decision": "queued",
-        "job_id": "2026-11-30-apple-says-openai-hardware-chief-cloned-mac",
-        "priority": 1,
-        "reason": "New filing with new forensic claims, three days after the counterclaim post. Apple plus OpenAI lawsuit, priority 1, so it goes past the 2 carousel limit; worded as Apple's claims, not sensitive under the 2026-11-29 rule. The 481 trade secrets figure in Bloomberg's headline was left out because no readable source confirmed it."
-      },
-      {
-        "story": "Guide: How to use Hailuo AI for free",
-        "source": "https://hailuoai.video/doc/payment-policy.html",
-        "decision": "queued",
-        "job_id": "2026-11-30-how-to-use-hailuo-ai-free-guide",
-        "priority": 2,
-        "reason": "Next uncovered tool in guides/plan.md; only 1 guide existed today."
-      },
-      {
-        "story": "Guide: Zapier alternatives for AI automation",
-        "source": "https://zapier.com/pricing",
-        "decision": "queued",
-        "job_id": "2026-11-30-zapier-alternatives-ai-automation-guide",
-        "priority": 2,
-        "reason": "Next uncovered line in guides/plan.md. Pipedream left out because its pricing page could not be read cleanly. Today still has only 3 of 6 guides."
-      },
-      {
-        "story": "OpenAI tells researchers to steer clear of cryptography-breaking math (The Information)",
-        "decision": "skipped",
-        "reason": "Part of the encryption story already covered by several jobs today and yesterday; only paywalled or rewrite sources."
-      },
-      {
-        "story": "Anthropic and OpenAI call for AI limits / Anthropic delays next model",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei and 2026-11-30-openai-paused-training-superintelligence-limits."
-      },
-      {
-        "story": "Anthropic's post-quantum cryptography result (New Scientist, CoinDesk, CIRG statement)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-anthropic-post-quantum-announcement-reuters."
-      },
-      {
-        "story": "LAUSD blocks Google AI Overviews for students",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-28-lausd-blocks-google-ai-overviews."
-      },
-      {
-        "story": "Anthropic is retiring Claude Dispatch (XDA)",
-        "decision": "skipped",
-        "reason": "Could not find a second independent source in this run."
-      },
-      {
-        "story": "Trump angry nobody uses his new name for AI (Futurism)",
-        "decision": "skipped",
-        "reason": "Today already has 5 Instagram carousels; not checked further."
-      },
-      {
-        "story": "Rep. Ro Khanna admits using AI to edit a family photo",
-        "decision": "skipped",
-        "reason": "Small political story; carousel limit already reached today."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "No video that passes Which Reels travel was found in tonight's leads (Reddit feeds are returning 403) and X could not be searched from this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-01T02:59:53.155Z",
     "summary": "Late run (21:53 NY): nothing queued. Page fetching was blocked in this run (every article and pricing page fetch failed with an unanswered permission prompt), so no story or guide could be confirmed from sources actually read. No open links or requests.",
     "considered": [
@@ -4379,6 +4202,79 @@
         "source": "https://help.openai.com/en/articles/8096356-custom-instructions-in-chatgpt",
         "decision": "skipped",
         "reason": "Guides need the vendor's own documentation and OpenAI's help article failed to load (the Yahoo how-to was rate limited); try again next run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-08T02:12:26.211Z",
+    "summary": "20:52 New York run (December 7): no open links or requests; both Instagram carousels for the day were already posted, so queued two site-only articles (AI agent context consortium, Gemini ads job listing) and one website guide (deleting Gemini history). No Reel video passed the filter, and the second planned guide was dropped because page reads were very slow.",
+    "considered": [
+      {
+        "story": "Nvidia, OpenAI, Microsoft and Notion launch Interoperable Context, a group to let AI agents share context across vendors",
+        "source": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/",
+        "decision": "queued",
+        "job_id": "2026-12-07-ai-agents-context-consortium",
+        "priority": 2,
+        "reason": "Insider industry news, so site-only per Volume and mix; confirmed by Techstrong.ai and AI Affairs (citing Reuters and Bloomberg)."
+      },
+      {
+        "story": "Google DeepMind job listing describes ads in the Gemini app based on chat context",
+        "source": "https://www.androidheadlines.com/2026/12/google-deepmind-hiring-ads-gemini-app.html",
+        "decision": "queued",
+        "job_id": "2026-12-07-google-gemini-ads-job-listing",
+        "priority": 2,
+        "reason": "Good money story, but the day's two Instagram carousels were already posted, so it runs as a site-only article; confirmed by Android Headlines and FourWeekMBA."
+      },
+      {
+        "story": "Guide: How to delete Gemini history, set auto-delete and turn it off",
+        "source": "https://support.google.com/gemini/answer/13278892?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-07-how-to-delete-gemini-history-guide",
+        "priority": 2,
+        "reason": "Second guide of the day, built from Google's own help article plus DeleteMe; not covered by any earlier guide."
+      },
+      {
+        "story": "Guide: How to use ChatGPT custom instructions",
+        "decision": "skipped",
+        "reason": "OpenAI's help article still could not be opened in this run, and guides need the vendor's own documentation."
+      },
+      {
+        "story": "China's Honghu II, a 2.05 meter humanoid robot for factories, unveiled in Chengdu",
+        "source": "https://report.az/en/other-countries/china-unveils-2-05-meter-honghu-ii-industrial-humanoid-robot",
+        "decision": "skipped",
+        "reason": "Possible Reel, but no readable X or company video was found to confirm what the clip shows."
+      },
+      {
+        "story": "NYC schools shut off AI features in Google Search",
+        "source": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "decision": "skipped",
+        "reason": "Part of the schools versus Google story already covered on November 21 (google-workers-petition-schools-search); carousel slots for the day are used."
+      },
+      {
+        "story": "OpenAI says the Canadian school shooter used Grok and other chatbots (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Involves deaths and a crime, would need Mahir's approval as sensitive, and only one source surfaced in leads; carousel slots for the day are used."
+      },
+      {
+        "story": "Anthropic and OpenAI models found an elliptic curve weakness (NYT, Bloomberg)",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-05-openai-anthropic-admit-encryption-flaws and 2026-12-06-nsa-wants-clearances-ai-code-breaking."
+      },
+      {
+        "story": "Anthropic CEO opposes a unilateral AI pause without China",
+        "decision": "covered",
+        "reason": "Posted today as 2026-12-07-amodei-pause-only-if-china-joins."
+      },
+      {
+        "story": "California lawmakers file a wave of AI safety bills, including auditors inside AI labs",
+        "decision": "skipped",
+        "reason": "Not read in full this run; state bills that were just filed, little to show yet."
+      },
+      {
+        "story": "Reel videos for the evening run",
+        "decision": "skipped",
+        "reason": "Searched for fresh robot and gadget clips; none had a readable X post or company video that passes the Reel filter. The day ends with no Reels."
       }
     ],
     "requests": []
