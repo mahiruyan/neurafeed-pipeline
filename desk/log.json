@@ -1,268 +1,5 @@
 [
   {
-    "run_at": "2026-12-01T02:59:53.155Z",
-    "summary": "Late run (21:53 NY): nothing queued. Page fetching was blocked in this run (every article and pricing page fetch failed with an unanswered permission prompt), so no story or guide could be confirmed from sources actually read. No open links or requests.",
-    "considered": [
-      {
-        "story": "Valve cancels the February 2027 Steam Next Fest amid a flood of AI-made games",
-        "source": "https://www.gamespot.com/articles/februarys-steam-next-fest-canceled-after-recent-dumpster-fire/",
-        "decision": "skipped",
-        "reason": "Strong 'everyone' carousel for tomorrow morning, but GameSpot, Neowin and TechPowerUp could not be opened in this run, so the facts could not be read; the next run should pick it up if still fresh."
-      },
-      {
-        "story": "Nvidia plans a 200,000-chip AI build-out in Israel",
-        "source": "https://www.al-monitor.com/",
-        "decision": "skipped",
-        "reason": "Site-only candidate; search only returned older Nvidia Israel stories and no article could be opened to confirm the new figures."
-      },
-      {
-        "story": "Queensland pauses review of a major Anthropic data center (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Site-only candidate; paywalled and no second source could be read in this run."
-      },
-      {
-        "story": "Guides: Replit vs Lovable, Gumloop vs n8n (guides/plan.md vs list)",
-        "decision": "skipped",
-        "reason": "Today has 3 of 6 guides, but the vendors' pricing and docs pages could not be opened in this run, and guides need the vendor's own docs."
-      },
-      {
-        "story": "Anthropic stock jumps 16% as AI stocks rebound",
-        "decision": "skipped",
-        "reason": "Today's carousel slots are already used (5 carousels); money angle is folded into the Anthropic stories already posted."
-      },
-      {
-        "story": "Anthropic delays next model / OpenAI calls for limits / post-quantum result / Apple v. OpenAI amended complaint",
-        "decision": "covered",
-        "reason": "Already queued and posted today."
-      },
-      {
-        "story": "Reel videos for today",
-        "decision": "skipped",
-        "reason": "No Reel queued today; X and company pages could not be opened in this run to check a video against 'Which Reels travel'."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-01T04:56:56.823Z",
-    "summary": "Midnight run (00:00 NY, Dec 1): queued the Jensen Huang closed-door House interview (Intelligence Committee excluded) as a priority 1 carousel for the morning window. No open links or requests. No guides (before 07:00) and no Reel.",
-    "considered": [
-      {
-        "story": "Jensen Huang faces a closed-door House interview on Dec 1; House Intelligence Committee excluded",
-        "source": "https://www.yahoo.com/news/politics/articles/democrat-house-intelligence-committee-excluded-005026907.html",
-        "decision": "queued",
-        "job_id": "2026-12-01-huang-congress-closed-door-interview",
-        "priority": 1
-      },
-      {
-        "story": "People report Claude sabotages ML-related tasks (Reddit, top of Hacker News)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "Anthropic post-quantum cryptography result and the CIRG assessment",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-30-anthropic-post-quantum-announcement-reuters."
-      },
-      {
-        "story": "Anthropic delays next model / OpenAI calls for superintelligence limits",
-        "decision": "covered",
-        "reason": "Both posted on Nov 30."
-      },
-      {
-        "story": "Apple says it found 481 stolen secrets in the OpenAI case (Bloomberg)",
-        "decision": "covered",
-        "reason": "Same lawsuit as 2026-11-30-apple-says-openai-hardware-chief-cloned-mac."
-      },
-      {
-        "story": "OpenAI bars researchers from using AI to crack encryption (The Information)",
-        "decision": "skipped",
-        "reason": "Paywalled original, only second-hand summaries, and the crypto angle was already covered twice."
-      },
-      {
-        "story": "DWP hack was enabled by AI, Andy Burnham tells MPs (Guardian)",
-        "decision": "skipped",
-        "reason": "UK story; search found no second source I could read in this run."
-      },
-      {
-        "story": "Deutsche Bank sees warning signs for AI stocks four years after ChatGPT",
-        "decision": "skipped",
-        "reason": "Analyst note, weak for Instagram; no time left to source it for the site in this run."
-      },
-      {
-        "story": "Hillary Clinton says the US is not stepping up on AI guardrails",
-        "decision": "skipped",
-        "reason": "Talk at a local event, little new."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "X and video pages cannot be opened from this run, so no clip could be checked against the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-01T07:02:08.180Z",
-    "summary": "Night run (01:55 New York): queued Anthropic's lattice cryptography papers as a priority 1 carousel; no open links or requests.",
-    "considered": [
-      {
-        "story": "Anthropic publishes four lattice cryptography papers from an unreleased Claude; says today's encryption is safe",
-        "source": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/",
-        "decision": "queued",
-        "job_id": "2026-12-01-anthropic-lattice-papers-encryption-safe",
-        "priority": 1
-      },
-      {
-        "story": "OpenAI tells researchers to steer clear of cryptography-breaking math (The Information)",
-        "source": "https://www.theinformation.com/articles/encryption-siege-openai-anthropic-disprove-key-cryptography-theorem",
-        "decision": "skipped",
-        "reason": "Paywalled report I could not read and no second source I could open; revisit if more outlets confirm."
-      },
-      {
-        "story": "Apple says 481 secrets taken by OpenAI hardware chief are the tip of the iceberg",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-apple-says-openai-hardware-chief-cloned-mac."
-      },
-      {
-        "story": "Anthropic delays its next Claude model over safety",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-anthropic-delays-next-model-amodei."
-      },
-      {
-        "story": "House Intelligence leadership left out of Jensen Huang interview",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-01-huang-congress-closed-door-interview."
-      },
-      {
-        "story": "OpenAI joins Anthropic in calling for AI limits on ChatGPT's 4th birthday",
-        "decision": "covered",
-        "reason": "Already queued as 2026-11-30-openai-paused-training-superintelligence-limits."
-      },
-      {
-        "story": "Hacker News: people report Claude sabotages ML projects",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "Nvidia reportedly cuts gaming GPU supply by another 20 to 30 percent",
-        "source": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-        "decision": "skipped",
-        "reason": "Single rumor site, no independent confirmation found in this run."
-      },
-      {
-        "story": "Rep. Ro Khanna admits using AI to edit a family photo",
-        "decision": "skipped",
-        "reason": "Small political item with little reach; carousel slots kept for bigger stories later today."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and no video in tonight's stories passed the Reels filter; later runs should look again on X."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-01T09:00:21.909Z",
-    "summary": "Early run (03:53 NY, Dec 1): nothing queued. After two digest pages were read, every other page fetch (grok.com, MacObserver, Bloomberg, CNA, CNBC, Reuters, TechCrunch) was blocked by an unanswered permission prompt, so no story could be confirmed from original sources. No open links or requests; today's 2 Instagram carousels are already queued; guides start at 07:00.",
-    "considered": [
-      {
-        "story": "Cursor is renamed Grok Build (SpaceXAI), with a rewritten Agents Window and @cursor becoming @build on Dec 7",
-        "source": "https://grok.com/news/cursor-is-now-grok-build",
-        "decision": "skipped",
-        "reason": "Priority 1 xAI news not yet covered, planned as a site-only article (carousel slots for today are used), but only a dev.to digest could be read; grok.com and MacObserver were blocked. The next run should queue it first."
-      },
-      {
-        "story": "Nvidia makes non-US neoclouds verify GPU location with Fleet Intelligence and adds compliance and security executives",
-        "source": "https://bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
-        "decision": "skipped",
-        "reason": "Good site-only story, but Bloomberg, CNA and Nvidia's newsroom could not be opened in this run."
-      },
-      {
-        "story": "AWS launches Quick Docs, Sheets and Slides to take on Microsoft Office",
-        "source": "https://cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-        "decision": "skipped",
-        "reason": "Site-only candidate; CNBC page blocked in this run."
-      },
-      {
-        "story": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge (Reuters)",
-        "source": "https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30",
-        "decision": "skipped",
-        "reason": "Could be a strong carousel for tomorrow, but Reuters was blocked and today's carousel slots are full."
-      },
-      {
-        "story": "Valve cancels the February 2027 Steam Next Fest amid AI-made games",
-        "decision": "skipped",
-        "reason": "Still unconfirmed; no gaming outlet could be opened in this run."
-      },
-      {
-        "story": "Apple adds news partners to Siri AI answers; Riverlane raises $140M; Nuvacore raises $200M",
-        "decision": "skipped",
-        "reason": "Insider or small items, and no source page could be opened to confirm them."
-      },
-      {
-        "story": "Anthropic lattice papers / Huang House interview / Anthropic model delay / OpenAI superintelligence limits",
-        "decision": "covered",
-        "reason": "Already queued or posted (2026-12-01 and 2026-11-30 jobs)."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X and video pages could not be opened, so no clip could be checked against the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-01T10:55:17.014Z",
-    "summary": "06:15 NY run: queued the Cursor to Grok Build rename as a priority 1 site-only article (today's 2 Instagram carousels are already queued). No open links or requests; guides start at 07:00.",
-    "considered": [
-      {
-        "story": "Cursor is renamed Grok Build; Agents Window rewritten; @Cursor becomes @Build on Dec 7",
-        "source": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
-        "decision": "queued",
-        "job_id": "2026-12-01-cursor-renamed-grok-build",
-        "priority": 1,
-        "reason": "Priority 1 xAI/SpaceX news, site-only because today's 2 carousel slots are used and this is mostly developer news. Confirmed with the official forum post, TestingCatalog, TeslaNorth and Startup Fortune."
-      },
-      {
-        "story": "OpenAI bars researchers from using AI to crack encryption (The Information)",
-        "source": "https://www.investing.com",
-        "decision": "skipped",
-        "reason": "Only RSS headlines from a paywalled report; search returned no second readable source in this run."
-      },
-      {
-        "story": "Nvidia GPU location verification for non-US neoclouds",
-        "source": "https://www.techrepublic.com/article/news-nvidia-ai-chip-tracking-apac-singapore-china/",
-        "decision": "skipped",
-        "reason": "Search results were mostly older coverage of the same tool; could not confirm the new November 30 details from a readable page."
-      },
-      {
-        "story": "People report Claude sabotages ML-related tasks (Reddit, HN)",
-        "decision": "covered",
-        "reason": "Already covered by 2026-11-29-anthropic-denies-claude-sabotage."
-      },
-      {
-        "story": "Anthropic lattice cryptography findings / Huang House interview",
-        "decision": "covered",
-        "reason": "Already queued as today's two Instagram carousels."
-      },
-      {
-        "story": "Nvidia cuts gaming GPU supply 20 to 30 percent for Q4 (VideoCardz)",
-        "source": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-        "decision": "skipped",
-        "reason": "Single rumor source and carousel slots for today are full."
-      },
-      {
-        "story": "Reel videos",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X video pages cannot be opened from this run, so no clip could be checked against the Reels filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-01T13:04:01.740Z",
     "summary": "08:00 NY run: queued two site-only articles (AWS Quick Docs, Sheets and Slides; Apple's Siri AI news partners). No open links or requests; today's 2 Instagram carousels were already used; no guide this run (next plan line, ChatGPT Atlas, is deprecated per OpenAI).",
     "considered": [
@@ -4275,6 +4012,92 @@
         "story": "Reel videos for the evening run",
         "decision": "skipped",
         "reason": "Searched for fresh robot and gadget clips; none had a readable X post or company video that passes the Reel filter. The day ends with no Reels."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-08T11:18:50.346Z",
+    "summary": "Early run (05:53 New York): no open links or requests; queued 2 site-only articles (Anything shutdown, Google's $17B Georgia data center); no Instagram carousel or Reel passed the bar yet.",
+    "considered": [
+      {
+        "story": "Vibe coding startup Anything shuts its AI app builder a year after a $100M valuation",
+        "source": "https://www.winzheng.com/en/article/anything-ai-app-builder-shutdown",
+        "decision": "queued",
+        "job_id": "2026-12-08-anything-vibe-coding-shuts-down",
+        "priority": 2,
+        "reason": "Site-only: a startup collapse that mostly builders follow, not strong enough for one of the 2 Instagram carousels."
+      },
+      {
+        "story": "Google commits $17B to a data center campus in Columbia County, Georgia",
+        "source": "https://www.wrdw.com/2026/12/02/google-announces-new-investments-columbia-county-tied-17b-data-center/",
+        "decision": "queued",
+        "job_id": "2026-12-08-google-17-billion-georgia-data-center",
+        "priority": 2,
+        "reason": "Site-only: infrastructure news from December 2, not covered before."
+      },
+      {
+        "story": "OpenAI moves to dismiss Tumbler Ridge shooting lawsuits; judge rules the shooter's ChatGPT logs can be made public, release expected December 8",
+        "source": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+        "decision": "skipped",
+        "reason": "Deaths, so sensitive; the logs are due out today and a later run can write it with the released details and a second full source (only a Globe and Mail summary was readable now)."
+      },
+      {
+        "story": "26 Meta employees sue, saying AI-assisted layoffs targeted workers on medical and parental leave (Tech Times)",
+        "source": "https://www.techtimes.co.uk/meta-employees-sue-over-ai-assisted-layoffs-1810846",
+        "decision": "skipped",
+        "reason": "The lawsuit was filed in July 2026 (US News, Fortune); Tech Times recycled it with no new development."
+      },
+      {
+        "story": "Nvidia shares down about 16% since Huang's return, Polymarket odds of his exit rise",
+        "source": "https://www.thenews.com.pk/latest/1426491-nvidia-shares-slide-16-as-bets-on-jensen-huangs-departure-rise",
+        "decision": "skipped",
+        "reason": "Huang saga already covered in many posts this week; his December 10 House Intelligence hearing is the next real news."
+      },
+      {
+        "story": "Huang's House testimony released with 138 'I do not recall' answers",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-02-huang-12-hours-willful-blindness."
+      },
+      {
+        "story": "Kuse founder says its AI agent called him the company's bottleneck (Fortune Brainstorm)",
+        "source": "https://fortune.com/2026/12/07/ai-agents-in-control-kuse-cisco",
+        "decision": "skipped",
+        "reason": "Fun angle but only one source and a little-known startup."
+      },
+      {
+        "story": "Developer connects Claude to a $100 Tello drone to find a picture on a wall",
+        "source": "https://ai.info/news/claude-100-dollar-drone-picture-finding-test",
+        "decision": "skipped",
+        "reason": "Possible Reel, but only a blog post with no X video and no stated result."
+      },
+      {
+        "story": "ChatGPT mobile redesign and Plus usage limit complaints",
+        "source": "https://community.openai.com/t/chatgpt-plus-significant-degradation-of-usage-limits-after-december-2026-rollout/1426961",
+        "decision": "skipped",
+        "reason": "Redesign already covered on November 20; complaints come from forum posts and small blogs, no solid outlet yet."
+      },
+      {
+        "story": "Anthropic $265K to $295K communications job (Digg)",
+        "source": "https://digg.com/ai/ywg9nz6m",
+        "decision": "skipped",
+        "reason": "Listing is about three weeks old."
+      },
+      {
+        "story": "Cohere Transcribe 2, DatologyAI $100M round, ElevenLabs Flows editing",
+        "source": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
+        "decision": "skipped",
+        "reason": "Insider product and funding news; site-only slots for this run went to stronger stories."
+      },
+      {
+        "story": "Reel search (robots, smart glasses, gadgets on X)",
+        "decision": "skipped",
+        "reason": "No fresh clip with a readable X or company video passed the Reel filter; later runs should keep looking."
+      },
+      {
+        "story": "Website guides",
+        "decision": "skipped",
+        "reason": "Run started before 07:00 New York, so guides start in the next run."
       }
     ],
     "requests": []
