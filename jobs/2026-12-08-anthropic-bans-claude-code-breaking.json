@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-08-anthropic-bans-claude-code-breaking",
+  "created_at": "2026-12-09T02:00:00Z",
+  "story_time": "2026-12-08T19:00:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_category": "breaking",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" },
+    { "name": "The Block", "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592" },
+    { "name": "TheStreet (via Yahoo Finance)", "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-bans-claude-breaking-cryptography-213649865.html" }
+  ],
+  "caption": "Anthropic now bans using Claude to find new ways to break widely used encryption.\nThe rule covers every customer, even its vetted security researchers, and is live on Opus 5.5, Fable 5.2 and Mythos 5.2.\nIt comes days after Anthropic and OpenAI said their models found weaknesses in internet cryptography.\n\nShould AI labs be allowed to block whole fields of research?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: TechCrunch, The Block · Photo: Leon Neal / Getty Images via TechCrunch",
+  "threads_text": "Anthropic just banned using Claude to find new ways to break widely used encryption, even for its own vetted security researchers. It says the block may stop some honest math research by mistake. Fair trade for safety, or a step too far?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic just banned Claude from *breaking encryption*",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg",
+        "credit": "Leon Neal / Getty Images via TechCrunch",
+        "fallback_urls": [
+          "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg",
+          "https://applescoop.org/image/story/ai-encryption-2048-padlock-centered-apple-scoop-cover-2026-11-26.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        { "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_02_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail", "fit": "cover", "pos": "center 25%" },
+        { "url": "assets/logos/anthropic.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "What Claude *won't* do now",
+      "paras": [
+        "Anthropic's updated rules bar using Claude to develop new or improved ways to break widely used cryptography.",
+        "That covers today's algorithms, their post-quantum replacements and secure communication protocols."
+      ],
+      "image": {
+        "url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/claude-nutzungsrichtlinie-frust-laptop.jpg",
+        "credit": "via Notebookcheck",
+        "fallback_urls": ["https://media.thenextweb.com/2026/09/claude-chat-laptop-screen-model-unavailable-notice.jpg"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Even *vetted researchers*",
+      "paras": [
+        "The block applies to all customers, including members of Anthropic's Cyber Verification Program for security pros.",
+        "Anthropic expects it to touch under 0.006% of Opus sessions, and admits it may flag some legitimate math work by mistake."
+      ],
+      "image": {
+        "url": "https://applescoop.org/image/story/ai-encryption-2048-padlock-centered-apple-scoop-cover-2026-11-26.jpg",
+        "credit": "via Apple Scoop",
+        "fallback_urls": ["https://www.implicator.ai/content/images/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Why *now*",
+      "paras": [
+        "On December 5, Anthropic and OpenAI said their unreleased models had found weaknesses in internet cryptography.",
+        { "t": "The New York Times reported the flaw involves elliptic curves, used by Bitcoin and Ethereum.", "strong": true }
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg",
+        "credit": "via Sulat",
+        "fallback_urls": ["https://www.implicator.ai/content/images/2026/11/20261129-165243-21-prominent-cryptographers-form-incident-review-group-amid.webp"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see what the AI encryption scare means for your passwords, bank apps and crypto."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic bans using Claude to develop new ways to break widely used encryption",
+    "dek": "The rule applies to every customer, including vetted security researchers, and follows the AI labs' disclosure of cryptographic weaknesses found by their models.",
+    "summary": "Anthropic updated its usage policy on December 8, 2026 to bar Claude users from developing new or improved methods to break widely used cryptography. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and are expected to affect fewer than 0.006% of Opus sessions.",
+    "seo_title": "Anthropic bans using Claude to break widely used encryption",
+    "seo_description": "Anthropic now bars Claude users, even vetted security researchers, from developing new ways to break widely used cryptography. What the rule covers and why.",
+    "answer_summary": "Anthropic now forbids using Claude to research new or improved attacks on widely used encryption, including post-quantum algorithms and secure protocols. Ordinary work such as adding encryption to an app or fixing bugs in crypto code is still allowed.",
+    "tags": ["Anthropic", "Claude", "Encryption", "Cryptography", "AI safety"],
+    "hero_alt": "The Claude app icon seen on a digital screen behind a layer of running water.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Anthropic updated its usage policy on Tuesday, December 8, 2026, to bar people from using its Claude models to develop new or improved methods for breaking widely used cryptography, according to TechCrunch and The Block. The policy also covers using Claude to solve the math problems that the security of that cryptography depends on, The Block reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The new safeguards are active on Claude Opus 5.5, Fable 5.2 and Mythos 5.2. Anthropic said it expects them to affect fewer than 0.006% of Opus sessions, according to The Block and TheStreet.", "sources": [1, 2] },
+      { "kind": "heading", "text": "What the rule covers" },
+      { "kind": "fact", "text": "The restriction covers research aimed at breaking today's standard cryptographic algorithms, the post-quantum algorithms meant to replace them, and the design of secure communication protocols, TechCrunch reported. Anthropic said the changes are not meant to block other encryption work that is not aimed at breaking widely used algorithms.", "sources": [0] },
+      { "kind": "fact", "text": "Work that stays allowed includes adding encryption to applications, fixing bugs in cryptography code, updating outdated security systems and quantum algorithms that have nothing to do with cryptography, according to The Block and TheStreet.", "sources": [1, 2] },
+      { "kind": "fact", "text": "The rule applies to all customers, including members of Anthropic's Cyber Verification Program, a group of verified security professionals who normally get broader access for security research, TechCrunch and The Block reported. Anthropic acknowledged that the safeguards could block some legitimate mathematics research and may flag permitted work by mistake, and said it will work to reduce those errors.", "sources": [0, 1] },
+      { "kind": "fact", "text": "TheStreet reported that Anthropic tied the change to the accelerating mathematical capabilities of advanced models.", "sources": [2] },
+      { "kind": "heading", "text": "Two weeks of encryption warnings" },
+      { "kind": "fact", "text": "The update follows a run of warnings. On November 30, Anthropic published research papers on theoretical weaknesses in quantum-resistant cryptography that posed no practical threat, according to TheStreet. On December 2, the National Security Agency urged a faster move to post-quantum cryptographic algorithms.", "sources": [0, 2] },
+      { "kind": "fact", "text": "On December 5, Anthropic and OpenAI said in a joint statement that their researchers had found weaknesses in internet cryptography while testing unreleased models. The companies reported the findings to the U.S. government, have not published details and said the weaknesses pose no immediate threat and do not affect existing post-quantum standards, The Block reported. The New York Times later reported that the weakness involves elliptic curve cryptography, which Bitcoin and Ethereum use. Anthropic found it in October and OpenAI reproduced it the following month, according to TechCrunch.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Reuters reported that the NSA is considering restrictions on AI-assisted cryptography research and that Anthropic, OpenAI and Google paused some related work, according to The Block. It is unclear how much cryptography research Anthropic continues internally. In their joint statement, the two labs said they were raising safeguards on both commercial and internal models.", "sources": [1] },
+      { "kind": "heading", "text": "Market backdrop" },
+      { "kind": "fact", "text": "Bitcoin fell from about $60,000 the previous week to a low near $41,000 on Saturday, December 5, and traded around $47,600 after the policy update, The Block reported. U.S. spot bitcoin exchange-traded funds saw about $1.8 billion in net outflows the prior week, and Standard Chartered halved its 2027 to 2030 bitcoin price targets, citing AI and quantum risks.", "sources": [1] },
+      { "kind": "analysis", "text": "The policy is unusual because it restricts a research field rather than a type of harm, and it removes access even for the vetted security users Anthropic normally trusts most. That signals the company now treats advanced cryptanalysis as closer to its rules on weapons than to ordinary security testing. The admitted risk of false positives means some academic mathematicians may find Claude refusing work that is legitimate." },
+      { "kind": "why_it_matters", "text": "The next signal is whether OpenAI, Google and other labs adopt matching rules, and whether the NSA turns its reported review of AI-assisted cryptography research into formal restrictions." }
+    ]
+  }
+}
