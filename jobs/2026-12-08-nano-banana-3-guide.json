@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-08-nano-banana-3-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-09T02:03:00Z",
+  "story_time": "2026-12-08T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Google blog", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" },
+    { "name": "TestingCatalog", "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/" }
+  ],
+  "caption": "Google's Nano Banana 3 can split a picture into layers, make transparent backgrounds and edit one object without touching the rest.\nIt is in the Gemini app for everyone, with more tools on paid plans.\nThe full guide with prompts is on neurafeedai.com.\n\nWhich edit would you try first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google · Photo: Google",
+  "threads_text": "Google's Nano Banana 3 can split a flat picture into layers and fill in what was hidden behind them. It also makes transparent backgrounds and recolors objects to exact hex codes. Is this the end of basic Photoshop work?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "What is *Nano Banana 3*, and how to use it in Gemini",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Make a *transparent* sticker",
+      "paras": ["Nano Banana 3 can output images with transparent backgrounds, for stickers, icons and cutouts."],
+      "prompt": "Cut the dog out of this photo and give me a PNG with a transparent background."
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Recolor to an *exact hex code*",
+      "paras": ["Google says you can recolor one object with a specific hex code and leave the rest of the scene as it is."],
+      "prompt": "Change only the jacket in this photo to #1E6B52. Keep everything else exactly the same."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for prompts that get the most out of new AI image tools."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "What is Nano Banana 3: Google's new Gemini image model and how to use it",
+    "dek": "Nano Banana 3 adds layers, object editing, transparent backgrounds and exact color control. Here is what it does, where you can use it and prompts to try.",
+    "summary": "Nano Banana 3 is Google's new image generation and editing model, released on December 8, 2026. It is rolling out in the Gemini app, Google Search and Gemini Notebook for everyone, with more products for Google AI Pro and Ultra subscribers.",
+    "seo_title": "What is Nano Banana 3: Google's Gemini image model explained",
+    "seo_description": "What Nano Banana 3 can do: layers, object editing, transparent backgrounds and hex colors. Where to use it in Gemini, which plans get it and 6 prompts to try.",
+    "answer_summary": "Nano Banana 3 is Google's newest image model for creating and editing pictures. It can isolate and edit one object, split an image into layers, make transparent backgrounds and recolor with exact hex codes, and it is rolling out in the Gemini app for everyone.",
+    "tags": ["Nano Banana 3", "Gemini", "Google", "AI images", "Guides"],
+    "hero_alt": "Google header graphic announcing the Nano Banana image model.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Nano Banana 3 is Google's newest model for creating and editing images. Google announced it on December 8, 2026 and said it is rolling out globally starting that day. The headline features are object editing, layers, transparent backgrounds and exact control over colors and fonts.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Where you can use Nano Banana 3" },
+      { "kind": "fact", "text": "Google says everyone can use it in the Gemini app, Google Search and Gemini Notebook, with an 18 and older rule in certain products. Google AI Pro, Ultra and AI Pro for Education subscribers also get it in the Google Pics app and in Docs, Slides and Drive. TestingCatalog reported that limits in Gemini Notebook vary by subscription.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Designers can use it in Google Flow, with extra tools for AI Pro and Ultra subscribers, and in partner tools including Adobe, Comfy and Figma Weave. Developers get it in Google Antigravity, Google AI Studio and the paid tier of the Gemini API, where TestingCatalog reported the model ID is gemini-nano-banana-3.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What Nano Banana 3 can do" },
+      { "kind": "fact", "text": "Isolate one object. Google says the model can pick out an object from a tap, a doodle or a text description, then change it while the rest of the scene stays untouched. Google notes this works in select products.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Split a picture into layers. A flat image can be separated into background, object and text layers, and the model fills in what was hidden behind each piece.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Control color and fonts. You can recolor an object with a specific hex code or restyle text by naming a font. It can also make images with transparent backgrounds for stickers, icons and cutouts.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Keep things consistent. Google says multi-turn edits hold the composition steady, characters and products stay recognizable across scenes, and several reference images can keep a set of visuals on brand. It can also render readable text and translate the text inside an existing image.", "sources": [0] },
+      { "kind": "fact", "text": "Resolution and files. Images come out natively at 1K and 2K, with upscaling to 4K and 8K. In the API and Google Flow it can output SVG files with layers and editable text.", "sources": [0, 1] },
+      { "kind": "heading", "text": "How to start" },
+      { "kind": "step", "title": "1. Open Gemini", "text": "Open the Gemini app. Google says Nano Banana 3 is rolling out there for everyone, so it may reach your account a little later than others." },
+      { "kind": "step", "title": "2. Upload a photo or describe one", "text": "For edits, add the picture you want to change. For a new image, describe it in plain words: the subject, the setting, the style and the shape you need." },
+      { "kind": "step", "title": "3. Name exactly what to change", "text": "Say which object to edit and what must stay the same. Nano Banana 3 is built to change one thing without touching the rest, so tell it what the rest is." },
+      { "kind": "step", "title": "4. Refine in small steps", "text": "Ask for one change per message. Google says the model keeps the composition steady across several turns, which makes small edits safer than one long request." },
+      { "kind": "heading", "text": "6 Nano Banana 3 prompts to copy" },
+      { "kind": "prompt", "title": "Prompt 1: Transparent sticker", "text": "Cut the [subject] out of this photo and give me a PNG with a transparent background, clean edges and no shadow." },
+      { "kind": "prompt", "title": "Prompt 2: Exact brand color", "text": "Change only the [object] in this image to [#hex code]. Keep the lighting, the background and every other object exactly the same." },
+      { "kind": "prompt", "title": "Prompt 3: Split into layers", "text": "Split this image into separate layers: the background, the [main object] and the text. Fill in the part of the background that the object was covering." },
+      { "kind": "prompt", "title": "Prompt 4: Swap a headline", "text": "Replace the headline on this poster with \"[new text]\" in [font name]. Keep the layout, the colors and the size of the text the same." },
+      { "kind": "prompt", "title": "Prompt 5: Translate a graphic", "text": "Translate all the text in this image into [language]. Keep the same fonts, positions and colors." },
+      { "kind": "prompt", "title": "Prompt 6: Same product, new scene", "text": "Use the product in the first image and place it on a [setting] at [time of day]. Keep the product's shape, label and colors exactly as they are." },
+      { "kind": "tip", "text": "Every image from Nano Banana 3 carries an invisible SynthID watermark and C2PA Content Credentials, Google says. Anyone can check where a picture came from in the Gemini app, Google Search or Gemini in Chrome, so do not use it for images you plan to pass off as real photos." },
+      { "kind": "heading", "text": "What it costs for developers" },
+      { "kind": "fact", "text": "TestingCatalog reported that the API price matches Nano Banana 2.1: $0.034 per 1K image, $0.0504 at 2K, $0.113 at 4K and $0.3402 at 8K. Nano Banana 2.1 stays available, with no shutdown date announced.", "sources": [1] },
+      { "kind": "analysis", "text": "The big change is control. Earlier image models often redrew the whole picture when you asked for one fix. Layers, object selection and hex colors push Nano Banana 3 toward real design work. Google does not list exact daily limits for free users in its announcement, so heavy users should expect to hit a cap and check what their plan allows." }
+    ]
+  }
+}
