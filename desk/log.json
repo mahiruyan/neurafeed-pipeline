@@ -1,93 +1,5 @@
 [
   {
-    "run_at": "2026-12-02T19:05:32.659Z",
-    "summary": "Afternoon run: no open links or requests; today's 2 news carousel slots are already used (3 carousels posted), so queued 2 site-only articles (Claude on premises via AWS, Business Insider 25% cuts) and guide 4 of 6 (GPTZero vs Turnitin). No Reel queued: no verifiable video passed the filter.",
-    "considered": [
-      {
-        "story": "Claude can now run in customers' own data centers via AWS AI Factories, plus Claude Managed Agents on Bedrock",
-        "source": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
-        "decision": "queued",
-        "job_id": "2026-12-02-claude-on-premises-aws-ai-factories",
-        "priority": 1,
-        "reason": "Major Anthropic news but enterprise only, so a site-only article."
-      },
-      {
-        "story": "Business Insider to cut about 25% of staff as AI reshapes web traffic",
-        "source": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
-        "decision": "queued",
-        "job_id": "2026-12-02-business-insider-cuts-quarter-staff-ai",
-        "priority": 2,
-        "reason": "A layoffs story that would suit Instagram, but today's 2 carousel slots are already used, so site-only."
-      },
-      {
-        "story": "Guide: GPTZero vs Turnitin (vs line in guides/plan.md)",
-        "source": "https://gptzero.me/faq",
-        "decision": "queued",
-        "job_id": "2026-12-02-gptzero-vs-turnitin-guide",
-        "priority": 2,
-        "reason": "Guide 4 of 6 today; the plan's Tier and tool lines are covered or obsolete (Atlas, Sora), so took a remaining vs line."
-      },
-      {
-        "story": "Anthropic passed a Claude user's bomb threat to the FBI; South Korean police and a tactical unit went to his apartment (he said it was a joke)",
-        "source": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-        "decision": "skipped",
-        "reason": "Strong shareable carousel (Claude, privacy, police) but today's carousel cap is reached; best candidate for tomorrow's first carousel slot if no stronger story appears (crime story about a private person, so sensitive: true)."
-      },
-      {
-        "story": "ChatGPT tops 100 million paying users as Dots comes to Plus",
-        "decision": "covered",
-        "reason": "Already in 2026-12-02-chatgpt-dots-plus-wallet-purchases."
-      },
-      {
-        "story": "Amazon releases open-weight Ergo model",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-02-amazon-ergo-open-weight-model."
-      },
-      {
-        "story": "OpenAI models crack the UK's hardest hacking test",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-02-openai-astra-hacks-uk-zero-energy-range."
-      },
-      {
-        "story": "Anthropic mathematician uses Claude on a 160-year-old math problem (Riemann)",
-        "decision": "covered",
-        "reason": "Covered on 2026-11-20 as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "Parents file class-action lawsuit to remove Google Gemini from classrooms",
-        "decision": "skipped",
-        "reason": "Only local TV and radio items in leads, and no second independent source read this run."
-      },
-      {
-        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
-        "decision": "skipped",
-        "reason": "Good everyone story but carousel cap reached for today and only one source in leads."
-      },
-      {
-        "story": "Icecat sues OpenAI for $168 million over alleged data misuse",
-        "decision": "skipped",
-        "reason": "Small European lawsuit with little US interest."
-      },
-      {
-        "story": "Meta's $299 Muse Charm goes on sale",
-        "decision": "skipped",
-        "reason": "No official video found to make a Reel from; sources found were November reports on price, not the sale itself."
-      },
-      {
-        "story": "Unitree H2-X bodyguard robot video",
-        "source": "https://supercarblondie.com/unitree-robotics-h2-x-humanoid-robot-bodyguard/",
-        "decision": "skipped",
-        "reason": "Video is from mid-November and only on YouTube, which our servers cannot download."
-      },
-      {
-        "story": "Reel search (X, robots, smart glasses, consumer products)",
-        "decision": "skipped",
-        "reason": "No clip from the last days that passes Which Reels travel could be verified; X posts cannot be opened from this run. The Groktimus Diablo Reel from this morning failed to render (yt-dlp download error)."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-02T21:08:47.284Z",
     "summary": "Late afternoon run (16:00 NY): no open links or requests (the four old October links and three completed requests stay as before). Queued guides 5 and 6 of December 2 (Adobe Firefly vs Midjourney, Gumloop vs n8n); no new Instagram post since today's carousel slots are used and no Reel video passed the filter.",
     "considered": [
@@ -3605,6 +3517,73 @@
         "story": "Reel search",
         "decision": "skipped",
         "reason": "Reddit leads are empty and X cannot be opened from this run, so no video passing Which Reels travel could be found or checked."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-09T20:08:08.761Z",
+    "summary": "Afternoon run: no open links or requests; both Instagram carousel slots for today are already posted, so queued the Google Gemini agent story (Claude and OpenAI models inside Gemini) as a site-only article and the second site guide of the day (Canva Cora). No Reel found.",
+    "considered": [
+      {
+        "story": "Google opens the Gemini agent to businesses worldwide; admins can turn on Claude Opus 5.5 and Sonnet 5.5, OpenAI models in preview next week, plus 'minis' coworker agents",
+        "source": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "decision": "queued",
+        "job_id": "2026-12-09-google-gemini-agent-claude-openai-models",
+        "priority": 2,
+        "reason": "Big Google news but enterprise-focused, and today's 2 carousels (CIA, Huang poll) are already posted, so it goes to the site only. Sources: Google's post and The Decoder."
+      },
+      {
+        "story": "Guide: what is Canva Cora and how to use it",
+        "source": "https://www.fonearena.com/blog/498354/canva-cora-ai-assistant-design-projects.html",
+        "decision": "queued",
+        "job_id": "2026-12-09-what-is-canva-cora-guide",
+        "priority": 2,
+        "reason": "Second guide of the day, from a feature launched Dec 8 for Free and Pro users. Canva's own newsroom page could not be opened from here, so the facts come from Fone Arena and Trending Topics reporting Canva's announcement; no menu steps beyond what they describe."
+      },
+      {
+        "story": "QuickBooks plugins in Claude (Intuit and Anthropic)",
+        "source": "https://claude.com/connectors/quickbooks",
+        "decision": "skipped",
+        "reason": "Considered for the guide, but the readable pages contradict each other (the old connector is retiring on Dec 22 and the new one's page and Intuit's Dec 9 post could not be opened), so a guide would risk wrong steps."
+      },
+      {
+        "story": "Canva cuts 1,271 roles (22% of staff), Blackbird marks its valuation down to $34.9 billion",
+        "source": "https://www.trendingtopics.eu/canva-cora-ai-agent-paying-customers/",
+        "decision": "skipped",
+        "reason": "Layoffs story that fits the carousel kinds, but today's 2 carousel slots are used and only one outlet was read; a candidate for tomorrow's first run if a second source confirms it and the timing is recent."
+      },
+      {
+        "story": "Xiaomi AI Glasses Pro with 4K video launches Dec 10",
+        "source": "https://www.gizmochina.com/2026/12/07/xiaomi-ai-glasses-pro-launching-this-week-4k-vlogging-eye-tracking/",
+        "decision": "skipped",
+        "reason": "Possible Reel after launch, but no official video on X could be found or opened from this run."
+      },
+      {
+        "story": "Iran malware used against US water utilities likely AI-coded (Wired)",
+        "source": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+        "decision": "skipped",
+        "reason": "Carousel slots are full for today and no second source was found; a site-only candidate for a later run."
+      },
+      {
+        "story": "Senators at Huang's hearing got $1.2M in Anthropic-related donations",
+        "decision": "skipped",
+        "reason": "Still only one outlet, and a third Huang-related story today would be too much."
+      },
+      {
+        "story": "Lawsuit alleges ChatGPT helped Tumbler Ridge shooter plan attack",
+        "decision": "skipped",
+        "reason": "Deaths and a private individual: sensitive, needs careful sourcing and Mahir's approval; left again."
+      },
+      {
+        "story": "Claude helps spot a dwarf planet candidate",
+        "decision": "skipped",
+        "reason": "First reported Nov 29; stale for Instagram, as decided in earlier runs."
+      },
+      {
+        "story": "Reel search",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty, leads/latest.json was last scanned at 13:36 UTC, and X cannot be opened from here, so no video passing Which Reels travel could be found or checked. Today still has 0 Reels."
       }
     ],
     "requests": []

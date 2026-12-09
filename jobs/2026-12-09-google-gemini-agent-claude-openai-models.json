@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-09-google-gemini-agent-claude-openai-models",
+  "created_at": "2026-12-09T20:25:00Z",
+  "story_time": "2026-12-09T14:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "format": "carousel",
+  "site_only": true,
+  "site_category": "companies",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "Google (Sundar Pichai)", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/" },
+    { "name": "The Decoder", "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/" }
+  ],
+  "caption": "Google is opening its Gemini agent to businesses worldwide, and admins can now switch on Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside it.\nOpenAI models follow in preview next week. Google also launched \"minis\", small coworker agents that can get their own Workspace accounts.\n\nWould you trust a Google agent that runs on Claude?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google, The Decoder · Photo: Google",
+  "threads_text": "Google now lets businesses run Claude inside its own Gemini agent, and OpenAI models arrive next week. Google wants to be the store for every frontier model, even its rivals'. Would you pick Claude inside Gemini?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Google just put *Claude and OpenAI* inside Gemini",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": ["https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"]
+      },
+      "badges": [
+        { "url": "assets/logos/anthropic.png", "fit": "contain" },
+        { "url": "assets/logos/openai.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Rivals, *one agent*",
+      "paras": [
+        "Admins can switch on Claude Opus 5.5 and Sonnet 5.5 in the Gemini agent today. OpenAI models arrive in preview next week.",
+        "Google also launched minis: small coworker agents. Team minis get their own Workspace accounts."
+      ],
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+        "credit": "The Decoder",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see which AI models end up running the tools you use at work."
+    }
+  ],
+  "site_article": {
+    "headline": "Google opens its Gemini agent to businesses worldwide and adds Claude, with OpenAI models next",
+    "dek": "Administrators can turn on Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the agent now, and Google is also previewing small coworker agents called minis.",
+    "summary": "Google began rolling out its Gemini agent to businesses worldwide on December 9, 2026, with Anthropic's Claude models available as an opt-in and OpenAI models due in preview the following week. The company also introduced minis, specialized agents that handle repeat work.",
+    "seo_title": "Gemini agent for business adds Claude and OpenAI models",
+    "seo_description": "Google's Gemini agent for business goes global with Claude Opus 5.5 and Sonnet 5.5 as an opt-in, OpenAI in preview next, and coworker agents called minis.",
+    "answer_summary": "Yes. Since December 9, 2026, administrators can opt in to Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 inside Google's Gemini agent for business, and Google says OpenAI models will follow in preview the next week.",
+    "tags": ["Google", "Gemini", "Gemini agent", "Anthropic", "Claude", "OpenAI", "Google Workspace", "AI agents"],
+    "hero_alt": "Google promotional graphic for the Gemini agent for business, showing the agent's interface.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Google is expanding its Gemini agent for businesses to customers around the world, on the web and on mobile, Alphabet CEO Sundar Pichai announced in a blog post on December 9, 2026. The agent was first offered to a group of select customers in October 2026.", "sources": [0] },
+      { "kind": "fact", "text": "The biggest change is which models sit inside it. According to Pichai, administrators can now opt in to Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5, and OpenAI models will start rolling out inside the Gemini agent in preview the following week. The Decoder reported that the OpenAI trial is set to begin on December 14 and that Google has not named which OpenAI models will be offered.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Google says that once both are live, Google Cloud will be the only hyperscaler to offer the three leading closed frontier model families on one enterprise AI platform. The agent picks a model for each task automatically, The Decoder reported, and at launch it can use smaller Gemini models or, when an administrator has enabled them, Claude models.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What the agent does" },
+      { "kind": "fact", "text": "The Gemini agent is built into Google Workspace, including the AI Inbox in Gmail, where it can draft replies, pull data into Sheets and coordinate schedules with the user's permission, according to Google. It also connects to outside services such as Jira, Microsoft 365, Salesforce, ServiceNow and Slack.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Google said the agent can query BigQuery, business apps and other clouds without moving files or paying extra transfer fees, and that teams can ask questions of Databricks and Snowflake data in plain language in a preview. A feature called Knowledge Catalog is switched on by default in preview, and Google claims it makes answers nearly four times more accurate while cutting latency by up to 33 percent and token use by up to 75 percent.", "sources": [0] },
+      { "kind": "fact", "text": "Pichai framed the launch as a change in what customers ask for, writing that companies are moving from wanting Gemini to know things to wanting it to do things. He said Google started with businesses because of their requirements for security, governance, privacy and controls, and that a personal agent for consumers is coming soon, without giving a date.", "sources": [0] },
+      { "kind": "heading", "text": "Minis, the coworker agents" },
+      { "kind": "fact", "text": "Google also introduced minis, specialized agents for repeat work such as onboarding, weekly pipeline reports and launch checks, which can be set up without custom code. Personal minis act as private extensions of one user's workflow, while team minis coordinate work across colleagues and systems and get their own Workspace accounts, according to Google.", "sources": [0] },
+      { "kind": "fact", "text": "The Decoder reported that each team mini receives a company email address and can join group chats, track projects and suggest edits to drafts. Preview access to personal and team minis began on December 9 and rolls out over 10 days, according to the report.", "sources": [1] },
+      { "kind": "heading", "text": "Access and pricing" },
+      { "kind": "fact", "text": "Existing Workspace customers will get access in the coming weeks, The Decoder reported. Customers can pay by usage or choose a subscription that includes a usage allowance and a cap, though no prices were published. Google's post does not list plan tiers.", "sources": [1] },
+      { "kind": "fact", "text": "Google used the announcement to share adoption figures: the Gemini app has 1 billion users, nearly 90 percent of the Fortune 100 use Gemini, and the company has sold more than 100 million seats across its AI services for knowledge work. It named Deloitte Consulting, Logitech and AirAsia Next among its customers.", "sources": [0] },
+      { "kind": "analysis", "text": "In NeuraFeed's reading, the notable part is not the agent itself but the decision to put direct rivals' models inside a Google product. Google is betting that businesses care more about one agent tied into their email, files and data than about which lab built the model underneath, and that selling access to Claude and OpenAI models keeps those customers on Google Cloud." },
+      { "kind": "why_it_matters", "text": "The next step to watch is the OpenAI preview Google expects to start the following week, and which OpenAI models it actually includes." }
+    ]
+  }
+}
