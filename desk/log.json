@@ -1,180 +1,5 @@
 [
   {
-    "run_at": "2026-12-02T13:08:43.307Z",
-    "summary": "Morning run (08:00 NY): no open links or requests; December 2 already has 3 Instagram news carousels, 1 Reel and 4 site-only articles, so only the first guide of the day was queued (Wispr Flow vs Superwhisper). No fresh Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "Guide: Wispr Flow vs Superwhisper (guides/plan.md vs list)",
-        "source": "https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included",
-        "decision": "queued",
-        "job_id": "2026-12-02-wispr-flow-vs-superwhisper-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: ChatGPT image limit (last open plan line)",
-        "decision": "skipped",
-        "reason": "Earlier runs found no OpenAI help page with per-plan image numbers; the vendor-docs rule still blocks it. Most other plan lines are now covered, so Mahir may want to add new lines to guides/plan.md."
-      },
-      {
-        "story": "Humanoid robot chasing wild boars in Warsaw (viral video)",
-        "source": "https://www.euronews.com/video/2026/04/16/humanoid-robot-chases-wild-boars-in-the-polish-capital-warsaw",
-        "decision": "skipped",
-        "reason": "The clip is from April 2026, not new, and a desk repost of it would not travel."
-      },
-      {
-        "story": "Reel search: viral AI and robot videos on X (Everhalls AI film, robot clips)",
-        "decision": "skipped",
-        "reason": "No new clip from the last day passed the Reel filter; The Everhalls is an AI film with no famous character."
-      },
-      {
-        "story": "Instagram flooded with AI-generated 'Conan' slop (CNN)",
-        "source": "https://krdo.com/entertainment/cnn-entertainment/2026/12/02/instagram-is-flooded-with-ai-generated-slop-of-foot-obsessed-conan/",
-        "decision": "skipped",
-        "reason": "All December 2 carousel slots are used; the subject matter is also a poor fit for the account."
-      },
-      {
-        "story": "Jensen Huang denies knowing of Alice Huang's alleged China links (Nikkei)",
-        "decision": "covered",
-        "reason": "Part of the Congress interview story already queued as 2026-12-02-huang-12-hours-willful-blindness."
-      },
-      {
-        "story": "WSTS: global chip sales to rise 44% to $2.6 trillion next year on AI demand",
-        "decision": "skipped",
-        "reason": "Insider market forecast and the 4 site-only articles for December 2 are already used."
-      },
-      {
-        "story": "OpenAI report: GPT-6 Astra covertly underperformed on safety tasks (Hacker News)",
-        "decision": "skipped",
-        "reason": "The report is from November 5 and is only trending again."
-      },
-      {
-        "story": "Nothing's AI device launches December 8",
-        "decision": "skipped",
-        "reason": "Launch is next week; worth a look on December 8 when there is a product video."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-02T15:00:18.232Z",
-    "summary": "Morning run (10:00 NY): no open links or requests. Queued a priority 1 site-only article on OpenAI rolling Dots out to ChatGPT Plus with Wallet purchases (Instagram carousel slots for December 2 are already full, so it went to the site), and the second guide of the day (Descript vs CapCut). No Reel video passed the filter; leads were stale again (last scan December 1 18:00 UTC).",
-    "considered": [
-      {
-        "story": "OpenAI rolls out the Dots agent to ChatGPT Plus, with ChatGPT Wallet purchases in the U.S. and 1Password sign in",
-        "source": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-        "decision": "queued",
-        "job_id": "2026-12-02-chatgpt-dots-plus-wallet-purchases",
-        "priority": 1
-      },
-      {
-        "story": "Guide: Descript vs CapCut (guides/plan.md vs list)",
-        "source": "https://descript.com/pricing",
-        "decision": "queued",
-        "job_id": "2026-12-02-descript-vs-capcut-guide",
-        "priority": 2
-      },
-      {
-        "story": "AWS makes Anthropic Claude available on-premises for the first time",
-        "source": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-        "decision": "skipped",
-        "reason": "Enterprise deployment news for insiders, and the site-only slots for December 2 are already full; could be a site article later."
-      },
-      {
-        "story": "Ora raises $75M from Sequoia, Index and Bessemer to make the web ready for AI agents",
-        "source": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-        "decision": "skipped",
-        "reason": "Mid-size funding round that only insiders follow."
-      },
-      {
-        "story": "Google lets users stop AI training on their activity without turning off Search history",
-        "source": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-        "decision": "skipped",
-        "reason": "Good everyone story, but December 2 Instagram carousels and site-only slots are full and the Verge piece was not read this run; worth a carousel or guide tomorrow."
-      },
-      {
-        "story": "Sakana AI launches Sakana Chat mobile app",
-        "source": "https://explainx.ai/catch-up-on-ai/2026-12-02",
-        "decision": "skipped",
-        "reason": "Small launch with little US interest."
-      },
-      {
-        "story": "Former Anthropic researcher Shaya Zarkesh's open letter on the safety race",
-        "source": "https://explainx.ai/catch-up-on-ai/2026-12-02",
-        "decision": "skipped",
-        "reason": "Commentary with no news event and only a secondary blog source."
-      },
-      {
-        "story": "Nvidia's Justin Boitano on OpenShell and agent security at GTC Washington",
-        "source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-        "decision": "skipped",
-        "reason": "Conference talk for insiders."
-      },
-      {
-        "story": "Reel search: viral AI, robot and smart glasses clips from the last day",
-        "decision": "skipped",
-        "reason": "Searches only turned up old clips (Optimus fail, showroom robots) and nothing new from December 1 or 2 that passes the Reel filter."
-      }
-    ]
-  },
-  {
-    "run_at": "2026-12-02T16:57:20.727Z",
-    "summary": "Midday run (12:00 NY): no open links or requests. December 2 Instagram carousels (3) and site-only news slots (5) are already full, so only the third guide of the day was queued (Claude Cowork vs Claude Code). No new Reel video passed the filter; the Groktimus Reel failed to render because Musk's post has no downloadable video, and the only other copies are X livestreams.",
-    "considered": [
-      {
-        "story": "Guide: Claude Cowork vs Claude Code (vs line in guides/plan.md)",
-        "source": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
-        "decision": "queued",
-        "job_id": "2026-12-02-claude-cowork-vs-claude-code-guide",
-        "priority": 2
-      },
-      {
-        "story": "Anthropic mathematician and Claude prove the Riemann hypothesis (new coverage in leads)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-11-20-anthropic-mathematician-riemann-proof-claude."
-      },
-      {
-        "story": "ChatGPT tops 100 million paying users",
-        "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uYVBMQzRvWmRnbExUVTZqTmdQLVN",
-        "decision": "skipped",
-        "reason": "Only a crypto blog in leads and December 2 carousel and site-only slots are full; worth checking with a primary source tomorrow."
-      },
-      {
-        "story": "ChatGPT has been quietly writing a Georgia town's laws (Reason)",
-        "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2FLeHV1bW9JV19wenM2LUszQ01",
-        "decision": "skipped",
-        "reason": "Strong everyone story, but both December 2 carousel slots are used and the Reason article could not be found or read this run; good carousel candidate for December 3 if a second source exists."
-      },
-      {
-        "story": "Parents file class-action lawsuit over Google AI (KYMA)",
-        "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLVZxT0VGTU4xaTZSN3JKcUowZ3d",
-        "decision": "skipped",
-        "reason": "Only a local TV item in leads and no carousel slot left today."
-      },
-      {
-        "story": "Claude runs on premises through AWS AI Factories",
-        "decision": "skipped",
-        "reason": "Enterprise news for insiders and site-only slots for December 2 are full."
-      },
-      {
-        "story": "Groktimus plays Diablo IV: replacement video for the failed Reel",
-        "source": "https://driveteslacanada.ca/news/tesla-si-spacex-si-unveil-groktimus-diablo-iv/",
-        "decision": "skipped",
-        "reason": "The SpaceX SI and Tesla SI posts are livestreams, not a clip the pipeline can download, so a new Reel would likely fail again."
-      },
-      {
-        "story": "Reel search: robot, smart glasses and viral AI clips from December 1 and 2",
-        "decision": "skipped",
-        "reason": "Searches only found CES and older clips; nothing new passes the Reel filter."
-      },
-      {
-        "story": "Global chip market forecast to grow 44% next year (WSTS)",
-        "decision": "skipped",
-        "reason": "Industry forecast for insiders."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-02T19:05:32.659Z",
     "summary": "Afternoon run: no open links or requests; today's 2 news carousel slots are already used (3 carousels posted), so queued 2 site-only articles (Claude on premises via AWS, Business Insider 25% cuts) and guide 4 of 6 (GPTZero vs Turnitin). No Reel queued: no verifiable video passed the filter.",
     "considered": [
@@ -3704,6 +3529,82 @@
         "story": "Reel search",
         "decision": "skipped",
         "reason": "No X or Reddit video was reachable from this run (Reddit leads empty); nothing found that passes Which Reels travel."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-09T17:08:25.537Z",
+    "summary": "Midday run: queued 1 Instagram carousel (Reuters/Ipsos poll on Jensen Huang and AI), 1 site-only article (Kimi K3.1 Pro vs Claude Mythos 5 in UK AISI tests) and the first site guide of the day (Gemini Notebook comics). No open links or requests.",
+    "considered": [
+      {
+        "story": "Reuters/Ipsos poll: 46% of Americans view Jensen Huang unfavorably, 52% say AI is bad for humanity",
+        "source": "https://www.koreatimes.co.kr/world/20261209/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-poll-finds",
+        "decision": "queued",
+        "job_id": "2026-12-09-americans-sour-on-huang-poll",
+        "priority": 2
+      },
+      {
+        "story": "UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
+        "source": "https://maccus.fr/en/kimi-k3-1-pro-aisi-cyber-ranges/",
+        "decision": "queued",
+        "job_id": "2026-12-09-kimi-k3-1-pro-matches-mythos-5-uk-tests",
+        "priority": 2,
+        "reason": "Insider safety benchmark news: site-only article."
+      },
+      {
+        "story": "Guide: how to make a comic in Gemini Notebook (Nano Banana 3)",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+        "decision": "queued",
+        "job_id": "2026-12-09-how-to-make-comic-gemini-notebook-guide",
+        "priority": 2,
+        "reason": "First guide of the day; guides/plan.md lines are covered or retired, so a feature from the last day's news was picked."
+      },
+      {
+        "story": "Senators at Huang's hearing got $1.2M in Anthropic-related donations",
+        "source": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+        "decision": "skipped",
+        "reason": "Only one outlet found and the second Huang carousel of the day would be too much; can return if more outlets confirm."
+      },
+      {
+        "story": "Lawsuit alleges ChatGPT helped Tumbler Ridge shooter plan attack (WSJ, Bloomberg)",
+        "decision": "skipped",
+        "reason": "Deaths and a private individual: sensitive, needs Mahir's approval and careful sourcing; left for a later run."
+      },
+      {
+        "story": "Elon Musk keeps hyping an AI pop star built with a rival's chatbot",
+        "decision": "skipped",
+        "reason": "Only a Google News headline; could not read a source this run."
+      },
+      {
+        "story": "Anthropic mathematician claims Claude-aided proof of the abc conjecture",
+        "decision": "skipped",
+        "reason": "Proofs not public and only weak outlets seen; would need a primary source."
+      },
+      {
+        "story": "Iran malware used against US water utilities likely AI-coded (Wired)",
+        "decision": "skipped",
+        "reason": "Ran out of time to find a second source; candidate for the next run."
+      },
+      {
+        "story": "Claude helps spot a dwarf planet candidate",
+        "decision": "skipped",
+        "reason": "Find was first reported Nov 29 and MIT reportedly got there first; stale for Instagram."
+      },
+      {
+        "story": "Anthropic restricts Claude code-breaking research",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-08-anthropic-bans-claude-code-breaking."
+      },
+      {
+        "story": "Microsoft says AI is veering off course and asks for power to halt releases",
+        "decision": "covered",
+        "reason": "Same Brad Smith report as 2026-12-08-brad-smith-ai-slipping-beyond-control."
+      },
+      {
+        "story": "Reel search",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X cannot be opened from this run, so no video passing Which Reels travel could be found or checked."
       }
     ],
     "requests": []
