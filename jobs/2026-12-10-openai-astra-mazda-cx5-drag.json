@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-10-openai-astra-mazda-cx5-drag",
+  "created_at": "2026-12-10T17:30:00Z",
+  "story_time": "2026-12-09T16:19:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "site_category": "companies",
+  "sources": [
+    { "name": "Sulat AI & Tech News", "url": "https://news.sulat.com/2026/12/10/openai-mazda-astra/" },
+    { "name": "AICoder", "url": "https://aicoder.com/news/news-20261209-openai-mazda-astra-codex-crash-can-2x-energy-face-upper-12-8-percent-cx-5-agent-teams-9-3-percent-drag" }
+  ],
+  "caption": "OpenAI says teams of AI agents redesigned a 2017 Mazda CX-5 in simulation and cut its estimated drag by 9.3%.\nAstra also designed a crash part that absorbed nearly twice the energy. All results are simulations, not physical tests.\n\nWould you buy a car an AI helped design?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Sulat AI & Tech News, AICoder · Photo: via Sulat AI & Tech News",
+  "threads_text": "OpenAI says 16 AI agents reshaped a Mazda CX-5 in simulation and cut its estimated drag by 9.3%. The catch: a nose the AI made better actually made the whole car worse at first. Would you trust an AI to design your next car?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI's AI agents redesigned a Mazda and cut its drag by *9.3%* in simulation",
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/12/astra-car-airflow-straight-vs-winning-design.png",
+        "credit": "via Sulat AI & Tech News",
+        "fallback_urls": ["https://news.sulat.com/wp-content/uploads/2026/12/hero-openai-mazda-astra.jpg"]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "Four teams of *four agents*",
+      "paras": [
+        "OpenAI says 16 agents in four teams worked on a 2017 Mazda CX-5, sharing designs on a message board.",
+        "They combined spoiler, nose and wheel changes. A longer simulation estimated 9.3% less drag."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/12/hero-openai-mazda-astra.jpg",
+        "credit": "via Sulat AI & Tech News",
+        "fallback_urls": ["https://news.sulat.com/wp-content/uploads/2026/12/mazda-codex-astra-design-loop.png"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see where AI starts designing the things you drive."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI says Astra agents cut a Mazda CX-5's simulated drag by 9.3 percent",
+    "dek": "The work with Mazda's engineers also produced a lighter crash part, but every result so far comes from simulation, not physical tests.",
+    "summary": "OpenAI published results from its work with Mazda on December 9, 2026, saying teams of AI agents found changes that cut the simulated drag of a 2017 Mazda CX-5 by 9.3 percent. Its Astra model also designed a crash can that absorbed nearly twice the energy in simulation.",
+    "seo_title": "OpenAI Astra and Mazda: AI agents cut CX-5 drag 9.3% in simulation",
+    "seo_description": "OpenAI says Astra agents cut a 2017 Mazda CX-5's simulated drag by 9.3% and designed a crash can absorbing twice the energy. What was tested and the limits.",
+    "answer_summary": "According to OpenAI, four teams of four AI agents combined spoiler, nose and wheel changes on a 2017 Mazda CX-5 and a longer simulation estimated 9.3 percent lower drag than the baseline. The results are simulations, not physical tests.",
+    "tags": ["OpenAI", "Astra", "Codex", "Mazda", "AI agents", "Engineering"],
+    "hero_alt": "Side by side airflow simulation of a car body, comparing a straight design with an optimized one.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI published results from a research collaboration with Mazda on December 9, 2026, saying its AI models produced better designs for car parts and a lower drag shape for a 2017 Mazda CX-5. The company shared the work on its website and on X, and described every figure as a simulation result.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI's forward deployed engineers worked with Mazda's crash safety and aerodynamics teams. They turned Mazda's design and simulation guidelines into Codex skills, and the Astra model then worked through Mazda's own engineering tools, including Siemens NX, HyperMesh, OpenFOAM and STAR-CCM+, according to the reports.", "sources": [0, 1] },
+      { "kind": "heading", "text": "A crash part and a nose panel" },
+      { "kind": "fact", "text": "The first test was a crash can, the part that crumples to absorb energy in a collision. Starting from a plain rectangular block, Astra went through dozens of iterations and arrived at a design that absorbed nearly twice the energy in simulation while weighing less at the same peak force, OpenAI said.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The second test targeted the upper front panel of the car. In about 24 hours Astra tried dozens of shapes and found one with a 12.8 percent lower local total pressure deficit than the production part. When Mazda ran a full vehicle simulation, however, total drag went up, because air leaving the new nose disturbed the wake behind the car.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Sixteen agents on one SUV" },
+      { "kind": "fact", "text": "For the whole vehicle, OpenAI used an internal model to run four teams of four agents on a 2017 CX-5. Each team had a lead agent, and the teams shared designs on a common message board. They combined changes to the spoiler, the nose and the wheels, and a longer OpenFOAM run estimated drag 9.3 percent below the baseline.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI also tested Astra as a fast stand in for full simulations on DrivAerML, an open dataset of 500 car simulations. Sulat reported that the average drag prediction error fell from 5.7 percent with no training examples to 0.95 percent with 400, and that OpenAI says this beat NVIDIA's DoMINO model on the same data.", "sources": [0] },
+      { "kind": "fact", "text": "Mazda principal engineer Akihiro Nakata said Astra in Codex helps the team understand which features matter for aerodynamics. The reports note that none of the results have been confirmed in a wind tunnel or on a road.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "The nose panel result is the most useful detail in the report. A part that looked better on its own made the full car worse, which is why OpenAI moved to agents that change several regions at once and check the whole vehicle. It also shows why engineers still have to set the test that counts." },
+      { "kind": "why_it_matters", "text": "The next step to watch is whether Mazda builds and tests any of these shapes physically, since a wind tunnel result would show whether the simulated 9.3 percent survives contact with a real car." }
+    ]
+  }
+}
