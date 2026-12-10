@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-09-claude-code-social-scientists-trial",
+  "created_at": "2026-12-10T02:40:00Z",
+  "story_time": "2026-12-07T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "format": "carousel",
+  "site_only": true,
+  "site_category": "companies",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Anthropic", "url": "https://anthropic.com/research/social-science-rct" },
+    { "name": "The Next Web", "url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers" }
+  ],
+  "caption": "Anthropic gave 400 social scientists two months of free Claude Max with Claude Code.\nAfter six months they had started 14% more projects than a control group, but had not put out more papers.\nThey said finding data and writing held them back more than coding.\n\nWould a coding agent speed up your work, or just start more of it?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, The Next Web · Photo: Anthropic",
+  "threads_text": "Anthropic gave 400 social scientists free Claude Code. Six months later they had started 14% more projects, but put out no more papers than the control group. Is AI making us start more things than we finish?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic gave scientists free Claude Code. They started *14% more projects* but wrote no more papers",
+      "image": {
+        "url": "https://assets.claude.com/f3c2d160aca624141f45c66ddaa66ebbd685fac6.jpg?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://assets.claude.com/01e815051b3b115d141746f140dfbfedf31cf49f.jpg",
+          "https://media.thenextweb.com/2026/11/claude-website-thinking-partner-screen.jpg"
+        ]
+      },
+      "badges": [ { "url": "assets/logos/claude.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "card",
+      "heading": "More starts, *same output*",
+      "paras": [
+        "400 researchers got two months of free Claude Max. After six months they had started 14% more projects than 560 controls.",
+        "Papers submitted or posted were not meaningfully higher."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/64b27b2087a485a0ef54655ff12224c0a5d83c5e.png?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fit": "contain"
+      },
+      "note": "Projects and papers by group. Chart: Anthropic"
+    },
+    {
+      "kind": "card",
+      "heading": "The real *bottleneck*",
+      "paras": [
+        "Researchers named finding data and writing the paper as bigger obstacles than coding.",
+        "Early adopters, who chose coding agents on their own, did start 24% more projects and put out 27% more papers."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/5b96f7a329d5f02826d41d8e4b6258a387b26689.png?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fit": "contain"
+      },
+      "note": "Bottlenecks vs AI use. Chart: Anthropic"
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the studies that show what AI really changes at work."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic trial: free Claude Code led social scientists to start more projects, not publish more papers",
+    "dek": "A randomized study of 960 researchers in the US and Canada found more projects started after six months, with no clear gain in papers or quality.",
+    "summary": "In a randomized trial run by Anthropic, social scientists given two months of free Claude Max started 14 percent more empirical projects than a control group over six months. Their papers submitted or posted were not significantly higher, and an AI grader found no difference in quality.",
+    "seo_title": "Claude Code trial: 14% more projects, no more papers",
+    "seo_description": "Anthropic's randomized trial of 960 social scientists found free Claude Code led to 14% more projects started, but no clear rise in papers or in paper quality.",
+    "answer_summary": "Access to Claude Code made social scientists start 14 percent more research projects within six months, but it did not significantly raise the number of papers they submitted or posted, according to Anthropic's trial.",
+    "tags": ["Anthropic", "Claude Code", "AI research", "social science", "productivity"],
+    "hero_alt": "Header image from Anthropic's research post on coding agents in social science.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Anthropic published results on December 7, 2026, from a randomized controlled trial that tested whether coding agents speed up social science research. Researchers who received free access to Claude Code started 14 percent more empirical projects over six months than a control group, but the number of papers they submitted or posted did not rise by a statistically significant amount.", "sources": [0, 1] },
+      { "kind": "heading", "text": "How the trial was set up" },
+      { "kind": "fact", "text": "The trial began in March 2026 with quantitative social scientists in the United States and Canada recruited by email. Of 1,208 eligible respondents, 248 already used coding agents and were followed separately. The remaining 960 were randomized: 400 received two months of free Claude Max, which includes Claude Code, and 560 formed the control group. All participants answered surveys at the start, after three months and after six months.", "sources": [0] },
+      { "kind": "fact", "text": "The study was led by researchers including Thomas Lyttelton, Maxim Massenkoff and Nathan Wilmers, and Anthropic supplied the accounts and tokens. The Next Web reported that two MIT researchers led the work. Anthropic noted that one author is affiliated with its research team and that the outcomes were preregistered.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What changed and what did not" },
+      { "kind": "fact", "text": "By October, 46 percent of treated researchers used coding agents regularly, compared with 27 percent of controls, and 31 percent of the treated group paid for Claude Max after the free credits ended. Treated researchers used AI more for data cleaning, analysis and coding, robustness checks and revisions, but not for ideas, literature reviews or research design.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Papers submitted or posted were about 4 percent higher in the treated group, a gap Anthropic said could be due to chance; The Next Web put the estimate at 3.5 percent. An automated grader, Claude Opus 5.5, rated the treated group's papers no better or worse than the control group's on quality or effort.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Researchers who had adopted coding agents before the trial looked different: they started 24 percent more projects and submitted or posted 27 percent more papers than controls, with higher graded quality. Anthropic stressed that this comparison is observational, since early adopters chose the tools themselves.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Participants most often named finding and accessing data, cited by around 60 percent, and writing the paper as major or moderate constraints. Generating ideas was the least cited, at around 15 percent. The authors concluded that data availability and writing, rather than coding and data management, were the key barriers.", "sources": [0] },
+      { "kind": "analysis", "text": "The trial is one of the few randomized tests of coding agents in real research work, and its result is modest. Faster coding helped researchers open more projects, but the steps that turn a project into a paper, getting data and writing it up, did not move. Six months is also a short window for academic publishing, so part of the effect may simply not have reached the paper count yet." },
+      { "kind": "why_it_matters", "text": "The useful signal to watch is whether later surveys of the same researchers show the extra projects turning into submitted papers, and whether tools aimed at data access and writing change the outcome." }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-09-how-to-use-quickbooks-in-claude-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-10T02:50:00Z",
+  "story_time": "2026-12-08T14:01:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "QuickBooks Help (Intuit)", "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/use-quickbooks-connector-claude/L3YBlo6Ht_US_en_US" },
+    { "name": "Claude connector directory", "url": "https://claude.com/connectors/quickbooks" },
+    { "name": "The Neuron", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/" }
+  ],
+  "caption": "QuickBooks now works inside Claude for US businesses: catch up on your bank feed, reconcile, send invoices and check your P&L by chatting.\nNothing is saved to your books until you approve it.\nThe full guide is on neurafeedai.com.\n\nWould you let AI touch your books?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Intuit, Claude · Photo: Claude",
+  "threads_text": "QuickBooks now runs inside Claude for US businesses: bank feed, reconciliations, invoices and reports by chat, with your approval before anything changes. Would you let AI do your bookkeeping?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *QuickBooks in Claude*",
+      "image": {
+        "url": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+        "credit": "Claude",
+        "fallback_urls": []
+      },
+      "badges": [ { "url": "assets/logos/claude.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Start with your *bank feed*",
+      "paras": [
+        "After you add the Intuit QuickBooks plugin, this is Intuit's own first prompt.",
+        "Claude asks you to sign in to QuickBooks, then works through your transactions. Nothing is saved until you approve."
+      ],
+      "prompt": "Let's catch up on my bank feed."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for a new AI how-to every day, from bookkeeping to coding."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use QuickBooks in Claude: setup, what it can do and prompts to copy",
+    "dek": "Intuit's QuickBooks plugin lets US businesses run bookkeeping tasks by chatting with Claude, with every change waiting for approval.",
+    "summary": "The Intuit QuickBooks plugin for Claude lets US customers review bank feeds, reconcile accounts, send invoices and pull reports from a chat. It works on any Claude plan and with QuickBooks Online, a free QuickBooks account or your own uploaded data.",
+    "seo_title": "How to use QuickBooks in Claude: setup and prompts",
+    "seo_description": "How to use QuickBooks in Claude: who can use it, how to connect the Intuit plugin, what it can do, how approvals work, and 12 prompts to copy for your books.",
+    "answer_summary": "Add the Intuit QuickBooks plugin from the Claude marketplace, ask Claude a QuickBooks question, then sign in to QuickBooks and approve access. It is available to US customers on any Claude plan, and Claude waits for your confirmation before it changes or sends anything.",
+    "tags": ["QuickBooks", "Claude", "Intuit", "bookkeeping", "small business", "AI tools"],
+    "hero_alt": "Promotional image for the Intuit QuickBooks connector in Claude's connector directory.",
+    "paragraphs": [
+      { "kind": "fact", "text": "How to use QuickBooks in Claude comes down to one plugin. Intuit's QuickBooks plugin for Claude lets you catch up on your bank feed, reconcile accounts, chase unpaid invoices and pull a profit and loss report by typing a request in a chat. Intuit updated its help article on December 8, 2026, and the plugin is available to US customers only for now, with other regions planned.", "sources": [0, 2] },
+      { "kind": "fact", "text": "It works on any Claude plan, free or paid. On the QuickBooks side you have three options: a QuickBooks Online or Intuit Enterprise Suite subscription, where the features depend on your plan; a QuickBooks Free account that you can create inside Claude during setup, with no monthly fee, no credit card and one connected bank account; or no QuickBooks account at all, in which case Claude works only from data you paste or upload. It works with QuickBooks Online, not QuickBooks Desktop.", "sources": [0, 2] },
+      { "kind": "fact", "text": "Without a subscription, Intuit asks you to give your business type, your country or region and ideally at least 10 transactions covering one month. Payment links need QuickBooks Payments.", "sources": [0] },
+      { "kind": "heading", "text": "How to connect QuickBooks to Claude" },
+      { "kind": "step", "title": "1. Find the Intuit QuickBooks plugin", "text": "Open the Claude marketplace and find the Intuit QuickBooks plugin. Intuit's help article links straight to its directory page." },
+      { "kind": "step", "title": "2. Select Add", "text": "Add the plugin to your Claude account." },
+      { "kind": "step", "title": "3. Ask a QuickBooks question", "text": "Start with something like \"Let's catch up on my bank feed.\" That request triggers the connection." },
+      { "kind": "step", "title": "4. Sign in and approve access", "text": "When Claude asks, sign in to QuickBooks and approve access. After that you can ask about your finances in plain language." },
+      { "kind": "step", "title": "5. Check the connection later", "text": "To see or manage the connection, go to Settings, then Connectors, in Claude." },
+      { "kind": "heading", "text": "What the QuickBooks plugin can do" },
+      { "kind": "fact", "text": "Intuit lists seven areas. Reports and insights cover profit and loss, cash flow, industry benchmarking and dashboards. Bank feed and reconciliation lets you categorize transactions, also in bulk, exclude transactions, create bank rules and reconcile accounts. You can view bills and due dates, attach receipts, import transactions and check the import status, and view or update your company details.", "sources": [0] },
+      { "kind": "fact", "text": "For payroll you can view payroll data, preview the next run and update an employee's pay, but you still submit payroll in QuickBooks Payroll, not in Claude. On the sales side you can create, update, send, duplicate and delete invoices and estimates, send payment reminders, create payment links and add customers, products and services.", "sources": [0] },
+      { "kind": "heading", "text": "How approvals and your data work" },
+      { "kind": "fact", "text": "Nothing is saved to your books until you approve it. Claude waits for your confirmation before it creates, updates, deletes, voids or sends anything, including emails to customers, and every change shows up in the QuickBooks audit history. Bank feed changes and finished reconciliations can be undone. An email to a customer cannot be unsent.", "sources": [0, 2] },
+      { "kind": "fact", "text": "Intuit says its agreement with Anthropic limits how Anthropic can use QuickBooks information, including for general model training, though Anthropic may use what you share through the plugin to improve the connector experience. Claude's directory page lists the connector as made by Intuit QuickBooks and verified by Anthropic.", "sources": [0, 1] },
+      { "kind": "heading", "text": "QuickBooks prompts to copy" },
+      { "kind": "prompt", "title": "Prompt 1: Clean up the bank feed", "text": "Let's catch up on my bank feed." },
+      { "kind": "prompt", "title": "Prompt 2: Set a rule once", "text": "Always categorize charges from Adobe as software." },
+      { "kind": "prompt", "title": "Prompt 3: Remove a duplicate", "text": "Exclude the duplicate $45 charge from my bank feed." },
+      { "kind": "prompt", "title": "Prompt 4: Reconcile", "text": "Reconcile my checking account against this statement." },
+      { "kind": "prompt", "title": "Prompt 5: Bills due", "text": "Which bills are due this week?" },
+      { "kind": "prompt", "title": "Prompt 6: Profit and loss", "text": "What is my profit and loss for this year?" },
+      { "kind": "prompt", "title": "Prompt 7: Compare with your industry", "text": "How do my expenses compare to others in my industry?" },
+      { "kind": "prompt", "title": "Prompt 8: Create an invoice", "text": "Create an invoice for [customer] for [amount] for [service]." },
+      { "kind": "prompt", "title": "Prompt 9: Chase a late payment", "text": "Send a reminder for invoice [number] to [customer]." },
+      { "kind": "prompt", "title": "Prompt 10: Build a dashboard", "text": "Build a dashboard of my income and expenses by month." },
+      { "kind": "prompt", "title": "Prompt 11: Preview payroll", "text": "Preview my next payroll." },
+      { "kind": "prompt", "title": "Prompt 12: No QuickBooks account yet", "text": "Here's my bank export from last quarter. Can you generate a P&L?" },
+      { "kind": "heading", "text": "If you used the older QuickBooks connector" },
+      { "kind": "fact", "text": "The older Intuit QuickBooks connector is retiring. Claude's directory says it leaves the directory on December 22, 2026, and stops working in January 2027. Intuit's steps: add the Intuit QuickBooks plugin, ask Claude to move your custom skills and workflows, then disconnect the old connector. Accountants are pointed to a separate Intuit Accountant Suite plugin, which is in beta.", "sources": [0, 1, 2] },
+      { "kind": "tip", "text": "Do not run the old connector and the new plugin at the same time. Intuit says duplicate tools can confuse Claude." },
+      { "kind": "tip", "text": "If you disconnect and want to reconnect, wait a moment first. Intuit says reconnecting right away can cause errors." },
+      { "kind": "tip", "text": "If a number in Claude looks wrong, check it in QuickBooks itself first, then contact QuickBooks Support. For decisions with tax or legal consequences, Intuit recommends talking to an accountant." },
+      { "kind": "analysis", "text": "The plugin is most useful for the dull, repetitive part of bookkeeping: categorizing a backlog of transactions, setting rules and reminding customers who have not paid. The approval step keeps you in control, but it also means you still need to read what Claude proposes before you click yes. It is not a replacement for QuickBooks Desktop users, and it does not submit payroll for you." }
+    ]
+  }
+}
