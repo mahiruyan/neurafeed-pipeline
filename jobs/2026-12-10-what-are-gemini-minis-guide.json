@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-10-what-are-gemini-minis-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-10T20:20:00Z",
+  "story_time": "2026-12-09T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Google Workspace Blog", "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace" },
+    { "name": "VentureBeat", "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees" }
+  ],
+  "caption": "Google's new Gemini minis are AI coworkers inside Workspace. Team minis even get their own email address, Drive and calendar.\nThey are rolling out in preview, team minis first.\nThe full guide is on neurafeedai.com.\n\nWould you give an AI coworker its own inbox?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google Workspace Blog, VentureBeat · Photo: Google",
+  "threads_text": "Google's Gemini minis are AI coworkers with their own Workspace account, email address, Drive and calendar. You onboard one like a new hire: share a folder, forward a thread, add it to a Chat space. Would you want one on your team?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "What are *Gemini minis*, Google's AI coworkers with their own email",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png",
+        "credit": "Google",
+        "fallback_urls": ["https://storage.googleapis.com/gweb-cloudblog-publish/images/02_Schedule_meetings_-_poster.max-2200x2200.png"]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "Onboard it like a *new hire*",
+      "paras": [
+        "A team mini starts with no access to your data. Share a Drive folder, forward a thread or invite it to a Chat space.",
+        "Then @mention it in Chat or in a Docs comment."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-cloudblog-publish/images/01_Start_on_tasks_from_the_inbox_-_poster.max-2200x2200.png",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": ["https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for a new AI how-to every day, from Gemini to Claude."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "What are Gemini minis: Google's AI coworkers in Workspace, explained",
+    "dek": "Minis are specialized Gemini agents for one role or project. Team minis get their own Workspace account, email address, Drive and calendar.",
+    "summary": "Google announced minis on December 9, 2026, alongside the global rollout of its Gemini agent in Workspace. Minis are focused agents that are either personal or shared with a team, and they are rolling out in preview, starting with team minis.",
+    "seo_title": "What are Gemini minis: personal vs team minis explained",
+    "seo_description": "What Gemini minis are, how personal and team minis differ, how to onboard a team mini in Drive, Chat and Docs, who gets them first and what admins control.",
+    "answer_summary": "Gemini minis are specialized AI agents in Google Workspace built for one function, role or project. Personal minis work under your own account, while team minis get their own Workspace account, email address, Drive storage, calendar and cloud computer.",
+    "tags": ["Google", "Gemini", "Google Workspace", "Gemini minis", "AI agents"],
+    "hero_alt": "Google promotional graphic for the Gemini agent and minis in Google Workspace.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gemini minis are specialized AI agents inside Google Workspace, each built for one function, role or ongoing project. Google announced them on December 9, 2026, together with the global rollout of the Gemini agent, and they come in two kinds: personal minis that work for you, and team minis that work as a coworker for a whole team.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Minis are rolling out in preview, starting with team minis. Google's Workspace blog says personal minis and multi-user collaboration for team minis will follow in waves over the coming weeks. VentureBeat noted that a separate Google Cloud post put the timeline at the next 10 days, so the exact dates are not settled.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "Personal minis vs team minis"
+      },
+      {
+        "kind": "fact",
+        "text": "A personal mini runs under your own Workspace identity and keeps a persistent memory. It only gets the tools and files you choose to give it, and it only talks to you. Google's example is a brand voice specialist grounded in your style guide and past campaigns. A personal mini cannot send anything outside the company without your explicit approval.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "A team mini is a coworker agent for a standing function, role or project. Each one gets a verified Workspace account, its own email address in the form name@agents.yourcompany.com, Drive storage, a calendar and a cloud computer. It starts with zero access to your private emails, chats and files, according to Google.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "How to onboard and use a team mini"
+      },
+      {
+        "kind": "step",
+        "title": "1. Check that your admin turned it on",
+        "text": "Creating team minis is off by default for enterprise organizations. An admin has to enable it for specific groups first, so if you cannot create one, that is the first thing to ask about."
+      },
+      {
+        "kind": "step",
+        "title": "2. Give it only what the job needs",
+        "text": "Google describes onboarding a team mini like a new hire. Share the specific Drive folders it needs, forward the email threads that matter, and invite it into the Google Chat spaces where the work happens. Nothing else is visible to it."
+      },
+      {
+        "kind": "step",
+        "title": "3. Ask it for work in Chat",
+        "text": "In a Chat space, teammates can @mention the mini to draft checklists, triage issues, answer questions or deliver finished files in the thread."
+      },
+      {
+        "kind": "step",
+        "title": "4. Ask it to edit a Doc",
+        "text": "In Google Docs, highlight a passage, @mention the mini in a comment, and it proposes suggested edits and replies in the margin. Its changes show up in version history under its own name, so you can see exactly what the agent changed."
+      },
+      {
+        "kind": "tip",
+        "text": "Start a team mini on one narrow job with one shared folder. Because it only sees what you give it, a small scope is easier to check and easier to trust."
+      },
+      {
+        "kind": "heading",
+        "text": "Who gets Gemini minis"
+      },
+      {
+        "kind": "fact",
+        "text": "The Gemini agent itself is rolling out first to new self-service customers on Business Standard and Business Plus, inside Workspace apps and as a standalone agent on web and mobile. Business Starter gets only the standalone agent on web and mobile. Existing Business and Enterprise customers phase in over the coming weeks, or can join the Gemini Beta program for earlier access.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "The first rollout leaves out Enterprise Starter, Google Workspace for Education and personal Google One accounts. VentureBeat reported that Google has not said whether team minis will carry a separate price per agent.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "What admins control"
+      },
+      {
+        "kind": "fact",
+        "text": "IT teams manage minis and the people responsible for them in a new admin console at gemini.admin.google.com. Admins can enforce access and compliance policies, watch usage and spending, set human approval rules and review audit trails. Code and web browsing run in isolated, temporary sandboxes. Basic sensitive data detectors are included at launch, with custom data loss prevention policies coming later.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Agent identities can be managed with Google Cloud Identity and Microsoft Entra ID. Data residency and compliance controls for regulated organizations roll out step by step in early 2027, Google said, and a native desktop app for the Gemini agent follows shortly after the standalone rollout.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Early testers are already using them as staff. Logitech's chief AI officer, Eric Porres, said its testers give each agent its own inbox and a seat in team chats, according to Google's post.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "analysis",
+        "text": "The useful part of minis is the boundary: a team mini sees only what it is handed and leaves a trail under its own name. The weak part for now is the unclear timeline and price, so most people will wait for their admin before they can try one."
+      }
+    ]
+  }
+}

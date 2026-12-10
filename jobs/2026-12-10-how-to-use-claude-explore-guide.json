@@ -1,0 +1,148 @@
+{
+  "id": "2026-12-10-how-to-use-claude-explore-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-10T20:20:00Z",
+  "story_time": "2026-12-09T19:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Claude Help Center", "url": "https://support.claude.com/en/articles/18944548" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/" },
+    { "name": "Claude Help Center (admin guide)", "url": "https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans" }
+  ],
+  "caption": "Claude Explore is a new page where you find the artifacts your coworkers built in Claude and make your own copy.\nIt is in beta for Team and Enterprise plans, on web and desktop.\nThe full guide is on neurafeedai.com.\n\nWhich coworker's tool would you copy first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center, TechCrunch · Photo: Anthropic",
+  "threads_text": "Claude now has an Explore page where you can browse the dashboards, trackers and small apps your coworkers built and make your own copy. Team plans get it on by default, Enterprise admins have to switch it on. Would you share your Claude tools with your whole company?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude Explore* to reuse your coworkers' artifacts",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg"]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "1. Open *claude.ai/explore*",
+      "paras": [
+        "Find Explore in the sidebar or under More. Browse or search what coworkers shared.",
+        "Make your own version: the copy starts private and stays yours."
+      ],
+      "image": {
+        "url": "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg",
+        "credit": "via The Win Central",
+        "fallback_urls": ["https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/claude-nutzungsrichtlinie-frust-laptop.jpg"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for a new AI how-to every day, from Claude to Gemini."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude Explore: find, copy and share artifacts at work",
+    "dek": "Explore is a new page in Claude where Team and Enterprise users browse the artifacts their coworkers shared and make their own versions.",
+    "summary": "Anthropic launched Explore on December 9, 2026, as a beta page at claude.ai/explore for Claude Team and Enterprise plans. It lists artifacts shared inside an organization, lets people copy and adapt them, and gives admins controls for what appears there.",
+    "seo_title": "How to use Claude Explore: find and reuse artifacts",
+    "seo_description": "How to use Claude Explore: open it, find and copy coworkers' artifacts, put your own on Explore, and the admin settings Team and Enterprise owners need.",
+    "answer_summary": "Claude Explore is a beta page at claude.ai/explore where people on Claude Team and Enterprise plans find artifacts their coworkers shared, make private copies to adapt, and publish their own by turning on Show on Explore in Share.",
+    "tags": ["Claude", "Anthropic", "Claude Explore", "Artifacts", "AI at work"],
+    "hero_alt": "Anthropic promotional image of the new Claude Explore page.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Claude Explore is a page where you find the artifacts your coworkers made in Claude, such as dashboards, trackers and small apps, and make your own version instead of building one from scratch. Anthropic launched it as a beta on December 9, 2026, at claude.ai/explore, for Claude Team and Enterprise plans.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "According to the Claude Help Center, Explore has two sections. Your org holds artifacts shared inside your organization. Everyone is an optional public collection that Anthropic selects. TechCrunch reported that the public page includes work by Anthropic employees and other creators, with examples like a group card teammates can sign.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use Claude Explore"
+      },
+      {
+        "kind": "fact",
+        "text": "Explore works on the web and in the Claude desktop app. It is on by default for Team plans and off by default for Enterprise plans, where an owner has to switch it on. TechCrunch reported that it is not in the mobile app, not available to HIPAA-ready organizations, and live worldwide except the EU and the U.K.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Explore does not change who can open an artifact. You only see artifacts you could already open, and Explore never shares anything outside your organization. Some parts, like labels and Claude's picks, are not available to organizations that use customer-managed encryption keys or zero data retention.",
+        "sources": [0, 2]
+      },
+      {
+        "kind": "heading",
+        "text": "How to find and copy an artifact"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Explore",
+        "text": "Look for Explore in the Claude sidebar, either as its own item or under More. You can also go straight to claude.ai/explore."
+      },
+      {
+        "kind": "step",
+        "title": "2. Browse or search",
+        "text": "Search and browse what coworkers shared, including artifacts nobody sent you directly. Featured artifacts sit at the top of Your org. You also see Trending, Most viewed and Browse, and you can filter by label and category once your organization has enough artifacts."
+      },
+      {
+        "kind": "step",
+        "title": "3. Make your own version",
+        "text": "Open an artifact and make your own version of it. The copy starts private, so nobody else sees your changes. It includes the original's files and, for artifacts from your organization, any saved data you are allowed to see. Your copy stays with you even if the original stops being shared."
+      },
+      {
+        "kind": "tip",
+        "text": "Saved data works by role. People with Contributor access or higher can usually change it, while Viewers and Commenters generally cannot. If a copied tracker will not let you edit its data, check your role on the original."
+      },
+      {
+        "kind": "heading",
+        "text": "How to put your own artifact on Explore"
+      },
+      {
+        "kind": "step",
+        "title": "4. Turn on Show on Explore",
+        "text": "Open Share on your artifact and turn on Show on Explore. It then appears in Browse for your organization. If you shared it with a group, only that group sees it. You can turn it off again later unless an owner has locked it."
+      },
+      {
+        "kind": "tip",
+        "text": "Before you share, check the artifact for customer data, personal details, passwords and anything you do not have the rights to share. Anthropic's own help article suggests admins remind people of exactly this."
+      },
+      {
+        "kind": "heading",
+        "text": "Settings for owners and admins"
+      },
+      {
+        "kind": "step",
+        "title": "5. Switch Explore on and choose what shows",
+        "text": "Owners go to Organization settings, then Artifacts. Organization artifacts in Explore turns on the Your org section. What shows on Explore sets the default to Only what members add, New artifacts or All artifacts. Artifacts and Organization-wide sharing must already be on."
+      },
+      {
+        "kind": "step",
+        "title": "6. Feature the best artifacts",
+        "text": "Owners, Admins and people added under Who can feature can pick Feature on Explore, so the most useful artifacts sit at the top. Up to 15 can be featured, and Enterprise can feature for everyone or for a specific group."
+      },
+      {
+        "kind": "fact",
+        "text": "Admins also get Explore usage, which shows views, people and reuses for recently opened artifacts, with a CSV download. Claude can create up to 25 labels for your artifacts once at least six are on Explore, and Personalized recommendations shows each person Claude's picks, refreshed about once a day. Most changes take effect within two minutes.",
+        "sources": [0]
+      },
+      {
+        "kind": "fact",
+        "text": "Turning off Organization artifacts in Explore hides the Your org section without deleting anything, and links keep working. Artifacts from people who leave the company stay shared. TechCrunch noted that Anthropic is betting on collections inside each company, while OpenAI's public store of custom GPTs passed 3 million creations but never took off.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "analysis",
+        "text": "Explore is most useful in companies where a few people already build good artifacts and everyone else rebuilds the same tracker by hand. It is less useful in a small team that already shares links in chat, and Enterprise admins should decide what shows by default before switching on All artifacts."
+      }
+    ]
+  }
+}

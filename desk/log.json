@@ -1,64 +1,5 @@
 [
   {
-    "run_at": "2026-12-03T19:09:03.745Z",
-    "summary": "14:00 New York run: no open links or requests. Queued the day's first Reel (China's humanoid robot soldier with robot wolves, from the Global Times X post) and guide 2 of 6 (How to use Muse Charm, launching today). No new carousel: December 3 already has 3 Instagram carousels and 6 site-only articles.",
-    "considered": [
-      {
-        "story": "China shows its first life-size humanoid military robot, leading robot wolves and copying an operator's moves (CCTV footage)",
-        "source": "https://x.com/globaltimesnews/status/2128387439857475585",
-        "decision": "queued",
-        "job_id": "2026-12-03-china-humanoid-robot-soldier-wolves-reel",
-        "priority": 2,
-        "reason": "Hardware that looks impossible, understood with the sound off, confirmed by Reuters and Interesting Engineering. The X post could not be opened from this run to confirm it holds the video, so the render may fail if it only has photos."
-      },
-      {
-        "story": "Guide 2 of 6: How to use Muse Charm (Meta's $299 AI keychain, on sale December 3)",
-        "source": "https://www.meta.com/help/muse-charm/1400878372121018/",
-        "decision": "queued",
-        "job_id": "2026-12-03-muse-charm-how-to-guide",
-        "priority": 2,
-        "reason": "Most guides/plan.md lines are done or blocked; a launch day product people will search for, built from three Meta help pages plus MacRumors and Notebookcheck."
-      },
-      {
-        "story": "Microsoft's buyout offer to about 60,000 workers nears its deadline (CNBC)",
-        "source": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-        "decision": "skipped",
-        "reason": "The offer dates from October; the CNBC follow up could not be opened, and today's carousel slots are already full."
-      },
-      {
-        "story": "Bitcoin falls more than 10% on fears AI weakens its cryptography (Mashable)",
-        "decision": "skipped",
-        "reason": "Could not open the report or find a second source dated this week; today's carousel slots are full."
-      },
-      {
-        "story": "Meta Muse Charm on sale as a Reel or carousel",
-        "decision": "skipped",
-        "reason": "Earlier runs found only an official launch video on YouTube with no surprising shot; covered on the site as a guide instead."
-      },
-      {
-        "story": "Baseten raises $3 billion, Pangram $50M, GovAI $18M",
-        "decision": "skipped",
-        "reason": "Insider funding news and today's site-only article slots are already full."
-      },
-      {
-        "story": "Gemini 4 Live and Live Translate models, Nvidia GTC Washington open models, Mistral Crashtral",
-        "decision": "skipped",
-        "reason": "Insider model news; site-only slots full for today."
-      },
-      {
-        "story": "Apple and OpenAI trade secrets dispute, Huang hearings, NSA encryption warning, Dots, Ergo",
-        "decision": "covered",
-        "reason": "Already have jobs from November 27 to December 3."
-      },
-      {
-        "story": "Guides: ChatGPT image limit, Windsurf vs Cursor, ChatGPT Atlas lines",
-        "decision": "skipped",
-        "reason": "Same blockers as earlier runs (no OpenAI per plan numbers, renamed products, Atlas discontinued); guides/plan.md needs new lines from Mahir."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-03T21:02:38.162Z",
     "summary": "16:00 New York run: no open links or requests. Queued website guides 3 and 4 of 6 for December 3 (Claude vs Gemini, Copilot vs ChatGPT), two because it is after 15:00 and the day was 4 short. No new carousel or Reel: today already has 3 Instagram carousels and 1 Reel, and no new priority 1 story or Reel video turned up.",
     "considered": [
@@ -3252,6 +3193,82 @@
         "story": "Reel search beyond Galbot (X, news)",
         "decision": "skipped",
         "reason": "No other clip found that passes 'Which Reels travel'; Reddit leads are still empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-10T20:08:11.699Z",
+    "summary": "15:00 New York run: no open links or requests. Queued website guides 1 and 2 of 6 for December 10 (Claude Explore, Gemini minis), two because the day had none yet and it is about 15:00, plus one site-only article on ChatGPT's new violence safeguards. No carousel (both of today's slots are used) and no Reel (no clip found that passes the filter).",
+    "considered": [
+      {
+        "story": "Anthropic launches Claude Explore, a page to find and reuse coworkers' artifacts (Team and Enterprise beta)",
+        "source": "https://support.claude.com/en/articles/18944548",
+        "decision": "queued",
+        "job_id": "2026-12-10-how-to-use-claude-explore-guide",
+        "priority": 2
+      },
+      {
+        "story": "Google's Gemini minis: personal and team AI coworkers in Workspace",
+        "source": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+        "decision": "queued",
+        "job_id": "2026-12-10-what-are-gemini-minis-guide",
+        "priority": 2
+      },
+      {
+        "story": "ChatGPT adds warnings, ended chats and 24-hour account pauses for violence risk (built with Moonshot)",
+        "source": "https://www.notebookcheck.net/ChatGPT-can-now-end-chats-and-lock-your-account-for-24-hours.1473870.0.html",
+        "decision": "queued",
+        "job_id": "2026-12-10-chatgpt-ends-chats-24-hour-pause",
+        "priority": 2
+      },
+      {
+        "story": "Nvidia's delayed 10-Q: material weakness in controls, 11 risk factors, Huang's $1 salary",
+        "source": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec",
+        "decision": "skipped",
+        "reason": "Only a digest summary read this run, no primary filing or second outlet; carousel slots are full and the site-only article went to the ChatGPT story."
+      },
+      {
+        "story": "Anthropic research links misalignment to pretraining data",
+        "source": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+        "decision": "skipped",
+        "reason": "Research for insiders; not read in full this run."
+      },
+      {
+        "story": "OpenAI used Codex to verify a chained .NET flaw affecting Exchange and SharePoint",
+        "decision": "skipped",
+        "reason": "Security insider news; only a digest line read."
+      },
+      {
+        "story": "RaDaR open reasoning model helps doctors diagnose rare diseases in a randomized trial (Nature Medicine)",
+        "source": "https://www.nature.com/articles/s41591-026-04765-0",
+        "decision": "skipped",
+        "reason": "Good candidate, but no second source read this run; one site-only article per run is enough."
+      },
+      {
+        "story": "Proton launches Lumo Code, an open-source coding agent",
+        "decision": "skipped",
+        "reason": "Developer tool news with little US consumer interest."
+      },
+      {
+        "story": "Nscale pauses $45B Anthropic data center site",
+        "decision": "skipped",
+        "reason": "Still only Bloomberg (paywalled) and aggregators; no second readable source."
+      },
+      {
+        "story": "Exa $500M, Astrocade $60M, World Mechanics $30M",
+        "decision": "skipped",
+        "reason": "Insider funding news, already passed over in the midday run."
+      },
+      {
+        "story": "Reel search (viral robot and AI glasses clips)",
+        "decision": "skipped",
+        "reason": "Search found only older clips; nothing dated today that passes 'Which Reels travel'. Reddit leads are still empty and leads were last scanned at 04:33 UTC."
+      },
+      {
+        "story": "OpenAI and Mazda Astra drag study, Gemini agent with Claude and OpenAI models, ChatGPT energy figures",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-10-openai-astra-mazda-cx5-drag, 2026-12-09-google-gemini-agent-claude-openai-models and 2026-12-10-chatgpt-query-water-electricity."
       }
     ],
     "requests": []
