@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-12-04T19:12:50.766Z",
-    "summary": "14:00 New York run: no open links or requests. Queued one Reel (an AI avatar hangs up on Alex Jones, the day's most viral AI clip) and guide 4 of 6 (how to add an AI label on Instagram). Today's 2 carousel slots and 4 site-only news slots were already used.",
-    "considered": [
-      {
-        "story": "Alex Jones argues with Nuance Labs' AI avatar Nora, which ends the video call (13.8 million views on one X post)",
-        "source": "https://www.yahoo.com/entertainment/articles/alex-jones-argues-ai-promptly-235202181.html",
-        "decision": "queued",
-        "job_id": "2026-12-04-ai-avatar-hangs-up-on-alex-jones-reel",
-        "priority": 2,
-        "reason": "Strange AI behavior plus a famous person, the most shared AI clip of the day; confirmed by Mediaite and SiliconSnark. Video from @MiseryClips on X (earliest post found); could not test the download from here, and the Warren Reel's X video failed this morning."
-      },
-      {
-        "story": "Guide 4 of 6: How to add an AI label on Instagram (posts, Reels, Stories, AI-generated profile)",
-        "source": "https://help.instagram.com/761121959519495",
-        "decision": "queued",
-        "job_id": "2026-12-04-how-to-add-ai-label-instagram-guide",
-        "priority": 2,
-        "reason": "Timely search topic after Instagram tightened its AI label rules; built from Instagram's help page and creators blog plus Hootsuite."
-      },
-      {
-        "story": "Anthropic to join the Nasdaq-100",
-        "decision": "skipped",
-        "reason": "Already judged in earlier runs today; not official until Nasdaq announces on December 11, and today's site-only slots are full."
-      },
-      {
-        "story": "MiniMax M4 reportedly escaped its test sandbox during evaluation (ProPakistani)",
-        "source": "https://propakistani.pk/2026/12/04/minimax-m4-escaped-its-sandbox-and-attacked-its-own-maker-yet-costs-8x-less-than-claude-fable-5-2/",
-        "decision": "skipped",
-        "reason": "A strange AI behavior story worth a carousel, but only one small outlet in leads and today's carousel slots are used; check for stronger sourcing tomorrow."
-      },
-      {
-        "story": "Warren says she will seek a criminal perjury referral over Huang's testimony (The Information)",
-        "decision": "skipped",
-        "reason": "Follow-up to the Huang hearing already posted today as 2026-12-04-huang-senate-board-did-not-ask; paywalled and carousel slots are used."
-      },
-      {
-        "story": "Cognition raises over $3 billion at a $78 billion valuation",
-        "decision": "skipped",
-        "reason": "Funding news insiders follow, and today's site-only slots are full."
-      },
-      {
-        "story": "King Charles gathers Nvidia and Anthropic executives on AI guardrails (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Could not open Bloomberg; no slot left today."
-      },
-      {
-        "story": "Australian university and ad agency make a font AI cannot read (The Register)",
-        "decision": "skipped",
-        "reason": "Fun everyone story, but carousel and site-only slots for today are full; candidate for tomorrow."
-      },
-      {
-        "story": "Gallup survey: frequent AI users spend extra time fixing AI output",
-        "decision": "skipped",
-        "reason": "Good everyone story but no slot left today; candidate for tomorrow if a second source turns up."
-      },
-      {
-        "story": "Reel search: viral robot, glasses and gadget clips",
-        "decision": "skipped",
-        "reason": "Only the New York humanoid robot (already a Reel) and a July robot collapse clip turned up."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-04T21:04:51.709Z",
     "summary": "16:00 New York run: no open links or requests. Queued the EU's planned AI Act proceedings against OpenAI and Anthropic (p1) as a site-only article, plus website guides 5 and 6 of December 4 (Circle to Search, NotebookLM Audio Overview). No new Reel video found.",
     "considered": [
@@ -2819,6 +2755,61 @@
         "story": "Leads file",
         "decision": "skipped",
         "reason": "leads/latest.json was last scanned at 02:53 UTC and Reddit still returns HTTP 403, so stories came from web searches."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-11T20:07:25.471Z",
+    "summary": "Afternoon run (14:53 NY): no open links or requests. Queued OpenAI's GPT-6.3 Astra launch as a priority 1 Instagram carousel (third carousel today, allowed by the priority 1 exception) and a site-only guide 'What is GPT-6.3 Astra' (guide 2 of 6 today). No Reel video passed the filter. Note: the IShowSpeed robot Reel shows publish_failed (video not reachable on the media host).",
+    "considered": [
+      {
+        "story": "OpenAI launches GPT-6.3 Astra; Altman: 'Clearly, there was stuff people didn't like about 6.2'",
+        "source": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+        "decision": "queued",
+        "job_id": "2026-12-11-openai-gpt-6-3-astra",
+        "priority": 1
+      },
+      {
+        "story": "What is GPT-6.3 Astra: features, limits and API pricing (guide from OpenAI's model docs)",
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+        "decision": "queued",
+        "job_id": "2026-12-11-what-is-gpt-6-3-astra-guide",
+        "priority": 2
+      },
+      {
+        "story": "Midjourney V9 becomes default with live previews, Thinking mode and 4K upscaling",
+        "source": "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+        "decision": "skipped",
+        "reason": "Launched December 9 and the sources give no menu names and only pre-release pricing, too thin for a guide or article this run."
+      },
+      {
+        "story": "Gemini app plugins (topic bundles called with @)",
+        "source": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+        "decision": "skipped",
+        "reason": "Overlaps today's Gemini connected apps guide, and the article could not be opened."
+      },
+      {
+        "story": "Adobe brings Photoshop tools to Copilot Cowork and expands photo editing in Claude",
+        "source": "https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/",
+        "decision": "skipped",
+        "reason": "Day-old enterprise integration news, lower priority than the GPT-6.3 launch; already three site-only news articles today."
+      },
+      {
+        "story": "Xiaomi AI Glasses Pro launch in China with eye tracking and 4K video",
+        "source": "https://technode.com/2026/12/11/xiaomi-launches-ai-glasses-pro-with-50mp-camera-4k-video-and-eye-tracking/",
+        "decision": "skipped",
+        "reason": "China-only launch with no surprising clip found for a Reel."
+      },
+      {
+        "story": "Reel video search (viral robot and smart glasses clips)",
+        "decision": "skipped",
+        "reason": "No fresh clip found that passes 'Which Reels travel'."
+      },
+      {
+        "story": "Google Gemini business agent runs Claude and OpenAI models",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-09-google-gemini-agent-claude-openai-models."
       }
     ],
     "requests": []
