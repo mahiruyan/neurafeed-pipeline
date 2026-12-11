@@ -1,0 +1,165 @@
+{
+  "id": "2026-12-11-gemini-transcribe-1",
+  "created_at": "2026-12-11T11:20:00Z",
+  "story_time": "2026-12-10T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "sources": [
+    {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/"
+    }
+  ],
+  "caption": "Google launched two new speech models, Gemini Transcribe 1 and Gemini Transcribe Live 1.\nTranscribe 1 handles recordings up to 8 hours in 93 languages and is about 30% faster than Gemini 3.5 Transcribe.\nThey are coming to the Gemini app, Chrome and YouTube captions.\n\nWhat would you transcribe first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google, Android Authority",
+  "threads_text": "Google's new Gemini Transcribe 1 can turn up to 8 hours of audio into text in one go, in 93 languages, and it is coming to YouTube captions and Chrome. Do you still type your own meeting notes?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Google's new Gemini model transcribes *8 hours of audio* in one go",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-transcribe-1-hero.jpg"
+        ]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "Two *new models*",
+      "paras": [
+        "Gemini Transcribe Live 1 transcribes in real time in 88 languages, for voice agents and phone calls.",
+        "Gemini Transcribe 1 handles recordings up to 8 hours in 93 languages, about 30% faster than Gemini 3.5 Transcribe."
+      ],
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-transcribe-1-hero.jpg",
+        "credit": "Android Authority"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Fewer *mistakes*",
+      "paras": [
+        "Google says Transcribe 1 cuts its word error rate to 2.2%, from 2.6%.",
+        "It is rolling out to the Gemini app, Chrome and YouTube automatic captions, and to developers in the Gemini API."
+      ],
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/12/gemini-transcribe-accent-benchmark.jpg",
+        "credit": "Google via Android Authority",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to catch every AI tool that saves you hours of typing."
+    }
+  ],
+  "site_article": {
+    "headline": "Google launches Gemini Transcribe 1 and Transcribe Live 1 speech recognition models",
+    "dek": "The batch model handles recordings up to eight hours in 93 languages, while the live model targets voice agents and phone calls.",
+    "summary": "Google introduced two speech recognition models on December 10, 2026: Gemini Transcribe 1 for pre-recorded audio and Gemini Transcribe Live 1 for real-time use. Google says Transcribe 1 lowers its word error rate to 2.2% from 2.6% and runs about 30% faster than Gemini 3.5 Transcribe.",
+    "seo_title": "Gemini Transcribe 1: Google's new speech-to-text models",
+    "seo_description": "Google Gemini Transcribe 1 handles 8 hours of audio in 93 languages at a 2.2% word error rate; Transcribe Live 1 covers live speech in 88 languages.",
+    "answer_summary": "Gemini Transcribe 1 is Google's new model for transcribing pre-recorded audio, up to eight hours long in 93 languages, and Gemini Transcribe Live 1 is its real-time counterpart for 88 languages.",
+    "tags": [
+      "Google",
+      "Gemini",
+      "Speech recognition",
+      "Transcription"
+    ],
+    "hero_alt": "Google graphic announcing the Gemini Transcribe Live 1 and Gemini Transcribe 1 models.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Google announced two speech recognition models on December 10, 2026: Gemini Transcribe 1, which converts pre-recorded audio into text, and Gemini Transcribe Live 1, which transcribes speech in real time. The company said they are the first Gemini Audio models released under a new naming system.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What each model does"
+      },
+      {
+        "kind": "fact",
+        "text": "Gemini Transcribe 1 handles recordings up to eight hours long and returns word level timestamps. It supports 93 languages and can separate up to eight speakers in recordings shorter than 15 minutes. Google said it processes pre-recorded audio about 30% faster than Gemini 3.5 Transcribe.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "In its announcement, Google showed a recording of 6 hours and 37 minutes being transcribed in a single request. Android Authority reported that the new models also handle background noise, accents and specialized terminology better than the previous generation. The announcement was written by Parisa Haghani, a principal software engineer, and Anton Beckerman, a research product manager, at Google.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Gemini Transcribe Live 1 is built for streaming use such as voice agents and live phone calls sampled at 8kHz, and supports 88 languages. Google said it is tuned for short, noisy replies and for alphanumeric strings such as account numbers. Pipecat, Agora, LiveKit and Stream are integrating the live model.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Both models detect the spoken language automatically and return language tags, and both accept custom vocabulary of up to 1,000 terms so that names and specialized words are recognized more reliably.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Accuracy claims"
+      },
+      {
+        "kind": "fact",
+        "text": "According to Google, Transcribe 1 lowers its non-streaming word error rate to 2.2%, from 2.6%. The live model posted a 2.6% streaming word error rate on the Artificial Analysis benchmark, ranking third overall, behind MAI-Transcribe-2-Streaming and Zoom Scribe V2.1 Pro Live, as Android Authority reported. On Voice Arena, Google said it ranks first for streaming word error rate and entity accuracy.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Google also said that on the FLEURS benchmark, 19 of 25 major languages scored below a 5% error rate.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Where the models are available"
+      },
+      {
+        "kind": "fact",
+        "text": "Developers can use both models through the Gemini API and Google AI Studio, and businesses can reach them through Gemini for business and the Google Cloud console. For consumers, the models are rolling out to voice input in the Gemini app, to YouTube automatic captions, including Shorts, and to Chrome and Google Antigravity. Neither Google's announcement nor Android Authority's report listed pricing.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Most people will meet these models without choosing them, through captions on YouTube and voice input in Chrome and the Gemini app. The eight hour limit and speaker separation also make the batch model a direct option for long meetings, lectures and interviews that previously had to be split into parts."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The practical test is how YouTube captions and Chrome voice input perform once the rollout reaches most users, especially for accents and noisy audio."
+      }
+    ]
+  }
+}
