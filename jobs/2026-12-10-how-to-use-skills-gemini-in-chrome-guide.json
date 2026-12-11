@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-10-how-to-use-skills-gemini-in-chrome-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-11T02:45:00Z",
+  "story_time": "2026-12-07T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Google Chrome Help",
+      "url": "https://support.google.com/chrome/answer/16988996"
+    },
+    {
+      "name": "Google blog",
+      "url": "https://blog.google/products-and-platforms/products/chrome/skills-in-chrome/"
+    },
+    {
+      "name": "Chrome Story",
+      "url": "https://chromestory.com/2026/12/import-chrome-skill-reference-files/"
+    },
+    {
+      "name": "TechRadar",
+      "url": "https://www.techradar.com/ai-platforms-assistants/i-tried-chromes-new-ai-skills-feature-and-its-like-a-mini-toolkit-of-ai-shortcuts"
+    }
+  ],
+  "caption": "Skills in Chrome turn a prompt you use often into a one-click tool in Gemini in Chrome.\nType / to run one on the page you are reading, add reference files, and choose which skills run on their own.\nThe full guide is on neurafeedai.com.\n\nWhich prompt would you turn into a skill first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google Chrome Help, Google · Photo: Google",
+  "threads_text": "Gemini in Chrome can save a prompt you keep retyping as a skill, then run it on any page by typing /. You can now attach reference files to a skill and let Gemini use it on its own when it fits. Which prompt do you retype the most?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Skills in Chrome* to turn prompts into one-click tools",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleChrome_RR_Skills_KeywordHeader-Thumbnai.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Gemini-Chrome-auto-browse-cover.jpg?quality=82&strip=all&w=1600"
+        ]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "1. Type */* in Gemini",
+      "paras": [
+        "Click Ask Gemini at the top of Chrome, type / and pick a skill. It runs on the page you are viewing.",
+        "Type / and click Browse skills to see Google's ready-made ones."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Chrome_Skills_Asset_5_Library_V2.width-1200.format-webp.webp",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Gemini-Chrome-auto-browse-cover.jpg?quality=82&strip=all&w=1600"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for a new AI how-to every day, from Claude to Gemini."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Skills in Chrome: create, run and edit Gemini skills",
+    "dek": "A skill saves a prompt you use often in Gemini in Chrome so you can run it on any page with a slash, and it can now carry reference files.",
+    "summary": "Skills in Chrome let you save a Gemini in Chrome prompt and run it on the page you are viewing by typing a slash. You can create skills in chat or at chrome://skills, import skill files, attach reference files and choose which skills Gemini may apply on its own.",
+    "seo_title": "How to use Skills in Chrome: create and run Gemini skills",
+    "seo_description": "How to use Skills in Chrome: run a Gemini skill with /, create or import your own, add reference files, stop automatic use, and edit or delete a skill.",
+    "answer_summary": "To use a skill in Chrome, click Ask Gemini at the top of the browser, type / in the text box, pick the skill and press Enter. To make your own, ask Gemini to create a skill for a task you repeat, or click Create + at chrome://skills.",
+    "tags": ["Google Chrome", "Gemini in Chrome", "Skills", "Google", "How to"],
+    "hero_alt": "Google promotional graphic for Skills in Chrome.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Skills in Chrome turn a prompt you keep retyping into a tool you run with one command. You save the prompt once in Gemini in Chrome, then type a slash on any page to run it. Google launched Skills in April 2026, and Chrome's help pages now also cover importing skill files, adding reference files and letting Gemini apply a skill on its own when it fits.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "Who can use Skills in Chrome" },
+      { "kind": "fact", "text": "Skills live inside Gemini in Chrome on desktop: Mac, Windows and Chromebook Plus. Gemini in Chrome has to be available in your region and language, and you should be on the latest version of Chrome, since Google rolls the features out gradually. When Skills launched, Google limited them to Chrome set to English (US).", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Work and school accounts only get Skills if an administrator turns them on. Skills do not work in Incognito or in a signed-out window. Your skills are saved to your Google Account, so they follow you to any Chrome desktop where you are signed in.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "How to run a skill" },
+      { "kind": "step", "title": "1. Open Gemini", "text": "Click Ask Gemini at the top of the browser while you are on the page you want to work with." },
+      { "kind": "step", "title": "2. Type a slash", "text": "In the text box, type / or click the + button. To see everything available, type / and click Browse skills. Hover over a skill to read what it does." },
+      { "kind": "step", "title": "3. Pick and send", "text": "Select the skill, then press Enter or click Send. Gemini reads the tab you are viewing and applies the skill's instructions to it." },
+      { "kind": "fact", "text": "Google's library of ready-made skills is at chrome://skills/browse, where you can filter by type or search by name. Google said early testers used skills to calculate protein macros for a recipe, compare product specs across tabs and scan long documents for key details.", "sources": [0, 1] },
+      { "kind": "heading", "text": "How to create your own skill" },
+      { "kind": "step", "title": "1. Ask Gemini in chat", "text": "Describe a task you repeat and ask Gemini to create a skill for it. Gemini saves the skill and shows it in the chat." },
+      { "kind": "step", "title": "2. Or use the Skills page", "text": "Go to chrome://skills/yourskills, click Create + and choose how to build it." },
+      { "kind": "step", "title": "3. Or import a file", "text": "If someone sent you a skill file, click Create +, then Upload file, and choose the skill file. It appears under your skills." },
+      { "kind": "prompt", "title": "Prompt 1: A skill for product pages", "text": "Create a skill called Spec check. When I run it on a product page, list the price, the key specs, the return policy and anything in the fine print that could cost me more later, in a short table." },
+      { "kind": "prompt", "title": "Prompt 2: A skill for long articles", "text": "Create a skill called Five lines. Summarize the page I am on in five short lines, then list any numbers, dates and names it mentions, and tell me what the page does not explain." },
+      { "kind": "heading", "text": "How to add reference files" },
+      { "kind": "fact", "text": "A skill can carry files it should use every time, such as a style guide or a price list. For a new skill, click Add attachments in a Gemini chat, attach the files and describe the skill. For an existing one, open its menu, click Edit with Gemini, attach the file and ask Gemini to include it. Script and code files cannot be added.", "sources": [0, 2] },
+      { "kind": "heading", "text": "Automatic skills, and how to stop them" },
+      { "kind": "fact", "text": "Gemini can apply a saved skill on its own when it seems relevant, and a label shows the skill's name while the answer is written. To stop that for one skill, open it at chrome://skills and turn off Activate during relevant chats; you can still run it with a slash. To turn the whole feature off, click Manage settings on the same page and switch off Enable Skills in Chrome.", "sources": [0] },
+      { "kind": "fact", "text": "Google says skills ask you to confirm certain actions, such as adding a calendar event or sending an email. Chrome's settings also note that tab titles and URLs are sent to Google when you use a skill.", "sources": [1, 2] },
+      { "kind": "heading", "text": "How to edit or delete a skill" },
+      { "kind": "fact", "text": "Go to chrome://skills/yourskills, or open the Chrome menu and choose Extensions and skills, then Manage skills. Click the skill's menu and choose Edit with Gemini or Edit manually. To delete it, click More, then Delete.", "sources": [0] },
+      { "kind": "fact", "text": "Where Skills fall short: a skill is only as good as the prompt behind it. TechRadar's reviewer found that a comic explainer skill dropped some nuance and that a gift helper's style summary was close but not exact.", "sources": [3] },
+      { "kind": "analysis", "text": "Keep each skill narrow, one job per skill, and read what comes back before acting on it." },
+      { "kind": "tip", "text": "If Gemini keeps applying a skill where you do not want it, turn off Activate during relevant chats for that one skill instead of disabling Skills entirely." }
+    ]
+  }
+}
