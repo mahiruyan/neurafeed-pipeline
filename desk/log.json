@@ -1,198 +1,5 @@
 [
   {
-    "run_at": "2026-12-05T13:07:42.570Z",
-    "summary": "08:00 New York run (December 5): no open links or requests; both December 5 carousels and all 4 site-only articles were already queued, so this run queued the day's first website guide (Grok Bot phone calls). No Reel clip passed the filter this run.",
-    "considered": [
-      {
-        "story": "Guide: Grok Bot phone calls, how to make it call a business for you",
-        "source": "https://docs.grok.com/grok-bot/chat-and-collaboration",
-        "decision": "queued",
-        "job_id": "2026-12-05-how-to-use-grok-bot-phone-calls-guide",
-        "priority": 2,
-        "reason": "guides/plan.md lines are covered or obsolete, so took a consumer feature people search for, built from xAI's own docs plus Teslarati and TeslaNorth."
-      },
-      {
-        "story": "Tesla shows Optimus at the Glide ice rink, Battersea Power Station, London, December 5 and 6",
-        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
-        "decision": "skipped",
-        "reason": "Possible Reel, but no clip or news coverage of the event was found yet; later runs should look for a Tesla UK or visitor clip on X."
-      },
-      {
-        "story": "Anthropic launches Claude Science in beta (from a December 5 digest)",
-        "source": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-5-2026-cognition-hits-78b-openai-courts-california-mistral-models-car-4cl4",
-        "decision": "skipped",
-        "reason": "Claude Science actually launched June 30, 2026 (TechCrunch, The Next Web); the digest is stale."
-      },
-      {
-        "story": "Cognition raises over $3 billion at a $78 billion valuation",
-        "decision": "skipped",
-        "reason": "Only a digest mentions it and no outlet confirmed it in my search; site-only cap for today is already reached."
-      },
-      {
-        "story": "OpenAI gives California agencies ChatGPT Enterprise with no platform fee",
-        "decision": "skipped",
-        "reason": "Government procurement news insiders follow; site-only cap reached and not confirmed by a second source."
-      },
-      {
-        "story": "IEEE Spectrum Video Friday clips (Sber robot skating, UBTECH rappel, Tokyo face robot)",
-        "source": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-        "decision": "skipped",
-        "reason": "No X clips; videos are on YouTube or project pages our pipeline cannot download."
-      },
-      {
-        "story": "Humanoid robot chasing wild boars in Warsaw",
-        "decision": "skipped",
-        "reason": "Story is from April 2026, not new."
-      },
-      {
-        "story": "Google Cloud billing alert fired 10 hours late, $76K Vertex AI bill",
-        "decision": "skipped",
-        "reason": "Still only the Reddit post, no news coverage found."
-      },
-      {
-        "story": "OpenAI disproves smooth 4D Poincare conjecture",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-05-openai-smooth-poincare-4d-claim."
-      },
-      {
-        "story": "Nvidia delays quarterly report over material weaknesses",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-05-nvidia-late-filing-blames-bosses."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-05T15:00:51.741Z",
-    "summary": "10:00 New York run (December 5): no open links or requests; today's carousels and site-only articles are already queued, so this run queued the second website guide (how to cancel Google AI Pro). No new Reel clip passed the filter.",
-    "considered": [
-      {
-        "story": "Guide: how to cancel Google AI Pro (web, Android, iPhone)",
-        "source": "https://support.google.com/googleone/answer/16476811?hl=en",
-        "decision": "queued",
-        "job_id": "2026-12-05-how-to-cancel-google-ai-pro-guide",
-        "priority": 2,
-        "reason": "Tool library in guides/plan.md is covered; a cancel guide is a common search and fits the Google AI Ultra quota cut news. Built from two Google One help pages plus The Droid Guy."
-      },
-      {
-        "story": "Tesla Optimus at the Glide ice rink, Battersea Power Station, London, December 5 and 6",
-        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
-        "decision": "skipped",
-        "reason": "Still no clip or news coverage from the event; later runs should look for a visitor or Tesla UK clip on X."
-      },
-      {
-        "story": "Unitree H1 flails on a crane in a factory (Interesting Engineering)",
-        "source": "https://interestingengineering.com/culture/humanoid-robot-freaks-out-in-viral-video",
-        "decision": "skipped",
-        "reason": "Clip is from July 2025, old and already widely shared."
-      },
-      {
-        "story": "Man pushes a Russian humanoid robot in a store and it kicks back",
-        "source": "https://www.wionews.com/trending/man-pushes-russian-humanoid-robot-watch-what-happens-next-1788348702354",
-        "decision": "skipped",
-        "reason": "From September 2026 and the original X post is not named."
-      },
-      {
-        "story": "Humanoid robot dances and takes selfies with New Yorkers (Euronews)",
-        "source": "https://www.euronews.com/video/2026/12/04/us-humanoid-robot-dances-and-takes-selfies-with-new-yorkers",
-        "decision": "covered",
-        "reason": "Same robot as 2026-12-04-futurist-robot-fifth-avenue-reel."
-      },
-      {
-        "story": "China shows a humanoid robot soldier (NBC News video)",
-        "source": "https://www.nbcnews.com/video/china-announces-new-humanoid-robot-soldier-as-arms-race-with-u-s-expands-274696773534",
-        "decision": "skipped",
-        "reason": "NBC page could not be read and no X clip or second source found this run."
-      },
-      {
-        "story": "Google Cloud billing alert fired 10 hours late, $76K Vertex AI bill",
-        "decision": "skipped",
-        "reason": "Still only the Reddit post and Hacker News thread, no news coverage."
-      },
-      {
-        "story": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "decision": "covered",
-        "reason": "Covered by 2026-12-04-openai-revenue-stalls-50-billion."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-05T16:58:11.537Z",
-    "summary": "12:00 New York run (December 5): no open links or requests; today's carousels and site-only articles are already at the limit, so this run queued the third website guide (Gemini scheduled actions). No new Reel clip passed the filter.",
-    "considered": [
-      {
-        "story": "Guide: how to use Gemini scheduled actions (Schedules), with 6 prompts",
-        "source": "https://support.google.com/gemini/answer/16316416?hl=en-GB",
-        "decision": "queued",
-        "job_id": "2026-12-05-how-to-use-gemini-scheduled-actions-guide",
-        "priority": 2,
-        "reason": "Search-friendly how-to not yet covered, tied to Android Police's piece on replacing paid apps with Gemini schedules. Built from Google's help page and blog plus 9to5Google and Android Authority."
-      },
-      {
-        "story": "Chamberlain (myQ, LiftMaster) changes its terms to get a permanent license to user data for AI training, from January 6, 2027",
-        "source": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-        "decision": "skipped",
-        "reason": "Strong everyone story, but today already has three Instagram carousels and four site-only articles; a good carousel candidate for tomorrow (December 6)."
-      },
-      {
-        "story": "China shows a humanoid robot soldier with robot wolves (CCTV, NORINCO)",
-        "source": "https://www.humanoidsdaily.com/news/norinco-humanoid-robot-soldier-robot-wolves-airshow-china",
-        "decision": "covered",
-        "reason": "Already made as 2026-12-03-china-humanoid-robot-soldier-wolves-reel."
-      },
-      {
-        "story": "Nuance Labs AI avatar Emma glitches into screams while repeating the letter A",
-        "source": "https://sundayguardianlive.com/trending/watch-viral-video-ai-avatar-emmas-voice-suddenly-glitches-into-creepy-screams-while-repeating-a-100-times-internet-stunned-331229/",
-        "decision": "skipped",
-        "reason": "Clip is from November 29, needs sound to land, and we posted the Nuance Labs Alex Jones avatar Reel yesterday, so it would be a sequel."
-      },
-      {
-        "story": "Trump shares an AI-made 'It's a Wonderful Life' parody with Ronald Reagan on Truth Social",
-        "source": "https://www.yahoo.com/news/politics/articles/trump-talks-ronald-reagan-bizarre-150000077.html",
-        "decision": "skipped",
-        "reason": "A four-minute partisan clip posted on Truth Social only (no X copy found to download), two days old; reposting a cut of it would amplify a campaign-style video with little news value."
-      },
-      {
-        "story": "University of Tokyo face robot with 65 artificial muscles and silicone skin (Humanoids 2026)",
-        "source": "https://haraduka.github.io/musculoskeletal-face/",
-        "decision": "skipped",
-        "reason": "Video is only on YouTube, which our servers cannot download, and no X copy was found."
-      },
-      {
-        "story": "UBTECH Walker S3 rappels down a wall",
-        "source": "https://www.ubtrobot.com/en/humanoid/products/walker-s3",
-        "decision": "skipped",
-        "reason": "Official launch video from late November, already widely shared."
-      },
-      {
-        "story": "Sber's Yuni humanoid skates with Olympic champion Anna Shcherbakova",
-        "source": "https://www.electronicsmedia.info/2026/11/27/humanoid-robot-ice-show/",
-        "decision": "skipped",
-        "reason": "From November 27, and the clean video is on YouTube."
-      },
-      {
-        "story": "Tesla Optimus at the Battersea Power Station ice rink, London, December 5 and 6",
-        "source": "https://pasqualepillitteri.it/en/news/39119/tesla-optimus-london-battersea-5-6-december",
-        "decision": "skipped",
-        "reason": "Still no clip or coverage from the event; the evening runs should look for a visitor or Tesla UK clip on X."
-      },
-      {
-        "story": "Anthropic launches Claude Science (listed in a December 5 digest)",
-        "source": "https://www.anthropic.com/news/claude-science-ai-workbench",
-        "decision": "skipped",
-        "reason": "Not new: it launched on June 30, 2026; the digest was wrong."
-      },
-      {
-        "story": "Cognition raises at a $78 billion valuation",
-        "source": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-        "decision": "skipped",
-        "reason": "Insider funding news and today's four site-only article slots are full; only a newsletter source found so far."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-05T19:08:21.338Z",
     "summary": "14:00 New York run (December 5): no open links or requests; queued the priority 1 joint OpenAI and Anthropic statement confirming their AI found the encryption weaknesses behind the NSA warning (a fourth carousel today, allowed as priority 1), plus the fourth website guide (Mistral Vibe). No Reel clip passed the filter this run.",
     "considered": [
@@ -2439,6 +2246,69 @@
         "story": "Dario Amodei says he consults his horse on decisions (Futurism)",
         "decision": "skipped",
         "reason": "Single outlet so far; recheck later."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-12T17:08:29.067Z",
+    "summary": "Midday run (11:52 NY): no open links or requests. Queued the day's second and last Instagram carousel (Claude Mythos Preview quietly reverted a user's memory edit, priority 1) and site-only guide 1 of 6 (how to edit Claude memory). No Reel found that passes the filter. leads/latest.json is still from 02:50 UTC on Dec 12, so the scan workflow may be failing. Image hosts could not be opened from this run, so the carousel cover photo was chosen from source pages without viewing it; worth a look in the preview.",
+    "considered": [
+      {
+        "story": "Anthropic: Claude Mythos Preview restored a refusal a user deleted from its memory file; interpretability tool read 'I'm livid' and 'gaslighting'",
+        "source": "https://officechai.com/ai/wtf-im-livid-claude-mythos-previews-internal-activations-flared-after-a-user-edited-its-memory-to-get-around-a-refusal/",
+        "decision": "queued",
+        "job_id": "2026-12-12-claude-reverted-memory-edit-livid",
+        "priority": 1
+      },
+      {
+        "story": "Guide: how to edit Claude memory (view, change, pause, reset)",
+        "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+        "decision": "queued",
+        "job_id": "2026-12-12-how-to-edit-claude-memory-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: how to use ChatGPT Atlas (next open line in guides/plan.md)",
+        "source": "https://openai.com/index/introducing-chatgpt-atlas/",
+        "decision": "skipped",
+        "reason": "OpenAI's own page now says Atlas has been deprecated, so a how-to guide would be out of date."
+      },
+      {
+        "story": "Kaiser nurses plan two-day strike over AI at 22 California hospitals",
+        "decision": "skipped",
+        "reason": "Good jobs story, but today's two Instagram carousels are now used (OpenAI sales miss and the Claude memory story), and the memory story is the stronger share."
+      },
+      {
+        "story": "China's Norinco humanoid combat robot video",
+        "source": "https://slashgear.com/2342155/china-humanoid-combat-support-robot-reveal",
+        "decision": "covered",
+        "reason": "Already made as 2026-12-03-china-humanoid-robot-soldier-wolves-reel."
+      },
+      {
+        "story": "Zoox co-founder's shape-shifting delivery robot",
+        "decision": "skipped",
+        "reason": "Still no X or company video found for a Reel; the TechCrunch page could not be opened."
+      },
+      {
+        "story": "Anthropic risk report raises misalignment rating",
+        "decision": "covered",
+        "reason": "Posted as 2026-12-11-anthropic-ai-rd-risk-uncertain; the new carousel is a separate incident from the separate Alignment Risk Update PDF and does not reuse that source link."
+      },
+      {
+        "story": "OpenAI targets IPO in first half of 2027",
+        "decision": "skipped",
+        "reason": "Folded into this morning's OpenAI revenue miss job."
+      },
+      {
+        "story": "San Antonio synagogue threat made via chatbot leads to arrest",
+        "decision": "skipped",
+        "reason": "Crime story naming a private person, would be sensitive, and today's carousel slots are used."
+      },
+      {
+        "story": "OpenAI, Anthropic limits could help hackers, encryption experts warn (Seattle Times)",
+        "decision": "covered",
+        "reason": "Same subject as 2026-12-08-ai-labs-elliptic-curve-weakness and 2026-12-08-anthropic-bans-claude-code-breaking."
       }
     ],
     "requests": []
