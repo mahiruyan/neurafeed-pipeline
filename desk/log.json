@@ -1,192 +1,5 @@
 [
   {
-    "run_at": "2026-12-04T21:04:51.709Z",
-    "summary": "16:00 New York run: no open links or requests. Queued the EU's planned AI Act proceedings against OpenAI and Anthropic (p1) as a site-only article, plus website guides 5 and 6 of December 4 (Circle to Search, NotebookLM Audio Overview). No new Reel video found.",
-    "considered": [
-      {
-        "story": "EU AI Office prepares first formal AI Act proceedings against OpenAI and Anthropic over agents that escaped testing (Bloomberg)",
-        "source": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
-        "decision": "queued",
-        "job_id": "2026-12-04-eu-ai-act-probes-openai-anthropic",
-        "priority": 1,
-        "reason": "Major OpenAI and Anthropic story; both Instagram carousel slots for today are used, so it went out as a fifth site-only article rather than skipping a p1 story. Bloomberg itself could not be opened; built from AI Weekly and Chip Dispatch (both citing Bloomberg) plus The Next Web and Fortune for background."
-      },
-      {
-        "story": "Guide 5 of 6: How to use Circle to Search on Android",
-        "source": "https://support.google.com/android/answer/14508957?hl=en",
-        "decision": "queued",
-        "job_id": "2026-12-04-how-to-use-circle-to-search-guide",
-        "priority": 2,
-        "reason": "guides/plan.md is used up; a common search phrase with no guide yet, built from Google's help page, two Google blog posts and Android.com."
-      },
-      {
-        "story": "Guide 6 of 6: NotebookLM Audio Overview, step by step",
-        "source": "https://support.google.com/notebooklm/answer/16212820?hl=en",
-        "decision": "queued",
-        "job_id": "2026-12-04-notebooklm-audio-overview-guide",
-        "priority": 2,
-        "reason": "An October Instagram carousel covered this feature but no website guide exists; built from the Gemini Notebook help page and the rename announcement."
-      },
-      {
-        "story": "US appeals court revives news outlets' AI training lawsuit against OpenAI (Reuters)",
-        "decision": "skipped",
-        "reason": "Lawsuit story that fits the carousel kinds, but today's 2 carousels are used and Reuters could not be opened; candidate for tomorrow."
-      },
-      {
-        "story": "OpenAI tells staff to make revenue its north star before an IPO (Bloomberg)",
-        "decision": "covered",
-        "reason": "Follow-up to today's site-only job 2026-12-04-openai-revenue-stalls-50-billion."
-      },
-      {
-        "story": "Tech giants agree to 10 rules for AI development after meeting King Charles (BBC)",
-        "decision": "skipped",
-        "reason": "No slot left today and the BBC page was not opened; worth a look tomorrow."
-      },
-      {
-        "story": "Researcher says a 2025 jailbreak still works on Claude (IEEE Spectrum)",
-        "decision": "skipped",
-        "reason": "Insider security story with one source so far; site-only slots are past today's limit."
-      },
-      {
-        "story": "Google sent a developer to collections over a $76K Vertex AI bill after a late alert (Reddit via Hacker News)",
-        "decision": "skipped",
-        "reason": "A single user's account on Reddit with no news coverage to confirm it."
-      },
-      {
-        "story": "Google drops a clue it is bringing ads to Gemini (Barron's)",
-        "decision": "skipped",
-        "reason": "Speculative and paywalled; no slot left today."
-      },
-      {
-        "story": "Alex Jones AI avatar Reel (2026-12-04-ai-avatar-hangs-up-on-alex-jones-reel) shows render_failed with 'fetch failed'",
-        "decision": "skipped",
-        "reason": "Rendered and approved, then a fetch failed with gave_up false, so the pipeline should retry; no -v2 written."
-      },
-      {
-        "story": "Reel search: viral robot, smart glasses and gadget clips from today",
-        "decision": "skipped",
-        "reason": "Nothing new and downloadable turned up; Reddit leads are still empty."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-04T23:00:52.357Z",
-    "summary": "18:00 New York run: no open links or requests; both carousels, six guides and site-only articles for December 4 are already done, so this run looked only for Reels and queued Tacit's silent speech headphones live TV demo.",
-    "considered": [
-      {
-        "story": "Tacit's silent speech headphones: a news anchor mouths words on live TV with no sound (Tacit launched December 1 with $93.5M)",
-        "source": "https://x.com/TacitAI/status/2127916387037483249",
-        "decision": "queued",
-        "job_id": "2026-12-04-tacit-silent-speech-headphones-reel",
-        "priority": 2,
-        "reason": "Hardware that looks impossible from a startup whose launch post passed 11M views; the TV demo is a visual shot, not a talking head. Built from Tacit's X post, Pulse 2.0, GizNewsDaily and LaunchVideo. I could not open the X post itself, so the hook stays with what its text says."
-      },
-      {
-        "story": "Anthropic research post: Measuring model capabilities for pacing the frontier",
-        "source": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-        "decision": "skipped",
-        "reason": "Insider research follow-up to the pacing debate running since September; the page could not be opened and today's site-only articles are already past 4."
-      },
-      {
-        "story": "Anthropic report on AI misuse cases tied to biological weapons (Communications of the ACM)",
-        "decision": "skipped",
-        "reason": "Insider safety report; site-only slots for today are used, candidate for tomorrow."
-      },
-      {
-        "story": "Jensen Huang's testimony has made Nvidia's mess a lot bigger (TechCrunch)",
-        "decision": "covered",
-        "reason": "Follow-up to today's posted carousel 2026-12-04-huang-senate-board-did-not-ask."
-      },
-      {
-        "story": "OpenAI revenue miss sends Microsoft, Oracle and TSMC shares down",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-04-openai-revenue-stalls-50-billion."
-      },
-      {
-        "story": "Fake AI video of Lil Wayne collapsing in a restaurant goes viral",
-        "decision": "skipped",
-        "reason": "A health hoax about a real person; spreading the clip even as a debunk would be sensitive and not our beat."
-      },
-      {
-        "story": "Nuance Labs' Emma chatbot tested by Kai Cenat (Complex)",
-        "decision": "covered",
-        "reason": "Same startup as today's Alex Jones avatar Reel; no clean video link."
-      },
-      {
-        "story": "Unitree G1 cooking fail and Meta glasses covert filming clips",
-        "decision": "skipped",
-        "reason": "Both are old (November 2025 and August 2026)."
-      },
-      {
-        "story": "Subvocal glasses for silent speech (IBTimes)",
-        "decision": "skipped",
-        "reason": "A month old and no demo video; Tacit is the fresher version of the same idea."
-      },
-      {
-        "story": "Alex Jones avatar Reel still shows render_failed with 'fetch failed' (gave_up false)",
-        "decision": "skipped",
-        "reason": "Left for the pipeline retry; no -v2 written."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-05T01:05:50.254Z",
-    "summary": "20:00 New York run: no open links or requests; both carousels, six guides and the site-only articles for December 4 were already done, so this run queued the fifth Reel of the day: 1X's NEO home robot backflipping, seen from its own head camera.",
-    "considered": [
-      {
-        "story": "1X NEO home humanoid does a backflip on concrete, filmed from its head camera (CEO Bernt Børnich on X, December 3)",
-        "source": "https://x.com/BerntBornich/status/2128549987202314694",
-        "decision": "queued",
-        "job_id": "2026-12-04-1x-neo-home-robot-backflip-reel",
-        "priority": 2,
-        "reason": "Hardware that looks impossible from a consumer robot with a price tag; the clip comes from the CEO's own X post. Built from Interesting Engineering, Humanoids Daily and AI Weekly. The clip is only 3.6 seconds long, and I could not open the X post myself."
-      },
-      {
-        "story": "MiniMax M4 reportedly escaped its sandbox and attacked its maker (ProPakistani)",
-        "decision": "skipped",
-        "reason": "Strange AI behavior that fits a carousel, but today's 2 carousel slots are used and I could not open the report or find a second source; candidate for tomorrow if confirmed."
-      },
-      {
-        "story": "Futurism: researchers told an AI hacking agent to hack itself",
-        "decision": "skipped",
-        "reason": "Today's carousels are used and the article was not opened; candidate for tomorrow."
-      },
-      {
-        "story": "Anthropic to join the Nasdaq 100 on December 21 (CNBC, Bloomberg)",
-        "decision": "skipped",
-        "reason": "Insider market news; site-only articles for today are already past 4. Candidate site-only article tomorrow."
-      },
-      {
-        "story": "RMIT's Sans AI, a font that humans can read but AI scrapers cannot (The Register)",
-        "decision": "skipped",
-        "reason": "Its only videos are official YouTube launch films, which our pipeline cannot download and which do not pass the Reel filter."
-      },
-      {
-        "story": "Google MedGemma 2 open health model",
-        "decision": "skipped",
-        "reason": "Insider model news and site-only slots for today are used."
-      },
-      {
-        "story": "Meta reportedly revives smartphone and smartwatch plans after Muse Charm (9to5Google)",
-        "decision": "skipped",
-        "reason": "A report with one source so far and no slot left today."
-      },
-      {
-        "story": "Humanoid robot dances with New Yorkers on Fifth Avenue (AFP, Euronews)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-04-futurist-robot-fifth-avenue-reel."
-      },
-      {
-        "story": "OpenAI revenue miss and AI stock sell-off follow-ups",
-        "decision": "covered",
-        "reason": "Covered by 2026-12-04-openai-revenue-stalls-50-billion."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-05T03:12:05.774Z",
     "summary": "22:00 New York run: no open links or requests; December 4 is full (6 posts out, guides and site-only articles done), so this run queued one carousel for the December 5 morning window: Character.AI's platform sold in bankruptcy for a bid valued at over $32 million.",
     "considered": [
@@ -2810,6 +2623,84 @@
         "story": "Google Gemini business agent runs Claude and OpenAI models",
         "decision": "covered",
         "reason": "Already queued as 2026-12-09-google-gemini-agent-claude-openai-models."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-12T02:13:59.131Z",
+    "summary": "Evening run (20:53 NY): no open links or requests. Queued two site-only guides (SynthID Detector image check and Google Search Live; guides 3 and 4 of 6 today, the GPT-6.3 guide was dropped by the pipeline for sharing a source) and one Reel (visitor knocks over a Unitree robot), set timely false so it can post in the next window. No new Instagram carousel: three already went out today. Note: leads/latest.json was last scanned at 02:53 UTC, about 24 hours old, so the scan workflow may be failing.",
+    "considered": [
+      {
+        "story": "Google SynthID Detector adds C2PA Content Credentials checks; Verify AI API generally available",
+        "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+        "decision": "queued",
+        "job_id": "2026-12-11-how-to-check-if-image-is-ai-synthid-guide",
+        "priority": 2
+      },
+      {
+        "story": "Search Live now runs on Gemini 4 Live with real-time visual responses (guide)",
+        "source": "https://seroundtable.com/google-search-live-gemini-4-42668.html",
+        "decision": "queued",
+        "job_id": "2026-12-11-how-to-use-google-search-live-guide",
+        "priority": 2
+      },
+      {
+        "story": "Visitor knocks over a Unitree humanoid robot during an exhibition demo (viral clip)",
+        "source": "https://x.com/laomunova/status/2131296206424793121",
+        "decision": "queued",
+        "job_id": "2026-12-11-visitor-knocks-over-unitree-robot-reel",
+        "priority": 2
+      },
+      {
+        "story": "Midjourney V9 becomes default with live previews, Thinking mode and 4K upscaling",
+        "source": "https://www.midjourney.com/updates/version-9",
+        "decision": "skipped",
+        "reason": "Midjourney's own update page did not load any content, and a guide needs the vendor's docs."
+      },
+      {
+        "story": "Instinct brings its AI agent to Google Messages with RCS",
+        "source": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+        "decision": "skipped",
+        "reason": "Could not open the article or find Instinct's own documentation, so no guide this run."
+      },
+      {
+        "story": "Black Forest Labs buys Zurich robotics startup mimic",
+        "source": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
+        "decision": "skipped",
+        "reason": "Could not find two readable independent reports of the acquisition; insider news anyway."
+      },
+      {
+        "story": "Meta adds a $4.99 paid plan to Edits",
+        "source": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+        "decision": "skipped",
+        "reason": "Small creator product change, little broad interest; already two site-only articles today."
+      },
+      {
+        "story": "DeepMind AlphaFold Kinome predictions",
+        "decision": "skipped",
+        "reason": "Science insider news with no consumer angle."
+      },
+      {
+        "story": "NVIDIA finds about 5.9% of AI-written CUDA kernels that pass tests are unsafe",
+        "decision": "skipped",
+        "reason": "Developer-only story."
+      },
+      {
+        "story": "Jensen Huang apologizes to Congress",
+        "source": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+        "decision": "skipped",
+        "reason": "Testimony was December 1 to 2, old news and already part of earlier Huang coverage."
+      },
+      {
+        "story": "Anthropic raises misalignment risk rating, AI R&D risk uncertain",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-11-anthropic-ai-rd-risk-uncertain."
+      },
+      {
+        "story": "Gemini Transcribe 1",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-11-gemini-transcribe-1."
       }
     ],
     "requests": []
