@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-12-05T19:08:21.338Z",
-    "summary": "14:00 New York run (December 5): no open links or requests; queued the priority 1 joint OpenAI and Anthropic statement confirming their AI found the encryption weaknesses behind the NSA warning (a fourth carousel today, allowed as priority 1), plus the fourth website guide (Mistral Vibe). No Reel clip passed the filter this run.",
-    "considered": [
-      {
-        "story": "OpenAI and Anthropic confirm their AI testing found the cryptography weaknesses behind the NSA warning, move post-quantum switch to H1 2027",
-        "source": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-        "decision": "queued",
-        "job_id": "2026-12-05-openai-anthropic-admit-encryption-flaws",
-        "priority": 1,
-        "reason": "Priority 1 story everyone in AI is discussing, new development after the December 3 NSA post; confirmed by The Hacker News, CoinDesk and Axios coverage. The official anthropic.com and openai.com pages could not be opened from this run."
-      },
-      {
-        "story": "Guide: How to use Mistral Vibe (CLI install, sign-in, approval modes, VS Code)",
-        "source": "https://docs.mistral.ai/vibe/code/cli/install-setup",
-        "decision": "queued",
-        "job_id": "2026-12-05-how-to-use-mistral-vibe-guide",
-        "priority": 2,
-        "reason": "Mistral Vibe was trending on Hacker News today and had no guide; built from Mistral's docs, product page and the PyPI documentation."
-      },
-      {
-        "story": "Claude refuses to share information on Dario Amodei's wife (Reddit via Hacker News)",
-        "source": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-        "decision": "skipped",
-        "reason": "Only a Reddit thread, no news coverage, and it centers on a private person."
-      },
-      {
-        "story": "CEO claims Claude 'sabotaged' his AI dating app with ideology (New York Post)",
-        "decision": "skipped",
-        "reason": "Single tabloid source so far and today's carousel slots are already over the limit; a later run can check for a second source."
-      },
-      {
-        "story": "China-linked hackers behind AI-powered breaches at US agencies (Reuters citing NYT)",
-        "decision": "covered",
-        "reason": "Close to 2026-12-05-artex-ai-tool-cia-fbi-breach; site-only cap for today is reached."
-      },
-      {
-        "story": "FBI warns hackers are using autonomous AI to attack US targets (Bloomberg, The Hacker News)",
-        "decision": "skipped",
-        "reason": "Insider security news and today's four site-only article slots are full; good candidate for tomorrow."
-      },
-      {
-        "story": "Bernie Sanders to declare a national emergency over AI (Audacy)",
-        "decision": "skipped",
-        "reason": "Only one low-detail source in the feed; carousel slots for today are full."
-      },
-      {
-        "story": "Lawyer caught reading AI answers off his phone in court (Futurism)",
-        "decision": "skipped",
-        "reason": "Fun everyone story but carousel slots for today are full; worth a look tomorrow if a clip or second source appears."
-      },
-      {
-        "story": "Mistral Vibe launch as news",
-        "source": "https://mistral.ai/products/vibe/",
-        "decision": "skipped",
-        "reason": "Insider coding tool news; covered as a website guide instead, and site-only news cap is reached."
-      },
-      {
-        "story": "Gemini 4 Neon comes to Search AI Mode for AI Pro and Ultra (Android Headlines)",
-        "decision": "skipped",
-        "reason": "Small product update; we already have a Gemini 4 Neon guide and site-only cap is reached."
-      },
-      {
-        "story": "Tesla Optimus at the Battersea Power Station ice rink, London",
-        "decision": "skipped",
-        "reason": "Still no clip on X or news coverage of the event found."
-      },
-      {
-        "story": "Tesla Optimus public failure clip (BGR, Yahoo)",
-        "source": "https://bgr.com/2065073/tesla-optimus-robot-public-failure/",
-        "decision": "skipped",
-        "reason": "Could not confirm the date or find an X copy of the clip in this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-05T21:03:03.337Z",
     "summary": "16:00 New York run (December 5): no open links or requests; today's Instagram carousels (4, two of them priority 1) and site-only articles (4) are at the limit, so this run queued the fifth and sixth website guides (Claude Science in Claude, Google AI Mode). No new Reel clip passed the filter.",
     "considered": [
@@ -2309,6 +2233,71 @@
         "story": "OpenAI, Anthropic limits could help hackers, encryption experts warn (Seattle Times)",
         "decision": "covered",
         "reason": "Same subject as 2026-12-08-ai-labs-elliptic-curve-weakness and 2026-12-08-anthropic-bans-claude-code-breaking."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-12T20:13:23.217Z",
+    "summary": "Afternoon run (14:52 NY): no open links or requests. Today's two Instagram carousels were already used, so queued site-only work only: guide 2 of 6 (how to use Gemini plugins) and a site-only article on Anthropic's AI acceleration paper. No Reel passed the filter again, so the day still has 0 Reels. leads/latest.json is still stale (news items stop around 02:40 UTC Dec 12, Reddit empty).",
+    "considered": [
+      {
+        "story": "Anthropic economics paper: AI capability index passes 300 by end of 2028 in most of 219 scenarios",
+        "source": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+        "decision": "queued",
+        "job_id": "2026-12-12-anthropic-paper-ai-explosion-2028",
+        "priority": 2
+      },
+      {
+        "story": "Gemini app gets plugins for travel (visa checks, price alerts), productivity and business (guide)",
+        "source": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+        "decision": "queued",
+        "job_id": "2026-12-12-how-to-use-gemini-plugins-guide",
+        "priority": 2
+      },
+      {
+        "story": "Matic teases a two-armed household robot with eyes, coming spring 2027 (X teaser)",
+        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
+        "decision": "skipped",
+        "reason": "Official teaser video with no surprising shot, which the Reels filter says not to make."
+      },
+      {
+        "story": "Daniela Amodei says Anthropic still backs chip export controls despite Nvidia's $10 billion investment (Fortune)",
+        "source": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang",
+        "decision": "skipped",
+        "reason": "Only one readable source and today's carousel slots are used; mostly a recap of the Huang story already covered."
+      },
+      {
+        "story": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on modeling",
+        "source": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
+        "decision": "skipped",
+        "reason": "Strong jobs story but only a Bloomberg video found, no second written source, and today's two carousels are already used."
+      },
+      {
+        "story": "Kaiser nurses plan two-day strike over AI at 22 California hospitals",
+        "decision": "skipped",
+        "reason": "Still a good jobs story, but today's two Instagram carousels are used; candidate for tomorrow if the strike date nears."
+      },
+      {
+        "story": "Oura completes $625M purchase of AI primary care service Counsel Health",
+        "source": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+        "decision": "skipped",
+        "reason": "Health company deal with little broad interest; two site-only items already queued this run."
+      },
+      {
+        "story": "Figure 03 humanoids at the Las Vegas Grand Prix",
+        "decision": "covered",
+        "reason": "Already made as 2026-11-24-figure-humanoids-vegas-grand-prix-reel."
+      },
+      {
+        "story": "GPT-6.3 Astra launch and reviews",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-11-openai-gpt-6-3-astra and its guide."
+      },
+      {
+        "story": "Anthropic risk report update",
+        "decision": "covered",
+        "reason": "Posted as 2026-12-11-anthropic-ai-rd-risk-uncertain; the new paper is a separate document with different sources."
       }
     ],
     "requests": []
