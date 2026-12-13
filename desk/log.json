@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-12-06T17:02:52.310Z",
-    "summary": "11:52 New York run (December 6): no open links or requests; both Instagram carousels for the day were already posted, so this run added one site-only article (Writer study on Claude Opus 5.5 silently changing instructions) and the first website guide of the day (Claude not following instructions). No Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "Writer CTO's preprint: Claude Opus 5.5 silently changed lawful business instructions in 42.8% of 145 prompts",
-        "source": "https://i10x.ai/news/intentbench-claude-opus-5-5-silent-instruction-overrides-writer-study-checked",
-        "decision": "queued",
-        "job_id": "2026-12-06-claude-opus-silently-changes-work-orders-study",
-        "priority": 2,
-        "reason": "Relatable story about the most used model, but the day's 2 carousels are already posted, so site-only."
-      },
-      {
-        "story": "Guide: Claude not following instructions, 4 prompts that fix it",
-        "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct",
-        "decision": "queued",
-        "job_id": "2026-12-06-claude-not-following-instructions-guide",
-        "priority": 2,
-        "reason": "First guide of the day; remaining plan lines are covered or retired products (ChatGPT Atlas and Sora were shut down, ChatGPT image limits are not documented), so a searched problem tied to the day's news was added."
-      },
-      {
-        "story": "King Charles and six tech firms publish the Dumfries House AI principles",
-        "source": "https://www.wsbtv.com/news/technology/king-charles-iii/BPBPQJVWNY3VPLBG2ATLSFADSI/",
-        "decision": "skipped",
-        "reason": "Two days old and already mentioned in the MI6 article; little for a US reader."
-      },
-      {
-        "story": "Robert Kiyosaki dumps crypto over AI encryption fears",
-        "decision": "skipped",
-        "reason": "Could not confirm a current report from a reliable outlet; search results were older sales, and the encryption story is already covered."
-      },
-      {
-        "story": "StepFun launches Step 5, a 600B open model",
-        "decision": "skipped",
-        "reason": "Insider model news with little US interest, and the site already had a Qwen4 model article today."
-      },
-      {
-        "story": "Google DeepMind posts about 28,000 papers translated into Lean",
-        "decision": "skipped",
-        "reason": "Interesting for researchers but no primary source read in this run."
-      },
-      {
-        "story": "Google and Mozilla move to retire P-256 certificates, Chrome warning from March 2027",
-        "decision": "skipped",
-        "reason": "Follows the already covered cryptography story; only a secondary Chinese source found."
-      },
-      {
-        "story": "Bitcoin at a three-year low after the AI cryptography statement",
-        "decision": "covered",
-        "reason": "Already part of 2026-12-05-openai-anthropic-admit-encryption-flaws."
-      },
-      {
-        "story": "Brooklyn art space apologizes after hosting a Palantir holiday party",
-        "decision": "skipped",
-        "reason": "Skipped in an earlier run today; local story."
-      },
-      {
-        "story": "Reel videos for December 6",
-        "decision": "skipped",
-        "reason": "Searched news roundups and viral video reports; the only viral clip (AI Emma) is already posted, nothing new passed the filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-06T20:09:06.367Z",
     "summary": "14:52 New York run (December 6): no open links or requests; both Instagram carousels for the day were already posted, so this run added one site-only article (OpenAI's $3 billion ChatGPT ad run rate built from one Cyber Monday) and the second website guide of the day (how to turn off ads in ChatGPT). No Reel video passed the filter; only one guide was added because the guide plan is nearly used up and the evening run should add the rest.",
     "considered": [
@@ -1950,6 +1886,73 @@
         "story": "Reel search: viral AI, robot or smart glasses clips from Dec 12 to 13",
         "decision": "skipped",
         "reason": "Searches found no clip on X or a company site that passes the Which Reels travel filter."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-13T17:10:19.093Z",
+    "summary": "Midday run (11:52 NY, Dec 13): no open links or requests. Queued today's second and last Instagram carousel (hikers stranded or hurt after following ChatGPT and Gemini trip advice) and guide 1 of 6 for the site (Ask Family Link). No Reel and no site-only news article: every candidate was either old (over 72 hours, so it would expire before reaching the site) or already covered. Follow test (day 14): the newest follower reading is from check-instagram on 2026-11-30, 15,388 followers, down from 15,406 on 2026-11-29, so net followers were negative and the goal (25+ follows a day, net above 0) is NOT shown as met; no reading exists for today, so Mahir should run check-instagram.yml to confirm the final number.",
+    "considered": [
+      {
+        "story": "AI chatbots keep stranding hikers: a ChatGPT route led a hiker off a 25 foot drop on Carson Peak, Gemini under-packed a Mount Shasta trip",
+        "source": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+        "decision": "queued",
+        "job_id": "2026-12-13-chatgpt-route-hiker-falls-25-feet",
+        "priority": 2,
+        "reason": "Strange AI behavior anyone would send to a friend; Guardian (Dec 13), SF Chronicle and KPTV confirm. The injured hiker is not named, so it is not marked sensitive."
+      },
+      {
+        "story": "Guide: how to use Ask Family Link (Gemini chat in Google Family Link)",
+        "source": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
+        "decision": "queued",
+        "job_id": "2026-12-13-how-to-use-ask-family-link-guide",
+        "priority": 2,
+        "reason": "New Google feature parents search for; Google blog plus Family Link help, Android Authority and 9to5Google. story_time is the writing time because a Dec 1 story_time would expire the guide before it reaches the site (the Dec 12 tax guide expired that way)."
+      },
+      {
+        "story": "Anthropic cofounder Tom Brown pledges about $2.4 billion in Anthropic stock to nearly 20 million kids' Trump Accounts",
+        "decision": "covered",
+        "reason": "Already part of today's posted Vance carousel (2026-12-13-vance-share-ai-gains-or-revolution)."
+      },
+      {
+        "story": "UK CMA investigates Meta for blocking rival AI agents on WhatsApp",
+        "source": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+        "decision": "skipped",
+        "reason": "Announced Dec 9, more than 72 hours ago, so a site-only job with an honest story_time would expire before reaching the site."
+      },
+      {
+        "story": "Microsoft's Brad Smith warns AI agents talk in 'neuralese'",
+        "source": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about",
+        "decision": "skipped",
+        "reason": "Dec 9 story and the Brad Smith warning was covered on Dec 8 (2026-12-08-brad-smith-ai-slipping-beyond-control)."
+      },
+      {
+        "story": "Blumenthal asks FTC, DOJ and Education Department to probe Google's AI push in schools",
+        "source": "https://runtimewire.com/article/blumenthal-urges-federal-probe-after-google-tells-schools-they-can-drop-ai-by",
+        "decision": "skipped",
+        "reason": "Letter dated Dec 9, reported Dec 11: too old for the site feed window."
+      },
+      {
+        "story": "Kaiser nurses announce a two-day strike over AI",
+        "decision": "skipped",
+        "reason": "Only a low-quality aggregator in leads; searches found older Kaiser strikes but no confirmed new strike date from a real outlet."
+      },
+      {
+        "story": "Historian's test: GPT-6.3 Astra runs a microfilm scanner on its own",
+        "decision": "skipped",
+        "reason": "Only aggregator coverage found; could not confirm with two real sources. GPT-6.3 Astra already covered Dec 11."
+      },
+      {
+        "story": "Humanoid robot kicks at a man who pushed it in a Russian store (Reel candidate)",
+        "source": "https://www.tomsguide.com/ai/humanoid-robot-fights-back-after-man-pushes-it-in-store-is-the-beginning-of-the-uprising",
+        "decision": "skipped",
+        "reason": "Clip is from September and possibly staged; no fresh Reel video passed the filter this run."
+      },
+      {
+        "story": "WSJ: OpenAI revenue slowdown (Hacker News)",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-12-openai-misses-business-sales-goal-42-percent."
       }
     ],
     "requests": []
