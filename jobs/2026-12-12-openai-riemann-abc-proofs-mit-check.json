@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-12-openai-riemann-abc-proofs-mit-check",
+  "created_at": "2026-12-13T02:15:00Z",
+  "story_time": "2026-12-12T19:30:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "sources": [
+    { "name": "RuntimeWire", "url": "https://runtimewire.com/article/independent-lean-replays-accepted-all-2-008-modules" },
+    { "name": "MLQ.ai", "url": "https://mlq.ai/news/mit-audit-clears-openais-199784-line-lean-4-erh-and-l-function-math/" },
+    { "name": "Sulat", "url": "https://news.sulat.com/2026/12/13/openai-math-repository/" },
+    { "name": "The Independent AI", "url": "https://theindependentai.com/news/2026-12-13/openai-maths-manuscripts-riemann-abc-hype" }
+  ],
+  "caption": "OpenAI posted 12 new AI-written math papers that claim proofs of the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture.\nAn MIT mathematician replayed the Riemann proof in Lean and every check passed, but nobody has confirmed yet that the code says what the papers claim.\n\nWould you trust a proof no human has fully read?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: RuntimeWire, MLQ.ai · Photo: Public domain via Wikimedia Commons",
+  "threads_text": "OpenAI just posted AI-written papers claiming proofs of the extended Riemann hypothesis and the abc conjecture. An MIT check of the Riemann code passed, but whether the code matches the math is still open. Would you trust a proof no human has fully read?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI now says its AI proved the *Riemann Hypothesis* too, and an MIT check passed",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg",
+        "credit": "Public domain via Wikimedia Commons",
+        "fallback_urls": ["https://mlq.ai/media/news_images/mit-audit-clears-openais-199784-line-lean-4-erh-and-l-function-math.jpg"]
+      },
+      "pos": "center 25%",
+      "badges": [{ "url": "assets/logos/openai.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "12 papers, *one big claim*",
+      "paras": [
+        "On December 12, OpenAI added 12 manuscripts from an internal model to its public math repository.",
+        "They claim the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture."
+      ],
+      "image": {
+        "url": "https://mlq.ai/media/news_images/mit-audit-clears-openais-199784-line-lean-4-erh-and-l-function-math.jpg",
+        "credit": "MLQ.ai"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "*199,784 lines* checked",
+      "paras": [
+        "MIT's Andrew Sutherland replayed the Lean proof: 1,081 modules, no hidden axioms, zero failures.",
+        "What the check cannot say: whether OpenAI's definitions match what mathematicians mean."
+      ],
+      "image": {
+        "url": "https://mlq.ai/media/news_screens/mit-lean-check-passes-openai-extended-riemann-hypothesis-proof-shot.jpg",
+        "credit": "MLQ.ai",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see whether mathematicians accept OpenAI's Riemann proof once humans review it."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI posts AI-written proofs of the extended Riemann hypothesis and abc conjecture, and an MIT check passes",
+    "dek": "A machine check of the Lean code found no errors or hidden axioms, but it does not show that the code states what the papers claim.",
+    "summary": "OpenAI added 12 manuscripts from an internal model to its public math repository on December 12, 2026, claiming proofs of the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture. An MIT replay of the 199,784-line Lean proof of the Riemann results passed every check.",
+    "seo_title": "OpenAI Riemann hypothesis proof: what the MIT Lean check found",
+    "seo_description": "OpenAI posted AI-written proofs of the extended Riemann hypothesis and abc conjecture. An MIT replay of 199,784 lines of Lean passed. Here is what it shows.",
+    "answer_summary": "OpenAI claims its internal model proved the extended Riemann hypothesis, which includes the original. A Lean check at MIT passed, but the papers have no peer review, and whether the formal statements match the mathematics is still unchecked.",
+    "tags": ["OpenAI", "Riemann hypothesis", "abc conjecture", "Lean", "AI math"],
+    "hero_alt": "Black and white 19th century portrait of a bearded man in a dark coat.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI added 12 new manuscripts to its public math repository on GitHub on December 12, 2026, according to Sulat, raising the catalogue from 736 papers to 748. The new papers claim proofs of the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture, among other results. The Independent AI reported that the manuscripts were produced by an unnamed internal OpenAI model.", "sources": [2, 3] },
+      { "kind": "fact", "text": "The largest is a 145-page paper titled \"The extended Riemann hypothesis for Dedekind zeta functions,\" which claims a proof for every number field, Sulat reported. An 82-page paper dated December 11 gives an explicit bound and claims the abc conjecture over every fixed number field, and a 21-page paper dated December 9 addresses Schanuel's conjecture. The repository itself began on October 6 with more than 700 manuscripts from the same kind of internal model.", "sources": [2] },
+      { "kind": "fact", "text": "OpenAI describes the repository as raw research data rather than polished academic papers, and it says some results that have not been formalized could contain problems, according to The Independent AI. About 42 percent of the headline results are written as Lean files, which a computer can check step by step. None of the papers has been peer reviewed.", "sources": [2, 3] },
+      { "kind": "heading", "text": "What the MIT check covered" },
+      { "kind": "fact", "text": "Andrew Sutherland, a computational number theorist at MIT, rebuilt and replayed OpenAI's Lean formalization of the extended Riemann hypothesis and posted the results on a verification page, with the run log dated December 12, according to RuntimeWire. The proof and everything it imports total 1,081 modules and 199,784 lines of Lean, built against a clean copy of the Mathlib library on a 192-core cloud machine with no network access.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The check covered five headline theorems: the Riemann hypothesis as posed by the Clay Mathematics Institute, the generalized Riemann hypothesis for primitive Dirichlet characters, the extended Riemann hypothesis for Dedekind zeta functions, and two results on Hecke and Artin L-functions. All five rely only on the three standard axioms of Lean's logic, MLQ.ai reported. Two independent kernel checkers replayed 2,008 modules, including 927 from OpenAI's abc proof built in the same directory, with zero failures.", "sources": [0, 1] },
+      { "kind": "fact", "text": "RuntimeWire noted one open item: a log entry shows two bundled challenge checks exiting with an error status, which the materials do not explain, even though the page's headline result and the per-module replays are listed as passing. The Independent AI found no independent check of the abc proof itself and rated OpenAI's claim as partly fact.", "sources": [0, 3] },
+      { "kind": "heading", "text": "The question the code cannot answer" },
+      { "kind": "fact", "text": "The verification shows that OpenAI's code proves the statements written in its challenge files without hidden axioms or placeholders. It does not show that OpenAI's custom definitions of objects such as Dedekind zeta functions match what the papers and mathematicians mean, a question the report leaves to human review, according to MLQ.ai and RuntimeWire.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The release comes weeks after Anthropic mathematician Levent Alpöge said he had found a Claude-assisted proof of the Riemann hypothesis in November, MLQ.ai reported. Sulat noted that the claims by Alpöge and by Axiom Math cover narrower sets of number fields than OpenAI's.", "sources": [1, 2] },
+      { "kind": "analysis", "text": "In NeuraFeed's reading, the race between AI labs has moved from benchmark scores to the hardest open problems in mathematics, and machine checking is now the first test every claim has to pass. A clean Lean replay removes doubts about hidden gaps in the code, but the harder step is still human: deciding whether a formal statement really is the famous conjecture."},
+      { "kind": "why_it_matters", "text": "The next signal is a human review of OpenAI's Lean definitions against the 145-page paper, along with any explanation of the two unexplained challenge check exits." }
+    ]
+  }
+}
