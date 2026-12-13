@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-13-how-to-make-site-gemini-notebook-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-13T20:05:00Z",
+  "story_time": "2026-12-13T20:05:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Google Blog", "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites" },
+    { "name": "Google Workspace Updates", "url": "https://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html" },
+    { "name": "Engadget", "url": "https://engadget.com/2321236/how-to-use-gemini-notebook-to-turn-your-research-into-an-interactive-site" },
+    { "name": "Digital Trends", "url": "https://digitaltrends.com/computing/gemini-notebook-can-now-turn-your-notes-into-interactive-websites" },
+    { "name": "Gemini Notebook Help", "url": "https://support.google.com/gemininotebook/answer/16206563" }
+  ],
+  "caption": "Gemini Notebook can now turn your notes and files into an interactive website.\nType \"make me a site\" in the notebook chat, describe what you want, then open it in a new tab or share it.\nThe full step by step guide is on neurafeedai.com.\n\nWhat would you turn into a site first: class notes or work data?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google, Engadget, Digital Trends · Photo: Google",
+  "threads_text": "Gemini Notebook, the app that used to be NotebookLM, now builds a small interactive website from your own sources. You type \"make me a site\", say what you want, and it makes a quiz, a timeline or a dashboard. Would you study from a site an AI built out of your notes?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to make an *interactive site* from your notes with Gemini Notebook",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_periodic_table3_2784x1566.max-1440x810.png",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh12MjMGhri9mhX4PWQ30lWNetRUJE__Cgn5uT-pwiFwn7qSe2G2ndMrNG3MBARVQMYMKD0NnwnTvJXzD-4dWO8sJFuS0josjLrJhAeeM940cSPrf6u7olIv4wiekBcCNphOwhT4G6XFuxgWWRolDBkFN_6vEEeX5t_6nt47tTjpp6bnx-5eXSu0abXHfo/s2784/Transform%20your%20notes%20and%20research%20into%20dynamic%20tools%20with%20Gemini%20Notebook.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Add your *sources*",
+      "paras": [
+        "Open Gemini Notebook on the web, create a notebook and upload what you want to learn from: PDFs, Drive files, links or pasted text.",
+        "The site is built from those sources."
+      ],
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh12MjMGhri9mhX4PWQ30lWNetRUJE__Cgn5uT-pwiFwn7qSe2G2ndMrNG3MBARVQMYMKD0NnwnTvJXzD-4dWO8sJFuS0josjLrJhAeeM940cSPrf6u7olIv4wiekBcCNphOwhT4G6XFuxgWWRolDBkFN_6vEEeX5t_6nt47tTjpp6bnx-5eXSu0abXHfo/s2784/Transform%20your%20notes%20and%20research%20into%20dynamic%20tools%20with%20Gemini%20Notebook.png",
+        "credit": "Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Type *make me a site*",
+      "paras": [
+        "In the notebook chat, start with Google's trigger phrase and say what the site should do.",
+        "You get clickable sections, flash cards and a quiz built from your notebook."
+      ],
+      "prompt": "Make me a site that explains [topic] from my sources, with simple sections, flash cards and a 5 question quiz at the end."
+    },
+    {
+      "kind": "card",
+      "heading": "3. Open it or *share it*",
+      "paras": [
+        "When it is done, choose \"Open in a new tab\" to use the site, or share it with others.",
+        "Web only for now, ages 18 and up. Mobile is coming soon."
+      ],
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/how-to-use-gemini-notebook-to-turn-your-research-into-an-interactive-site/how-to-create-an-interactive-site-1795027771.jpg",
+        "credit": "Screenshot by Mariella Moon / Engadget",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/google-gemini-interactive-notebook-live-site.jpg?resize=1400%2C788&ssl=1"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the new AI tools that save students and workers real hours, explained in a minute."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to make an interactive site in Gemini Notebook, step by step",
+    "dek": "Gemini Notebook can turn the files and notes in a notebook into a clickable website with quizzes, timelines or dashboards. Here is how to make one, what it is good for and where it goes wrong.",
+    "summary": "Since November 16, 2026, Gemini Notebook can build an interactive site from a notebook's sources when you type \"make me a site\" in the chat. It works on the web for users 18 and older, including Google Workspace accounts.",
+    "seo_title": "How to make an interactive site in Gemini Notebook",
+    "seo_description": "How to make an interactive site in Gemini Notebook: add sources, type \"make me a site\", open or share it, plus 4 prompts to copy and the limits to know.",
+    "answer_summary": "Open a notebook at notebook.google.com, add your sources, then type \"make me a site\" in the chat followed by what you want. When it is ready, choose \"Open in a new tab\" or share it.",
+    "tags": ["Gemini Notebook", "NotebookLM", "Google", "Gemini", "Interactive sites", "How to"],
+    "hero_alt": "Colorful interactive periodic table site shown on a screen, from Google's Gemini Notebook announcement.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Gemini Notebook, the Google research app that used to be called NotebookLM, can now make an interactive site from the sources in a notebook. You type \"make me a site\" in the notebook chat, describe what you want, and it builds a small website you can click through, such as an interactive periodic table, a historical timeline, a sales dashboard or a project tracker. Google announced the feature on November 16, 2026. This guide shows how to make an interactive site in Gemini Notebook, what to ask for and what to check before you trust it.",
+        "sources": [0, 3]
+      },
+      {
+        "kind": "fact",
+        "text": "Google renamed NotebookLM to Gemini Notebook in July 2026 and said more than 30 million people use it. Digital Trends compares the new sites to Gemini's Canvas and to Anthropic's Claude artifacts. The difference is the input: a Notebook site is built from the sources you add to that notebook, not from the model's general knowledge.",
+        "sources": [3]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use interactive sites"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says the feature is rolling out globally on the web to Gemini Notebook users who are 18 or older. That includes personal Google accounts, Google Workspace customers and Workspace Individual subscribers. The mobile app does not have it yet; Google says it is coming soon. For Workspace domains, Google described a gradual rollout starting November 16, 2026 that could take up to 15 days to show up. There is no separate admin switch for sites: if your admin allows Gemini Notebook, sites come with it.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "How to make an interactive site, step by step"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Gemini Notebook on the web",
+        "text": "Go to notebook.google.com in a desktop browser. Select Create new notebook, or open a notebook you already have."
+      },
+      {
+        "kind": "step",
+        "title": "2. Add your sources",
+        "text": "In the pop-up, select Upload a source and add what the site should be built from. Engadget lists PDFs, images, Google Drive files, links, open-source textbooks, Play Store books and pasted text as options. You can add more later with + Add in the Sources panel. If you add no sources, Gemini offers a web search instead, which is fine for well-known topics but not for your own material."
+      },
+      {
+        "kind": "step",
+        "title": "3. Ask for a site in the chat",
+        "text": "Type \"make me a site\" in the chat box, followed by a description of what you want. Be specific about the parts you need: sections, flash cards, a quiz, filters, a timeline."
+      },
+      {
+        "kind": "step",
+        "title": "4. Open it or share it",
+        "text": "Wait until Gemini says the site is ready. Engadget found it in the Studio panel on the right. Select \"Open in a new tab\" to use it, or share it with other people. Google's announcement does not describe the sharing settings in detail, so check who can see it before you send the link around."
+      },
+      {
+        "kind": "heading",
+        "text": "Prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Study site with a quiz",
+        "text": "Make me a site to help me understand [topic] from my sources. Use simple sections, add flash cards for the key terms and end with a 5 question quiz."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Timeline for exam prep",
+        "text": "Make me a site with an interactive timeline of [period or subject] based only on my sources. Each event should open a short summary when I click it."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Sales dashboard",
+        "text": "Make me a site that turns these sales documents into a dashboard. Add a filter by region, revenue against quota and a chart of the pipeline."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Project tracker",
+        "text": "Make me a site that tracks the tasks and deadlines in my sources. Group tasks by owner and show what is overdue."
+      },
+      {
+        "kind": "fact",
+        "text": "These prompts follow the examples Google and early testers gave. In Digital Trends' description of the launch demo, a chemistry notebook became a site called \"Understanding the Periodic Table\" with a clickable table of elements, plain-language sections and a five-question quiz, and five sales documents became a dashboard with region filters, revenue against quota and pipeline charts.",
+        "sources": [0, 2, 3]
+      },
+      {
+        "kind": "heading",
+        "text": "What it gets wrong"
+      },
+      {
+        "kind": "fact",
+        "text": "The sites look polished, and that is the risk. When Engadget built a solar system site, it had colorful illustrations and clickable planet cards, but it presented the Oort cloud as something observed, when it is still theoretical. A site that reads well can still contain a confident mistake.",
+        "sources": [2]
+      },
+      {
+        "kind": "tip",
+        "text": "Before you study from a site or send it to a team, open each section and compare it with your sources. Your notes are what the site is supposed to explain, so anything that is not in them deserves a second look."
+      },
+      {
+        "kind": "analysis",
+        "text": "Interactive sites are most useful when the sources are yours: lecture notes, a reading list, a folder of reports. For general topics, a plain chat answer is often faster. The feature also depends on desktop for now, so it is not yet a tool for studying on the phone."
+      }
+    ]
+  }
+}
