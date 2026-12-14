@@ -1,66 +1,5 @@
 [
   {
-    "run_at": "2026-12-07T17:13:36.168Z",
-    "summary": "11:52 New York run (December 7): no open links or requests; queued the Claude car noise diagnosis carousel (second carousel of the day) and one website guide on ChatGPT Temporary chat. No Reel video passed the filter and no site-only news story had two readable fresh sources.",
-    "considered": [
-      {
-        "story": "Claude diagnosed a failing rear wheel bearing from a two minute car recording and a mechanic confirmed it",
-        "source": "https://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis",
-        "decision": "queued",
-        "job_id": "2026-12-07-claude-hears-car-fault-mechanic-confirms",
-        "priority": 2,
-        "reason": "Strong 'everyone' story about a familiar product, confirmed by TechRadar and GadgetReview; queued as timely false because the reports are from December 3."
-      },
-      {
-        "story": "Guide: ChatGPT Temporary chat, Personalized vs Unpersonalized, saving and 30 day retention",
-        "source": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
-        "decision": "queued",
-        "job_id": "2026-12-07-chatgpt-temporary-chat-guide",
-        "priority": 2,
-        "reason": "First guide of the day; guides/plan.md is fully covered, so picked a common search phrase not yet covered, built from OpenAI's help center plus Notebookcheck."
-      },
-      {
-        "story": "Lutnick and deputies stalled Nvidia smuggling probes; investigators went to the FBI (CBS News, New Republic)",
-        "source": "https://www.ibtimes.com/commerce-investigators-referred-nvidia-chip-cases-fbi-3810518",
-        "decision": "skipped",
-        "reason": "The CBS report is from December 3 and the New Republic piece recaps it; too old for a carousel and the day's carousel slots are used."
-      },
-      {
-        "story": "House releases Huang transcript: 'I do not recall' 138 times",
-        "source": "https://ai.info/daily/2026-12-07",
-        "decision": "covered",
-        "reason": "The House interview and his memory lapses were covered in 2026-12-02-huang-12-hours-willful-blindness; only the count is new."
-      },
-      {
-        "story": "Clay Institute says the Claude-aided Riemann proof faces an arduous road to human understanding",
-        "source": "https://ai.info/news/clay-riemann-proof-human-understanding-ai",
-        "decision": "skipped",
-        "reason": "Follow-up to 2026-11-20-anthropic-mathematician-riemann-proof-claude; the Clay statement itself, Nature and WIRED could not be opened in this run, so only one readable source."
-      },
-      {
-        "story": "OpenAI's first device will be built around ChatGPT Dots (Gurman via Gizmodo)",
-        "decision": "skipped",
-        "reason": "Still only one readable source."
-      },
-      {
-        "story": "Pipedream goes offline after API key theft; Perplexity disables connectors",
-        "decision": "skipped",
-        "reason": "Developer infrastructure story with little US consumer interest."
-      },
-      {
-        "story": "Google commits $17 billion to a Georgia data center campus",
-        "decision": "skipped",
-        "reason": "Insider infrastructure news; not read in full this run."
-      },
-      {
-        "story": "Reel videos for the midday run",
-        "decision": "skipped",
-        "reason": "Searched for fresh smart glasses, robot and gadget clips on X and news; none passed the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-07T20:07:07.137Z",
     "summary": "14:52 New York run (December 7): no open links or requests; queued the Dario Amodei global AI pause carousel (priority 1, second carousel of the day). No Reel video passed the filter, no site-only news story had two readable sources, and the planned guide was dropped because OpenAI's help page could not be read.",
     "considered": [
@@ -2009,6 +1948,64 @@
         "story": "Reel search for December 13 and 14",
         "decision": "skipped",
         "reason": "No fresh X clip I could open that passes the Reels filter; day still at 0 Reels."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-14T19:56:58.551Z",
+    "summary": "14:52 New York run (December 14): no open links or requests. Queued OpenAI's Skydive launch (ChatGPT controls your Mac by voice) as a priority 1 Reel from OpenAI's launch video, plus a site-only guide 'What is ChatGPT Skydive'. Both carousel slots for today were already used. Guides at 2 of 6. Leads file still stale (last scan 05:53 UTC).",
+    "considered": [
+      {
+        "story": "OpenAI launches Skydive, voice-driven computer use in ChatGPT for Mac",
+        "source": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+        "decision": "queued",
+        "job_id": "2026-12-14-openai-skydive-mac-voice-reel",
+        "priority": 1,
+        "reason": "Biggest launch of the day and a product normal users can try; made as a Reel because both carousels are used. The X post could not be opened from here, so the hook stays neutral; if the post has no video the render will fail and a carousel is the fallback."
+      },
+      {
+        "story": "Website guide: What is ChatGPT Skydive and how to use it",
+        "source": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+        "decision": "queued",
+        "job_id": "2026-12-14-what-is-chatgpt-skydive-guide",
+        "priority": 2,
+        "reason": "Site-only guide on a new feature people will search for, same approach as the GPT-6.3 Astra guide; uses different source links from the Reel. No OpenAI help page was found, so facts come from OpenAI's posts as reported by 9to5Mac, Engadget and Stock Analysis."
+      },
+      {
+        "story": "Microsoft's Brad Smith warns AI agents talk in 'neuralese'",
+        "source": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft",
+        "decision": "skipped",
+        "reason": "From December 8, already widely covered, and today's carousel slots are full."
+      },
+      {
+        "story": "Anthropic shares slide ahead of December 15 lockup expiry",
+        "source": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+        "decision": "skipped",
+        "reason": "Money story, but carousel cap is reached; better told tomorrow when the lockup actually expires and the price reaction is known."
+      },
+      {
+        "story": "AI agent cracks HDMI HDCP 2.x encryption with keys from 303 monitors",
+        "source": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "decision": "skipped",
+        "reason": "Two days old and mainly of interest to developers and hardware hackers."
+      },
+      {
+        "story": "Young viewers losing interest in AI-made content (Kidscreen)",
+        "source": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "decision": "skipped",
+        "reason": "The report is from May 2026, not new."
+      },
+      {
+        "story": "Google expands Gemini agent to businesses with Minis and rival models",
+        "source": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "decision": "covered",
+        "reason": "Already covered by the Gemini Minis guide (2026-12-10-what-are-gemini-minis-guide)."
+      },
+      {
+        "story": "Search for Reel videos (robots, smart glasses, consumer tech)",
+        "decision": "skipped",
+        "reason": "No other clip found today that passes the Which Reels travel filter."
       }
     ],
     "requests": []
