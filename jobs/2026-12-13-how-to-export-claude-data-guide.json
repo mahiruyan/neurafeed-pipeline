@@ -1,0 +1,103 @@
+{
+  "id": "2026-12-13-how-to-export-claude-data-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-14T02:50:00Z",
+  "story_time": "2026-12-14T02:50:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Claude Help Center", "url": "https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data" },
+    { "name": "Guideflow", "url": "https://www.guideflow.com/tutorial/how-to-export-chats-from-the-past-30-days-in-claudeai" }
+  ],
+  "caption": "You can download your Claude conversations from Settings, Privacy, Export data.\nIt works on the web and the desktop app, not on iPhone or Android, and the email link expires after 24 hours.\nThe full step by step guide is on neurafeedai.com.\n\nWhich Claude chat would you hate to lose?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: Anthropic",
+  "threads_text": "Claude can email you a full export of your chats, but only from the web or desktop app, and the link dies after 24 hours. Your uploaded files are not in it. Do you keep backups of your AI chats?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to export your *Claude chats* and data",
+      "image": {
+        "url": "https://assets.claude.com/27d189475a69c8d847540d09821db517a2f7c66d.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://assets.claude.com/6dc7dfac91662cacf52534a25252db332309cb0d.jpg?w=1200&h=630&fit=crop"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Settings, then *Privacy*",
+      "paras": [
+        "Use claude.ai or the Claude desktop app. The iPhone and Android apps cannot export.",
+        "Go to Settings, then Privacy, and click Export data."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/d4645137a0c197beee5313fedbf9417d035452fc.webp",
+        "credit": "Anthropic"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Grab the link *fast*",
+      "paras": [
+        "Claude emails a download link to your account address.",
+        "It expires 24 hours after it is created and may work only once. Big exports can come as several ZIP files."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/454390de9d9ccefb6082b7c2440c7547c1ec3964.webp",
+        "credit": "Anthropic"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Know what is *missing*",
+      "paras": [
+        "You get your chats, account data and shared voice recordings.",
+        "Your original uploaded files and artifact contents are not included. Team and Enterprise members need an owner to allow it."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/6dc7dfac91662cacf52534a25252db332309cb0d.jpg?w=1200&h=630&fit=crop",
+        "credit": "Anthropic"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the Claude settings that keep your work safe, explained in a minute."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to export your Claude data and chat history",
+    "dek": "Claude can email you a copy of your conversations and account data. Here is where the button is, what the export includes, what it leaves out and how Team and Enterprise accounts differ.",
+    "summary": "On claude.ai or the Claude desktop app, go to Settings, then Privacy, and click Export data. Anthropic emails a download link that expires 24 hours after it is created; the iPhone and Android apps cannot start an export.",
+    "seo_title": "How to export your Claude data and chat history",
+    "seo_description": "How to export your Claude data: the Settings and Privacy steps, what the ZIP includes and leaves out, the 24 hour link and the rules for Team and Enterprise.",
+    "answer_summary": "On claude.ai or the Claude desktop app, open Settings, then Privacy, and click Export data. Download the ZIP from the email within 24 hours, while signed in.",
+    "tags": ["Claude", "Anthropic", "Export", "Privacy", "How to"],
+    "hero_alt": "Claude brand image from Anthropic with the Claude name on a warm background.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Claude lets you download a copy of your conversations and account data. You start the export in Settings, Anthropic emails you a link, and you download a ZIP file. The whole thing takes a few clicks, but there are three catches: it only works on the web and the desktop app, the link expires after 24 hours, and some things are not in the file at all. This guide covers the steps and the limits.", "sources": [0] },
+      { "kind": "heading", "text": "Where you can export Claude data" },
+      { "kind": "fact", "text": "Anthropic says the export is available on claude.ai in a browser and in the Claude desktop app. It is not available in the iOS or Android apps, so if you mostly use Claude on your phone, sign in on a computer for this.", "sources": [0] },
+      { "kind": "heading", "text": "How to export your Claude data, step by step" },
+      { "kind": "step", "title": "1. Open Settings", "text": "Sign in on claude.ai or in the desktop app and open Settings from your account menu." },
+      { "kind": "step", "title": "2. Go to Privacy", "text": "Select the Privacy section of Settings." },
+      { "kind": "step", "title": "3. Click Export data", "text": "Click Export data and confirm. A March 2026 walkthrough from Guideflow showed a dialog with a \"30 days\" option before the Export button; if you see a choice of time range, pick the one you need before you confirm." },
+      { "kind": "step", "title": "4. Wait for the email", "text": "Anthropic sends a download link to the email address on your account." },
+      { "kind": "step", "title": "5. Download it right away", "text": "Open the link while signed in to Claude. Anthropic says the link expires 24 hours after it is created and may work only once. If it has expired, start a new export." },
+      { "kind": "tip", "text": "Large exports can arrive as several ZIP files. Unzip each one into its own folder, because Anthropic warns the parts can overwrite each other if you extract them into the same place." },
+      { "kind": "heading", "text": "What the Claude export includes" },
+      { "kind": "fact", "text": "The export contains your conversation data, your account user data and any voice recordings you have shared with Anthropic. Saved monthly recaps are included, with some exceptions. For artifacts, you get a list of links with each artifact's title, description, type, dates, view counts and sharing counts, plus your Claude profile, the artifacts you added to your profile or to Explore, and your hearts.", "sources": [0] },
+      { "kind": "heading", "text": "What it leaves out" },
+      { "kind": "fact", "text": "The original files you uploaded to chats are not in the export, and neither is a saved Personal Finance dashboard. For artifacts, the text, files, saved data, comments, earlier versions, deleted artifacts and legacy artifacts made before September 16, 2026 are not included. If an artifact matters to you, save its content separately before you close your account, because Anthropic says artifact links stop working after that.", "sources": [0] },
+      { "kind": "fact", "text": "There is one transition detail. Anthropic notes that, for now, an export may still contain the saved data of your artifacts until the change that removes it reaches your account. Do not count on that staying true; if you need an artifact's data, copy it out yourself.", "sources": [0] },
+      { "kind": "tip", "text": "Keep the ZIP somewhere private. It holds your full conversations, which often include work details, health questions or personal plans you would not want in a shared folder or an email attachment." },
+      { "kind": "heading", "text": "Team and Enterprise accounts" },
+      { "kind": "fact", "text": "On Team and Enterprise plans, members only see the Export data button after an owner turns on \"Allow members to export their own data.\" That member export also leaves out uploaded file contents. Primary Owners do not get the button in personal settings; they export the whole organization from Organization settings, under Data and privacy. If you leave an organization, you may lose access to its artifact links.", "sources": [0] },
+      { "kind": "heading", "text": "What you cannot do with the export" },
+      { "kind": "fact", "text": "You cannot import an export into another personal Claude account, and Anthropic does not support moving data between personal accounts. If your personal account is already closed, you cannot run a new export, so contact Support quickly, since deleted data cannot be sent again. If you are joining a Team or Enterprise organization with the same email, Anthropic says you can move much of your work over without an export.", "sources": [0] },
+      { "kind": "tip", "text": "Export before you cancel a plan or delete an account, not after. The button lives inside the account, and once the account is gone, so is the button." },
+      { "kind": "analysis", "text": "The Claude export is a good archive of what you said and what Claude answered, but it is not a full backup of your work. Anything you built as an artifact or uploaded as a file needs its own copy, so keep those files on your own drive from the start." }
+    ]
+  }
+}

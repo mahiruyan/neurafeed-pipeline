@@ -1,72 +1,5 @@
 [
   {
-    "run_at": "2026-12-06T20:09:06.367Z",
-    "summary": "14:52 New York run (December 6): no open links or requests; both Instagram carousels for the day were already posted, so this run added one site-only article (OpenAI's $3 billion ChatGPT ad run rate built from one Cyber Monday) and the second website guide of the day (how to turn off ads in ChatGPT). No Reel video passed the filter; only one guide was added because the guide plan is nearly used up and the evening run should add the rest.",
-    "considered": [
-      {
-        "story": "OpenAI CFO says the $3 billion ChatGPT ad run rate was annualized from one day of Cyber Monday sales",
-        "source": "https://www.adweek.com/media/chatgpt-ads-hit-a-3b-run-rate-as-openais-growth-stalls/",
-        "decision": "queued",
-        "job_id": "2026-12-06-chatgpt-ads-3-billion-one-day",
-        "priority": 2,
-        "reason": "A money story that fits Instagram, but both carousels for the day are already posted, so it went out as a site-only article with Adweek, Yahoo Finance and OfficeChai as sources."
-      },
-      {
-        "story": "Guide: how to turn off ads in ChatGPT",
-        "source": "https://help.openai.com/en/articles/20001047-chatgpt-ads-overview",
-        "decision": "queued",
-        "job_id": "2026-12-06-how-to-turn-off-chatgpt-ads-guide",
-        "priority": 2,
-        "reason": "Nearly every line in guides/plan.md is already covered, so the guide follows today's ChatGPT ads news, built from OpenAI's help center."
-      },
-      {
-        "story": "Friar's Axios clip on X as a Reel",
-        "decision": "skipped",
-        "reason": "It is an interview clip with a talking head, which the Reel filter rules out."
-      },
-      {
-        "story": "China removes about 500,000 microdramas in a crackdown on vulgar and AI-made content",
-        "source": "https://www.scmp.com/economy/china-economy/article/3376556/china-tells-platforms-rein-vulgar-and-repetitive-microdramas-algorithmic-addiction",
-        "decision": "skipped",
-        "reason": "The crackdown was announced around December 3, so it is no longer fresh, and the day's carousel slots are used."
-      },
-      {
-        "story": "I gave Claude a $100 drone (Hacker News)",
-        "source": "https://oleksgorpynich.com/blog/claude-drone",
-        "decision": "skipped",
-        "reason": "The blog could not be opened from here, so the facts and any video could not be checked."
-      },
-      {
-        "story": "Claude Coke: would AI agents buy cocaine on the dark web (Hacker News)",
-        "source": "https://ghollbeck.github.io/claude-coke-blog/",
-        "decision": "skipped",
-        "reason": "A personal experiment blog with no independent coverage, and the topic is a poor fit for a family-safe news feed."
-      },
-      {
-        "story": "OpenAI and Anthropic say their models found encryption flaws",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-05-openai-anthropic-admit-encryption-flaws."
-      },
-      {
-        "story": "YouTube demonetizes fully AI-made music",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-06-youtube-cuts-ai-songs-from-payouts."
-      },
-      {
-        "story": "Brazil bills Google over YouTube's fake AI doctors",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-06-google-pays-for-ai-fake-doctors."
-      },
-      {
-        "story": "Viral humanoid robot clips (Unitree, a robot flailing on a tether)",
-        "source": "https://belpol.co.uk/viral-video-shows-humanoid-robot-malfunctioning-at-public-event/",
-        "decision": "skipped",
-        "reason": "The clips found are months old or reposts, and no fresh X video passed the Reel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-07T02:07:37.375Z",
     "summary": "20:52 New York run (December 6): no open links or requests; queued the priority 1 follow-up on the NSA weighing security clearances for AI cryptography research and Altman saying Washington will lead (a third carousel today because it is priority 1 and the day's two were posted before it broke), plus one website guide on ChatGPT image limits. No Reel video passed the filter.",
     "considered": [
@@ -2023,6 +1956,53 @@
         "story": "Reel search: viral robot, gadget and smart glasses clips from Dec 12 to 13",
         "decision": "skipped",
         "reason": "Every clip found was already made, older, YouTube only, or an official teaser; no Reel today so far."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-14T01:58:32.976Z",
+    "summary": "Evening run (20:52 NY, Dec 13): no open links or requests. Queued Dario Amodei's full 60 Minutes interview (extinction risk much lower than 10%, speed limit, Huang and Zuckerberg) as a priority 1 carousel, above the 2 carousel daily limit because priority 1 stories must go out; set timely false so it can post in the next window if tonight's is missed. Queued website guides 3 and 4 of 6 (export ChatGPT history, export Claude data). No Reel passed the filter today. Guides end the day at 4 of 6.",
+    "considered": [
+      {
+        "story": "Dario Amodei on 60 Minutes: AI extinction risk much lower than his alignment lead's 10%, calls for a speed limit, says people like Huang and Zuckerberg misread AI risk",
+        "source": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/",
+        "decision": "queued",
+        "job_id": "2026-12-13-amodei-60-minutes-extinction-risk",
+        "priority": 1,
+        "reason": "Priority 1 Anthropic story flagged by the afternoon run; CBS article and transcript plus Nacionale and Martin Cid confirm. Third carousel of Dec 13 if it posts tonight. CNBC's article could not be opened. Left out the Trump 'a little too super' line because sources disagree on who said the second half."
+      },
+      {
+        "story": "Guide: how to export ChatGPT chat history and data",
+        "source": "https://help.openai.com/en/articles/7260999-how-can-i-export-my-data-from-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-13-how-to-export-chatgpt-history-guide",
+        "priority": 2,
+        "reason": "guides/plan.md is used up, export is a common search with no existing guide; OpenAI help center plus Tom's Guide."
+      },
+      {
+        "story": "Guide: how to export Claude data",
+        "source": "https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data",
+        "decision": "queued",
+        "job_id": "2026-12-13-how-to-export-claude-data-guide",
+        "priority": 2,
+        "reason": "Companion search topic with no existing guide; Claude help center plus a Guideflow walkthrough."
+      },
+      {
+        "story": "Amodei tells 60 Minutes he asks Claude for advice on company decisions",
+        "source": "https://fourweekmba.com/ai-amodei-tells-60-minutes-he-asks-claude-for-company-advice/",
+        "decision": "covered",
+        "reason": "Preview clip from Dec 12; folded into the Amodei carousel's interview coverage rather than a separate post."
+      },
+      {
+        "story": "Reel search: viral robot and smart glasses clips from Dec 13",
+        "decision": "skipped",
+        "reason": "Search turned up only older clips (Optimus fail, robot pushed in store, Miami delivery robot) and articles, nothing fresh on X that passes the Reels filter; the day ends with 0 Reels."
+      },
+      {
+        "story": "60 Minutes Amodei interview as a Reel",
+        "decision": "skipped",
+        "reason": "Talking head interview clips are on the do not make list (median about 400 views), so it went out as a carousel instead."
       }
     ],
     "requests": []
