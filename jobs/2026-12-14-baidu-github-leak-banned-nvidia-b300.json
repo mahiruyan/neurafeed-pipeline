@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-14-baidu-github-leak-banned-nvidia-b300",
+  "created_at": "2026-12-15T02:50:00Z",
+  "story_time": "2026-12-12T18:14:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "policy",
+  "sources": [
+    { "name": "Wccftech", "url": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/" },
+    { "name": "FourWeekMBA", "url": "https://fourweekmba.com/ai-baidus-paddle-repos-cite-b30z-34-times-13-with-sm-10-3/" },
+    { "name": "TweakTown", "url": "https://www.tweaktown.com/news/115253/chinese-tech-giant-baidus-github-bug-report-reportedly-exposes-a-massive-nvidia-b300-cluster-with-over-6000-gpus/index.html" }
+  ],
+  "caption": "A Baidu engineer's GitHub bug report mentioned a \"768-node B30Z\" cluster, and other posts tie that name to Nvidia's B300, a chip the U.S. bars from China without a license.\nThe lines were deleted within minutes, but GitHub's edit history kept them. Neither Baidu nor Nvidia has commented.\n\nShould chip export rules be enforced harder, or are they already failing?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Wccftech, FourWeekMBA · Photo: Wccftech, TweakTown, Reuters",
+  "threads_text": "A Baidu bug report on GitHub mentioned a 768-node cluster that other posts tie to Nvidia's B300, a chip China is not supposed to get. The text was scrubbed in minutes, but the edit history kept it. Are chip export controls actually working?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "A deleted Baidu bug report points to *6,144 banned Nvidia chips*",
+      "image": {
+        "url": "https://cdn.wccftech.com/wp-content/uploads/2026/11/NVIDIA-B300-servers-being-sold-in-China.jpg",
+        "credit": "Wccftech",
+        "fallback_urls": [
+          "https://static.tweaktown.com/news/1/1/115253_2_chinese-tech-giant-baidus-github-bug-report-reportedly-exposes-massive-nvidia-b300-cluster-with-over-6-000-gpus_full.png?v=1797094313"
+        ]
+      },
+      "pos": "center center",
+      "badges": [{ "url": "assets/logos/nvidia.png", "fit": "contain" }],
+      "badge_side": "right"
+    },
+    {
+      "kind": "card",
+      "heading": "A *768-node* cluster",
+      "paras": [
+        "A PaddlePaddle contributor debugging training crashes for Baidu's ERNIE-5.5-Omni-Flash mentioned a \"768-node B30Z\" cluster.",
+        "At eight GPUs per node, that would be 6,144 chips."
+      ],
+      "image": {
+        "url": "https://static.tweaktown.com/news/1/1/115253_2_chinese-tech-giant-baidus-github-bug-report-reportedly-exposes-massive-nvidia-b300-cluster-with-over-6-000-gpus_full.png?v=1797094313",
+        "credit": "TweakTown"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Why *B30Z* matters",
+      "paras": [
+        "Other pull requests pair B30Z with sm_103, a build target Nvidia lists for the B300 and GB300.",
+        "The references were scrubbed in about three minutes, but GitHub's edit history kept them."
+      ],
+      "image": {
+        "url": "https://static.tweaktown.com/news/1/1/115253_1_chinese-tech-giant-baidus-github-bug-report-reportedly-exposes-massive-nvidia-b300-cluster-with-over-6-000-gpus.png?v=1797094201",
+        "credit": "TweakTown"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What is *not* proven",
+      "paras": [
+        "The posts do not show who owns the chips or where they are. Chinese firms have reportedly rented them abroad.",
+        "Neither Baidu nor Nvidia had commented."
+      ],
+      "image": {
+        "url": "https://static.tweaktown.com/news/1/1/115253_3_chinese-tech-giant-baidus-github-bug-report-reportedly-exposes-massive-nvidia-b300-cluster-with-over-6-000-gpus.png?v=1797094224",
+        "credit": "Reuters"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see where the world's most wanted AI chips really end up."
+    }
+  ],
+  "site_article": {
+    "headline": "Deleted Baidu GitHub posts point to a cluster of export-restricted Nvidia B300 chips",
+    "dek": "Edits to public PaddlePaddle threads referred to a 768-node \"B30Z\" cluster, a name other posts link to Nvidia's Blackwell Ultra hardware, though ownership and location are unconfirmed.",
+    "summary": "Public GitHub activity in Baidu's PaddlePaddle repositories referred to a 768-node cluster called B30Z, which other pull requests pair with the build target Nvidia uses for its B300 and GB300 chips. At eight GPUs per node that would be 6,144 accelerators, chips that require a U.S. license to ship to China.",
+    "seo_title": "Baidu GitHub posts point to 6,144 restricted Nvidia B300 chips",
+    "seo_description": "Deleted Baidu PaddlePaddle posts cited a 768-node B30Z cluster tied to Nvidia's B300, about 6,144 GPUs. What the logs show, and what they do not prove.",
+    "answer_summary": "Edits to public Baidu PaddlePaddle threads on GitHub mentioned a 768-node \"B30Z\" cluster, and other posts pair B30Z with Nvidia's B300 build target. The logs suggest Baidu software ran on B300-class hardware, but they do not show who owns the chips or where they are.",
+    "tags": ["Baidu", "Nvidia", "B300", "Export controls", "China", "ERNIE"],
+    "hero_alt": "Rows of server racks with Nvidia branded panels in a data center.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Public GitHub activity in repositories for PaddlePaddle, Baidu's open-source deep learning framework, has raised questions about whether the Chinese company has access to Nvidia's B300 chips, which require a U.S. export license to ship to China. Wccftech and TweakTown reported on December 12, 2026 that a contributor troubleshooting crashes during training runs for Baidu's ERNIE-5.5-Omni-Flash model referred to a \"768-node B30Z\" cluster.", "sources": [0, 2] },
+      { "kind": "fact", "text": "The crashes involved a batch of 64 GPUs, according to Wccftech. The cluster itself is much larger: at eight GPUs per node, 768 nodes would mean 6,144 accelerators. The logs do not state that total directly; it is a calculation reporters made from the node count.", "sources": [0, 2] },
+      { "kind": "heading", "text": "How B30Z was linked to the B300" },
+      { "kind": "fact", "text": "B30Z is not a product name Nvidia uses. The link to the B300 comes from other pull requests in the same repositories that pair B30Z with sm_103, the CUDA build target for compute capability 10.3. According to Wccftech, Nvidia's documentation ties that target to its Blackwell Ultra chips, the B300 and GB300.", "sources": [0, 2] },
+      { "kind": "fact", "text": "FourWeekMBA searched PaddlePaddle, PFCCLab and two forks and counted 34 GitHub threads that mention B30Z, posted between July 28 and December 3, 2026. Thirteen of them also tag sm_103. Twelve accounts wrote those threads, and four of them list Baidu as their employer.", "sources": [1] },
+      { "kind": "heading", "text": "Edits made within minutes" },
+      { "kind": "fact", "text": "The hardware references were removed from the threads within about three minutes of each other, but GitHub's public edit history kept the original wording. FourWeekMBA's timeline puts the deletions on December 11, 2026 (UTC): a DeepEP pull request opened at 06:18 and merged at 08:14 had its text emptied at 09:22, followed within minutes by earlier revisions of that request, a related DeepGEMM request and a Paddle pull request. An excerpt with the 768-node line had already been posted on X at 07:40 UTC.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Some of the original strings included server hostnames beginning with \"tjdm\", which observers read as a possible reference to a data center in Tianjin. Wccftech, TweakTown and FourWeekMBA all describe that reading as speculation that could not be verified.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "What the logs do not show" },
+      { "kind": "fact", "text": "The reports stress the limits of the evidence. The logs and build targets indicate that Baidu's software was compiled for or ran on B300-class hardware. They do not show that Baidu owns 6,144 chips, that the chips are in mainland China, or how they were obtained. Chinese firms have previously been reported to rent restricted Nvidia GPUs from cloud providers in Southeast Asia and the Middle East. Neither Baidu nor Nvidia had commented when the reports were published.", "sources": [0, 2] },
+      { "kind": "fact", "text": "FourWeekMBA put an illustrative price on a cluster of that size, which it said was not a confirmed cost: about $591 million to $922 million at U.S. listing prices for B300 servers, or about $2.3 billion at the gray-market prices reported in China.", "sources": [1] },
+      { "kind": "analysis", "text": "The episode shows how much of the debate over chip export controls now rests on indirect evidence such as build targets, hostnames and edit histories rather than shipping records. Even if the hardware was rented abroad and fully legal, the posts suggest a major Chinese model developer has been working with Nvidia's newest generation of chips for months, which is the kind of access the U.S. rules are meant to limit." },
+      { "kind": "why_it_matters", "text": "Whether Baidu or Nvidia responds, and whether U.S. officials ask where the B30Z cluster sits, will show if this becomes a formal export control case or stays an open question raised by code logs." }
+    ]
+  }
+}
