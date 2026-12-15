@@ -1,152 +1,5 @@
 [
   {
-    "run_at": "2026-12-08T17:20:10.013Z",
-    "summary": "Midday run (11:53 New York): no open links or requests; queued the NYT v. SpaceXSI Grok lawsuit as today's first Instagram carousel (priority 1), two site-only articles (Brad Smith AI safety call, elliptic curve detail of the AI encryption finding) and the first website guide of the day; no Reel found.",
-    "considered": [
-      {
-        "story": "New York Times sues Elon Musk's SpaceXSI over Grok training, seeks billions",
-        "source": "https://finance.yahoo.com/technology/ai/articles/nyt-sues-spacexsi-over-grok-073541898.html",
-        "decision": "queued",
-        "job_id": "2026-12-08-nyt-sues-musk-grok-copyright",
-        "priority": 1
-      },
-      {
-        "story": "Microsoft's Brad Smith says AI is slipping beyond our control, asks Congress for a 2027 safety law",
-        "source": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-        "decision": "queued",
-        "job_id": "2026-12-08-brad-smith-ai-slipping-beyond-control",
-        "priority": 2,
-        "reason": "Site-only article; strong candidate for the second Instagram carousel in a later run if it keeps spreading."
-      },
-      {
-        "story": "NYT: the AI-found encryption weakness is in elliptic curve cryptography",
-        "source": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-        "decision": "queued",
-        "job_id": "2026-12-08-ai-labs-elliptic-curve-weakness",
-        "priority": 2,
-        "reason": "Real new detail, but the encryption story already had Instagram posts on Dec 3, 5 and 6, so this one goes to the site only."
-      },
-      {
-        "story": "Website guide: Gemini Gems vs NotebookLM",
-        "source": "https://support.google.com/gemini/answer/15235603?hl=en",
-        "decision": "queued",
-        "job_id": "2026-12-08-gemini-gems-vs-notebooklm-guide",
-        "priority": 2,
-        "reason": "First guide of the day; plan line 'how to use chatgpt atlas' skipped because OpenAI's page says Atlas has been deprecated."
-      },
-      {
-        "story": "OpenAI argues it had no duty to alert police in Tumbler Ridge shooting suits; chat logs due out",
-        "decision": "skipped",
-        "reason": "Involves deaths (sensitive) and no second full source with the released logs was readable yet; a later run can take it."
-      },
-      {
-        "story": "Greg Kamradt says OpenAI's top offers pay $850K to $1.1M a year (Digg)",
-        "decision": "skipped",
-        "reason": "Only a Digg summary in the leads; no second source found this run."
-      },
-      {
-        "story": "OpenAI claims breakthrough on a century-old math question (Guardian)",
-        "decision": "covered",
-        "reason": "Looks like the Poincare claim already queued as 2026-12-05-openai-smooth-poincare-4d-claim."
-      },
-      {
-        "story": "OpenAI, Microsoft and Nvidia agent context portability push",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-07-ai-agents-context-consortium."
-      },
-      {
-        "story": "LAUSD curbs Google AI tools, parents sue to keep Gemini out of schools; NYC schools shut off AI in Google Search",
-        "decision": "skipped",
-        "reason": "Good everyday story but this run's carousel went to the priority 1 Grok lawsuit; worth a look later today."
-      },
-      {
-        "story": "Xiaomi AI Glasses Pro with 4K video (launch December 10)",
-        "decision": "skipped",
-        "reason": "No launch video yet; possible Reel after the December 10 launch."
-      },
-      {
-        "story": "Reel search (robots, smart glasses, gadgets on X)",
-        "decision": "skipped",
-        "reason": "No clip with a readable X or company video passed the Reel filter; X pages cannot be opened from here."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-08T20:08:41.034Z",
-    "summary": "Afternoon run (14:53 New York): no open links or requests; queued the Apple Watch always-listening state review as today's second Instagram carousel (priority 1) and two website guides (Apple Watch Live Rewind and Siri Recap, GitHub Copilot Fusion); site-only news cap of 4 already reached; no Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "New Hampshire reviews Apple Watch Live Rewind and Siri Recap over recording consent; Illinois invites complaints",
-        "source": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
-        "decision": "queued",
-        "job_id": "2026-12-08-apple-watch-always-listening-states",
-        "priority": 1,
-        "reason": "Everyone story about a product millions wear, plus a government review; 404 Media and 9to5Mac as sources, timely false because the reports are from December 7."
-      },
-      {
-        "story": "Website guide: Apple Watch Live Rewind and Siri Recap",
-        "source": "https://support.apple.com/148354",
-        "decision": "queued",
-        "job_id": "2026-12-08-apple-watch-live-rewind-siri-recap-guide",
-        "priority": 2,
-        "reason": "Second guide of the day, tied to the news; guides/plan.md lines are all covered."
-      },
-      {
-        "story": "Website guide: GitHub Copilot Fusion",
-        "source": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion",
-        "decision": "queued",
-        "job_id": "2026-12-08-how-to-use-github-copilot-fusion-guide",
-        "priority": 2,
-        "reason": "Third guide of the day; Copilot Fusion is in today's news after topping a coding agent index."
-      },
-      {
-        "story": "Amazon engineers tag AI-written six-pagers 'AI;DR' (Pragmatic Engineer)",
-        "source": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
-        "decision": "skipped",
-        "reason": "Fun workplace story but from December 3 and the 'AI;DR' detail has only one source; the Apple Watch story was stronger for the last carousel slot."
-      },
-      {
-        "story": "Senator Slotkin proposes a frontier AI pause and an AI safety agency",
-        "source": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf",
-        "decision": "skipped",
-        "reason": "Both Instagram carousel slots for today are used, and the site-only cap of 4 is reached; a later run can take it if it grows."
-      },
-      {
-        "story": "Nvidia general counsel's House transcript contradicts Jensen Huang on the Megaspeed block (CBS)",
-        "decision": "skipped",
-        "reason": "Huang hearings already had five posts this week; only a summary was found this run."
-      },
-      {
-        "story": "WSJ: Tumbler Ridge shooter got past ChatGPT refusals hundreds of times",
-        "decision": "skipped",
-        "reason": "Involves deaths (sensitive) and the WSJ review could not be read; only a summary was available."
-      },
-      {
-        "story": "Kawasaki Home LEO eldercare robot trial in Kobe",
-        "source": "https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/",
-        "decision": "skipped",
-        "reason": "Would fit a Reel, but no video of the trial was found on X or the company site."
-      },
-      {
-        "story": "Meta launches Muse AI agent in the EU",
-        "decision": "skipped",
-        "reason": "EU-only launch with little interest for a US audience."
-      },
-      {
-        "story": "Blue Origin raises over $10 billion with OpenAI and Nvidia among investors",
-        "decision": "skipped",
-        "reason": "Only a summary found; AI angle is thin and the carousel slots are full."
-      },
-      {
-        "story": "Reel search (robots, gadgets, viral AI clips)",
-        "decision": "skipped",
-        "reason": "No readable X or company video passed the Reel filter this run; X pages cannot be opened from here."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-09T02:03:38.869Z",
     "summary": "Evening run (20:53 New York): no open links or requests; queued Anthropic's ban on using Claude to break encryption as a priority 1 Instagram carousel (a third carousel today, allowed by the priority 1 rule) and two website guides (ChatGPT Dotmail setup, Nano Banana 3); no Reel video passed the filter.",
     "considered": [
@@ -2030,6 +1883,104 @@
         "source": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
         "decision": "skipped",
         "reason": "The job 2026-12-15-kaiser-nurses-strike-ai expired: the story is past 72 hours. Pick it up again with a fresh date when there is real news, such as a deal or the strike starting on December 21."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-15T20:24:07.421Z",
+    "summary": "14:52 New York run (December 15): no open links or requests. Queued the day's third Reel (Amazon's delivery robot climbing into its van), the last site-only article (Apple delays Siri Recap and Live Rewind) and website guides 2 and 3 of 6 (Gemini agent, stopping Meta Muse from training on your data). No Instagram carousel: both slots are used. Best carousels for the 05:52 run on December 16: the AI agent that earned a college degree, then Meta's Project Vellum. X posts and images could not be opened from here, so check the Reel in the preview.",
+    "considered": [
+      {
+        "story": "Amazon tests wheeled, four-legged delivery robots in Austin; clip of one climbing into its van",
+        "source": "https://futurism.com/future-society/amazon-delivery-robot-back-inside-truck",
+        "decision": "queued",
+        "job_id": "2026-12-15-amazon-delivery-robot-climbs-van-reel",
+        "priority": 2,
+        "reason": "Known brand, real hardware, understandable with the sound off. Uses the post by Will Tjernlund that Futurism embeds, not a repost. The clip is a week old, so it is not marked timely."
+      },
+      {
+        "story": "Apple leaves Siri Recap and Live Rewind out of watchOS 27.3",
+        "source": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+        "decision": "queued",
+        "job_id": "2026-12-15-apple-watch-siri-recap-live-rewind-delayed",
+        "priority": 2,
+        "reason": "New development after our December 8 story on the New Hampshire review. Site-only because both carousel slots are used."
+      },
+      {
+        "story": "Website guide: how to use the Gemini agent",
+        "source": "https://support.google.com/gemini/answer/19051148",
+        "decision": "queued",
+        "job_id": "2026-12-15-how-to-use-gemini-agent-guide",
+        "priority": 2,
+        "reason": "Guide 2 of 6. Launched yesterday and free in the US; built from Google's help pages."
+      },
+      {
+        "story": "Website guide: how to stop Meta Muse from training on your data",
+        "source": "https://www.meta.com/help/superintelligence/2225571704857152/",
+        "decision": "queued",
+        "job_id": "2026-12-15-stop-meta-muse-training-on-your-data-guide",
+        "priority": 2,
+        "reason": "Guide 3 of 6. A common search with no guide yet; built from Meta's help page and Business Insider."
+      },
+      {
+        "story": "Riley Walz says his AI agent earned him an associate degree at Newlane University: 22 courses, 22 oral exams",
+        "decision": "skipped",
+        "reason": "Perfect everyone story, but both carousel slots are used today. Best first carousel for the 05:52 run on December 16; it broke December 14, so it expires on December 17.",
+        "source": "https://letsdatascience.com/news/ai-agent-earns-online-college-degree-passes-live-oral-exams-03d3df83"
+      },
+      {
+        "story": "Meta's Project Vellum: court documents on buying, scanning and destroying books to train AI",
+        "decision": "skipped",
+        "reason": "Scandal story that fits a carousel, but the slots are used today. Second candidate for December 16; read The Verge, Politico or CNET first.",
+        "source": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+      },
+      {
+        "story": "UK regulator orders Meta to let rival AI agents stay on WhatsApp",
+        "decision": "skipped",
+        "reason": "Policy news for insiders and the site-only slots for today are full.",
+        "source": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+      },
+      {
+        "story": "Perplexity raises money at a $35 billion valuation with Nvidia taking part",
+        "decision": "skipped",
+        "reason": "Funding news and the site-only slots for today are full.",
+        "source": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+      },
+      {
+        "story": "Oracle finishes the OpenAI campus in Abilene early and says its build-out is funded through 2030",
+        "decision": "skipped",
+        "reason": "Investor news, site-only slots full.",
+        "source": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+      },
+      {
+        "story": "Reel: humanoid robot falls, gets up and keeps dancing",
+        "decision": "skipped",
+        "reason": "The X post comes from an account that shares other people's clips and the original could not be found. We also ran two similar robot clips last week.",
+        "source": "https://agihunt.info/en/p/1a263738013683edffd78954126"
+      },
+      {
+        "story": "Reel: Grok Bots inside Tesla cars can text for you",
+        "decision": "skipped",
+        "reason": "Could not confirm that the X post holds a video, and a car menu is not a surprising shot.",
+        "source": "https://x.com/SawyerMerritt/status/2132280676263026901"
+      },
+      {
+        "story": "Reel: Tesla Cybercab rides in Miami with no steering wheel",
+        "decision": "skipped",
+        "reason": "No original clip on X could be confirmed, and Cybercab was already a Reel on November 1.",
+        "source": "https://www.local10.com/video/features/2026/12/10/no-steering-wheel-no-pedals-teslas-cybercab-makes-miami-debut/"
+      },
+      {
+        "story": "Anthropic's December 15 share unlock",
+        "decision": "covered",
+        "reason": "Already part of 2026-12-15-anthropic-staff-nine-percent-sf-homes; no closing price reaction found yet.",
+        "source": "https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/"
+      },
+      {
+        "story": "AI-assisted hacks on U.S. agencies, OpenAI Skydive, Google Gemini agent launch, Claude widgets",
+        "decision": "covered",
+        "reason": "Already posted on December 14 and 15."
       }
     ],
     "requests": []
