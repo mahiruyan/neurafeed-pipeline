@@ -1948,5 +1948,80 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-15T11:09:41.156Z",
+    "summary": "05:52 New York run (December 15): no open links or requests. Queued Google's free Gemini agent as a priority 1 Reel, the Anthropic staff wealth and share unlock story as the day's first carousel, and two site-only articles (the Senate bill to halt risky frontier AI work, DeepSeek V4.1-Flash-1214). Guides start from the 07:00 rule, so none this run. The new photos could not be opened from here and were chosen from their page captions.",
+    "considered": [
+      {
+        "story": "Google launches a free proactive Gemini agent in the US, Canada, Australia and South Korea",
+        "source": "https://www.engadget.com/2345654/google-gemini-agent-takes-a-page-from-the-muse-playbook/",
+        "decision": "queued",
+        "job_id": "2026-12-15-google-gemini-agent-free-reel",
+        "priority": 1,
+        "reason": "Biggest uncovered launch, a product everyone can try. Made from Google's launch post on X, which could not be opened from here: if it holds no video the render will fail and the 11:52 run should make a carousel instead."
+      },
+      {
+        "story": "Anthropic staff could buy about 9% of San Francisco's homes (Redfin); up to 303 million shares held by early investors unlock on December 15",
+        "source": "https://www.inc.com/moses-jeanfrancois/anthropic-employees-enough-wealth-buy-9-percent-san-francisco-homes/91439826",
+        "decision": "queued",
+        "job_id": "2026-12-15-anthropic-staff-nine-percent-sf-homes",
+        "priority": 2,
+        "reason": "Money story held back yesterday for the unlock day. The Redfin estimate is from November 19 and labeled as an estimate; the December 15 block belongs to pre-IPO investors, and the slides say so."
+      },
+      {
+        "story": "Senators Banks and Kim introduce the Frontier Model Visibility Act, with halts of up to 30 days",
+        "source": "https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/",
+        "decision": "queued",
+        "job_id": "2026-12-15-senate-bill-pause-frontier-ai-30-days",
+        "priority": 2,
+        "reason": "Policy news for insiders, so site-only."
+      },
+      {
+        "story": "DeepSeek V4.1-Flash-1214 adds desktop control under an MIT license",
+        "source": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+        "decision": "queued",
+        "job_id": "2026-12-15-deepseek-v4-1-flash-1214-desktop-control",
+        "priority": 2,
+        "reason": "Model news for insiders, so site-only."
+      },
+      {
+        "story": "25,000 Kaiser nurses in California plan a December 21 and 22 strike over AI",
+        "source": "https://www.spokesman.com/stories/2026/dec/12/25000-kaiser-nurses-plan-short-strike-over-ai/",
+        "decision": "skipped",
+        "reason": "Strong jobs story, but this run already used its one carousel. Best candidate for the second carousel at 11:52 (Mercury News and Becker's cover it)."
+      },
+      {
+        "story": "Adam Fry, head of ChatGPT consumer products, reportedly joins Anthropic",
+        "decision": "skipped",
+        "reason": "Still only FourWeekMBA and other aggregators, no company statement or major outlet."
+      },
+      {
+        "story": "Cloudflare signs an $8.6 billion deal with an unnamed AI company",
+        "decision": "skipped",
+        "reason": "Seen only in a news digest; investor news, and the customer is not known. Possible site article later today."
+      },
+      {
+        "story": "Anthropic survey of 490,074 users: safer AI is the top request",
+        "decision": "skipped",
+        "reason": "Passed over by yesterday's runs and now past the site feed window."
+      },
+      {
+        "story": "OpenAI Skydive controls a Mac by voice",
+        "decision": "covered",
+        "reason": "Posted yesterday as 2026-12-14-openai-skydive-mac-voice-reel."
+      },
+      {
+        "story": "Dario Amodei on 60 Minutes",
+        "decision": "covered",
+        "reason": "Posted as 2026-12-13-amodei-60-minutes-extinction-risk."
+      },
+      {
+        "story": "Reel search: viral robot and consumer tech clips from December 14",
+        "decision": "skipped",
+        "reason": "One search returned only old clips and fact checks; nothing fresh on X that passes the Reels filter."
+      }
+    ],
+    "requests": []
   }
 ]

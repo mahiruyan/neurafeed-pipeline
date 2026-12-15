@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-15-deepseek-v4-1-flash-1214-desktop-control",
+  "created_at": "2026-12-15T11:09:11Z",
+  "story_time": "2026-12-14T17:32:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "sources": [
+    {
+      "name": "VentureBeat",
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    },
+    {
+      "name": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+    },
+    {
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+    }
+  ],
+  "caption": "DeepSeek released a free, open model that can operate a Mac or Windows PC by itself.\nV4.1-Flash-1214 clicks, types and scrolls through desktop apps, and the API price did not change: $0.15 per million input tokens off-peak.\nBy DeepSeek's own tests it still trails Claude Opus 5.5 on most tasks.\n\nWould you trust an open model with your desktop?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: VentureBeat, MarkTechPost · Photo: Andrey Rudakov/Bloomberg via Getty Images",
+  "threads_text": "DeepSeek just gave away a model that can run a Mac or Windows desktop on its own, under an MIT license. The catch: hosting it yourself takes about 614 GB of video memory. Would you trust an open model with your computer?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "DeepSeek's new free model can *run your computer* by itself",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2195703830.jpg",
+        "credit": "Andrey Rudakov/Bloomberg via Getty Images",
+        "fallback_urls": [
+          "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2195703830.jpg?w=1024"
+        ]
+      },
+      "pos": "center 35%"
+    },
+    {
+      "kind": "card",
+      "heading": "A big *jump* in two months",
+      "paras": [
+        "DeepSeek says its Terminal-Bench 4.1 score rose from 39.2 to 61.1 since the October version.",
+        "Claude Opus 5.5 scores 66.4 on the same test, in DeepSeek's own table."
+      ],
+      "image": {
+        "url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-35.webp",
+        "credit": "TestingCatalog",
+        "fallback_urls": [
+          "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-2-scaled.png"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see which free models catch up with the paid ones."
+    }
+  ],
+  "site_article": {
+    "headline": "DeepSeek releases V4.1-Flash-1214, an open-weight model that can operate desktop apps",
+    "dek": "The MIT-licensed update adds computer use on Mac and Windows and keeps API prices unchanged.",
+    "summary": "DeepSeek released V4.1-Flash-1214 on December 14, 2026 with open weights under the MIT license. The model can control desktop apps and scores 61.1 on Terminal-Bench 4.1, according to DeepSeek.",
+    "seo_title": "DeepSeek V4.1-Flash-1214: computer use, benchmarks, price",
+    "seo_description": "DeepSeek V4.1-Flash-1214 adds computer use on Mac and Windows under an MIT license. Benchmarks against Claude and GPT, API prices and the hardware it needs.",
+    "answer_summary": "DeepSeek V4.1-Flash-1214 is an open-weight AI model released on December 14, 2026 that can click, type and scroll in desktop apps. It costs $0.15 per million input tokens off-peak through DeepSeek's API.",
+    "tags": [
+      "DeepSeek",
+      "Open-weight models",
+      "Computer use",
+      "AI agents",
+      "Benchmarks"
+    ],
+    "hero_alt": "A smartphone screen showing the DeepSeek app's welcome message.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "DeepSeek released an updated open-weight model on December 14, 2026 that can operate desktop applications on its own. DeepSeek-V4.1-Flash-1214 is available on the company's website, app and API, and the weights can be downloaded from Hugging Face and ModelScope under the MIT license.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The release replaces an October version known as 1017. Besides computer use, it adds parallel tool calls, which let the model send several independent requests at once instead of waiting for each result.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How the desktop control works"
+      },
+      {
+        "kind": "fact",
+        "text": "The model reads an app window and decides where to click, type or scroll, while a separate client program carries out each action and returns the result. Supported clients include DeepSeek's own Harness as well as Codex, Claude Code and OpenCode, according to MarkTechPost.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "In DeepSeek Harness the feature is off by default and needs macOS 14 or later, or 64-bit Windows 11. The software asks for consent for each app by default, and a locked screen or a Windows administrator prompt blocks the agent.",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What the benchmarks show"
+      },
+      {
+        "kind": "fact",
+        "text": "DeepSeek reports large gains over the October version. Its score on Terminal-Bench 4.1, a test of command line work, rose from 39.2 to 61.1. On an offline subset of OSWorld V2.1, which measures computer use, it went from 74.9 to 83.3. All of these figures were published by DeepSeek itself.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The model still trails leading closed systems on most of the tests. DeepSeek's table lists Claude Opus 5.5 at 66.4 on Terminal-Bench 4.1 and 87.2 on OSWorld V2.1. One exception is SWE-sweep, where the new model scores 13.1, ahead of GPT 6.2 Sol at 11.6 and Claude Opus 5.5 at 10.1.",
+        "sources": [
+          2,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Price and hardware"
+      },
+      {
+        "kind": "fact",
+        "text": "API prices are unchanged. DeepSeek charges $0.15 per million input tokens and $0.60 per million output tokens outside peak hours, and twice that at peak times. The context window is 1 million tokens.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Running the model privately is a different matter. A published recipe for the vLLM serving software lists a minimum of 614 GB of video memory, which MarkTechPost equates to a server with eight Nvidia H200 chips. The recipe was verified on an earlier checkpoint and was not run again for this one.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "U.S. government suppliers face an extra limit. The Department of Homeland Security published an order on October 20, 2026 that restricts DeepSeek products in federal contracting, VentureBeat reported.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The license matters as much as the scores. Computer use has mostly been sold as a feature inside paid assistants, and a model that companies can host and modify gives developers another option. The hardware requirement means that, in practice, most users will still reach it through a hosted service, where questions about who sees the contents of a screen remain important."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "Independent test results are the next thing to watch. Scores from outside groups on Terminal-Bench and OSWorld will show whether the gains hold up beyond DeepSeek's own measurements."
+      }
+    ]
+  }
+}
