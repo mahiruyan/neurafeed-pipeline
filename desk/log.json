@@ -2020,5 +2020,18 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-15T17:16:39.376Z",
+    "summary": "Correction to the 11:52 New York run (December 15): the site-only Kaiser nurses strike article expired right after rendering, because the announcement (December 11) is older than the pipeline's 72 hour limit. It was not re-dated to get around the limit. The government hacks carousel is posted and the Claude widgets Reel is rendered and approved. Also seen in the render log: the fal.ai balance is exhausted, so logo checks are skipped and generated covers will probably fail until it is topped up.",
+    "considered": [
+      {
+        "story": "Kaiser nurses plan a two-day strike over AI from December 21",
+        "source": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
+        "decision": "skipped",
+        "reason": "The job 2026-12-15-kaiser-nurses-strike-ai expired: the story is past 72 hours. Pick it up again with a fresh date when there is real news, such as a deal or the strike starting on December 21."
+      }
+    ],
+    "requests": []
   }
 ]
