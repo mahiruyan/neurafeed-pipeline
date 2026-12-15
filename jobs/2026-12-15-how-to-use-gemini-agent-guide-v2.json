@@ -1,0 +1,225 @@
+{
+  "id": "2026-12-15-how-to-use-gemini-agent-guide-v2",
+  "replaces": "2026-12-15-how-to-use-gemini-agent-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-15T20:25:00Z",
+  "story_time": "2026-12-15T20:25:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Google: new Gemini agent",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "name": "Gemini Apps Help: use and manage your agent",
+      "url": "https://support.google.com/gemini/answer/19051148"
+    },
+    {
+      "name": "Gemini Apps Help: tasks and workflows",
+      "url": "https://support.google.com/gemini/answer/17094507"
+    },
+    {
+      "name": "iTWire",
+      "url": "https://itwire.com/business-it-news/data/googles-free-gemini-agent-arrives-in-australia-with-morning-briefs-and-phone-calls-while-shopping-stays-in-the-us-for-now"
+    },
+    {
+      "name": "The Tech Hacker",
+      "url": "https://thetechhacker.com/news/free-gemini-agent-gemini-app/"
+    }
+  ],
+  "caption": "Google's new Gemini agent is free, and it can read your inbox, watch your calendar and run errands while you do something else.\nYou find it under Agent in the Gemini menu. It asks before it sends or buys anything.\nThe full guide is on neurafeedai.com.\n\nWhat would you hand over first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google · Photo: Google",
+  "threads_text": "Google's new Gemini agent is free in the US. It reads your inbox and calendar, nudges you about what matters and runs errands in the background. It asks before sending or paying. What would you hand over first?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use the free *Gemini agent*, step by step",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": []
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Clear your *inbox*",
+      "paras": [
+        "Open Gemini, choose Agent in the menu and connect Gmail, Calendar and Drive.",
+        "It makes one list. You decide what gets a reply."
+      ],
+      "prompt": "Go through my unread email from the last 7 days. List what needs a reply, what has a deadline and what I can ignore. Draft replies for the first group, but do not send anything."
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Plan your *week*",
+      "paras": [
+        "The agent can see your calendar, so let it find the clashes.",
+        "It checks for conflicts before they happen."
+      ],
+      "prompt": "Look at my calendar for the next 7 days. Point out double bookings, back-to-back meetings and anything I need to prepare. Suggest changes, but ask me before you edit an event."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for a plain guide to every new Gemini feature the week it ships."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Gemini agent: setup, 5 prompts and the settings to check first",
+    "dek": "Google's free Gemini agent reads your inbox and calendar, flags what matters and runs errands in the background. Here is how to turn it on, what to ask and how to keep it on a short leash.",
+    "summary": "The Gemini agent launched on December 14, 2026 and is free for eligible adults in the US, Canada, Australia and South Korea. You open it from the Agent item in the Gemini menu, connect your Google apps and approve important actions before they happen.",
+    "seo_title": "How to use Gemini agent: setup, prompts and limits",
+    "seo_description": "How to use the free Gemini agent: who can get it, how to set up the Agent tab, 5 prompts to copy, how to stop a task and how to turn off proactive updates.",
+    "answer_summary": "To use the Gemini agent, open the Gemini app or gemini.google.com, choose Agent in the menu, turn on tasks and connect Gmail, Calendar and Drive. It is free for adults with a personal Google Account in the US, Canada, Australia and South Korea.",
+    "tags": [
+      "Gemini",
+      "Google",
+      "Gemini agent",
+      "AI agents",
+      "Prompts",
+      "How to"
+    ],
+    "hero_alt": "Google graphic of a Gemini agent prompt box with an Ask for approval menu and a model list.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "The Gemini agent is one long chat that can see your inbox and calendar, tell you what needs attention and go do errands while you get on with your day. Google launched it on December 14, 2026, and it is free for eligible users. This guide shows how to use Gemini agent from the first setup, gives you five prompts to copy and covers the settings worth checking before you trust it.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use Gemini agent"
+      },
+      {
+        "kind": "fact",
+        "text": "You need to be 18 or older and signed in with a personal Google Account. Work, school and supervised accounts are not supported. For now it only works in the US, Canada, Australia and South Korea. Google is rolling it out gradually, so the Agent item may not be in your menu yet. It runs on Android, iPhone, the web, Mac and Windows.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Some parts are narrower than others. Paying with Google Pay is US only. Calling businesses works in the US, Canada, Australia and New Zealand. Connecting Google Messages is limited to Google AI subscribers on mobile in the US.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to use Gemini agent: the setup"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Agent",
+        "text": "Open the Gemini app or go to gemini.google.com and choose Agent in the menu. If it is not there, update the app and check again in a few days."
+      },
+      {
+        "kind": "step",
+        "title": "2. Turn on tasks and connect your apps",
+        "text": "Follow the prompts to turn on tasks and connect Gmail, Calendar and Drive. Your Gemini History has to be on as well. If you skip this, the agent chat stays read-only."
+      },
+      {
+        "kind": "step",
+        "title": "3. Give it one small job",
+        "text": "Type what you want in plain words, including where it should stop. Asking for drafts is a safer start than asking it to send."
+      },
+      {
+        "kind": "step",
+        "title": "4. Follow it in Activity",
+        "text": "Click the animated icon at the top of the chat to see the live steps. From there you can stop a running task, answer a question or approve an action."
+      },
+      {
+        "kind": "step",
+        "title": "5. Approve, or take over",
+        "text": "When it asks for permission you can pick Don't allow, Allow once or Always allow. If it reaches a sign-in page, choose Take over task, do that part yourself, then choose Go back to Gemini."
+      },
+      {
+        "kind": "tip",
+        "text": "Pick Allow once while you are learning how it behaves. Always allow covers future actions too, and it is easy to forget you turned it on."
+      },
+      {
+        "kind": "heading",
+        "text": "5 Gemini agent prompts to copy"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Sort the inbox",
+        "text": "Go through my unread email from the last 7 days. List what needs a reply, what has a deadline and what I can ignore. Draft replies for the first group, but do not send anything."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Find calendar problems",
+        "text": "Look at my calendar for the next 7 days. Point out double bookings, back-to-back meetings and anything I need to prepare. Suggest changes, but ask me before you edit an event."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Catch bills before they are late",
+        "text": "Search my email for invoices and bills from the last 30 days. Make a table with the company, the amount, the due date and whether I have a payment confirmation. Add a calendar reminder 3 days before each unpaid one."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Compare before you buy",
+        "text": "Compare prices for [product] from at least 4 stores. Include shipping and the return policy. Give me a table and your pick with one reason. Do not buy anything."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Get quotes by phone",
+        "text": "Find 3 [type of business] near [your area] that are open today. Call them, ask for the price of [service] and the earliest appointment, and summarize the answers here. Do not book anything."
+      },
+      {
+        "kind": "heading",
+        "text": "What it does without being asked"
+      },
+      {
+        "kind": "fact",
+        "text": "Once it is set up, the agent posts a daily check-in with your priorities, the weather and conflicts in Gmail and Calendar. It can also warn you about urgent changes, such as a delay, and keep track of up to five commitments. If that gets noisy, tell it in the chat which topics to mute. To switch it off, open Settings, then Task settings, and turn off \"Get proactive help\".",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Safety, privacy and how to delete it all"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says the agent asks before it sends messages, makes purchases, deletes data or submits a web form. Sensitive details such as health, financial or government ID information trigger a permission prompt even when an action is set to Always allow. Web errands run on isolated machines in Google's cloud.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "You can delete the whole agent chat in Task settings. That removes past messages, proactive updates and the schedules you made in that chat. It does not remove files saved in Drive, Docs or Sheets. iTWire points out that Google's help pages say Workspace data shared with Gemini from a personal account may be used for training, so connect only what a task needs.",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Limits and weak spots"
+      },
+      {
+        "kind": "fact",
+        "text": "Free does not mean unlimited. Google has not published an exact number for the free plan. Usage refreshes every five hours until you reach a weekly limit, and big tasks use it up faster, according to The Tech Hacker. Paid Google AI plans get higher limits. The agent also shares its allowance with your other Gemini tasks, with up to 15 running at once.",
+        "sources": [
+          1,
+          4
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The agent is best at reading, sorting and drafting, because you can check the result in a minute. It is weakest where a mistake costs money or goes out under your name. Use it for the boring first part of a job, and keep sending, paying and booking for yourself until it has earned more."
+      }
+    ]
+  }
+}
