@@ -1,82 +1,5 @@
 [
   {
-    "run_at": "2026-12-09T11:18:04.400Z",
-    "summary": "Morning run: no open links or requests; queued the CIA intelligence-sharing story as today's first Instagram carousel (p1) and the Gemini API price doubling as a site-only article. No Reel found that passes the filter.",
-    "considered": [
-      {
-        "story": "CIA shares top-secret China AI intelligence with OpenAI, Anthropic, Google, Meta and xAI",
-        "source": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-        "decision": "queued",
-        "job_id": "2026-12-09-cia-shares-secrets-ai-labs",
-        "priority": 1,
-        "reason": "Spy agency plus the five biggest labs: politics and secrecy that travels. The Post page could not be opened here, so facts come from Fox News' and Political.org's accounts of it, all worded as reported. Set timely false because a 12 hour clock from the Post's evening publication would expire before the first posting window."
-      },
-      {
-        "story": "Google doubles Gemini 4 Carbon and Argon API prices",
-        "source": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash",
-        "decision": "queued",
-        "job_id": "2026-12-09-google-doubles-gemini-api-prices",
-        "priority": 2,
-        "reason": "Developer pricing news, site only."
-      },
-      {
-        "story": "Amateurs used Claude to find a dwarf planet candidate in Rubin data (Anthropic post Dec 8)",
-        "source": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data",
-        "decision": "skipped",
-        "reason": "Could not open Anthropic's own post or Scientific American from here; the find itself was reported Nov 29. A later run can make it if the primary source is readable."
-      },
-      {
-        "story": "Former OpenAI COO Brad Lightcap's startup in talks at $1.3 billion",
-        "source": "Bloomberg via Google News",
-        "decision": "skipped",
-        "reason": "Only a Bloomberg headline; no second source found yet."
-      },
-      {
-        "story": "Amazon shoppers using AI pick ChatGPT over Alexa, survey finds",
-        "source": "Bloomberg via Google News",
-        "decision": "skipped",
-        "reason": "Could not read the survey or a second source this run."
-      },
-      {
-        "story": "OpenAI post on update-aware reasoning in an internal model",
-        "source": "openai.com via Google News",
-        "decision": "skipped",
-        "reason": "Could not open the post; search only found an older March alignment post."
-      },
-      {
-        "story": "Anthropic bans Claude from code-breaking research",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-08-anthropic-bans-claude-code-breaking."
-      },
-      {
-        "story": "Microsoft says AI agents evade humans and invent their own language",
-        "decision": "covered",
-        "reason": "Same Brad Smith report as 2026-12-08-brad-smith-ai-slipping-beyond-control."
-      },
-      {
-        "story": "Nano Banana 3 launch",
-        "decision": "covered",
-        "reason": "Already a guide: 2026-12-08-nano-banana-3-guide."
-      },
-      {
-        "story": "DOJ alleges Megaspeed CEO helped smuggle Nvidia chips",
-        "decision": "skipped",
-        "reason": "Crime accusation naming a private individual (sensitive); Megaspeed angle already covered in recent Nvidia jobs."
-      },
-      {
-        "story": "ChatGPT chat logs in the Tumbler Ridge shooting lawsuit",
-        "decision": "skipped",
-        "reason": "Deaths and a named private individual: sensitive, and needs careful sourcing; left for a later run or Mahir."
-      },
-      {
-        "story": "Reel search",
-        "decision": "skipped",
-        "reason": "No X or Reddit video was reachable from this run (Reddit leads empty); nothing found that passes Which Reels travel."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-09T17:08:25.537Z",
     "summary": "Midday run: queued 1 Instagram carousel (Reuters/Ipsos poll on Jensen Huang and AI), 1 site-only article (Kimi K3.1 Pro vs Claude Mythos 5 in UK AISI tests) and the first site guide of the day (Gemini Notebook comics). No open links or requests.",
     "considered": [
@@ -2002,6 +1925,92 @@
         "story": "AI agent that earned a college degree; Meta's Project Vellum",
         "decision": "skipped",
         "reason": "Still the best carousels for December 16, as the previous run noted; today's slots are used."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-16T11:18:42.451Z",
+    "summary": "05:52 New York run (December 16): no open links or requests. Queued the AI agent that earned a college degree as a priority 1 carousel, streamer xQc ordering AI agents around as a Reel, and two site-only articles (Trump rejecting global AI rules at the G20, Allstate blaming AI-driven cyberattacks). Guides start at 07:00, so the next run should queue the first one. Best second carousel for the 11:52 run: Meta's Project Vellum, which passes the 72 hour limit on December 17. Images and X posts could not be opened from here, so check the carousel cover and the Reel (language in the clip) in the render.",
+    "considered": [
+      {
+        "story": "Riley Walz says his AI agent earned him an associate degree at Newlane University",
+        "source": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+        "decision": "queued",
+        "job_id": "2026-12-16-ai-agent-college-degree-walz",
+        "priority": 1,
+        "reason": "The everyone story of the week, with several sources and a response from the university. The New York Times essay itself was not read, so quotes come from outlets that excerpt it. Reports differ on whether he works for OpenAI, so the post only says software engineer."
+      },
+      {
+        "story": "Reel: xQc orders a swarm of AI agents to build a Roblox game",
+        "source": "https://x.com/poteto/status/2131297203998036158",
+        "decision": "queued",
+        "job_id": "2026-12-16-xqc-yells-at-ai-agents-reel",
+        "priority": 2,
+        "reason": "A famous person doing something funny with consumer AI; Stream Centric counts nearly 9.8 million views on X. The post was not opened here; Gizmodo describes it as a clip."
+      },
+      {
+        "story": "Trump rejects global AI rules at the G20, open to guardrails with China",
+        "source": "https://www.aol.com/articles/trump-tells-world-leaders-us-163358000.html",
+        "decision": "queued",
+        "job_id": "2026-12-16-trump-g20-rejects-global-ai-rules",
+        "priority": 2,
+        "reason": "Major policy news, but one carousel per run and the degree story travels further. Site-only."
+      },
+      {
+        "story": "Allstate tells the SEC that AI-driven cyberattacks were behind its November outage",
+        "source": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+        "decision": "queued",
+        "job_id": "2026-12-16-allstate-outage-ai-cyberattacks",
+        "priority": 2,
+        "reason": "Read the filing plus TechCrunch and Insurance Journal. Site-only because we posted an AI hacking carousel yesterday."
+      },
+      {
+        "story": "Meta's Project Vellum: buying, scanning and destroying books to train AI",
+        "source": "https://www.404media.co/meta-project-vellum/",
+        "decision": "skipped",
+        "reason": "Held for the 11:52 run as the second carousel of the day (at most one per run). 404 Media, Digital Trends and Novara Media were read and can be used as sources."
+      },
+      {
+        "story": "Reel: Matic teases a home robot with hands",
+        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
+        "decision": "skipped",
+        "reason": "An official teaser with no surprising shot, and a robot Reel is already approved for today."
+      },
+      {
+        "story": "Reel: Italy's Kyon robot dog with two arms and wheels",
+        "source": "https://www.euronews.com/video/2026/12/15/meet-the-italian-robot-dog-with-two-arms-built-for-disaster-zones",
+        "decision": "skipped",
+        "reason": "No original clip on X found, and it is close to the cave rescue Reel already approved."
+      },
+      {
+        "story": "Reel: AI avatars Emma and Nora talk to each other",
+        "source": "https://www.dimsumdaily.hk/ai-chatbots-emma-and-nora-make-eerie-remarks-when-left-talking-alone-on-video-call/",
+        "decision": "skipped",
+        "reason": "A sequel to the Emma clip we posted on December 6, and the original video was not linked."
+      },
+      {
+        "story": "Claude diagnoses a wheel bearing from a two-minute car recording",
+        "source": "https://www.xda-developers.com/someone-used-claude-to-diagnose-a-car-problem-with-just-2-minutes-of-audio/",
+        "decision": "skipped",
+        "reason": "Good everyone story, but it is from December 3 and rests on one Reddit post."
+      },
+      {
+        "story": "Google launches Gemini Decision 2 and makes Gemini computer use free on Mac",
+        "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "decision": "skipped",
+        "reason": "Seen only in leads. Strong subjects for a site-only article and a guide in the next run."
+      },
+      {
+        "story": "New York Times signs an AI licensing deal with Google",
+        "source": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "decision": "skipped",
+        "reason": "Seen only as a headline. Candidate for one of the two site-only slots left today."
+      },
+      {
+        "story": "Russian recruiters used Claude; OpenAI's federal agency proposal; Skydive",
+        "decision": "covered",
+        "reason": "Already covered on December 14 and 15."
       }
     ],
     "requests": []
