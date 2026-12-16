@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-12-09T17:08:25.537Z",
-    "summary": "Midday run: queued 1 Instagram carousel (Reuters/Ipsos poll on Jensen Huang and AI), 1 site-only article (Kimi K3.1 Pro vs Claude Mythos 5 in UK AISI tests) and the first site guide of the day (Gemini Notebook comics). No open links or requests.",
-    "considered": [
-      {
-        "story": "Reuters/Ipsos poll: 46% of Americans view Jensen Huang unfavorably, 52% say AI is bad for humanity",
-        "source": "https://www.koreatimes.co.kr/world/20261209/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-poll-finds",
-        "decision": "queued",
-        "job_id": "2026-12-09-americans-sour-on-huang-poll",
-        "priority": 2
-      },
-      {
-        "story": "UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on new cyber ranges",
-        "source": "https://maccus.fr/en/kimi-k3-1-pro-aisi-cyber-ranges/",
-        "decision": "queued",
-        "job_id": "2026-12-09-kimi-k3-1-pro-matches-mythos-5-uk-tests",
-        "priority": 2,
-        "reason": "Insider safety benchmark news: site-only article."
-      },
-      {
-        "story": "Guide: how to make a comic in Gemini Notebook (Nano Banana 3)",
-        "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
-        "decision": "queued",
-        "job_id": "2026-12-09-how-to-make-comic-gemini-notebook-guide",
-        "priority": 2,
-        "reason": "First guide of the day; guides/plan.md lines are covered or retired, so a feature from the last day's news was picked."
-      },
-      {
-        "story": "Senators at Huang's hearing got $1.2M in Anthropic-related donations",
-        "source": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-        "decision": "skipped",
-        "reason": "Only one outlet found and the second Huang carousel of the day would be too much; can return if more outlets confirm."
-      },
-      {
-        "story": "Lawsuit alleges ChatGPT helped Tumbler Ridge shooter plan attack (WSJ, Bloomberg)",
-        "decision": "skipped",
-        "reason": "Deaths and a private individual: sensitive, needs Mahir's approval and careful sourcing; left for a later run."
-      },
-      {
-        "story": "Elon Musk keeps hyping an AI pop star built with a rival's chatbot",
-        "decision": "skipped",
-        "reason": "Only a Google News headline; could not read a source this run."
-      },
-      {
-        "story": "Anthropic mathematician claims Claude-aided proof of the abc conjecture",
-        "decision": "skipped",
-        "reason": "Proofs not public and only weak outlets seen; would need a primary source."
-      },
-      {
-        "story": "Iran malware used against US water utilities likely AI-coded (Wired)",
-        "decision": "skipped",
-        "reason": "Ran out of time to find a second source; candidate for the next run."
-      },
-      {
-        "story": "Claude helps spot a dwarf planet candidate",
-        "decision": "skipped",
-        "reason": "Find was first reported Nov 29 and MIT reportedly got there first; stale for Instagram."
-      },
-      {
-        "story": "Anthropic restricts Claude code-breaking research",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-08-anthropic-bans-claude-code-breaking."
-      },
-      {
-        "story": "Microsoft says AI is veering off course and asks for power to halt releases",
-        "decision": "covered",
-        "reason": "Same Brad Smith report as 2026-12-08-brad-smith-ai-slipping-beyond-control."
-      },
-      {
-        "story": "Reel search",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X cannot be opened from this run, so no video passing Which Reels travel could be found or checked."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-09T20:08:08.761Z",
     "summary": "Afternoon run: no open links or requests; both Instagram carousel slots for today are already posted, so queued the Google Gemini agent story (Claude and OpenAI models inside Gemini) as a site-only article and the second site guide of the day (Canva Cora). No Reel found.",
     "considered": [
@@ -2041,6 +1965,88 @@
         "job_id": "2026-12-16-xqc-yells-at-ai-agents-reel-v2",
         "priority": 2,
         "reason": "Same clip and text, full frame instead of a crop. Replaces the first version."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-16T17:19:51.242Z",
+    "summary": "11:52 New York run (December 16): no open links or requests. Queued the four-state lawsuit against OpenAI, Anthropic, Google, Meta and SpaceX as a priority 1 carousel (second and last carousel of the day), two Reels about GPT-6.3 Astra (guessing hidden phone passwords, rebuilding shredded documents), Meta's Project Vellum as a site-only article, and guide 1 of 6 (Gemini computer use on Mac). With the three posts already out, that makes 6 Instagram posts today. X posts and images could not be opened from here, so both Reel videos and the pictures rest on how news outlets describe them. Note for Mahir: the saved instruction from October 20 (every post waits for approval) conflicts with the automatic posting agreed on November 15 and 29; the newer rule was followed. Delete the old note if it no longer applies.",
+    "considered": [
+      {
+        "story": "Four states sue nine AI companies to halt new high-risk AI models",
+        "source": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+        "decision": "queued",
+        "job_id": "2026-12-16-four-states-sue-ai-labs",
+        "priority": 1,
+        "reason": "The biggest AI story of the day, confirmed by AP, NPR, CBS and the New Mexico press release. One outlet says Reuters counts five states with Louisiana; the official release names four, so the post says four."
+      },
+      {
+        "story": "Reel: GPT-6.3 Astra guesses hidden phone passwords from thumb movements",
+        "source": "https://x.com/Intelligence_ai/status/2132995321836052915",
+        "decision": "queued",
+        "job_id": "2026-12-16-gpt-astra-guesses-phone-passwords-reel",
+        "priority": 1,
+        "reason": "Everyone has a phone password, and Android Authority counted over 4 million views. The caption says the test is tiny and unverified."
+      },
+      {
+        "story": "Reel: GPT-6.3 Astra rebuilds four shredded documents",
+        "source": "https://x.com/thijs/status/2132926162313920640",
+        "decision": "queued",
+        "job_id": "2026-12-16-ai-rebuilds-shredded-documents-reel",
+        "priority": 2,
+        "reason": "A real person doing something surprising with consumer AI. Worded as his claim, because the on-screen reassembly is an edited animation and nobody has verified it."
+      },
+      {
+        "story": "Meta's Project Vellum: buying and scanning millions of books for AI",
+        "source": "https://www.thedailystar.net/news/technology/news/meta-secretly-bought-and-destroyed-books-train-ai-report-4361531",
+        "decision": "queued",
+        "job_id": "2026-12-16-meta-project-vellum-books",
+        "priority": 2,
+        "reason": "Planned as today's second carousel, but the lawsuit took that slot, so site-only. Politico, The Verge and 404 Media could not be opened in this run; facts come from outlets that summarize the files. Whether books were destroyed is reported as unclear."
+      },
+      {
+        "story": "Website guide: Gemini computer use on Mac, now free",
+        "source": "https://support.google.com/gemini/answer/18956635?hl=en-GB",
+        "decision": "queued",
+        "job_id": "2026-12-16-how-to-use-gemini-computer-use-mac-guide",
+        "priority": 2,
+        "reason": "Guide 1 of 6. New, free and searched for. The copy of Google's help page that was read still listed a paid plan, so the guide mentions that."
+      },
+      {
+        "story": "Trump says he discussed the Jensen Huang allegations with Xi",
+        "source": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+        "decision": "skipped",
+        "reason": "Strong name story, but both carousel slots are used. Seen only as headlines; a site-only candidate for the next run."
+      },
+      {
+        "story": "California recovers $200 million in stolen Nvidia chips",
+        "source": "https://techmeme.com/river",
+        "decision": "skipped",
+        "reason": "A crime story people would share, seen only as a headline. Best site-only candidate for the 14:52 run, or a carousel tomorrow."
+      },
+      {
+        "story": "Oracle to refund about $13.3 billion after US chip export rules",
+        "source": "https://seekingalpha.com/news/4683127-oracle-to-refund-some-customer-prepayments",
+        "decision": "skipped",
+        "reason": "Big number but an insider story. Site-only candidate; one site-only news slot is left today."
+      },
+      {
+        "story": "New York Times signs an AI licensing deal with Google",
+        "source": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+        "decision": "skipped",
+        "reason": "Insider media news with little share value; the books story was stronger for the site."
+      },
+      {
+        "story": "Google launches Gemini Decision 2 and Lyria 4",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "decision": "skipped",
+        "reason": "Gemini Decision 2 is for developers. Lyria 4 is a good subject for one of today's remaining guides."
+      },
+      {
+        "story": "AI agent college degree, xQc Reel, Allstate outage, Trump at the G20, Skydive, Nvidia China chips",
+        "decision": "covered",
+        "reason": "Already posted or published between December 14 and this morning."
       }
     ],
     "requests": []
