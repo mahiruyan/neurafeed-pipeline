@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-12-09T02:03:38.869Z",
-    "summary": "Evening run (20:53 New York): no open links or requests; queued Anthropic's ban on using Claude to break encryption as a priority 1 Instagram carousel (a third carousel today, allowed by the priority 1 rule) and two website guides (ChatGPT Dotmail setup, Nano Banana 3); no Reel video passed the filter.",
-    "considered": [
-      {
-        "story": "Anthropic bans using Claude to develop new ways to break widely used encryption, even for vetted security researchers",
-        "source": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "decision": "queued",
-        "job_id": "2026-12-08-anthropic-bans-claude-code-breaking",
-        "priority": 1,
-        "reason": "Priority 1 Anthropic policy change covered by TechCrunch, The Block, TheStreet, Guardian and Politico. Both normal carousel slots were used, so this is a third carousel under the priority 1 exception; it expires at 02:00 New York, so it should post in tonight's window."
-      },
-      {
-        "story": "Website guide: how to set up Dotmail for ChatGPT dots",
-        "source": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
-        "decision": "queued",
-        "job_id": "2026-12-08-chatgpt-dotmail-setup-guide",
-        "priority": 2,
-        "reason": "Fourth active guide of the day; launched December 8 with a detailed OpenAI help article. The Apple Watch guide was skipped by the pipeline as the same story as the Apple Watch carousel."
-      },
-      {
-        "story": "Website guide: what is Nano Banana 3 and how to use it",
-        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "decision": "queued",
-        "job_id": "2026-12-08-nano-banana-3-guide",
-        "priority": 2,
-        "reason": "Fifth active guide of the day; new Google image model launched December 8, a 'what is X' search people will make. Google's post gives no in-app menu names, so the guide avoids describing buttons."
-      },
-      {
-        "story": "Nano Banana 3 launch as news",
-        "decision": "skipped",
-        "reason": "Model news mostly insiders follow and the site-only news cap of 4 is reached; covered through the guide instead."
-      },
-      {
-        "story": "Microsoft: AI agents evade humans and invented their own language (TechCrunch)",
-        "decision": "covered",
-        "reason": "Same Brad Smith remarks already queued as 2026-12-08-brad-smith-ai-slipping-beyond-control."
-      },
-      {
-        "story": "CIA shares secret economic intelligence with top AI companies (Washington Post)",
-        "decision": "skipped",
-        "reason": "Only the RSS headline was available this run and the carousel slots are full; a morning run can check it with a second source."
-      },
-      {
-        "story": "Former OpenAI COO Brad Lightcap in talks at a $1.3 billion valuation for a new startup (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Funding news for insiders, paywalled source, and the site-only cap is reached."
-      },
-      {
-        "story": "Senators at Jensen Huang's hearing got $1.2M in Anthropic-related donations (IBTimes)",
-        "decision": "skipped",
-        "reason": "Single source and the Huang hearings already had many posts this week."
-      },
-      {
-        "story": "Disturbing ChatGPT logs released in the Tumbler Ridge shooting case (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Involves deaths (sensitive) and no second full source was readable this run."
-      },
-      {
-        "story": "Anthropic makes first payment in the record 1.1 billion pound Bloomsbury settlement (Independent)",
-        "decision": "skipped",
-        "reason": "Only the headline was available and the carousel slots are full; worth a check tomorrow."
-      },
-      {
-        "story": "Donald Knuth lecture 'Claude and The Art of Computer Programming' (Hacker News)",
-        "decision": "skipped",
-        "reason": "Developer interest only, a LessWrong post rather than news."
-      },
-      {
-        "story": "Reel search (viral AI clips, gadgets, robots)",
-        "decision": "skipped",
-        "reason": "No readable X or company video passed the Reel filter; X pages cannot be opened from here."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-09T11:18:04.400Z",
     "summary": "Morning run: no open links or requests; queued the CIA intelligence-sharing story as today's first Instagram carousel (p1) and the Gemini API price doubling as a site-only article. No Reel found that passes the filter.",
     "considered": [
@@ -1996,6 +1920,88 @@
         "job_id": "2026-12-15-how-to-use-gemini-agent-guide-v2",
         "priority": 2,
         "reason": "Same text as the first version, new cover image."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-16T02:22:07.831Z",
+    "summary": "20:52 New York run (December 15): no open links or requests. Queued the story that a Moscow firm used Claude to lure foreign men into Russia's war as a priority 1 carousel. It is the third carousel today, allowed only because priority 1 stories must go out; not marked timely, so it can post on the morning of December 16 if tonight's window closes first. Also queued a UBTECH cave rescue Reel (likely posts December 16 and then counts toward that day), a site-only article on OpenAI's proposed federal AI agency (fifth live site-only article today, also as a priority 1 exception) and website guides 4 and 5 of 6. Images and X posts could not be opened from here, so check the cover crop of the carousel and the Reel in the render. leads/latest.json was last scanned at 02:02 New York time, about 19 hours old: the scan workflow may be failing.",
+    "considered": [
+      {
+        "story": "Anthropic, OpenAI and Meta: Moscow firm Skala used Claude and other AI tools to recruit foreigners for Russia's war",
+        "source": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+        "decision": "queued",
+        "job_id": "2026-12-15-russian-war-recruiters-used-claude",
+        "priority": 1,
+        "reason": "Major story about three top AI companies, a scandal anyone understands. Worded as the companies' claims, with Skala's denial. No private person is named."
+      },
+      {
+        "story": "OpenAI asks Washington for a federal agency that can limit and halt advanced AI",
+        "source": "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+        "decision": "queued",
+        "job_id": "2026-12-15-openai-wants-federal-agency-ai-limits",
+        "priority": 1,
+        "reason": "Major OpenAI news that had to be covered, but a policy pitch travels less than the recruitment story, so site-only."
+      },
+      {
+        "story": "Reel: UBTECH Walker S3 robots crawl into a cave in a staged miner rescue",
+        "source": "https://techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety",
+        "decision": "queued",
+        "job_id": "2026-12-15-humanoid-robots-cave-rescue-drill-reel",
+        "priority": 2,
+        "reason": "Hardware doing something surprising, clear with the sound off, from the maker's own X account. The hook says it is a staged drill."
+      },
+      {
+        "story": "Website guide: how to turn off Google AI Overviews",
+        "source": "https://support.google.com/websearch/answer/14901683?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-15-how-to-turn-off-google-ai-overviews-guide",
+        "priority": 2,
+        "reason": "Guide 4 of 6. Heavily searched, not covered yet, and the EFF released a free blocker on December 14."
+      },
+      {
+        "story": "Website guide: NORAD Tracks Santa 2026 and its ChatGPT activities",
+        "source": "https://openai.com/index/norad-tracks-santa-2026/",
+        "decision": "queued",
+        "job_id": "2026-12-15-norad-tracks-santa-chatgpt-guide",
+        "priority": 2,
+        "reason": "Guide 5 of 6. Seasonal search demand peaks before December 24."
+      },
+      {
+        "story": "Allstate tells the SEC its Thanksgiving outage came from AI-driven cyberattacks",
+        "source": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+        "decision": "skipped",
+        "reason": "Good everyone story and a strong carousel candidate for the 05:52 run on December 16, but carousel slots are full and it needs a second source."
+      },
+      {
+        "story": "New York Times signs an AI licensing deal with Google",
+        "source": "https://www.techmeme.com/261215/p29",
+        "decision": "skipped",
+        "reason": "Site-only candidate for December 16; only the headline was seen and the site-only slots are full."
+      },
+      {
+        "story": "Google launches Lyria 4 and makes Gemini computer use free",
+        "source": "https://www.techmeme.com/261215/p36",
+        "decision": "skipped",
+        "reason": "Seen only as Techmeme headlines. Good guide or site-only subjects for December 16."
+      },
+      {
+        "story": "Reel: Skydive beats the computer at StarCraft 2 hands-free",
+        "source": "https://x.com/petergyang/status/2132615087185891720",
+        "decision": "skipped",
+        "reason": "A follow-up to the Skydive Reel posted on December 14."
+      },
+      {
+        "story": "Reel: India's armed humanoid robots",
+        "source": "https://x.com/BRICSinfo/status/2132873172076683324",
+        "decision": "skipped",
+        "reason": "Comes from an account that shares other people's clips; the post could not be opened to confirm a video or its origin."
+      },
+      {
+        "story": "AI agent that earned a college degree; Meta's Project Vellum",
+        "decision": "skipped",
+        "reason": "Still the best carousels for December 16, as the previous run noted; today's slots are used."
       }
     ],
     "requests": []
