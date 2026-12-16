@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-16-how-to-use-claude-code-voice-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-16T20:27:59Z",
+  "story_time": "2026-12-16T20:27:59Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude changelog: voice conversations in Claude Code",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+    },
+    {
+      "name": "Claude Code Docs: desktop application",
+      "url": "https://code.claude.com/docs/en/desktop"
+    },
+    {
+      "name": "Claude Code Docs: voice dictation",
+      "url": "https://code.claude.com/docs/en/voice-dictation"
+    },
+    {
+      "name": "Agentpedia",
+      "url": "https://agentpedia.codes/blog/claude-code-voice-conversation-guide"
+    },
+    {
+      "name": "SmartScope",
+      "url": "https://smartscope.blog/en/blog/claude-code-voice-conversations-select-talk-claude-pro-2026/"
+    }
+  ],
+  "caption": "You can now talk to Claude Code and it talks back while it works.\nThe terminal has a different voice feature: it only types what you say.\nThe full guide is on neurafeedai.com.\n\nWould you code out loud?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic",
+  "threads_text": "Claude Code now takes voice calls: you talk, it answers and keeps working on your code. Would you do that in an open office?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to *talk to Claude Code* while it works",
+      "image": {
+        "url": "https://assets.claude.com/1ea85fa4b321b4534a622c4eb455cd9cdc0c99d9.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://agentpedia.codes/images/blog/claude-code-voice-conversation-guide/hero.webp"
+        ]
+      },
+      "pos": "center"
+    },
+    {
+      "kind": "card",
+      "heading": "1. Click *Talk to Claude*",
+      "paras": [
+        "Open a session in the desktop app or at claude.ai/code. Click the sound wave button in the prompt box and start talking."
+      ],
+      "image": {
+        "url": "https://smartscope.blog/blog/claude-code-voice-conversations-select-talk-claude-pro-2026/images/claude-code-voice-conversations-select-talk-claude-pro-2026-overview.en.webp",
+        "credit": "SmartScope",
+        "fallback_urls": [
+          "https://agentpedia.codes/images/blog/claude-code-voice-conversation-guide/hero.webp"
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Ask for *a plan first*",
+      "paras": [
+        "Say this at the start of a call.",
+        "You hear the plan before any file changes."
+      ],
+      "prompt": "Look at [feature] and tell me in three sentences how it works now. Do not change any files yet."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the Claude features worth learning, explained the week they ship."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use voice in Claude Code: Talk to Claude calls and /voice dictation",
+    "dek": "Two different voice features, how to start each one, four prompts to say out loud and the fixes when the microphone does nothing.",
+    "summary": "Claude Code has two voice features. Talk to Claude, in beta since December 15, 2026, is a spoken conversation on desktop and web. The /voice command in the terminal types what you say into the prompt.",
+    "seo_title": "How to use voice in Claude Code: Talk to Claude and /voice",
+    "seo_description": "How to use voice in Claude Code: start a Talk to Claude call on desktop or web, turn on /voice dictation in the terminal, and fix a microphone that fails.",
+    "answer_summary": "In the Claude desktop app or at claude.ai/code, open a session and click Talk to Claude in the prompt box. In the terminal, run /voice, then hold the space bar and speak. The first talks back, the second only types.",
+    "tags": [
+      "Claude Code",
+      "Claude",
+      "Voice",
+      "How to",
+      "AI coding"
+    ],
+    "hero_alt": "Anthropic graphic for voice conversations in Claude Code.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Voice in Claude Code comes in two forms. Talk to Claude is a real conversation: you speak, Claude answers out loud and passes your request to the coding session. It arrived as a beta on December 15, 2026. The older /voice command only turns your speech into text in the terminal.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Short version: use a call when you want to think through a problem or check on a long job. Use dictation when you know exactly what to ask and want to type less. Keep the keyboard for file names and exact code."
+      },
+      {
+        "kind": "heading",
+        "text": "Which one you can use"
+      },
+      {
+        "kind": "fact",
+        "text": "Calls work in the Claude desktop app and at claude.ai/code, in local and cloud sessions. The beta covers the Pro, Max, Ultra and Team plans.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Dictation works in the terminal and in the VS Code extension. You need to be signed in with a Claude.ai account, not an API key, and you need a local microphone. It does not work in cloud or SSH sessions.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Start a voice call"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open a session",
+        "text": "In the desktop app, sign in and click the Code tab. On the web, go to claude.ai/code. Pick the project folder you want to work in."
+      },
+      {
+        "kind": "step",
+        "title": "2. Pick a permission mode",
+        "text": "Choose Manual if you want to approve each change, or Plan if you want a proposal first. Do this before the call, while you are still looking at the screen."
+      },
+      {
+        "kind": "step",
+        "title": "3. Click Talk to Claude",
+        "text": "It is the button with five vertical bars in the prompt box. Allow the microphone if your system asks."
+      },
+      {
+        "kind": "step",
+        "title": "4. Say what you want",
+        "text": "Speak the way you would to a colleague. Claude answers and the session does the work."
+      },
+      {
+        "kind": "step",
+        "title": "5. Click End call",
+        "text": "The button ends the conversation."
+      },
+      {
+        "kind": "fact",
+        "text": "The docs say to click the button \"if you see it,\" so it may not show up for every account yet.",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Stay near the screen. Permission prompts and plan approvals have to be answered there, not by voice. If you walk away, the job waits for you."
+      },
+      {
+        "kind": "heading",
+        "text": "Four things to say on a call"
+      },
+      {
+        "kind": "analysis",
+        "text": "These are our own starting points. Short requests work better out loud than long ones, so give one job at a time."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Understand before you touch",
+        "text": "Look at [feature or folder] and tell me in three sentences how it works now. Do not change any files yet."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Talk through a bug",
+        "text": "When I [action], I expect [result] but I get [problem]. Ask me one question at a time until you know where to look, then tell me your best guess."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Get a status report",
+        "text": "Stop and tell me what you have finished, what is left, and what you are unsure about. Keep it under 30 seconds."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Review out loud",
+        "text": "Read the changes you just made and name the one most likely to break something. Explain why in plain words."
+      },
+      {
+        "kind": "heading",
+        "text": "Turn on dictation in the terminal"
+      },
+      {
+        "kind": "step",
+        "title": "1. Run /voice",
+        "text": "Type /voice and press Enter. Claude Code checks your microphone, and macOS may ask for permission."
+      },
+      {
+        "kind": "step",
+        "title": "2. Hold the space bar and speak",
+        "text": "Wait until the footer says it is listening. Your words appear in the prompt as you talk."
+      },
+      {
+        "kind": "step",
+        "title": "3. Let go and send",
+        "text": "Release the key, fix anything that came out wrong and press Enter."
+      },
+      {
+        "kind": "fact",
+        "text": "If holding a key annoys you, run /voice tap. Tap the space bar once to start and again to send. Recording stops by itself after 60 seconds without recognized words, or after 10 minutes in total. To turn dictation off, run /voice off.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Dictation supports 20 languages, including Spanish, French, German, Japanese and Turkish. It follows your language setting, which you change in /config, and uses English if nothing is set.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "When the microphone does nothing"
+      },
+      {
+        "kind": "fact",
+        "text": "On a Mac, open System Settings, Privacy & Security, Microphone and enable your terminal app. On Windows, open Settings, Privacy & security, Microphone and turn on access for desktop apps. Then run /voice again.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "If holding the space bar only types spaces, dictation is probably off: run /voice hold. If nothing happens after one or two spaces, your system may not send repeated key presses, and tap mode avoids the problem.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Limits and privacy"
+      },
+      {
+        "kind": "fact",
+        "text": "Dictation audio is sent to Anthropic's servers to be transcribed. It is not processed on your computer. The transcription does not use up your Claude messages or tokens.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "For calls, the announcement and the docs reviewed by Agentpedia do not say how long a call can last, which languages work or how calls count toward your usage.",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "That last gap matters if you are close to your limit. Try one short call, then check your usage before you make it a habit. And skip voice for anything where one wrong character breaks the result, such as a command that deletes files."
+      }
+    ]
+  }
+}
