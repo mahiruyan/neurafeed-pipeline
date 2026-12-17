@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-12-10T20:08:11.699Z",
-    "summary": "15:00 New York run: no open links or requests. Queued website guides 1 and 2 of 6 for December 10 (Claude Explore, Gemini minis), two because the day had none yet and it is about 15:00, plus one site-only article on ChatGPT's new violence safeguards. No carousel (both of today's slots are used) and no Reel (no clip found that passes the filter).",
-    "considered": [
-      {
-        "story": "Anthropic launches Claude Explore, a page to find and reuse coworkers' artifacts (Team and Enterprise beta)",
-        "source": "https://support.claude.com/en/articles/18944548",
-        "decision": "queued",
-        "job_id": "2026-12-10-how-to-use-claude-explore-guide",
-        "priority": 2
-      },
-      {
-        "story": "Google's Gemini minis: personal and team AI coworkers in Workspace",
-        "source": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-        "decision": "queued",
-        "job_id": "2026-12-10-what-are-gemini-minis-guide",
-        "priority": 2
-      },
-      {
-        "story": "ChatGPT adds warnings, ended chats and 24-hour account pauses for violence risk (built with Moonshot)",
-        "source": "https://www.notebookcheck.net/ChatGPT-can-now-end-chats-and-lock-your-account-for-24-hours.1473870.0.html",
-        "decision": "queued",
-        "job_id": "2026-12-10-chatgpt-ends-chats-24-hour-pause",
-        "priority": 2
-      },
-      {
-        "story": "Nvidia's delayed 10-Q: material weakness in controls, 11 risk factors, Huang's $1 salary",
-        "source": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec",
-        "decision": "skipped",
-        "reason": "Only a digest summary read this run, no primary filing or second outlet; carousel slots are full and the site-only article went to the ChatGPT story."
-      },
-      {
-        "story": "Anthropic research links misalignment to pretraining data",
-        "source": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-        "decision": "skipped",
-        "reason": "Research for insiders; not read in full this run."
-      },
-      {
-        "story": "OpenAI used Codex to verify a chained .NET flaw affecting Exchange and SharePoint",
-        "decision": "skipped",
-        "reason": "Security insider news; only a digest line read."
-      },
-      {
-        "story": "RaDaR open reasoning model helps doctors diagnose rare diseases in a randomized trial (Nature Medicine)",
-        "source": "https://www.nature.com/articles/s41591-026-04765-0",
-        "decision": "skipped",
-        "reason": "Good candidate, but no second source read this run; one site-only article per run is enough."
-      },
-      {
-        "story": "Proton launches Lumo Code, an open-source coding agent",
-        "decision": "skipped",
-        "reason": "Developer tool news with little US consumer interest."
-      },
-      {
-        "story": "Nscale pauses $45B Anthropic data center site",
-        "decision": "skipped",
-        "reason": "Still only Bloomberg (paywalled) and aggregators; no second readable source."
-      },
-      {
-        "story": "Exa $500M, Astrocade $60M, World Mechanics $30M",
-        "decision": "skipped",
-        "reason": "Insider funding news, already passed over in the midday run."
-      },
-      {
-        "story": "Reel search (viral robot and AI glasses clips)",
-        "decision": "skipped",
-        "reason": "Search found only older clips; nothing dated today that passes 'Which Reels travel'. Reddit leads are still empty and leads were last scanned at 04:33 UTC."
-      },
-      {
-        "story": "OpenAI and Mazda Astra drag study, Gemini agent with Claude and OpenAI models, ChatGPT energy figures",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-10-openai-astra-mazda-cx5-drag, 2026-12-09-google-gemini-agent-claude-openai-models and 2026-12-10-chatgpt-query-water-electricity."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-11T02:04:32.702Z",
     "summary": "Evening run (20:53 New York): no open links or requests. Queued TIME naming Dario Amodei its 2026 Person of the Year (priority 1 carousel, not covered yet) and website guides 3 and 4 of 6 for December 10 (Claude Duet, Skills in Chrome). No Reel found that passes the filter.",
     "considered": [
@@ -2259,6 +2183,90 @@
         "job_id": "2026-12-17-chatgpt-skydive-robot-christmas-box-reel-v3",
         "priority": 1,
         "reason": "Full length version. Replaces -v2."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-17T20:19:17.170Z",
+    "summary": "14:52 New York run (December 17): no open links or requests. Queued a priority 1 carousel (Lutnick's rule to make AI chips shut down in China), one Reel (a Neuralink user moves his bed by thinking, waiting for Mahir's approval), one site-only article (Anthropic's $17 billion chip loan) and website guides 2 and 3 of 6 (turn off AI in Photoshop, Muse on Meta glasses). The Lutnick post is the third carousel today, over the limit of 2, because the hearing is today's biggest AI story. The Reel video could not be watched from here.",
+    "considered": [
+      {
+        "story": "Lutnick tells senators a rule will make chips \"brick\" if taken to China",
+        "source": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+        "decision": "queued",
+        "job_id": "2026-12-17-lutnick-nvidia-chips-brick-china",
+        "priority": 1,
+        "reason": "Biggest AI story of the day. The people Lutnick expects to be indicted are left out, because they are private individuals."
+      },
+      {
+        "story": "Reel: Neuralink user Jake Schneider moves his bed with his mind through a Grok-built app",
+        "source": "https://x.com/PairedWith_P7/status/2131429575012102425",
+        "decision": "queued",
+        "job_id": "2026-12-17-neuralink-moves-bed-with-mind-reel",
+        "priority": 2,
+        "reason": "Surprising and easy to follow. Marked sensitive because it names a private person's illness, which he has shared himself, so it needs approval."
+      },
+      {
+        "story": "Anthropic in talks to borrow $17 billion for Nvidia chips",
+        "source": "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626",
+        "decision": "queued",
+        "job_id": "2026-12-17-anthropic-17-billion-nvidia-chip-loan",
+        "priority": 2,
+        "reason": "Site-only: financing news. All coverage goes back to Bloomberg, and nothing is signed."
+      },
+      {
+        "story": "Website guide: how to turn off AI in Photoshop and Lightroom",
+        "source": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
+        "decision": "queued",
+        "job_id": "2026-12-17-how-to-turn-off-ai-in-photoshop-guide",
+        "priority": 2,
+        "reason": "Guide 2 of 6. New setting, and people will search for it."
+      },
+      {
+        "story": "Website guide: how to use Muse on Meta glasses",
+        "source": "https://www.meta.com/help/ai-glasses/1391796469223757/",
+        "decision": "queued",
+        "job_id": "2026-12-17-how-to-use-muse-on-meta-glasses-guide",
+        "priority": 2,
+        "reason": "Guide 3 of 6. The beta started yesterday."
+      },
+      {
+        "story": "Superheat water heater with two RTX 4090s",
+        "source": "https://www.techradar.com/ai-platforms-assistants/this-ai-powered-water-heater-promises-to-let-you-shower-with-your-data-center",
+        "decision": "skipped",
+        "reason": "Good absurd-startup story for tomorrow, but the carousels are used up and no X post with a confirmed video was found."
+      },
+      {
+        "story": "Reel: Boston Dynamics Atlas sorts car parts at Hyundai",
+        "source": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot",
+        "decision": "skipped",
+        "reason": "Only a nine-minute YouTube talk was found, and YouTube downloads fail here."
+      },
+      {
+        "story": "OpenAI considers a spring 2027 IPO at a $1.25 trillion valuation",
+        "decision": "skipped",
+        "reason": "Seen only as one line in a digest. Worth checking in the evening run."
+      },
+      {
+        "story": "An AI-made song tops Korean streaming charts",
+        "decision": "skipped",
+        "reason": "Seen only as one line in a digest, with no source read."
+      },
+      {
+        "story": "Newsweek sues OpenAI over AI training",
+        "decision": "skipped",
+        "reason": "One more publisher lawsuit, not read in full. Still a site-only candidate."
+      },
+      {
+        "story": "OpenAI device slips to spring 2027",
+        "decision": "covered",
+        "reason": "The slip into 2027 was posted on December 12."
+      },
+      {
+        "story": "Four states sue AI labs, Gemini Titanium, Google FTC settlement",
+        "decision": "covered",
+        "reason": "Already made on December 16."
       }
     ],
     "requests": []
