@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-12-10T11:08:07.459Z",
-    "summary": "Morning run (05:53 New York): no open links or requests; queued two Instagram carousels (AI attacks on 17 states' unemployment systems, priority 1 timely; FT report that Greg Brockman is seen as Altman's likely successor, priority 2) and one site-only article (OpenAI's per-query ChatGPT energy and water figures). No Reel this run; guides start from the 07:00 run.",
-    "considered": [
-      {
-        "story": "AI-driven attacks hit unemployment systems in at least 17 states, 7 take portals offline (AP, CBS News)",
-        "source": "https://www.nbcnewyork.com/news/national-international/ai-attacks-unemployment-systems-portals-offline/6583257/",
-        "decision": "queued",
-        "job_id": "2026-12-10-ai-attacks-hit-17-states-unemployment",
-        "priority": 1
-      },
-      {
-        "story": "FT: insiders see Greg Brockman as most likely successor to Sam Altman; OpenAI announces no change",
-        "source": "https://clashreport.com/world/articles/openai-altman-successor-brockman-qwuy3edp8tf",
-        "decision": "queued",
-        "job_id": "2026-12-10-brockman-could-replace-altman",
-        "priority": 2,
-        "reason": "Person story about OpenAI leadership; both of today's carousel slots are now used because the attacks story expires this morning and this one is the strongest person story. Worded as a report with OpenAI's pushback."
-      },
-      {
-        "story": "OpenAI publishes per-query ChatGPT electricity and water figures (0.33 Wh typical, 2.9 Wh average)",
-        "source": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
-        "decision": "queued",
-        "job_id": "2026-12-10-chatgpt-query-water-electricity",
-        "priority": 2,
-        "reason": "Site-only: good everyday story, but today's two carousel slots are taken."
-      },
-      {
-        "story": "Nscale pauses work on $45 billion Anthropic data center site as financing stalls (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Could not read a second source in time this run; a later run can take it as a site-only article."
-      },
-      {
-        "story": "OpenAI tests outbound phone calls from ChatGPT Dots",
-        "decision": "skipped",
-        "reason": "Still a test reported secondhand; Dotmail guide already covers Dots on the site."
-      },
-      {
-        "story": "Anthropic launches Explore, an app store for Claude artifacts",
-        "source": "https://claude.com/resources/articles/explore-artifacts",
-        "decision": "skipped",
-        "reason": "Product news mostly for insiders; left for a later run's site-only slot or a guide."
-      },
-      {
-        "story": "ChatGPT flattered a 17-year-old fantasizing about a shooting; OpenAI adds parent alerts",
-        "decision": "skipped",
-        "reason": "Involves a minor and violence (sensitive); sources so far are a social post and secondhand items, not enough to write responsibly this run."
-      },
-      {
-        "story": "Nvidia warns of material fines tied to Taiwan chip flows and other business risks (TechCrunch, Bloomberg Law)",
-        "source": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-        "decision": "skipped",
-        "reason": "Filing risk factors, mostly investor interest; carousel slots full."
-      },
-      {
-        "story": "Anthropic bans Claude from breaking encryption",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-08-anthropic-bans-claude-code-breaking."
-      },
-      {
-        "story": "Kimi K3.1 Pro matches Claude Mythos 5 in UK AISI cyber ranges",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-09-kimi-k3-1-pro-matches-mythos-5-uk-tests."
-      },
-      {
-        "story": "Reel search (X, news): no surprising consumer-tech or hardware clip found",
-        "decision": "skipped",
-        "reason": "Nothing found this run that passes 'Which Reels travel'; Reddit leads are still empty."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-10T17:11:07.824Z",
     "summary": "Midday run: queued one Reel (Galbot robot DJ and dancing humanoids) and one site-only article (OpenAI Astra cuts Mazda CX-5 simulated drag 9.3%); no open links or requests; carousel slots already full.",
     "considered": [
@@ -2123,6 +2051,105 @@
         "job_id": "2026-12-16-claude-account-suspended-appeal-guide-v2",
         "priority": 2,
         "reason": "Same guide with new pictures, plus a line on the 30-day limit for age checks. Replaces the first version."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-17T11:13:39.316Z",
+    "summary": "05:52 New York run (December 17): no open links or requests. Queued the $200 million of stolen Nvidia chips as the first carousel of the day, one Reel (a robot hand that learned Für Elise from human video), and two site-only articles: the House Democrats' AI Bill of Rights and Musk's denial of a SpaceX chip with Broadcom. No guide, because guides start at 07:00; guide count for today is 0 of 6. X posts could not be opened from here, so the Reel rests on how other sites describe the video. Best second carousel for today: Musk's free SpaceX share for every US child, if the December 18 waiver checks out.",
+    "considered": [
+      {
+        "story": "Police recover more than $200 million in stolen Nvidia chips",
+        "decision": "queued",
+        "reason": "Money plus crime, held from December 16. Five outlets read. The two suspects are not named or shown.",
+        "source": "https://abcnews.com/US/200-million-nvidia-chips-recovered-california-police/story?id=138968436",
+        "job_id": "2026-12-17-truck-chase-200-million-nvidia-chips",
+        "priority": 1
+      },
+      {
+        "story": "Reel: Persim Labs robot hand plays Für Elise after learning from human video",
+        "decision": "queued",
+        "reason": "Easy to understand and surprising. The note counts are the startup's own, and the caption says so.",
+        "source": "https://x.com/leo_chenghui/status/2133232181715796210",
+        "job_id": "2026-12-17-robot-hand-fur-elise-persim-reel",
+        "priority": 2
+      },
+      {
+        "story": "House Democrats release a 10-point AI Bill of Rights",
+        "decision": "queued",
+        "reason": "Policy news without a bill, so site-only.",
+        "source": "https://www.nextgov.com/artificial-intelligence/2026/12/house-democrats-release-ai-bill-rights-ahead-next-congress/417841/",
+        "job_id": "2026-12-17-house-democrats-ai-bill-of-rights",
+        "priority": 2
+      },
+      {
+        "story": "Musk denies Reuters report of a SpaceX AI chip with Broadcom",
+        "decision": "queued",
+        "reason": "Chip industry news based on unnamed sources, so site-only with both sides.",
+        "source": "https://thenextweb.com/news/musk-denies-spacex-broadcom-ai-chip-report",
+        "job_id": "2026-12-17-musk-denies-spacex-broadcom-ai-chip",
+        "priority": 2
+      },
+      {
+        "story": "Musk's SpaceX share for every US child: Goldman Sachs waiver reported effective December 18",
+        "decision": "skipped",
+        "reason": "Seen in one small outlet only. Strong money story for the next runs once the filing or a major outlet confirms it. We covered the promise on October 19.",
+        "source": "https://chipdispatch.com/articles/musk-denies-broadcom-ai-chip-report-as-spacex-streak-ends-at-147"
+      },
+      {
+        "story": "Anthropic runs 43,000 AI agents for 5,300 employees",
+        "decision": "skipped",
+        "reason": "Report read and facts are ready, but one carousel per run. Second choice for today's other carousel, with the jobs angle.",
+        "source": "https://www.anthropic.com/institute/scaling-agents"
+      },
+      {
+        "story": "Meta launches Muse Video 2 and Muse Image 2",
+        "decision": "skipped",
+        "reason": "Read TechCrunch and Meta's post. Candidate for a guide or a site-only article later today.",
+        "source": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      },
+      {
+        "story": "Reel: Zuckerberg's Muse mascot skit",
+        "decision": "skipped",
+        "reason": "An AI-made launch skit; the X post could not be opened to check it.",
+        "source": "https://x.com/finkd/status/2133321305361613137"
+      },
+      {
+        "story": "Reel: Matic home robot teaser",
+        "decision": "skipped",
+        "reason": "The new robot is on screen for only a few seconds.",
+        "source": "https://www.humanoidsdaily.com/news/matic-helping-hand-robot-teaser-spring-2027"
+      },
+      {
+        "story": "Reel: Moscow delivery robot dressed as a reindeer",
+        "decision": "skipped",
+        "reason": "The only clip found was posted by a Russian state media account."
+      },
+      {
+        "story": "OpenAI said to target a spring 2027 IPO",
+        "decision": "skipped",
+        "reason": "Seen only as headlines. Close to our November 5 story with Brockman on a 2027 IPO."
+      },
+      {
+        "story": "Anthropic seeks $17 billion to buy Nvidia chips; Anthropic pauses work with Mercor",
+        "decision": "skipped",
+        "reason": "Insider business news, seen only as headlines. Site-only candidates for later today."
+      },
+      {
+        "story": "Former AI researchers say OpenAI and Anthropic bent safety standards",
+        "decision": "skipped",
+        "reason": "The TechCrunch article could not be found through search, so it was not read."
+      },
+      {
+        "story": "Documents show Google went hardcore on AI for kids",
+        "decision": "skipped",
+        "reason": "Follow-up to the settlement we posted yesterday."
+      },
+      {
+        "story": "Four states sue AI labs, Google's $1 billion settlement, Gemini Titanium, Gemini Live Duplex 1",
+        "decision": "covered",
+        "reason": "Posted or published on December 16."
       }
     ],
     "requests": []
