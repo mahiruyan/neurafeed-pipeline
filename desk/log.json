@@ -2198,5 +2198,39 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-17T17:29:47.503Z",
+    "summary": "Follow-up to the 11:52 New York run (December 17): the Musk SpaceX carousel is posted and the Muse Video 2 guide is done. The pool robot Reel failed because that X post holds no video of its own, so a Reel of ChatGPT's Skydive assembling a Christmas box with a robot was queued instead. The Physical Intelligence Reel was queued again as -v2: the first cut used 75 seconds of a 202 second video and cropped the captions. The pipeline dropped the article on the former researchers' sworn statements as the same story as yesterday's four-state lawsuit, and it was left that way.",
+    "considered": [
+      {
+        "story": "Reel: ChatGPT's Skydive assembles a Christmas box with a robot",
+        "source": "https://x.com/nikhilabm/status/2132725993974743377",
+        "decision": "queued",
+        "job_id": "2026-12-17-chatgpt-skydive-robot-christmas-box-reel",
+        "priority": 1,
+        "reason": "Seasonal and easy to follow. The claims are the developer's own, and the caption says so."
+      },
+      {
+        "story": "Reel: Physical Intelligence's robot, corrected version",
+        "source": "https://x.com/physical_int/status/2133217799464165405",
+        "decision": "queued",
+        "job_id": "2026-12-17-physical-intelligence-robot-cooks-reel-v2",
+        "priority": 2,
+        "reason": "Longer cut, whole frame shown, and the hook now starts with the groceries seen at the start."
+      },
+      {
+        "story": "Reel: Unitree G1 humanoid plays pool (OnCue)",
+        "source": "https://x.com/heatherknight/status/2132631196836504007",
+        "decision": "skipped",
+        "reason": "The X post has no video to download, and no other post with the real robot clip was found."
+      },
+      {
+        "story": "Former researchers allege under oath that OpenAI and Anthropic bent safety standards",
+        "decision": "covered",
+        "reason": "The pipeline matched it to the December 16 lawsuit article, where the statements were filed."
+      }
+    ],
+    "requests": []
   }
 ]
