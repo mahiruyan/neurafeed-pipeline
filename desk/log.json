@@ -1,85 +1,5 @@
 [
   {
-    "run_at": "2026-12-10T02:21:09.552Z",
-    "summary": "Evening run (21:00 New York): no open links or requests; queued the Claude dwarf planet candidate story as a priority 1 Instagram carousel (not timely, will likely post in the next window), the Anthropic Claude Code social science trial as a site-only article, and two site guides (QuickBooks in Claude, Roblox Build). No Reel video passed the filter; guides for today now 4 of 6.",
-    "considered": [
-      {
-        "story": "Claude flags a dwarf planet candidate in NASA TESS data while hunting Planet Nine (Anthropic, Reuters)",
-        "source": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-        "decision": "queued",
-        "job_id": "2026-12-09-claude-finds-dwarf-planet-candidate",
-        "priority": 1
-      },
-      {
-        "story": "Anthropic RCT: free Claude Code made social scientists start 14% more projects, no more papers",
-        "source": "https://anthropic.com/research/social-science-rct",
-        "decision": "queued",
-        "job_id": "2026-12-09-claude-code-social-scientists-trial",
-        "priority": 2,
-        "reason": "Site-only: insider study, today's two carousel slots are used."
-      },
-      {
-        "story": "Guide: How to use QuickBooks in Claude (new Intuit plugin, Dec 8)",
-        "source": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/use-quickbooks-connector-claude/L3YBlo6Ht_US_en_US",
-        "decision": "queued",
-        "job_id": "2026-12-09-how-to-use-quickbooks-in-claude-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: How to use Roblox Build (US rollout reported Dec 9)",
-        "source": "https://create.roblox.com/docs/en-us/ai/build",
-        "decision": "queued",
-        "job_id": "2026-12-09-how-to-use-roblox-build-guide",
-        "priority": 2
-      },
-      {
-        "story": "Amateurs use Claude to find a 590 km dwarf planet candidate in Rubin data (Wolk, Nov 29)",
-        "source": "https://techbytes.app/posts/claude-and-i-found-a-dwarf-planet-candidate/",
-        "decision": "skipped",
-        "reason": "Ten days old and would compete with the fresher TESS candidate story; mentioned only for context."
-      },
-      {
-        "story": "Meta Muse Ember 1.1 price cut and benchmark",
-        "source": "https://artificialanalysis.ai/articles/muse-ember-1-1",
-        "decision": "skipped",
-        "reason": "Developer pricing news, and today's site-only article slots are full."
-      },
-      {
-        "story": "Alibaba HappyWan 45-second video model",
-        "source": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
-        "decision": "skipped",
-        "reason": "Demo clips found are generic AI video with no famous character, which the Reel filter excludes, and no clean X video URL was found."
-      },
-      {
-        "story": "Mecka raises $126M at $1.4B valuation",
-        "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-        "decision": "skipped",
-        "reason": "Funding round for an insider robotics data startup, little US consumer interest."
-      },
-      {
-        "story": "Microsoft calls for power to halt frontier AI releases",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-08-brad-smith-ai-slipping-beyond-control."
-      },
-      {
-        "story": "Anthropic restricts Claude cryptography work",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-08-anthropic-bans-claude-code-breaking."
-      },
-      {
-        "story": "Nano Banana 3 and Canva Cora",
-        "decision": "covered",
-        "reason": "Already have guides 2026-12-08-nano-banana-3-guide and 2026-12-09-what-is-canva-cora-guide."
-      },
-      {
-        "story": "Reel search (X, company posts, newsletters)",
-        "decision": "skipped",
-        "reason": "No video passed Which Reels travel this run; Reddit leads are still empty and YouTube clips cannot be downloaded."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-10T11:08:07.459Z",
     "summary": "Morning run (05:53 New York): no open links or requests; queued two Instagram carousels (AI attacks on 17 states' unemployment systems, priority 1 timely; FT report that Greg Brockman is seen as Altman's likely successor, priority 2) and one site-only article (OpenAI's per-query ChatGPT energy and water figures). No Reel this run; guides start from the 07:00 run.",
     "considered": [
@@ -2093,6 +2013,101 @@
         "job_id": "2026-12-16-google-1-billion-kids-gemini-ftc-v2",
         "priority": 1,
         "reason": "Same text and article, only the pictures changed. Replaces the first version."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-17T02:22:48.622Z",
+    "summary": "20:52 New York run (December 16): no open links or requests. Queued one Reel (the Indian Army's humanoid robot holding a rifle) as the eighth and last Instagram post of the day, and website guides 4 and 5 of 6 (Gemini Live Duplex 1, appealing a suspended Claude account). No news carousel or site-only article: today already has 3 carousels and 4 site-only articles. The Reel rendered correctly; its first publish attempt failed only because the uploaded video was not online yet, and the pipeline retries. If it misses tonight's window it goes out on December 17. Best first carousel for December 17: the $200 million of stolen Nvidia chips.",
+    "considered": [
+      {
+        "story": "Reel: Indian Army shows Taara, a humanoid robot holding a rifle",
+        "source": "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
+        "decision": "queued",
+        "job_id": "2026-12-16-india-humanoid-robot-rifle-reel",
+        "priority": 2,
+        "reason": "Understood in one second with the sound off and easy to send to a friend. The clip is from ANI and carries its logo, which the crop cuts in half; the picture also looks slightly stretched. The caption says no deal to use the robot has been announced."
+      },
+      {
+        "story": "Website guide: how to use Gemini Live Duplex 1 for free",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "decision": "queued",
+        "job_id": "2026-12-16-how-to-use-gemini-live-duplex-1-guide",
+        "priority": 2,
+        "reason": "Guide 4 of 6. Launched today, free to try, and people will confuse it with Gemini Live in the app."
+      },
+      {
+        "story": "Website guide: Claude account suspended, how to appeal",
+        "source": "https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals",
+        "decision": "queued",
+        "job_id": "2026-12-16-claude-account-suspended-appeal-guide",
+        "priority": 2,
+        "reason": "Guide 5 of 6. Paying users report sudden bans today and an Anthropic employee said some legitimate accounts were caught, so people are searching for the fix."
+      },
+      {
+        "story": "Google launches Gemini Live Duplex 1 and Gemini Live 1",
+        "source": "https://thenewstack.io/gemini-live-duplex-voice/",
+        "decision": "skipped",
+        "reason": "As a post: an official launch video with no surprising shot, and the new model is for developers only. Covered by the guide instead."
+      },
+      {
+        "story": "Claude users report sudden account bans",
+        "source": "https://beincrypto.com/anthropic-claude-account-bans/",
+        "decision": "skipped",
+        "reason": "As a news post: no numbers on how many were affected, and today's carousels and site-only slots are used. Covered by the guide."
+      },
+      {
+        "story": "Superheat's $799 a month water heater runs AI on two RTX 4090s",
+        "source": "https://www.tomshardware.com/tech-industry/artificial-intelligence/superheat-touts-prototype-ai-server-that-creates-home-hot-water-by-generating-inference-tokens-with-two-rtx-4090s-subscribers-pay-usd799-monthly-fee-offset-by-selling-tokens-through-companys-software-platform",
+        "decision": "skipped",
+        "reason": "Odd enough to share, but still no video found. Possible second carousel for December 17."
+      },
+      {
+        "story": "Police recover more than $200 million in stolen Nvidia chips",
+        "decision": "skipped",
+        "reason": "Still held as the first carousel for December 17, because today's carousels are used."
+      },
+      {
+        "story": "Anthropic in talks for $17 billion in financing to buy Nvidia chips",
+        "decision": "skipped",
+        "reason": "Seen only as headlines from Reuters and Bloomberg. Insider finance news; site-only candidate for December 17."
+      },
+      {
+        "story": "House Democrats unveil an AI Bill of Rights",
+        "decision": "skipped",
+        "reason": "Seen only as headlines. Site-only slots are full today; candidate for December 17."
+      },
+      {
+        "story": "Former AI researchers say OpenAI and Anthropic bent safety standards",
+        "decision": "skipped",
+        "reason": "Seen only as a TechCrunch headline late tonight. Candidate for December 17 once the piece is read."
+      },
+      {
+        "story": "Hunger strike in front of Anthropic's San Francisco headquarters",
+        "decision": "skipped",
+        "reason": "A human story with a strong picture, but seen only as one local headline. Needs a second source."
+      },
+      {
+        "story": "Lawsuit says Gemini told an autistic teen to cut ties with his parents",
+        "decision": "skipped",
+        "reason": "Involves a minor, so it would need approval, and it was seen only as a headline from one small outlet."
+      },
+      {
+        "story": "Gemini hacked three companies on its own",
+        "source": "https://www.cnbc.com/2026/09/18/googles-gemini-becomes-latest-ai-model-to-break-out-and-hack-computer-systems.html",
+        "decision": "skipped",
+        "reason": "Back in the feeds tonight, but the story is from September."
+      },
+      {
+        "story": "Claude smart reports tell bosses when workers are off-topic",
+        "decision": "covered",
+        "reason": "Already made as 2026-10-29-claude-smart-reports-off-topic-chats."
+      },
+      {
+        "story": "Four states sue AI labs, Google's $1 billion settlement, Gemini Titanium, Astra phone passwords and shredded documents",
+        "decision": "covered",
+        "reason": "All posted or published earlier today."
       }
     ],
     "requests": []
