@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-12-10T17:11:07.824Z",
-    "summary": "Midday run: queued one Reel (Galbot robot DJ and dancing humanoids) and one site-only article (OpenAI Astra cuts Mazda CX-5 simulated drag 9.3%); no open links or requests; carousel slots already full.",
-    "considered": [
-      {
-        "story": "Galbot ET1 humanoids dance in sync while a robot DJ plays, Beijing conference",
-        "source": "https://interestingengineering.com/ai-robotics/galbot-humanoids-dance-with-robot-dj",
-        "decision": "queued",
-        "job_id": "2026-12-10-galbot-robot-dj-dance-crew-reel",
-        "priority": 2
-      },
-      {
-        "story": "OpenAI and Mazda: Astra agents cut 2017 CX-5 simulated drag by 9.3%, crash can absorbs nearly twice the energy",
-        "source": "https://news.sulat.com/2026/12/10/openai-mazda-astra/",
-        "decision": "queued",
-        "job_id": "2026-12-10-openai-astra-mazda-cx5-drag",
-        "priority": 2,
-        "reason": "Site-only: engineering story mostly for insiders; both carousel slots for today are already posted."
-      },
-      {
-        "story": "Google takes Gemini agent global, adds Claude and OpenAI models, launches minis",
-        "decision": "covered",
-        "reason": "Already a site-only article as 2026-12-09-google-gemini-agent-claude-openai-models."
-      },
-      {
-        "story": "Website guide (Gemini minis or Claude Explore how-to)",
-        "decision": "skipped",
-        "reason": "Could not open the official Workspace and Claude help pages this run (fetch permission timeouts), so no guide written without vendor docs; later runs should queue two guides today."
-      },
-      {
-        "story": "Claude Explore, an artifacts directory for Team and Enterprise",
-        "source": "https://claude.com/resources/articles/explore-artifacts",
-        "decision": "skipped",
-        "reason": "Could not read the official page this run; good guide candidate for a later run."
-      },
-      {
-        "story": "Exa raises $500M at a $7B valuation",
-        "source": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-        "decision": "skipped",
-        "reason": "Funding news for insiders; one site-only article this run was enough."
-      },
-      {
-        "story": "Astrocade raises $60M for AI-made games",
-        "decision": "skipped",
-        "reason": "Small funding round, little US consumer interest."
-      },
-      {
-        "story": "Hyperhands F1 robotic hand at GITEX",
-        "decision": "skipped",
-        "reason": "No usable video found on X or the company site."
-      },
-      {
-        "story": "Nscale pauses $45B Anthropic data center site",
-        "decision": "skipped",
-        "reason": "Only Bloomberg (paywalled) and aggregators; still no second readable source."
-      },
-      {
-        "story": "Reel search beyond Galbot (X, news)",
-        "decision": "skipped",
-        "reason": "No other clip found that passes 'Which Reels travel'; Reddit leads are still empty."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-10T20:08:11.699Z",
     "summary": "15:00 New York run: no open links or requests. Queued website guides 1 and 2 of 6 for December 10 (Claude Explore, Gemini minis), two because the day had none yet and it is about 15:00, plus one site-only article on ChatGPT's new violence safeguards. No carousel (both of today's slots are used) and no Reel (no clip found that passes the filter).",
     "considered": [
@@ -2165,6 +2101,100 @@
         "job_id": "2026-12-17-robot-hand-fur-elise-persim-reel-v2",
         "priority": 2,
         "reason": "Same clip with an accurate hook and caption. Replaces the first version."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-17T17:20:16.397Z",
+    "summary": "11:52 New York run (December 17): no open links or requests. Queued the second carousel of the day (Musk cleared to give kids SpaceX shares, possibly on Tuesday), two Reels (a humanoid robot playing pool, Physical Intelligence's robot cooking a dish), one site-only article (former OpenAI and Anthropic researchers' sworn statements) and website guide 1 of 6 (Muse Video 2). X posts could not be opened from here, so both Reels rest on how the posts, papers and news sites describe the videos.",
+    "considered": [
+      {
+        "story": "Musk gets a Goldman Sachs waiver to give SpaceX shares to kids with Trump Accounts",
+        "source": "https://www.aol.com/articles/spacex-says-musk-gift-shares-094259000.html",
+        "decision": "queued",
+        "job_id": "2026-12-17-musk-spacex-shares-kids-tuesday",
+        "priority": 1,
+        "reason": "Money story for every family, now confirmed by Reuters and others. Follow-up to our October 19 post on the pledge. Tuesday is Musk's expectation, not a confirmed date, and the slides say so."
+      },
+      {
+        "story": "Reel: Unitree G1 humanoid plays pool (OnCue)",
+        "source": "https://x.com/heatherknight/status/2132631196836504007",
+        "decision": "queued",
+        "job_id": "2026-12-17-robot-plays-pool-oncue-reel",
+        "priority": 1,
+        "reason": "Clear with the sound off, and it beat human novices 18 to 11. Numbers come from the paper."
+      },
+      {
+        "story": "Reel: Physical Intelligence's robot cooks a dish with its new model",
+        "source": "https://x.com/physical_int/status/2133217799464165405",
+        "decision": "queued",
+        "job_id": "2026-12-17-physical-intelligence-robot-cooks-reel",
+        "priority": 2,
+        "reason": "A home robot doing real chores. The caption says these are the company's own demos."
+      },
+      {
+        "story": "Former researchers allege under oath that OpenAI and Anthropic bent safety standards",
+        "source": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+        "decision": "queued",
+        "job_id": "2026-12-17-former-researchers-sworn-safety-claims",
+        "priority": 2,
+        "reason": "Site-only: both Instagram carousels are used, and all coverage found goes back to TechCrunch's report. Worded as allegations, with the companies' replies."
+      },
+      {
+        "story": "Website guide: how to use Muse Video 2",
+        "source": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        "decision": "queued",
+        "job_id": "2026-12-17-how-to-use-muse-video-2-guide",
+        "priority": 2,
+        "reason": "Guide 1 of 6. Launched yesterday and people will search for it."
+      },
+      {
+        "story": "OpenAI's first device slips to March or April 2027",
+        "source": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
+        "decision": "covered",
+        "reason": "We covered the slip into 2027 on December 12. The new details come from one report by The Information."
+      },
+      {
+        "story": "Jeff Dean, Andrew Ng and others ask Congress to reject the TRACE Act",
+        "source": "https://officechai.com/ai/jeff-dean-andrew-ng-clem-delangue-sign-open-letter-asking-congress-to-reject-trace-act-which-would-require-id-checks-to-download-some-open-ai-models/",
+        "decision": "covered",
+        "reason": "The bill was covered on December 13. The letter is a follow-up for insiders."
+      },
+      {
+        "story": "Newsweek files a class action against OpenAI",
+        "decision": "skipped",
+        "reason": "Seen only as headlines, and one more publisher lawsuit has little pull. Site-only candidate for later today."
+      },
+      {
+        "story": "FTC opens a probe into AI safety at OpenAI and Anthropic",
+        "source": "https://www.tbsnews.net/world/ftc-opens-probe-ai-giants-including-anthropic-and-openai-1559131",
+        "decision": "skipped",
+        "reason": "Back in the feeds today, but the other results date the news to October."
+      },
+      {
+        "story": "Wired: Nigerian creators post fake celebrity AI gossip",
+        "source": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+        "decision": "skipped",
+        "reason": "The article could not be opened. Good angle for tomorrow if a readable copy is found."
+      },
+      {
+        "story": "Reel: IShowSpeed kicks a robot that keeps getting up",
+        "source": "https://x.com/alexmacgregor__/status/2130980110312325333",
+        "decision": "skipped",
+        "reason": "We posted an IShowSpeed robot Reel on December 11, and sequels do worse."
+      },
+      {
+        "story": "Reel: humanoid plays piano with Skydive",
+        "source": "https://x.com/juberti/status/2132647769919848808",
+        "decision": "skipped",
+        "reason": "Too close to this morning's robot hands Reel."
+      },
+      {
+        "story": "Reel: IIT Bombay robot dances to a Bollywood hit",
+        "source": "https://newsable.asianetnews.com/india/iit-bombay-robot-grooves-to-tamannaah-bhatia-aaj-ki-raat-viral-video-leaves-internet-stunned-watch-articleshow-fr93tnn",
+        "decision": "skipped",
+        "reason": "Only on Instagram, and the song means little to a US audience."
       }
     ],
     "requests": []
