@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-18-claude-live-translation-reel",
+  "history": [
+    {
+      "status": "render_failed",
+      "at": "2026-12-18T20:13:30.349Z",
+      "by": "system"
+    }
+  ],
+  "status": "render_failed",
+  "error": "Command failed: yt-dlp --no-playlist --no-progress --restrict-filenames -f bv*[height<=1920][vcodec^=avc1]+ba[acodec^=mp4a]/bv*[height<=1920]+ba/b[height<=1920]/b --merge-output-format mp4 -o /home/runner/work/neurafeed-pipeline/neurafeed-pipeline/out/2026-12-18-claude-live-translation-reel/src/source.%(ext)s https://x.com/claudeai/status/2133624242889687348\nERROR: [twitter] 2133624242889687348: No video could be found in this tweet\n",
+  "render_attempts": 1,
+  "gave_up": false,
+  "updated_at": "2026-12-18T20:13:30.349Z"
+}
