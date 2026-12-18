@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-12-11T11:01:22.334Z",
-    "summary": "First run of Dec 11 (05:53 NY): queued the Anthropic risk report update as the Instagram carousel (P1) and Gemini Transcribe 1 as a site-only article; no Reel video passed the filter; no open links or requests; guides start from the 07:00 run.",
-    "considered": [
-      {
-        "story": "Anthropic raises automated AI R&D risk to uncertain, delays next model pretraining to January",
-        "source": "https://www.anthropic.com/news/risk-report-updates",
-        "decision": "queued",
-        "job_id": "2026-12-11-anthropic-ai-rd-risk-uncertain",
-        "priority": 1
-      },
-      {
-        "story": "Google launches Gemini Transcribe 1 and Transcribe Live 1",
-        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-        "decision": "queued",
-        "job_id": "2026-12-11-gemini-transcribe-1",
-        "priority": 2,
-        "reason": "Insider model news, site only."
-      },
-      {
-        "story": "OpenAI and Anthropic back a $240 million San Francisco housing fund",
-        "decision": "skipped",
-        "reason": "Money story but only seen in RSS headlines this run; left for a later run to confirm with two sources."
-      },
-      {
-        "story": "19-year-old dies after allegedly following ChatGPT advice on mixing drugs",
-        "decision": "skipped",
-        "reason": "Death of a private person, needs careful sourcing; not confirmed with two outlets this run, left for a later run."
-      },
-      {
-        "story": "Dario Amodei on CBS: AI is unpredictable, tech leaders misunderstand risks",
-        "decision": "skipped",
-        "reason": "Interview quotes overlap with the risk report carousel and yesterday's TIME Person of the Year post."
-      },
-      {
-        "story": "Nvidia stock gives back its Huang bump",
-        "source": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-        "decision": "skipped",
-        "reason": "Stock move only, little new for the audience."
-      },
-      {
-        "story": "OpenAI hires Uber executive Georgie Jeffreys as CMO",
-        "decision": "skipped",
-        "reason": "Executive hire that mostly insiders follow."
-      },
-      {
-        "story": "Two House bills target open-weight AI with KYC checks",
-        "decision": "skipped",
-        "reason": "Source was a single X post; not confirmed by news coverage yet."
-      },
-      {
-        "story": "Claude likes to silently change your contracts (The Register)",
-        "source": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-        "decision": "skipped",
-        "reason": "Published Dec 7, a candidate everyone story for a later run if a second source exists."
-      },
-      {
-        "story": "Reel video search (robots, smart glasses, viral AI clips)",
-        "decision": "skipped",
-        "reason": "No fresh clip on X or a company site that passes the Which Reels travel filter was found this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-11T17:09:30.802Z",
     "summary": "Midday run (11:53 NY): no open links or requests. Queued the 14-year Google engineer who quit over AI weapons (Instagram carousel, second of the day), the IShowSpeed robot that copied his backflip (Reel), the OpenAI and Anthropic $240M housing fund (site-only) and website guide 1 of 6 for December 11 (Gemini connected apps).",
     "considered": [
@@ -2282,6 +2218,79 @@
         "story": "Reels",
         "decision": "skipped",
         "reason": "Four Reels already today and the last posting window closes at 22:00; no new clip found worth a fifth."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-18T11:06:56.046Z",
+    "summary": "05:52 New York run (December 18): no open links or requests. Queued one Instagram carousel (Daniela Amodei is now America's richest self-made woman) and one site-only article (Thinking Machines opens a preview of Inkling Interaction). No Reel found that passes the filter; guides start from the 07:00 run.",
+    "considered": [
+      {
+        "story": "Daniela Amodei becomes the richest self-made woman in the US",
+        "source": "https://qz.com/anthropic-daniela-amodei-richest-self-made-woman-121726",
+        "decision": "queued",
+        "job_id": "2026-12-18-daniela-amodei-richest-self-made-woman",
+        "priority": 2,
+        "reason": "Money plus a person, the kind that travels; skipped yesterday only because the carousels were full. Bloomberg even puts her just above her brother Dario. CNBC's page could not be opened, so the post uses Quartz, Business Today and Billionaires.Africa."
+      },
+      {
+        "story": "Thinking Machines opens a limited US preview of Inkling Interaction",
+        "source": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+        "decision": "queued",
+        "job_id": "2026-12-18-thinking-machines-inkling-interaction-preview",
+        "priority": 2,
+        "reason": "Site-only: model news that mostly insiders follow. The company's own page could not be opened here."
+      },
+      {
+        "story": "Claude Quick Write voice dictation in desktop apps",
+        "source": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+        "decision": "skipped",
+        "reason": "Product feature for normal users; better as a website guide in the 07:00 or later run."
+      },
+      {
+        "story": "Mercor admits customers paused projects after a security incident",
+        "source": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+        "decision": "skipped",
+        "reason": "Not read in full yet; a site-only candidate for a later run."
+      },
+      {
+        "story": "Airlines use AI to raise ticket revenue (Reuters)",
+        "decision": "skipped",
+        "reason": "Seen only as a headline; a possible everyone story about money for a later run once read with a second source."
+      },
+      {
+        "story": "GPT-6.3 Astra used to attack the math behind Bitcoin",
+        "source": "https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/",
+        "decision": "skipped",
+        "reason": "Only a digest and a paywalled FT link; needs a second readable source."
+      },
+      {
+        "story": "Reel: IIT Bombay robot dances to a Bollywood song",
+        "source": "https://inshorts.com/en/news/iit-robot-copies-tamannaah-s-viral-dance-moves--video-surfaces-1797488059449",
+        "decision": "skipped",
+        "reason": "Viral in India, little pull for a US audience, and no clean X clip found."
+      },
+      {
+        "story": "Reel: MOA behind-the-ear whisper wearable",
+        "source": "https://x.com/falcosc/status/2133615542691066275",
+        "decision": "skipped",
+        "reason": "The X post could not be opened here to check the video."
+      },
+      {
+        "story": "Google $1 billion FTC settlement over Gemini for children",
+        "decision": "covered",
+        "reason": "Posted on December 16."
+      },
+      {
+        "story": "Claude Conjectures $100 million biology grants",
+        "decision": "covered",
+        "reason": "Site article queued on December 17."
+      },
+      {
+        "story": "Mistral 5 Flash and Nano",
+        "decision": "covered",
+        "reason": "Website guide queued on December 17."
       }
     ],
     "requests": []
