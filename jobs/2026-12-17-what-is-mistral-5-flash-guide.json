@@ -1,0 +1,218 @@
+{
+  "id": "2026-12-17-what-is-mistral-5-flash-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-18T02:25:00Z",
+  "story_time": "2026-12-17T15:30:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "name": "Trending Topics",
+      "url": "https://www.trendingtopics.eu/mistral-5-nvidia-china-open-weight-models/"
+    },
+    {
+      "name": "i10x",
+      "url": "https://i10x.ai/news/mistral-5-flash-nano-price-license-benchmarks-open-weights"
+    }
+  ],
+  "caption": "Mistral released two open-weight models, Mistral 5 Flash and Mistral 5 Nano, built from scratch with Nvidia.\nFlash costs $0.21 per million input tokens, and Nano runs on a single H100.\n\nWould you run an open model instead of paying for ChatGPT or Claude?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: TechCrunch · Photo: Mistral AI",
+  "threads_text": "Mistral just shipped two open-weight models, Flash and Nano, and Flash costs $0.21 per million input tokens. Would you switch from a closed model to save that much?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "What is *Mistral 5 Flash*, and how to try it",
+      "image": {
+        "url": "https://www.trendingtopics.eu/wp-content/uploads/2026/10/mistral-large-4-open-weights-summit-780x439.webp",
+        "credit": "Mistral AI",
+        "fallback_urls": [
+          "https://mesinfos.fr/content/articles/137/A216137/initial-arthur-mensch-mistral-ai-portrait.jpg?v=1739201615"
+        ]
+      },
+      "pos": "center 30%"
+    },
+    {
+      "kind": "card",
+      "heading": "1. Two sizes, *one family*",
+      "paras": [
+        "Flash has 422 billion parameters, 24 billion active per request. Nano has 95 billion, 6.7 billion active.",
+        "Both read text and images and take up to 1 million tokens."
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/image-22.png",
+        "credit": "Mistral via TechCrunch",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Cheap, but *check the license*",
+      "paras": [
+        "Flash costs $0.21 per million input tokens and $0.60 per million output tokens. Nano costs half.",
+        "Companies with more than $1 billion in revenue need a separate deal."
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-12.35.50-PM.png",
+        "credit": "Mistral via TechCrunch",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to learn which new AI models are worth your time and money."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "What is Mistral 5 Flash: specs, price, license and how to try it",
+    "dek": "Mistral's new open-weight models come in two sizes. Here is what each one costs, what hardware it needs and where it falls short.",
+    "summary": "Mistral 5 Flash and Mistral 5 Nano are open-weight preview models Mistral released on December 17, 2026, trained from scratch with Nvidia. Flash costs $0.21 per million input tokens on Mistral's platform, and Nano costs half as much.",
+    "seo_title": "What is Mistral 5 Flash: specs, price, license and how to try",
+    "seo_description": "Mistral 5 Flash and Nano explained: parameters, 1M token context, API prices, the license limit for big companies, the hardware to self-host and benchmarks.",
+    "answer_summary": "Mistral 5 Flash is an open-weight mixture-of-experts model with 422 billion parameters, 24 billion active per request, and a 1 million token context. It costs $0.21 per million input tokens and $0.60 per million output tokens on Mistral's platform.",
+    "tags": [
+      "Mistral",
+      "Mistral 5 Flash",
+      "Mistral 5 Nano",
+      "Open-weight models",
+      "Nvidia"
+    ],
+    "hero_alt": "Mistral CEO Arthur Mensch speaking on a stage.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Mistral 5 Flash is the larger of two open-weight models Mistral released as previews on December 17, 2026. The smaller one is Mistral 5 Nano. They are the first models Mistral pretrained from scratch together with Nvidia, and both weights are on Hugging Face.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Short version: Flash is a cheap, large model for long documents, agents and security work. Nano is a smaller model you can run on a single data center GPU. None of the launch reports says whether either model is in Mistral's Le Chat app yet, so for now you reach them as a developer, through the API or the downloaded weights.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Mistral 5 Flash and Nano specs"
+      },
+      {
+        "kind": "fact",
+        "text": "Both models use a mixture-of-experts design, which means only part of the model works on each request. Flash has about 422 billion parameters in total and about 24 billion active per request. Nano has about 95 billion in total and 6.7 billion active.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Both accept text and images and return text. Both take up to 1 million tokens of input, and i10x reports a maximum output of 256,000 tokens. Trending Topics says they support about 50 languages. Flash was trained on 30 trillion tokens.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Reasoning cannot be switched off. You choose an effort level of low, high or max, with high as the default, and the thinking tokens are billed as output, according to i10x.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How much Mistral 5 Flash costs"
+      },
+      {
+        "kind": "fact",
+        "text": "On Mistral's platform, Flash costs $0.21 per million input tokens and $0.60 per million output tokens. Nano costs half: about $0.105 for input and $0.30 for output. i10x also reports a 50 percent launch discount on OpenRouter, where Mistral is the only provider.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to try it"
+      },
+      {
+        "kind": "step",
+        "title": "1. Pick the size",
+        "text": "Choose Nano for high-volume, simpler jobs like sorting or reading documents. Choose Flash for harder work: TechCrunch reports Mistral pitches it for finance, agentic engineering and cyber defense."
+      },
+      {
+        "kind": "fact",
+        "text": "The Hugging Face repositories are named mistralai/NemoChonk-Flash-422B-A24B-Preview and mistralai/NemoChonk-Nano-95B-A7B-Preview. NemoChonk is the internal name, a nod to Nvidia's Nemotron family.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "step",
+        "title": "2. Test it through the API first",
+        "text": "The quickest way to try it is Mistral's own API, or OpenRouter if you already use it. Start with a task you already run on another model, so you can compare answers and cost side by side."
+      },
+      {
+        "kind": "step",
+        "title": "3. Self-host only if you have the hardware",
+        "text": "Nano runs on one Nvidia H100 or H200 in FP8. Flash needs eight H100s, four H200s, or two B200 or B300 cards. Mistral's reference setup is its own fork of vLLM, which it says is not tuned for top speed."
+      },
+      {
+        "kind": "step",
+        "title": "4. Read the license before you ship",
+        "text": "The license is a modified MIT license. Organizations with more than $1 billion in revenue over 12 months need a separate commercial license, including for self-hosting. Internal tests and use through Mistral's own products are exempt."
+      },
+      {
+        "kind": "tip",
+        "text": "Set the effort level on purpose. Max effort gives Flash its best scores, but every thinking token is billed, so low effort may be the cheaper choice for routine jobs."
+      },
+      {
+        "kind": "heading",
+        "text": "How good is it"
+      },
+      {
+        "kind": "fact",
+        "text": "All benchmark numbers so far are Mistral's own. On the Artificial Analysis Intelligence Index, Flash scores 40.4 against 40.6 for DeepSeek V4.1 Flash, 38.0 for Amazon Ergo and 31.3 for GLM-5.3. Nano scores 35.7, against 28.2 for Qwen3.8 Flash Next.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Coding is the weak spot. On the Coding Agent Index, Flash scores 43.1 against 49 for DeepSeek, and on Terminal-Bench 4.1 it scores 44.4 against 53.0. It does better on avoiding made-up answers, with 54.9 on AA-Omniscience against 35.8 for DeepSeek, according to i10x.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "TechCrunch reports that Mistral's Pierre Stock called Nano roughly on par with Anthropic's Claude Haiku 5.5, and said Flash is not yet as capable as Moonshot's Kimi K3.1 while being about seven times smaller. Stock also said Mistral's models refuse malicious requests more often than open-source rivals in internal tests.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "What it is bad at: it is a preview, external safety testing is still pending according to the model cards, and the scores have not been checked independently. If you mainly need a coding agent, DeepSeek still leads on Mistral's own charts. If you need cheap long-context reading with images, Flash is worth a test."
+      },
+      {
+        "kind": "tip",
+        "text": "Wait for independent results before you move production work. Run your own small test set first, with the same prompts you use today."
+      }
+    ]
+  }
+}

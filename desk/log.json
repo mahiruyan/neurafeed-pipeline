@@ -1,82 +1,5 @@
 [
   {
-    "run_at": "2026-12-11T02:04:32.702Z",
-    "summary": "Evening run (20:53 New York): no open links or requests. Queued TIME naming Dario Amodei its 2026 Person of the Year (priority 1 carousel, not covered yet) and website guides 3 and 4 of 6 for December 10 (Claude Duet, Skills in Chrome). No Reel found that passes the filter.",
-    "considered": [
-      {
-        "story": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year (ABC News, TheWrap, Yahoo News)",
-        "source": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
-        "decision": "queued",
-        "job_id": "2026-12-10-time-person-of-year-dario-amodei",
-        "priority": 1,
-        "reason": "Priority 1 person story about Anthropic that everyone in AI is discussing. It is a third carousel for December 10, over the 2 a day mix, but priority 1 must be queued; set timely false because the 12 hour window from the morning announcement has passed, so it may post in the next window."
-      },
-      {
-        "story": "Claude Duet leaves research preview, no waitlist on Pro, Max, Ultra and Team plans in 150+ countries",
-        "source": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
-        "decision": "queued",
-        "job_id": "2026-12-10-how-to-use-claude-duet-guide",
-        "priority": 2,
-        "reason": "Written as a website guide from the Claude Help Center, TestingCatalog and XDA; Duet itself was already posted on Instagram on 2026-10-21."
-      },
-      {
-        "story": "Skills in Gemini in Chrome: reference files, imports and automatic use",
-        "source": "https://support.google.com/chrome/answer/16988996",
-        "decision": "queued",
-        "job_id": "2026-12-10-how-to-use-skills-gemini-in-chrome-guide",
-        "priority": 2,
-        "reason": "Website guide from Chrome Help, the Google blog and Chrome Story; no Chrome skills guide existed."
-      },
-      {
-        "story": "Guide plan line: How to use ChatGPT Atlas",
-        "source": "https://openai.com/index/introducing-chatgpt-atlas/",
-        "decision": "skipped",
-        "reason": "OpenAI's page now says ChatGPT Atlas has been deprecated, so the Atlas lines in guides/plan.md should not be written."
-      },
-      {
-        "story": "Gemini Transcribe 1 and Transcribe Live 1 speech models",
-        "decision": "skipped",
-        "reason": "Searches only returned older Gemini 3.5 Transcribe pages; could not read the new announcement for a 'what is' guide."
-      },
-      {
-        "story": "Jensen Huang tells the Intelligence Committee he showed 'poor judgment about security'; Nvidia to keep ownership of systems it supplies",
-        "decision": "skipped",
-        "reason": "Only Techmeme and digest lines read this run; the Huang hearings have already had many posts this month and today's carousels are full."
-      },
-      {
-        "story": "Publishers seek to hold Dario Amodei personally liable over LibGen torrenting (TNW, 404 Media)",
-        "decision": "skipped",
-        "reason": "Could not open the sources this run; a candidate for a later run, worded as allegations."
-      },
-      {
-        "story": "DeepSeek targets about $250 billion valuation for a Shanghai listing (Reuters via TNW)",
-        "decision": "skipped",
-        "reason": "Not read in full this run; money story worth checking tomorrow."
-      },
-      {
-        "story": "Google engineer of 14 years resigns over the pace of AI development (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Not read this run; carousel slots for the day are already over the limit."
-      },
-      {
-        "story": "Meta adds a $4.99 a month paid plan to Edits",
-        "decision": "skipped",
-        "reason": "Small product change with limited reach."
-      },
-      {
-        "story": "Reel search (X, news, viral robot clips)",
-        "decision": "skipped",
-        "reason": "Only older clips found; nothing dated today that passes 'Which Reels travel'. Reddit leads are still empty and leads were last scanned at 04:33 UTC."
-      },
-      {
-        "story": "Nscale pauses $45B Anthropic data center site",
-        "decision": "skipped",
-        "reason": "Still no second readable source beyond Bloomberg and aggregators."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-11T11:01:22.334Z",
     "summary": "First run of Dec 11 (05:53 NY): queued the Anthropic risk report update as the Instagram carousel (P1) and Gemini Transcribe 1 as a site-only article; no Reel video passed the filter; no open links or requests; guides start from the 07:00 run.",
     "considered": [
@@ -2288,6 +2211,77 @@
         "job_id": "2026-12-17-anthropic-17-billion-nvidia-chip-loan-v2",
         "priority": 2,
         "reason": "Same site-only article with a clean main photo."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-18T02:09:04.395Z",
+    "summary": "20:52 New York run (December 17): no open links or requests. Instagram is full for today (3 carousels and 4 Reels already), so the Claude Conjectures launch went to the site as a priority 1 article, plus guides 4 and 5 of 6 (Mistral 5 Flash, the new Gemini Live).",
+    "considered": [
+      {
+        "story": "Anthropic launches Claude Conjectures: 270 AI biology leads and up to $100 million in grants",
+        "source": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+        "decision": "queued",
+        "job_id": "2026-12-17-anthropic-claude-conjectures-100m-biology",
+        "priority": 1,
+        "reason": "Biggest Anthropic news of the day, but science mostly insiders follow and today's carousels are used up (3 posted), so site-only. Anthropic's own page could not be opened; built from SiliconANGLE, the WIRED report via Periskopi and StockAnalysis."
+      },
+      {
+        "story": "Mistral releases open-weight Mistral 5 Flash and Nano",
+        "source": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+        "decision": "queued",
+        "job_id": "2026-12-17-what-is-mistral-5-flash-guide",
+        "priority": 2,
+        "reason": "Top story on Hacker News but insider news; written as website guide 4 of 6 (specs, price, license, how to try) instead of a second news article."
+      },
+      {
+        "story": "Website guide: the new Gemini Live (tasks after you hang up)",
+        "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+        "decision": "queued",
+        "job_id": "2026-12-17-how-to-use-new-gemini-live-tasks-guide",
+        "priority": 2,
+        "reason": "Guide 5 of 6. The December 14 upgrade had no guide yet, and people will search how to use it. guides/plan.md is used up."
+      },
+      {
+        "story": "Daniela Amodei becomes America's richest self-made woman (New York Post)",
+        "decision": "skipped",
+        "reason": "Exactly the money and person kind that travels, but today's carousels are used up and it was seen only as a headline. Strong candidate for tomorrow's first carousel once a second source is read."
+      },
+      {
+        "story": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says (TechCrunch)",
+        "decision": "skipped",
+        "reason": "Lawsuit naming a private person's suicide risk, so sensitive, and carousels are full today. Could be made tomorrow as a sensitive job for Mahir if a second source appears."
+      },
+      {
+        "story": "Newsweek files a class action against OpenAI over scraping",
+        "decision": "skipped",
+        "reason": "Third run in a row it shows up only as headlines; one more publisher lawsuit with little pull."
+      },
+      {
+        "story": "OpenAI hints at GPT Image 3 / reposts 'not a screenshot'",
+        "decision": "skipped",
+        "reason": "A teaser with no launch; wait for the real release."
+      },
+      {
+        "story": "OpenAI smart speaker reportedly delayed",
+        "decision": "covered",
+        "reason": "The device slip into 2027 was covered on December 12."
+      },
+      {
+        "story": "Google lets schools opt out of Gemini after FTC settlement",
+        "decision": "covered",
+        "reason": "Follow-up to the $1 billion FTC post of December 16."
+      },
+      {
+        "story": "Google suspended a company's whole GCP project over a suspected Gemini terms violation (Hacker News)",
+        "decision": "skipped",
+        "reason": "One company's blog post, no independent source."
+      },
+      {
+        "story": "Reels",
+        "decision": "skipped",
+        "reason": "Four Reels already today and the last posting window closes at 22:00; no new clip found worth a fifth."
       }
     ],
     "requests": []
