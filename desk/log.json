@@ -2342,5 +2342,70 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-19T20:08:03.958Z",
+    "summary": "14:52 run: no open links or requests; today's 2 Instagram carousels are already posted, so queued a site-only article on Pew's survey showing Americans turned on AI in 2026 and website guide 2 of 6 (stop Gemini from reading your screen on Android). No Reel video found that passes the filter and can be downloaded.",
+    "considered": [
+      {
+        "story": "Pew: 72% of Americans say AI is moving too fast; adults under 30 lead the backlash (Fortune, TechRadar coverage)",
+        "source": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+        "decision": "queued",
+        "job_id": "2026-12-19-pew-americans-turn-on-ai",
+        "priority": 2,
+        "reason": "An everyone story with strong numbers, read in the Pew report, TechRadar and Gallup; today's 2 Instagram carousels are already posted, so it runs as a site-only article."
+      },
+      {
+        "story": "Guide: how to stop Gemini from reading your screen on Android",
+        "source": "https://support.google.com/gemini/answer/15850607?hl=en",
+        "decision": "queued",
+        "job_id": "2026-12-19-how-to-stop-gemini-reading-your-screen-guide",
+        "priority": 2,
+        "reason": "Website guide 2 of 6 for today, prompted by Android Police's piece on Gemini reading private screens; every step is from Google's Gemini help pages, with Proton and Bitdefender as outside sources. Could not view the photos from here, so the hero alt text is kept generic."
+      },
+      {
+        "story": "Chinese badminton player Wang Xiaoyu rallies with an AI-powered robot (CGTN)",
+        "source": "https://news.cgtn.com/news/2026-12-19/Viral-badminton-rally-Chinese-shuttler-trains-with-AI-powered-robot--1T0CzQrOR4k/p.html",
+        "decision": "skipped",
+        "reason": "Would make a good Reel, but only one source (Chinese state media) with no robot name or maker, and no X post with the clip to download."
+      },
+      {
+        "story": "OpenAI's AI agents take on more research decisions while humans lose track (The Decoder, Digital Trends)",
+        "decision": "skipped",
+        "reason": "Could not open the new reports from here; OpenAI's own research acceleration post is from September and does not say humans lost track, so writing it would mean guessing. Candidate for the next run."
+      },
+      {
+        "story": "Business Insider: tech backlash over Anthropic's new Claude safeguards",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research, posted this morning."
+      },
+      {
+        "story": "Neel Nanda resigns as head of Google's interpretability team",
+        "source": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "decision": "skipped",
+        "reason": "Insider news; still no readable second source."
+      },
+      {
+        "story": "FAA push for AI in air traffic control, whistleblower warning (HuffPost, Gizmodo)",
+        "decision": "skipped",
+        "reason": "Still rests on the single NYT report; no carousel slot left today and no time to read two sources this run."
+      },
+      {
+        "story": "Anthropic's AI agents asked for permission 61,435 times in one day (Jerusalem Post)",
+        "decision": "skipped",
+        "reason": "Could not open the report from the feed link; not checked."
+      },
+      {
+        "story": "Meet the new Gemini agent / biggest upgrade to Gemini Live (Google blog)",
+        "decision": "covered",
+        "reason": "Already covered by 2026-12-15-google-gemini-agent-free-reel and the Gemini Live guides of December 16 and 17."
+      },
+      {
+        "story": "Gemini Helium launch",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-18-google-gemini-helium-replaces-hydrogen."
+      }
+    ],
+    "requests": []
   }
 ]

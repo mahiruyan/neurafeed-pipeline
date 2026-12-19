@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-19-how-to-stop-gemini-reading-your-screen-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-19T20:20:00Z",
+  "story_time": "2026-12-19T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Gemini Apps Help: screen actions", "url": "https://support.google.com/gemini/answer/15850607?hl=en" },
+    { "name": "Gemini Apps Help: lock screen", "url": "https://support.google.com/gemini/answer/14576209?hl=en" },
+    { "name": "Gemini Apps Help: manage the Gemini app", "url": "https://support.google.com/gemini/answer/16938321?hl=en-JS" },
+    { "name": "Gemini Apps Help: device assistance", "url": "https://support.google.com/gemini/answer/15235441?hl=en" },
+    { "name": "Proton", "url": "https://proton.me/uk/blog/turn-off-gemini-on-android" },
+    { "name": "Bitdefender", "url": "https://bitdefender.com/en-us/blog/hotforsecurity/googles-gemini-strangers-messages-locked-android-phone" }
+  ],
+  "caption": "Gemini on Android can read what is on your screen, answer on a locked phone and reply to your notifications.\nAll of it can be switched off in a few taps, and Google's own help pages show where.\n\nWhich of these did you know was on?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google Gemini Apps Help · Photo: Proton",
+  "threads_text": "Gemini on Android can look at your screen, send texts from a locked phone and read your notifications. Every one of those has an off switch, most of them two taps deep in Gemini's settings. Do you leave your phone's AI assistant on or turn it off?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to stop *Gemini from reading your screen* on Android",
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2025/02/Gemini-Utilities.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": ["https://pmecdn.protonweb.com/image-transformation/?s=c&image=images/f_auto,q_auto/v1752219569/wp-pme/disable_gemini_ai_blog_post/disable_gemini_ai_blog_post.png?_i=AA"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Turn off *Screen context*",
+      "paras": [
+        "In the Gemini app tap your profile picture, then Settings, then Screen context.",
+        "Turn off Use text from screen and Use screenshot."
+      ],
+      "image": {
+        "url": "https://pmecdn.protonweb.com/image-transformation/?s=c&image=images/f_auto,q_auto/v1752219569/wp-pme/disable_gemini_ai_blog_post/disable_gemini_ai_blog_post.png?_i=AA",
+        "credit": "Proton",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Lock it out of a *locked phone*",
+      "paras": [
+        "Settings, then Gemini on lock screen. Turn off Use Gemini without unlocking.",
+        "Or just turn off Make calls and send messages without unlocking."
+      ],
+      "image": {
+        "url": "https://blogapp.bitdefender.com/hotforsecurity/content/images/2026/07/bypass-android.jpeg",
+        "credit": "Bitdefender",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the AI settings worth checking on your own phone."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to stop Gemini from reading your screen on Android: 6 settings to change",
+    "dek": "Gemini can look at your screen, answer on a locked phone, read your notifications and listen for \"Hey Google.\" Here is where each switch is, according to Google's own help pages.",
+    "summary": "Gemini on Android can use text and screenshots from your screen, work on a locked phone and control parts of your device. Each of these has its own setting, and most sit under your profile picture in the Gemini app.",
+    "seo_title": "How to stop Gemini from reading your screen on Android",
+    "seo_description": "Stop Gemini from reading your Android screen: turn off Screen context, lock screen access, Hey Google, notification access and the power button shortcut.",
+    "answer_summary": "Open the Gemini app, tap your profile picture or initial, then Settings, then Screen context, and turn off \"Use text from screen\" and \"Use screenshot.\" For a locked phone, go to Settings, then Gemini on lock screen, and turn off \"Use Gemini without unlocking.\"",
+    "tags": ["Gemini", "Android", "Privacy", "Google", "Screen context"],
+    "hero_alt": "Gemini on an Android phone screen.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Gemini on Android can do more than answer questions. It can read text and take screenshots of what is on your screen, answer and send messages while your phone is locked, read your notifications and open apps. Google documents an off switch for each of these. The short version: open the Gemini app, tap your profile picture or initial, tap Settings, and work through Screen context and Gemini on lock screen first.", "sources": [0, 1, 3] },
+      { "kind": "fact", "text": "None of this is hidden, but the settings are spread across the Gemini app and your phone's own Settings app, and menu names can differ between phone brands. Below are six changes, in order of how much they limit what Gemini sees.", "sources": [2] },
+      { "kind": "heading", "text": "1. Turn off Screen context" },
+      { "kind": "fact", "text": "When you open Gemini on top of an app, a video or a file, it can offer suggestion chips that upload what is on your screen. Most chips send the content as soon as you tap them. Only \"Ask about...\" waits for you to type a question first.", "sources": [0] },
+      { "kind": "step", "title": "Open Screen context", "text": "Open the Gemini app on your Android phone or tablet. Tap your profile picture or initial, then Settings, then Screen context." },
+      { "kind": "step", "title": "Switch off both options", "text": "Turn off \"Use text from screen\" and \"Use screenshot.\" Google says that when Intelligent Screen Context is on, Gemini can decide by itself when to check your screen, for example when you ask about an image you are looking at." },
+      { "kind": "tip", "text": "If you still want screen help sometimes but do not want content sent the moment you tap, press and hold a suggestion chip and tap \"Turn off auto-submit.\" Gemini then waits until you send it." },
+      { "kind": "heading", "text": "2. Stop Gemini from working on a locked phone" },
+      { "kind": "fact", "text": "On a locked phone, Gemini can answer general questions, read and reply to notifications, set alarms, control smart home devices and, if you opted in, make calls and send texts without an unlock. Google says personal content such as your calendar may still require an unlock.", "sources": [1] },
+      { "kind": "fact", "text": "This setting matters for security, not only privacy. In July 2026 Bitdefender reported a flaw on Android 16 that let someone holding a locked phone use Gemini to send SMS and WhatsApp messages without the PIN. Google said a fix was rolling out, and Bitdefender advised changing the lock screen settings below.", "sources": [5] },
+      { "kind": "step", "title": "Open Gemini on lock screen", "text": "In the Gemini app, tap Menu, then your profile picture or initial, then Settings, then Gemini on lock screen." },
+      { "kind": "step", "title": "Pick how far to go", "text": "Turn off \"Use Gemini without unlocking\" to block it completely on the lock screen. If you only want to stop calls and texts, turn off \"Make calls and send messages without unlocking\" instead." },
+      { "kind": "heading", "text": "3. Turn off \"Hey Google\"" },
+      { "kind": "step", "title": "Stop hands-free listening", "text": "In the Gemini app, tap Menu, then your profile picture or initial, then Settings, then Talk to Gemini hands-free. Turn off \"Hey Google.\" Gemini will then open only when you start it yourself." },
+      { "kind": "heading", "text": "4. Change the power button shortcut" },
+      { "kind": "step", "title": "Free up the power button", "text": "On many phones, pressing and holding the power button opens Gemini. Go to your phone's Settings, then System, then Gestures, then Press and hold power button, and choose another action. Google notes these menu names vary by device." },
+      { "kind": "heading", "text": "5. Limit notification and device access" },
+      { "kind": "fact", "text": "Gemini's Device assistance connected app, which Google used to call Utilities, lets it open apps and settings, read and reply to notifications, control media and take screenshots. Google says it cannot change your PIN or password, change app permissions or read saved passwords.", "sources": [3] },
+      { "kind": "step", "title": "Disconnect Device assistance", "text": "You can disconnect Device assistance at any time in Gemini's Connected Apps settings." },
+      { "kind": "step", "title": "Remove notification access", "text": "In your phone's Settings, go to Apps, then Special app access, then Notification read, reply and control, then Google, and turn off Allow notification access." },
+      { "kind": "heading", "text": "6. Change your default assistant or remove the app" },
+      { "kind": "step", "title": "Pick another assistant", "text": "Go to Settings, then Apps, then Default apps, then Digital assistant app, then Default digital assistant app, and choose another app or None." },
+      { "kind": "fact", "text": "You can also delete the Gemini app the same way as any other Android app. Google points out that deleting it does not change your default assistant, so you may need to do the step above as well. Google's help page also says phones and tablets can no longer switch back to Google Assistant.", "sources": [2] },
+      { "kind": "heading", "text": "What these settings do not cover" },
+      { "kind": "fact", "text": "Turning off screen access does not delete chats you already had. Proton notes that with Gemini Apps Activity on, conversations may be reviewed by humans, and that Google can keep data for up to 72 hours even with Activity off. Proton's guide suggests turning Activity off and deleting it from the same profile menu.", "sources": [4] },
+      { "kind": "analysis", "text": "The honest catch is that every switch above removes a feature some people find useful. Asking Gemini about a page or replying to a text by voice while driving both rely on the access these settings remove. A sensible middle ground for most people is to turn off Use screenshot and the lock screen options, and leave the rest until you decide you do not use them." }
+    ]
+  }
+}
