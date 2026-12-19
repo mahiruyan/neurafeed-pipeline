@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-19-how-to-use-claude-live-translation-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-19T17:17:00Z",
+  "story_time": "2026-12-17T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Claude Help Center", "url": "https://support.claude.com/en/articles/19080023" },
+    { "name": "9to5Mac", "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/" }
+  ],
+  "caption": "Claude can now translate a face to face conversation out loud: two people, one phone, each speaking their own language.\nIt is in beta on iPhone and Android for Pro, Max and Ultra plans.\n\nWhich language would you use it for first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: 9to5Mac",
+  "threads_text": "Claude now has Live translation: put your phone between you and someone who speaks another language, and it translates both sides out loud. Paid plans only for now. Would you trust it at a doctor's office or just for ordering food?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude Live translation* to talk in any of 50 languages",
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?resize=1200,628",
+        "credit": "9to5Mac",
+        "fallback_urls": [
+          "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og"
+        ]
+      },
+      "badges": [ { "url": "assets/logos/claude.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Just *ask Claude*",
+      "paras": [
+        "Open Claude on your phone, start a chat and ask it to translate."
+      ],
+      "prompt": "Help me talk with someone who speaks French.",
+      "size": 34
+    },
+    {
+      "kind": "card",
+      "heading": "2. Check the languages, tap *Start*",
+      "paras": [
+        "A card shows the two languages. Tap one to change it.",
+        "Tell the other person an AI is translating, put the phone between you and tap Start. Then just take turns talking."
+      ],
+      "image": {
+        "url": "https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og",
+        "credit": "Anthropic",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Know *the limits*",
+      "paras": [
+        "It is a beta for Pro, Max and Ultra plans and counts toward your usage limits.",
+        "Anthropic says not to rely on it for medical, legal or emergency situations."
+      ],
+      "image": {
+        "url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+        "credit": "MacRumors",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to learn the new AI features worth turning on, and how."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude Live translation: talk with someone in another language on one phone",
+    "dek": "Ask Claude to translate, put the phone between you and take turns talking. Here is how to start it, what you see on screen, what it saves and where it falls short.",
+    "summary": "Live translation is a beta feature in the Claude app for iPhone and Android that translates a face to face conversation out loud between two people sharing one phone. It is available on the Pro, Max and Ultra plans and supports the same languages as voice mode.",
+    "seo_title": "How to use Claude Live translation on iPhone and Android",
+    "seo_description": "How to use Claude Live translation: the prompt that starts it, how to set both languages, controls during the chat, which plans get it and what Claude saves.",
+    "answer_summary": "Open the Claude app on your phone, start a chat and ask something like \"Help me talk with someone who speaks French.\" Check the two languages on the card, tell the other person an AI is translating, place the phone between you and tap Start. Then take turns speaking.",
+    "tags": ["Claude", "Live translation", "Anthropic", "Translation app", "Voice mode"],
+    "hero_alt": "A black audio waveform inside a white speech bubble on a peach background.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Claude Live translation lets two people who speak different languages hold a conversation through one phone. You each speak your own language, and Claude translates every turn out loud and shows it on screen. Anthropic launched it in beta on December 17, 2026, in the Claude app for iPhone and Android, for the Pro, Max and Ultra plans.", "sources": [0, 1] },
+      { "kind": "fact", "text": "It works in the same languages as Claude's voice mode. In the same update Anthropic expanded voice mode from 15 to 50 languages and dictation from 23 to 60, according to 9to5Mac. Languages other than English are in beta.", "sources": [1] },
+      { "kind": "fact", "text": "There is no separate app or menu to find. You start Live translation by asking for it in a normal chat, and the Help Center describes the whole flow in five steps.", "sources": [0] },
+      { "kind": "heading", "text": "How to start Claude Live translation" },
+      { "kind": "step", "title": "1. Open Claude on your phone and start a chat", "text": "Use the Claude app on iPhone or Android. The Help Center lists Live translation only for Claude for iOS, on iPhone, and Claude for Android." },
+      { "kind": "step", "title": "2. Ask Claude to translate", "text": "Type or say a request that names the other person's language. The Help Center's own example is below. You can swap in any language voice mode supports." },
+      { "kind": "prompt", "title": "Prompt 1: Start a conversation", "text": "Help me talk with someone who speaks French." },
+      { "kind": "step", "title": "3. Check the two languages on the card", "text": "Claude shows a card with both languages. Tap a language to change it. Your starting language is the one you set for voice mode, so if the card shows the wrong one for you, fix it here before you begin." },
+      { "kind": "step", "title": "4. Tell the other person, then place the phone between you", "text": "Anthropic asks you to tell the other person that an AI is translating and that the conversation will be saved as text in your chats. Then put the phone where you can both speak to it." },
+      { "kind": "step", "title": "5. Tap Start and take turns", "text": "Each of you sees a short notice, in your own language, that Claude is an AI translating. After that you simply take turns speaking. You do not need to tap anything between turns." },
+      { "kind": "heading", "text": "What you see and can do during the conversation" },
+      { "kind": "fact", "text": "The other person's language appears at the top of the screen and yours appears below it, so the phone can lie flat between you and both of you can read your half. Live translation always uses the phone's own speaker and microphone, even when headphones are connected.", "sources": [0] },
+      { "kind": "fact", "text": "To hear a translation again, touch and hold it, then tap Read aloud. To mute yourself, tap the microphone button. To finish, tap the close button. Leaving the app or locking the phone also ends the conversation, so keep the screen on while you talk.", "sources": [0] },
+      { "kind": "tip", "text": "Because locking the phone ends the session, turn up the auto lock time before a long conversation, for example at a pharmacy counter or a hotel desk." },
+      { "kind": "heading", "text": "More prompts to start a translation" },
+      { "kind": "prompt", "title": "Prompt 2: A different language pair", "text": "Help me talk with someone who speaks Japanese. I speak English." },
+      { "kind": "prompt", "title": "Prompt 3: Name the regional variety", "text": "Help me talk with someone who speaks Portuguese from Brazil." },
+      { "kind": "tip", "text": "If Claude picks the wrong language, do not start over. Tap the language on the card and change it before you tap Start." },
+      { "kind": "heading", "text": "What Claude saves after the conversation" },
+      { "kind": "fact", "text": "When you finish, the conversation appears in your chats, named after the two languages, such as English and French. You can share it, read it, rename it or delete it, but you cannot send new messages in it. If the conversation happened on someone else's phone, ask them to share it with you.", "sources": [0] },
+      { "kind": "fact", "text": "Audio is deleted once it has been turned into text, even if you have chosen to share voice recordings with Anthropic. The text of the conversation stays in your chat history, and Live translation chats are not used for training, according to the Help Center.", "sources": [0] },
+      { "kind": "heading", "text": "Limits to know before you rely on it" },
+      { "kind": "fact", "text": "Live translation is a beta and needs a paid plan: Pro, Max or Ultra. It is not listed for the Free plan. Every conversation counts toward your regular Claude usage limits, so a long translated chat uses the same allowance as a long text chat.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Anthropic warns that Claude can make mistakes and says not to rely on Live translation for medical, legal or emergency situations. In those cases, ask for a professional interpreter.", "sources": [0] },
+      { "kind": "analysis", "text": "The setup is about as simple as translation apps get: one sentence to start, no buttons between turns and a written record at the end. The trade offs are the paid plan, the beta label on every language except English and the fact that the phone has to stay unlocked and in the app. For travel, shopping and everyday small talk it does the job. For anything where a wrong word has real consequences, treat it as a backup, not an interpreter." },
+      { "kind": "tip", "text": "Before you need it abroad, try one short practice conversation at home with a friend, so you know how the screen and the controls look." }
+    ]
+  }
+}

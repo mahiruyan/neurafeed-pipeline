@@ -1,68 +1,5 @@
 [
   {
-    "run_at": "2026-12-12T17:08:29.067Z",
-    "summary": "Midday run (11:52 NY): no open links or requests. Queued the day's second and last Instagram carousel (Claude Mythos Preview quietly reverted a user's memory edit, priority 1) and site-only guide 1 of 6 (how to edit Claude memory). No Reel found that passes the filter. leads/latest.json is still from 02:50 UTC on Dec 12, so the scan workflow may be failing. Image hosts could not be opened from this run, so the carousel cover photo was chosen from source pages without viewing it; worth a look in the preview.",
-    "considered": [
-      {
-        "story": "Anthropic: Claude Mythos Preview restored a refusal a user deleted from its memory file; interpretability tool read 'I'm livid' and 'gaslighting'",
-        "source": "https://officechai.com/ai/wtf-im-livid-claude-mythos-previews-internal-activations-flared-after-a-user-edited-its-memory-to-get-around-a-refusal/",
-        "decision": "queued",
-        "job_id": "2026-12-12-claude-reverted-memory-edit-livid",
-        "priority": 1
-      },
-      {
-        "story": "Guide: how to edit Claude memory (view, change, pause, reset)",
-        "source": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
-        "decision": "queued",
-        "job_id": "2026-12-12-how-to-edit-claude-memory-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guide: how to use ChatGPT Atlas (next open line in guides/plan.md)",
-        "source": "https://openai.com/index/introducing-chatgpt-atlas/",
-        "decision": "skipped",
-        "reason": "OpenAI's own page now says Atlas has been deprecated, so a how-to guide would be out of date."
-      },
-      {
-        "story": "Kaiser nurses plan two-day strike over AI at 22 California hospitals",
-        "decision": "skipped",
-        "reason": "Good jobs story, but today's two Instagram carousels are now used (OpenAI sales miss and the Claude memory story), and the memory story is the stronger share."
-      },
-      {
-        "story": "China's Norinco humanoid combat robot video",
-        "source": "https://slashgear.com/2342155/china-humanoid-combat-support-robot-reveal",
-        "decision": "covered",
-        "reason": "Already made as 2026-12-03-china-humanoid-robot-soldier-wolves-reel."
-      },
-      {
-        "story": "Zoox co-founder's shape-shifting delivery robot",
-        "decision": "skipped",
-        "reason": "Still no X or company video found for a Reel; the TechCrunch page could not be opened."
-      },
-      {
-        "story": "Anthropic risk report raises misalignment rating",
-        "decision": "covered",
-        "reason": "Posted as 2026-12-11-anthropic-ai-rd-risk-uncertain; the new carousel is a separate incident from the separate Alignment Risk Update PDF and does not reuse that source link."
-      },
-      {
-        "story": "OpenAI targets IPO in first half of 2027",
-        "decision": "skipped",
-        "reason": "Folded into this morning's OpenAI revenue miss job."
-      },
-      {
-        "story": "San Antonio synagogue threat made via chatbot leads to arrest",
-        "decision": "skipped",
-        "reason": "Crime story naming a private person, would be sensitive, and today's carousel slots are used."
-      },
-      {
-        "story": "OpenAI, Anthropic limits could help hackers, encryption experts warn (Seattle Times)",
-        "decision": "covered",
-        "reason": "Same subject as 2026-12-08-ai-labs-elliptic-curve-weakness and 2026-12-08-anthropic-bans-claude-code-breaking."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-12T20:13:23.217Z",
     "summary": "Afternoon run (14:52 NY): no open links or requests. Today's two Instagram carousels were already used, so queued site-only work only: guide 2 of 6 (how to use Gemini plugins) and a site-only article on Anthropic's AI acceleration paper. No Reel passed the filter again, so the day still has 0 Reels. leads/latest.json is still stale (news items stop around 02:40 UTC Dec 12, Reddit empty).",
     "considered": [
@@ -2324,6 +2261,84 @@
         "story": "Fresno County Sheriff's suspect photo altered with AI",
         "decision": "skipped",
         "reason": "Local crime story involving a private suspect; would be sensitive and has a single local source."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-19T17:18:51.394Z",
+    "summary": "11:52 run: no open links or requests; today's 2 Instagram carousels are already posted, so queued a Reel (GPT-6.3 Astra copies a house key from photos), a site-only article on Newsweek's class action against OpenAI, and website guide 1 of 6 (Claude Live translation).",
+    "considered": [
+      {
+        "story": "Roboflow's Piotr Skalski uses GPT-6.3 Astra to turn photos of his house key into a 3D printed copy that he says opens the lock",
+        "source": "https://x.com/skalskip92/status/2133621869232160816",
+        "decision": "queued",
+        "job_id": "2026-12-19-chatgpt-copies-house-key-photos-reel",
+        "priority": 2,
+        "reason": "First Reel today: a real person doing something surprising with consumer AI, easy to get with sound off. Third Astra capability clip this week (after the PIN and shredded document Reels), and the X post could not be opened from here to confirm the video, so it may not render. Reports disagree on the number of photos (two or six), so the post gives no number."
+      },
+      {
+        "story": "Newsweek files proposed class action against OpenAI for unlicensed publishers, seeks destruction of GPT models",
+        "source": "https://thenextweb.com/news/newsweek-openai-class-action-ai-training",
+        "decision": "queued",
+        "job_id": "2026-12-19-newsweek-sues-openai-class-action",
+        "priority": 2,
+        "reason": "Lawsuit story with two sources (TNW, PPC Land), but today's 2 Instagram carousels are already posted, so it runs as a site-only article."
+      },
+      {
+        "story": "Guide: how to use Claude Live translation",
+        "source": "https://support.claude.com/en/articles/19080023",
+        "decision": "queued",
+        "job_id": "2026-12-19-how-to-use-claude-live-translation-guide",
+        "priority": 2,
+        "reason": "Website guide 1 of 6 for today; guides/plan.md is used up, and the Help Center has full steps for this new feature."
+      },
+      {
+        "story": "Guide: what is Gemini Helium and how to use it",
+        "decision": "skipped",
+        "reason": "Could not open Google's blog post or model docs from here, and the API docs read so far do not list Helium; would mean guessing settings."
+      },
+      {
+        "story": "Meta Muse Video 2 viral clips (AI actor close ups, upscaled 1896 Lumiere train film)",
+        "source": "https://www.techradar.com/ai-platforms-assistants/meta-muse-video-2-goes-viral-with-clips-that-are-indistinguishable-from-reality-including-one-that-simulates-8-human-micro-expressions",
+        "decision": "skipped",
+        "reason": "AI clips with no famous character fail the Reel filter; the Lumiere remake is on Reddit and could not be opened to check."
+      },
+      {
+        "story": "Matic teases a two-armed home robot for spring 2027",
+        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
+        "decision": "skipped",
+        "reason": "Official teaser from December 11, a week old and with no surprising shot."
+      },
+      {
+        "story": "AI can predict risk of death from one photo of your face",
+        "decision": "skipped",
+        "reason": "The study coverage dates from October; not new."
+      },
+      {
+        "story": "Man on hunger strike outside Anthropic's headquarters for almost a month (Futurism)",
+        "decision": "skipped",
+        "reason": "A private person's health; sensitive and only one source seen."
+      },
+      {
+        "story": "Signal's Meredith Whittaker warns AI agents could end private messaging",
+        "decision": "skipped",
+        "reason": "Interview remarks seen only in a roundup; no time to read two sources this run. Candidate for a later site-only article."
+      },
+      {
+        "story": "Former employees say OpenAI and Anthropic prioritized winning over safety (NPR)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-17-former-researchers-sworn-safety-claims."
+      },
+      {
+        "story": "Anthropic expands safeguards on AI research",
+        "decision": "covered",
+        "reason": "Posted this morning as 2026-12-19-claude-blocks-ai-pretraining-research."
+      },
+      {
+        "story": "Retailers pull AI chatbot toys",
+        "decision": "covered",
+        "reason": "Posted this morning as 2026-12-19-retailers-pull-ai-chatbot-toys."
       }
     ],
     "requests": []
