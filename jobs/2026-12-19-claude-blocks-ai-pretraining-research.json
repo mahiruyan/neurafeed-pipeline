@@ -1,0 +1,119 @@
+{
+  "id": "2026-12-19-claude-blocks-ai-pretraining-research",
+  "format": "carousel",
+  "created_at": "2026-12-19T11:01:00Z",
+  "story_time": "2026-12-19T01:45:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_category": "breaking",
+  "ab": { "headline": "long", "photo": "face" },
+  "sources": [
+    { "name": "Anthropic", "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research" },
+    { "name": "Reuters", "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077" }
+  ],
+  "caption": "Anthropic says its next Opus model will block requests about pretraining large language models: training data, tokenizers, architectures, optimizers and scaling.\nThe company says AI is getting so good at finding training shortcuts that it wants to slow the whole field down. Its own internal models keep full access.\n\nShould an AI company limit what its own model can help build?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, Reuters · Photo: TechCrunch / CC BY 2.0",
+  "threads_text": "Anthropic says its next Opus model will refuse to help with LLM pretraining work, from training data to model architectures. Its reason: AI is getting good at finding training shortcuts that spread fast and can't be taken back. Should an AI lab limit what its own model can help build?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic says its next Claude will *refuse to help train new AI models*, to slow AI down",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Dario_Amodei_at_TechCrunch_Disrupt_2023_07.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "credit": "TechCrunch / CC BY 2.0",
+        "fallback_urls": [
+          "https://media.licdn.com/dms/image/v2/D4D12AQFmNNvNUCdj-g/article-cover_image-shrink_720_1280/B4DZWj4IYEHAAI-/0/1742211155864?e=2147483647&v=beta&t=IA6Dz-8PTGAlFTrxzW1lgOavByi-zD17PKtcpuapNOQ",
+          "https://static01.nyt.com/images/2025/12/03/multimedia/03dealbook-summit-amodei-anthropic-fpjq/03dealbook-summit-amodei-anthropic-fpjq-videoSixteenByNine3000.jpg"
+        ]
+      },
+      "pos": "center 25%",
+      "badges": [
+        { "url": "assets/logos/claude.png", "fit": "contain" },
+        { "url": "assets/logos/anthropic.png", "fit": "contain" }
+      ],
+      "badge_side": "right"
+    },
+    {
+      "kind": "card",
+      "heading": "What Claude *will refuse*",
+      "paras": [
+        "Starting with Anthropic's next Opus model, Claude will block pretraining work on large language models: data, tokenizers, architectures, optimizers and scaling.",
+        "Fraud, finance and recommendation models are not the target."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/c7e5de93cc95a781d34ff51c027c46618527426e.png?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": ["https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The fear: *shortcuts that spread*",
+      "paras": [
+        "Anthropic says AI is getting good at finding tricks that train models with less computing power. One that took experts over a year could soon take a model hours.",
+        { "t": "Once a trick leaks, it can't be recalled.", "strong": true }
+      ],
+      "image": {
+        "url": "https://assets.qz.com/media/anthropic_ai-1920x1277.jpg",
+        "credit": "via Quartz",
+        "fallback_urls": ["https://cdn.wccftech.com/wp-content/uploads/2026/07/Anthropic.jpg"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Its public models *slow down too*",
+      "paras": [
+        "Since Claude Fable 5.2, Anthropic has trained its public models to improve more slowly at this kind of research.",
+        "It also delayed its own next big pretraining run by at least six weeks."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": ["https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C30%2C1200%2C600&w=1200&h=600&fit=crop"]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "But not *inside Anthropic*",
+      "paras": [
+        "The company's internal research models have no such limits. In its apps, blocked requests fall back to an older Claude.",
+        "It is also testing a 14 day wait before using a new model to help build the next one."
+      ],
+      "image": {
+        "url": "https://cdn.wccftech.com/wp-content/uploads/2026/07/Anthropic.jpg",
+        "credit": "via Wccftech",
+        "fallback_urls": ["https://www-cdn.anthropic.com/images/4zrzovbb/website/3bb264e9a7676b131ede691cea5a409468aa36db-1200x630.jpg"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see what Claude can and can't do for you as these new limits roll out."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic will block LLM pretraining research in its next Claude Opus model",
+    "dek": "The company says AI is getting better at finding training shortcuts that spread quickly, and it wants to slow that work down across the industry.",
+    "summary": "Anthropic said its next Opus model will refuse requests related to pretraining large language models, including training data, tokenizers, architectures, optimizers and scaling. It also delayed its own next major pretraining run by at least six weeks.",
+    "seo_title": "Anthropic blocks LLM pretraining research in next Claude Opus",
+    "seo_description": "Anthropic's next Claude Opus will refuse LLM pretraining work such as tokenizers and architectures. The company also delayed its next big training run by weeks.",
+    "answer_summary": "Starting with its next Opus model, Claude will refuse to help with pretraining large language models. Other machine learning work, such as fraud or recommendation models, is not the target, and Anthropic's internal models are not limited.",
+    "tags": ["Anthropic", "Claude", "AI safety", "Claude Opus"],
+    "hero_alt": "Dario Amodei speaking on stage at a technology conference.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Anthropic announced on December 18, 2026 that it is expanding the safeguards on how Claude can be used for AI research. Starting with the company's next Opus model, Claude will refuse requests related to pretraining large language models, the first stage of building a system like Claude itself.", "sources": [0, 1] },
+      { "kind": "fact", "text": "According to Anthropic, the block covers work on training data, tokenizers, model architectures, optimizers and scaling, at every model size. Reinforcement learning and kernel work are not blocked on the next Opus model, although the company said it may add restrictions on future models, possibly including reinforcement learning.", "sources": [0] },
+      { "kind": "heading", "text": "What is and is not covered" },
+      { "kind": "fact", "text": "Anthropic said it is not trying to block all AI research. Coding and machine learning work on models that are not large language models, such as financial models, recommendation systems and fraud prevention tools, is not targeted, Reuters reported. The company acknowledged that the new blocks may still catch some legitimate work.", "sources": [0, 1] },
+      { "kind": "fact", "text": "In Anthropic's own apps, requests that hit the block fall back automatically to an earlier Claude model. Developers using the API can opt in to the same fallback. The blocks apply to all users by default, and the company's internal research models are not subject to them.", "sources": [0] },
+      { "kind": "fact", "text": "Anthropic also said it has changed how it trains its public models, starting with Claude Fable 5.2, so that each new model improves more slowly at pretraining methods, architectures and kernels. Reuters reported that the goal is to keep new public models from moving far beyond the abilities of Claude Opus 5.5 in this area.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Why Anthropic says it is doing this" },
+      { "kind": "fact", "text": "The company's argument centers on what it calls compute multipliers: algorithmic improvements that let developers train a model of the same quality with less computing power. Anthropic said chips come from a small number of specialized factories and are relatively easy to control, while these improvements spread through papers, leaks, shared code and researchers changing jobs, and cannot be recalled once public.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Anthropic said AI models are getting better at finding such improvements, and that a gain that took human experts more than a year could soon take a model a few hours. It listed the risks it wants to reduce as dangerous models spreading without safeguards, progress moving faster than humans can control, and Chinese labs catching up. The company estimated that US labs are about six to 12 months ahead of the best Chinese models.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The company said it has delayed its own next major pretraining run by at least six weeks. It is also testing a 14 day waiting period before new frontier models are used to help build their successors, and said it supports proposed laws with waiting periods of roughly 60 to 90 days.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "The move is unusual because it limits what paying customers can do with a commercial product in order to slow the field as a whole, including competitors. The exemption for Anthropic's internal models means the company keeps the capability it is withholding from others, which is likely to draw criticism from researchers who rely on Claude for legitimate model work." },
+      { "kind": "why_it_matters", "text": "The next Claude Opus release will be the first test of the policy: how often legitimate requests fall back to older models, and whether other labs adopt similar limits or waiting periods." }
+    ]
+  }
+}

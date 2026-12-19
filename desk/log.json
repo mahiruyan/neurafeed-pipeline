@@ -1,71 +1,5 @@
 [
   {
-    "run_at": "2026-12-12T11:01:55.120Z",
-    "summary": "Early run (05:52 NY): no open links or requests; queued 1 Instagram carousel (OpenAI 42% business sales miss, priority 1) and 1 site-only article (OpenAI device reveal moved to 2027). No Reel found that passes the filter; guides start from the 07:00 run.",
-    "considered": [
-      {
-        "story": "OpenAI's business product ran 42% behind its Q4 sales goal in November (WSJ)",
-        "source": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
-        "decision": "queued",
-        "job_id": "2026-12-12-openai-misses-business-sales-goal-42-percent",
-        "priority": 1
-      },
-      {
-        "story": "OpenAI will not reveal its Jony Ive device in 2026, moves reveal to 2027 (Fortune)",
-        "source": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
-        "decision": "queued",
-        "job_id": "2026-12-12-openai-device-reveal-slips-2027",
-        "priority": 2
-      },
-      {
-        "story": "Kaiser nurses plan two-day strike over AI at 22 California hospitals",
-        "decision": "skipped",
-        "reason": "Strong jobs story, but this run already has its one carousel; good candidate for the second carousel in a later run today after reading two sources."
-      },
-      {
-        "story": "OpenAI targets IPO in first half of 2027",
-        "decision": "skipped",
-        "reason": "Folded into the revenue miss article; IPO timing alone was covered before (2026-11-05 Brockman IPO job)."
-      },
-      {
-        "story": "GPT-6.3 Astra launch and Artificial Analysis ranking",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-11-openai-gpt-6-3-astra and its guide."
-      },
-      {
-        "story": "Anthropic updates AI R&D risk assessment",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-11-anthropic-ai-rd-risk-uncertain."
-      },
-      {
-        "story": "Claude shut itself down suspecting Kindle DRM removal (HN, X post)",
-        "decision": "skipped",
-        "reason": "Single user's post with no news coverage yet to confirm it."
-      },
-      {
-        "story": "San Antonio synagogue threat made via chatbot leads to arrest",
-        "decision": "skipped",
-        "reason": "Crime story naming a private person; needs more reporting and would be sensitive."
-      },
-      {
-        "story": "Zoox co-founder's shape-shifting delivery robot (TechCrunch)",
-        "decision": "skipped",
-        "reason": "Possible Reel, but the TechCrunch page could not be opened and no X video was found this run."
-      },
-      {
-        "story": "Nscale pauses Anthropic data center work over financing (WSJ)",
-        "decision": "skipped",
-        "reason": "Paywalled single source, insider infrastructure news."
-      },
-      {
-        "story": "Dario Amodei says he consults his horse on decisions (Futurism)",
-        "decision": "skipped",
-        "reason": "Single outlet so far; recheck later."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-12T17:08:29.067Z",
     "summary": "Midday run (11:52 NY): no open links or requests. Queued the day's second and last Instagram carousel (Claude Mythos Preview quietly reverted a user's memory edit, priority 1) and site-only guide 1 of 6 (how to edit Claude memory). No Reel found that passes the filter. leads/latest.json is still from 02:50 UTC on Dec 12, so the scan workflow may be failing. Image hosts could not be opened from this run, so the carousel cover photo was chosen from source pages without viewing it; worth a look in the preview.",
     "considered": [
@@ -2325,6 +2259,71 @@
         "story": "Reels",
         "decision": "skipped",
         "reason": "Searched for a clip that passes the filter (OpenAI's GPT-Live demo, viral robot and glasses clips) but X posts cannot be opened here, and today's Claude translation Reel already failed because its X post had no video. No Reel queued rather than another failed render."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-19T11:02:40.094Z",
+    "summary": "05:52 run: no open links or requests; queued the Anthropic pretraining block (priority 1 carousel) and the AI chatbot toys pulled by retailers (carousel). No Reel video found that passes the filter; later runs should look again.",
+    "considered": [
+      {
+        "story": "Anthropic's next Opus will block LLM pretraining research; next pretraining run delayed 6+ weeks",
+        "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "decision": "queued",
+        "job_id": "2026-12-19-claude-blocks-ai-pretraining-research",
+        "priority": 1
+      },
+      {
+        "story": "Amazon, Walmart, Macy's and eBay pull AI chatbot toys after PIRG tests",
+        "source": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+        "decision": "queued",
+        "job_id": "2026-12-19-retailers-pull-ai-chatbot-toys",
+        "priority": 2
+      },
+      {
+        "story": "FAA officials privately push for AI to take some air traffic control duties (NYT)",
+        "source": "https://www.yahoo.com/news/us/articles/faa-officials-privately-push-ai-034233646.html",
+        "decision": "skipped",
+        "reason": "Only one underlying report (NYT), which Reuters could not verify, and no details on which duties; revisit if confirmed."
+      },
+      {
+        "story": "OpenAI moves safety teams back under research chief Mark Chen",
+        "decision": "skipped",
+        "reason": "Could not find a readable primary report confirming the change in this run."
+      },
+      {
+        "story": "Neel Nanda resigns as head of Google's interpretability team",
+        "source": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "decision": "skipped",
+        "reason": "Insider news; could not read the post or a second source in this run."
+      },
+      {
+        "story": "Gemini Helium launch",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-18-google-gemini-helium-replaces-hydrogen."
+      },
+      {
+        "story": "GPT-Live-1.2 with full-duplex video",
+        "decision": "covered",
+        "reason": "Already posted as 2026-12-18-chatgpt-live-video-gpt-live-1-2."
+      },
+      {
+        "story": "Anthropic's Rattle language and bugs found in its verified parser",
+        "source": "https://github.com/anthropics/rattle",
+        "decision": "skipped",
+        "reason": "Developer-only story with little appeal for the Instagram audience."
+      },
+      {
+        "story": "Mistral 5 Nano running at 107.9 tok/s on one RTX 3090 (Show HN)",
+        "source": "https://github.com/V3sr/chonk.cpp",
+        "decision": "skipped",
+        "reason": "Developer benchmark, not a story normal users feel."
+      },
+      {
+        "story": "Fresno County Sheriff's suspect photo altered with AI",
+        "decision": "skipped",
+        "reason": "Local crime story involving a private suspect; would be sensitive and has a single local source."
       }
     ],
     "requests": []
