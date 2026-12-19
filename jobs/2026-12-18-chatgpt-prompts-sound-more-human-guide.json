@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-18-chatgpt-prompts-sound-more-human-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-19T02:35:00Z",
+  "story_time": "2026-12-18T21:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "OpenAI Help Center", "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" },
+    { "name": "OpenAI Help Center", "url": "https://help-lb.openai.com/en/articles/11899719-customizing-your-chatgpt-personality" }
+  ],
+  "caption": "ChatGPT writing sounds like ChatGPT because you never told it who is reading.\nThese copy and paste prompts use OpenAI's own advice: give it an audience, a tone and an example of your writing.\n\nWhat gives away AI writing for you?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI Help Center · Photo: OpenAI",
+  "threads_text": "Most ChatGPT writing sounds robotic because the prompt never says who is reading or how you actually talk. Give it an audience, a tone and a sample of your own writing. What gives away AI writing for you?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "ChatGPT prompts that make your writing *sound human*",
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-chatgpt-openai.webp?resize=1200,628",
+        "credit": "OpenAI via 9to5Mac",
+        "fallback_urls": []
+      },
+      "badges": [{ "url": "assets/logos/openai.png", "fit": "contain" }]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Tell it *who is reading*",
+      "paras": ["Robotic text usually has no reader in mind."],
+      "prompt": "Rewrite this for [who is reading], who already knows [what they know]. Write it the way I would say it to them out loud."
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Give it *your own voice*",
+      "paras": ["An example beats any list of adjectives."],
+      "prompt": "Here are two things I wrote: [paste]. Match my sentence length and word choice, then rewrite this: [paste]."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for prompts that make AI actually useful, explained in 60 seconds."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "ChatGPT prompts to sound more human: 7 prompts to copy and paste",
+    "dek": "AI writing sounds flat when the prompt gives no reader, no tone and no example. These prompts fix that, using the techniques OpenAI's own help center recommends.",
+    "summary": "OpenAI's help center says clear context, a named audience, descriptive tone words and examples shape how ChatGPT writes. These seven prompts put that advice to work so drafts read like a person wrote them.",
+    "seo_title": "ChatGPT prompts to sound more human (copy and paste)",
+    "seo_description": "Seven ChatGPT prompts to make writing sound more human: name the reader, set the tone, paste your own writing as an example and cut the filler. Copy and paste.",
+    "answer_summary": "Tell ChatGPT who is reading, describe the tone with concrete words, and paste a sample of your own writing for it to match. Then review the draft and ask for specific fixes. You can also set Base style and tone in Personalization.",
+    "tags": ["ChatGPT", "Prompts", "Writing", "OpenAI"],
+    "hero_alt": "OpenAI promotional graphic for ChatGPT on a computer screen.",
+    "paragraphs": [
+      { "kind": "fact", "text": "The fastest way to make ChatGPT sound more human is to give it what a human writer would know: who is reading, what tone to use and what your own writing sounds like. OpenAI's help center makes the same point. It recommends clear, specific prompts with enough context, descriptive adjectives for tone, a persona or audience, and examples so the model can infer the style you expect.", "sources": [0] },
+      { "kind": "fact", "text": "OpenAI also says to treat a prompt as a first draft: start with one, review the answer and refine the prompt based on what came back. That is how the prompts below are meant to be used. Copy one, fill in the brackets, then push back on anything that still sounds off.", "sources": [0] },
+      { "kind": "heading", "text": "Prompts to make ChatGPT sound more human" },
+      { "kind": "prompt", "title": "Prompt 1: Name the reader", "text": "Rewrite the text below for [who is reading], who already knows [what they know] and does not care about [what to leave out]. Write it the way I would explain it to them out loud.\n\nText: [paste]" },
+      { "kind": "tip", "text": "Naming the reader does most of the work. A note for your manager and a text to a friend need different words, and ChatGPT cannot guess which one you mean." },
+      { "kind": "prompt", "title": "Prompt 2: Match your own voice", "text": "Here are two things I wrote myself:\n\"\"\"[paste sample 1]\"\"\"\n\"\"\"[paste sample 2]\"\"\"\nStudy my sentence length, word choice and how formal I am. Then rewrite this in the same voice:\n\"\"\"[paste draft]\"\"\"" },
+      { "kind": "fact", "text": "The triple quotes in that prompt are delimiters. OpenAI says delimiters help separate different parts of a longer prompt, so the model does not confuse your samples with the text it should rewrite.", "sources": [0] },
+      { "kind": "prompt", "title": "Prompt 3: Set the tone with plain words", "text": "Rewrite this in a [friendly and relaxed / direct and serious] tone. Use short sentences and everyday words. Keep every fact the same.\n\n[paste]" },
+      { "kind": "prompt", "title": "Prompt 4: Cut the AI filler", "text": "Edit this draft. Remove openings that restate the question, sentences that only summarize what was already said, and vague words like \"crucial\" and \"seamless\". Do not add new information. Show me the shorter version.\n\n[paste]" },
+      { "kind": "prompt", "title": "Prompt 5: Write it as a specific person", "text": "You are [a role, for example a nurse writing to a patient's family]. Write [what you need] in the way that person would actually write it, not the way a company would." },
+      { "kind": "fact", "text": "This is the persona technique from OpenAI's guide. The company says assigning a persona lets ChatGPT answer from a particular role or perspective and tailor the response to a specific audience or situation.", "sources": [0] },
+      { "kind": "prompt", "title": "Prompt 6: Ask what sounds robotic", "text": "Read this as a skeptical reader. List the five phrases that sound most like AI wrote them and suggest a plainer way to say each one. Do not rewrite the rest.\n\n[paste]" },
+      { "kind": "tip", "text": "Run Prompt 6 before Prompt 4 on longer pieces. Seeing the list of stiff phrases first shows you what to look for, so you can judge the edited version faster." },
+      { "kind": "prompt", "title": "Prompt 7: Refine instead of starting over", "text": "That is closer. Keep the structure, but make the second paragraph shorter, drop the last sentence and use \"I\" instead of \"we\"." },
+      { "kind": "heading", "text": "Change ChatGPT's default tone for every chat" },
+      { "kind": "step", "title": "1. Open Personalization", "text": "On the web, select your profile icon and choose Personalization. In the iOS or Android app, open Settings from your profile icon and go to Personalization." },
+      { "kind": "step", "title": "2. Pick a Base style and tone", "text": "Use the Base style and tone menu to choose Default, Professional, Friendly, Candid, Quirky, Efficient or Cynical." },
+      { "kind": "fact", "text": "According to OpenAI, Friendly is warm and chatty with light wit, Candid is direct with less small talk, and Efficient puts the direct answer first. The setting applies across all chats, including existing ones, and works alongside saved memories and custom instructions. OpenAI notes it does not override specific requests, such as code or an email you ask for in a set style.", "sources": [1] },
+      { "kind": "analysis", "text": "None of this guarantees text that no one can tell came from AI, and these prompts are not a way to pass off AI writing as your own where that is not allowed. What they do well is remove the generic, padded feel of a first draft. The biggest gains come from Prompt 2: a real sample of your writing tells ChatGPT more about your voice than any tone word can. Always read the result yourself, because ChatGPT can still change a fact while it polishes the wording." }
+    ]
+  }
+}

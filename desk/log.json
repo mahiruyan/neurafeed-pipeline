@@ -1,83 +1,5 @@
 [
   {
-    "run_at": "2026-12-12T02:13:59.131Z",
-    "summary": "Evening run (20:53 NY): no open links or requests. Queued two site-only guides (SynthID Detector image check and Google Search Live; guides 3 and 4 of 6 today, the GPT-6.3 guide was dropped by the pipeline for sharing a source) and one Reel (visitor knocks over a Unitree robot), set timely false so it can post in the next window. No new Instagram carousel: three already went out today. Note: leads/latest.json was last scanned at 02:53 UTC, about 24 hours old, so the scan workflow may be failing.",
-    "considered": [
-      {
-        "story": "Google SynthID Detector adds C2PA Content Credentials checks; Verify AI API generally available",
-        "source": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-        "decision": "queued",
-        "job_id": "2026-12-11-how-to-check-if-image-is-ai-synthid-guide",
-        "priority": 2
-      },
-      {
-        "story": "Search Live now runs on Gemini 4 Live with real-time visual responses (guide)",
-        "source": "https://seroundtable.com/google-search-live-gemini-4-42668.html",
-        "decision": "queued",
-        "job_id": "2026-12-11-how-to-use-google-search-live-guide",
-        "priority": 2
-      },
-      {
-        "story": "Visitor knocks over a Unitree humanoid robot during an exhibition demo (viral clip)",
-        "source": "https://x.com/laomunova/status/2131296206424793121",
-        "decision": "queued",
-        "job_id": "2026-12-11-visitor-knocks-over-unitree-robot-reel",
-        "priority": 2
-      },
-      {
-        "story": "Midjourney V9 becomes default with live previews, Thinking mode and 4K upscaling",
-        "source": "https://www.midjourney.com/updates/version-9",
-        "decision": "skipped",
-        "reason": "Midjourney's own update page did not load any content, and a guide needs the vendor's docs."
-      },
-      {
-        "story": "Instinct brings its AI agent to Google Messages with RCS",
-        "source": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-        "decision": "skipped",
-        "reason": "Could not open the article or find Instinct's own documentation, so no guide this run."
-      },
-      {
-        "story": "Black Forest Labs buys Zurich robotics startup mimic",
-        "source": "https://www.theneuron.ai/news/black-forest-labs-acquires-mimic-robotics/",
-        "decision": "skipped",
-        "reason": "Could not find two readable independent reports of the acquisition; insider news anyway."
-      },
-      {
-        "story": "Meta adds a $4.99 paid plan to Edits",
-        "source": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-        "decision": "skipped",
-        "reason": "Small creator product change, little broad interest; already two site-only articles today."
-      },
-      {
-        "story": "DeepMind AlphaFold Kinome predictions",
-        "decision": "skipped",
-        "reason": "Science insider news with no consumer angle."
-      },
-      {
-        "story": "NVIDIA finds about 5.9% of AI-written CUDA kernels that pass tests are unsafe",
-        "decision": "skipped",
-        "reason": "Developer-only story."
-      },
-      {
-        "story": "Jensen Huang apologizes to Congress",
-        "source": "https://axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-        "decision": "skipped",
-        "reason": "Testimony was December 1 to 2, old news and already part of earlier Huang coverage."
-      },
-      {
-        "story": "Anthropic raises misalignment risk rating, AI R&D risk uncertain",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-11-anthropic-ai-rd-risk-uncertain."
-      },
-      {
-        "story": "Gemini Transcribe 1",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-11-gemini-transcribe-1."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-12T11:01:55.120Z",
     "summary": "Early run (05:52 NY): no open links or requests; queued 1 Instagram carousel (OpenAI 42% business sales miss, priority 1) and 1 site-only article (OpenAI device reveal moved to 2027). No Reel found that passes the filter; guides start from the 07:00 run.",
     "considered": [
@@ -2321,6 +2243,88 @@
         "story": "Jack Clark says 2027 will feel 10x this year",
         "decision": "skipped",
         "reason": "Interview quote only; talking-head clips do not travel."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-19T02:14:42.530Z",
+    "summary": "20:52 New York run (December 18): no open links or requests. Queued OpenAI's GPT-Live-1.2 live video launch as a priority 1 Instagram carousel (a third carousel today, allowed by the priority 1 exception since no checkable video existed for a Reel), plus website guides 3 and 4 of 6 (ChatGPT Skydive on Windows, ChatGPT prompts to sound more human). No Reel could be confirmed again today.",
+    "considered": [
+      {
+        "story": "OpenAI releases GPT-Live-1.2: ChatGPT voice with live camera video and screen sharing",
+        "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "decision": "queued",
+        "job_id": "2026-12-18-chatgpt-live-video-gpt-live-1-2",
+        "priority": 1,
+        "reason": "Major OpenAI launch that hits normal users. No OpenAI X video could be confirmed from here, so it runs as a carousel; today's two carousels were already posted, so this is the priority 1 exception."
+      },
+      {
+        "story": "ChatGPT Skydive voice control comes to Windows with a free hour a week until January 2",
+        "source": "https://help.openai.com/en/articles/20001745-using-skydive",
+        "decision": "queued",
+        "job_id": "2026-12-18-how-to-use-chatgpt-skydive-on-windows-guide",
+        "priority": 2,
+        "reason": "Website guide 3 of 6: people will search how to set it up, and the help center has the steps."
+      },
+      {
+        "story": "Guide: ChatGPT prompts to sound more human (guides plan, Tier 3)",
+        "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-18-chatgpt-prompts-sound-more-human-guide",
+        "priority": 2,
+        "reason": "Website guide 4 of 6, first uncovered line in the plan that OpenAI's own docs support."
+      },
+      {
+        "story": "Google's 'biggest upgrade to Gemini Live yet' and new Gemini agent blog posts",
+        "decision": "covered",
+        "reason": "Gemini Live duplex, Live tasks and Gemini agent were already covered on December 15 to 17."
+      },
+      {
+        "story": "Gemini Helium",
+        "decision": "covered",
+        "reason": "Queued as 2026-12-18-google-gemini-helium-replaces-hydrogen."
+      },
+      {
+        "story": "Meta planned to scan and destroy millions of books for AI (USA Today)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-16-meta-project-vellum-books."
+      },
+      {
+        "story": "Newsweek files proposed class action against OpenAI",
+        "decision": "skipped",
+        "reason": "Seen only as a headline in the feed; no time left this run to read two sources. Candidate for tomorrow's first run."
+      },
+      {
+        "story": "Neel Nanda resigns from leading Google DeepMind's interpretability team",
+        "source": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "decision": "skipped",
+        "reason": "Insider personnel news, and the X post could not be opened here; a possible site-only article if outlets cover it."
+      },
+      {
+        "story": "Oracle-OpenAI New Mexico data center gas pipeline delayed three months (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Infrastructure news mostly insiders follow; site-only slots for today are nearly full."
+      },
+      {
+        "story": "Anthropic's Rattle language and bugs found in its verified parser (Hacker News)",
+        "decision": "skipped",
+        "reason": "Developer-only story."
+      },
+      {
+        "story": "OpenAI and Etched: AI models optimized a kernel on unfamiliar hardware",
+        "decision": "skipped",
+        "reason": "Technical insider story."
+      },
+      {
+        "story": "Retailers pull AI chatbot toys after consumer tests (AP)",
+        "decision": "covered",
+        "reason": "Largely the same as 2026-12-04-amazon-pulls-ai-chatbot-toys, as noted in the afternoon run."
+      },
+      {
+        "story": "Reels",
+        "decision": "skipped",
+        "reason": "Searched for a clip that passes the filter (OpenAI's GPT-Live demo, viral robot and glasses clips) but X posts cannot be opened here, and today's Claude translation Reel already failed because its X post had no video. No Reel queued rather than another failed render."
       }
     ],
     "requests": []
