@@ -1,71 +1,5 @@
 [
   {
-    "run_at": "2026-12-13T11:12:33.898Z",
-    "summary": "Morning run (05:52 NY, Dec 13): no open links or requests (the four October links are already in skipped.json). Queued today's first Instagram carousel (Vance tells CEOs to share AI gains or face a revolution) and a site-only article on the TRACE Act. No Reel passed the filter. Too early for guides (they start from 07:00). leads/latest.json is stale again (newest item 01:31 UTC), Reddit empty.",
-    "considered": [
-      {
-        "story": "JD Vance tells Business Roundtable CEOs to share AI gains with workers or face a revolution",
-        "source": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
-        "decision": "queued",
-        "job_id": "2026-12-13-vance-share-ai-gains-or-revolution",
-        "priority": 2,
-        "reason": "Politics plus money, the kind that travels; Axios and USA Today confirm. timely false because the speech was on Dec 12."
-      },
-      {
-        "story": "TRACE Act would require ID checks for downloads of some foreign AI models on Hugging Face and GitHub",
-        "source": "https://idtechwire.com/trace-act-would-require-ai-model-platforms-to-collect-ids-from-uploaders-and-register-downloaders/",
-        "decision": "queued",
-        "job_id": "2026-12-13-trace-act-id-checks-ai-model-downloads",
-        "priority": 2,
-        "reason": "Policy news mostly insiders follow, so site-only. Semafor original could not be opened; IDTechWire and The New Stack used."
-      },
-      {
-        "story": "Google launches Nano Banana 3 image model",
-        "decision": "covered",
-        "reason": "Dec 8 story, already covered as 2026-12-08-nano-banana-3-guide."
-      },
-      {
-        "story": "Anthropic bans Claude from developing new cryptography attacks",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-08-anthropic-bans-claude-code-breaking."
-      },
-      {
-        "story": "AI attacks hit 17 states' unemployment systems",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-10-ai-attacks-hit-17-states-unemployment."
-      },
-      {
-        "story": "Newsom executive order capping recursive self-improvement",
-        "source": "https://aibriefs.news/card/78b47756-af56-4682-86a7-b36efe26c962",
-        "decision": "skipped",
-        "reason": "Only a single Reddit post backs it, and a Newsom kill switch report was already covered on 2026-11-19."
-      },
-      {
-        "story": "US officials and AI labs discuss soft nationalization of frontier AI",
-        "source": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-        "decision": "skipped",
-        "reason": "Only one readable news source, and close to the CIA and NSA clearance stories from Dec 6 and Dec 9."
-      },
-      {
-        "story": "Tom Brown pledges Anthropic shares to nearly 20 million children via Trump Accounts",
-        "source": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
-        "decision": "skipped",
-        "reason": "Used as context inside the Vance carousel instead of a separate post, to keep the day to 2 carousels."
-      },
-      {
-        "story": "Leveraged AI ETF bet ends in crash (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Bloomberg paywalled and no second readable source found this run; candidate for a later run."
-      },
-      {
-        "story": "Reel search: viral AI, robot or smart glasses clips from Dec 12 to 13",
-        "decision": "skipped",
-        "reason": "Searches found no clip on X or a company site that passes the Which Reels travel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-13T17:10:19.093Z",
     "summary": "Midday run (11:52 NY, Dec 13): no open links or requests. Queued today's second and last Instagram carousel (hikers stranded or hurt after following ChatGPT and Gemini trip advice) and guide 1 of 6 for the site (Ask Family Link). No Reel and no site-only news article: every candidate was either old (over 72 hours, so it would expire before reaching the site) or already covered. Follow test (day 14): the newest follower reading is from check-instagram on 2026-11-30, 15,388 followers, down from 15,406 on 2026-11-29, so net followers were negative and the goal (25+ follows a day, net above 0) is NOT shown as met; no reading exists for today, so Mahir should run check-instagram.yml to confirm the final number.",
     "considered": [
@@ -2404,6 +2338,80 @@
         "story": "Reel search: robot, smart glasses and viral AI clips (X, news)",
         "decision": "skipped",
         "reason": "Only older clips turned up (1X NEO backflip, Nuance Labs avatars, IShowSpeed robot), all already made; nothing new that passes 'Which Reels travel'."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-20T17:09:43.564Z",
+    "summary": "11:52 run: no open links or requests; queued Timothée Chalamet's SNL plea for AI guardrails as today's second (and last) Instagram carousel, the FT report on tougher OpenAI loan terms as a site-only article, and today's first website guide (ChatGPT Christmas card prompts). No Reel found that passes the filter.",
+    "considered": [
+      {
+        "story": "Timothée Chalamet ends the December 19 SNL with an uncensored plea for AI guardrails",
+        "source": "https://www.cbsnews.com/news/timothee-chalamet-snl-ai-guardrails-saturday-night-live/",
+        "decision": "queued",
+        "job_id": "2026-12-20-chalamet-snl-ai-guardrails",
+        "priority": 2,
+        "reason": "A famous person and a strange moment anyone would share; confirmed by CBS News, Mediaite, Consequence, Complex and The Big Lead. Made as a carousel, not a Reel, because the clip is a talking head and NBC owns it."
+      },
+      {
+        "story": "OpenAI's lenders demand shorter, stricter loan terms (FT via Reuters)",
+        "source": "https://www.aol.com/articles/openai-faces-harsher-demands-lenders-120322000.html",
+        "decision": "queued",
+        "job_id": "2026-12-20-openai-lenders-tougher-loan-terms",
+        "priority": 2,
+        "reason": "AI money story but mostly for finance insiders and the day's 2 carousels are used; site-only with Reuters, Daily AI Brief and the earlier Reuters credit line story."
+      },
+      {
+        "story": "Guide: ChatGPT Christmas card prompts (message and picture)",
+        "source": "https://help.openai.com/en/articles/11084440-images",
+        "decision": "queued",
+        "job_id": "2026-12-20-chatgpt-christmas-card-prompts-guide",
+        "priority": 2,
+        "reason": "First guide of the day; seasonal search topic, built from OpenAI's Images help page and TechRadar's December 13 chatbot card test. guides/plan.md is covered or obsolete (ChatGPT Atlas was retired in July, Sora lines skipped)."
+      },
+      {
+        "story": "Most Americans fear an AI crisis within a year (Washington Post poll)",
+        "source": "https://news.google.com/",
+        "decision": "skipped",
+        "reason": "Could not open the Washington Post poll itself; similar to the Pew story queued December 19."
+      },
+      {
+        "story": "Google releases Gemini Decision 2",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+        "decision": "skipped",
+        "reason": "Announced December 15, developer only, now five days old."
+      },
+      {
+        "story": "Anthropic cofounder says humans can no longer keep up with AI (Futurism)",
+        "decision": "skipped",
+        "reason": "Commentary piece without a new event; Anthropic safety stories already covered December 19 and 20."
+      },
+      {
+        "story": "DeClaude backlash, MIT + No Claude license, block Anthropic traffic (Hacker News)",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research."
+      },
+      {
+        "story": "OpenAI Birch and Swinnerton-Dyer proof (Scientific American, Anadolu)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-20-openai-claims-bsd-millennium-proof."
+      },
+      {
+        "story": "Meta lets a rival AI agent back on WhatsApp in Israel",
+        "decision": "skipped",
+        "reason": "Israel-only and little US interest; not read."
+      },
+      {
+        "story": "Oracle and OpenAI Project Jupiter gas pipeline delayed to May 2027",
+        "decision": "skipped",
+        "reason": "Infrastructure detail for insiders; the OpenAI financing article covers the bigger money story today."
+      },
+      {
+        "story": "Reel search: Chinese badminton player rallies with an AI robot (CGTN)",
+        "source": "https://news.cgtn.com/news/2026-12-19/Viral-badminton-rally-Chinese-shuttler-trains-with-AI-powered-robot--1T0CzQrOR4k/p.html",
+        "decision": "skipped",
+        "reason": "No downloadable X clip found, robot maker unnamed, and badminton robots have been shown before; nothing else new passed 'Which Reels travel'."
       }
     ],
     "requests": []
