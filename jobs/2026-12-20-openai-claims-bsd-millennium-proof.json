@@ -1,0 +1,87 @@
+{
+  "id": "2026-12-20-openai-claims-bsd-millennium-proof",
+  "created_at": "2026-12-20T11:30:00Z",
+  "story_time": "2026-12-20T01:19:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Crypto Briefing", "url": "https://cryptobriefing.com/openai-proof-birch-swinnerton-dyer/" },
+    { "name": "OfficeChai", "url": "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/" },
+    { "name": "PBX Science", "url": "https://pbxscience.com/openai-claims-a-proof-of-the-birch-and-swinnerton-dyer-rank-conjecture-experts-have-yet-to-verify-it/" },
+    { "name": "Unite.AI", "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/" }
+  ],
+  "caption": "OpenAI posted an 896 page paper that claims to prove the rank part of the Birch and Swinnerton-Dyer conjecture, one of the $1 million Millennium Prize Problems.\nAn unnamed internal model wrote it. No outside mathematician has checked it yet.\n\nWould you trust a proof no human has verified?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Crypto Briefing, OfficeChai",
+  "threads_text": "OpenAI says an internal model proved the rank part of Birch and Swinnerton-Dyer, a $1 million Millennium Prize problem. 896 pages, no human author, and nobody outside OpenAI has checked it yet. Real breakthrough or another unverified claim?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI says its AI proved the core of a *$1 million math problem* nobody has solved since the 1960s",
+      "image": {
+        "url": "http://officechai.com/wp-content/uploads/2026/12/MixCollage-20-Dec-2026-10-45-AM-7785.jpg",
+        "credit": "via OfficeChai",
+        "fallback_urls": ["https://officechai.com/wp-content/uploads/2026/12/MixCollage-20-Dec-2026-10-45-AM-7785-1024x538.jpg"]
+      },
+      "badges": [{ "url": "assets/logos/openai.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "896 pages, *no human author*",
+      "paras": [
+        "The paper went up on OpenAI's public math repository on GitHub. It is credited only to OpenAI and an unnamed internal model.",
+        "Sam Altman and Greg Brockman both shared it on X."
+      ],
+      "image": {
+        "url": "https://www.unite.ai/wp-content/uploads/2026/12/openai-releases-model-generated-proof-of-bsd-rank-conjecture.webp",
+        "credit": "Unite.AI (AI-generated illustration)",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Not *checked* yet",
+      "paras": [
+        "No outside mathematician has confirmed it, and the Lean proof has not been shown to compile.",
+        "The Clay prize needs journal publication and a two year wait."
+      ],
+      "image": {
+        "url": "https://d1lss44hh2trtw.cloudfront.net/assets/article/2026/05/04/greg-brockman_feature.jpg",
+        "credit": "via shacknews.com",
+        "fallback_urls": ["https://i.insider.com/68edc3d71c1f80efbec584b1?format=jpeg"]
+      },
+      "pos": "center 25%"
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to find out whether mathematicians confirm OpenAI's proof, in 60 seconds a day."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI posts unverified proof of the rank part of the Birch and Swinnerton-Dyer conjecture",
+    "dek": "An 896 page manuscript produced by an unnamed internal model targets one of the seven Millennium Prize Problems, but no outside mathematician has checked it.",
+    "summary": "OpenAI published a model-generated manuscript claiming that for every elliptic curve over the rational numbers, the rank equals the order of vanishing of its L-function at 1. The claim covers the rank part of the Birch and Swinnerton-Dyer conjecture and has not been independently verified.",
+    "seo_title": "OpenAI claims proof of Birch and Swinnerton-Dyer rank conjecture",
+    "seo_description": "OpenAI posted an 896 page AI paper claiming the rank part of the Birch and Swinnerton-Dyer conjecture, a $1 million Millennium Prize Problem. Unverified.",
+    "answer_summary": "OpenAI claims an internal AI model proved the rank equality in the Birch and Swinnerton-Dyer conjecture for all elliptic curves over the rationals. No independent mathematician has confirmed it, and it does not cover the full conjecture.",
+    "tags": ["OpenAI", "Mathematics", "Birch and Swinnerton-Dyer", "Millennium Prize", "Lean"],
+    "hero_alt": "Collage image used by OfficeChai to illustrate OpenAI's math proof claim.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI has posted a manuscript to its public openai/math repository on GitHub that claims to prove the rank part of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems set by the Clay Mathematics Institute, according to Crypto Briefing and OfficeChai. The paper was published on December 19, 2026, and the pull request was merged at 01:19 UTC on December 20.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The abstract states that for every elliptic curve over the rational numbers, the rank of its group of rational points equals the order of vanishing of its L-function at 1. Before this, the equality was known only when that order is zero or one, from work by Gross, Zagier and Kolyvagin in the 1980s, OfficeChai and PBX Science reported.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "What OpenAI released" },
+      { "kind": "fact", "text": "The paper, titled On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q, runs to 896 pages after a revision from 893. It is part of a release of four manuscripts totaling about 2,569 pages, with companion papers on the finiteness of Tate-Shafarevich groups, the Riemann hypothesis for elliptic curves and their symmetric powers, and the Tate conjecture for divisors in positive characteristic, according to OfficeChai.", "sources": [1] },
+      { "kind": "fact", "text": "No human author is named. The repository credits an unnamed internal OpenAI model and describes the manuscripts as raw research data rather than polished academic papers. Its README says most results used an average of about three hours of ChatGPT Pro thinking compute each, across roughly 4,000 problems, Unite.AI and Crypto Briefing reported.", "sources": [0, 3] },
+      { "kind": "fact", "text": "Sam Altman and Greg Brockman shared the paper on X shortly after it went up, and it became the top trending item on alphaXiv, according to OfficeChai and PBX Science.", "sources": [1, 2] },
+      { "kind": "heading", "text": "What is still unchecked" },
+      { "kind": "fact", "text": "No mathematician outside OpenAI has confirmed the proof, and the Clay Mathematics Institute still lists the problem as unsolved. The release includes Lean formalization files, but the OpenAI employee who submitted the update wrote that they did not run Lean or the Comparator tool locally, and no successful machine check has been reported, Crypto Briefing and OfficeChai reported. PBX Science noted that it is an open question whether the formal statement matches Clay's problem exactly.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "The claim also stops short of the full conjecture. It does not settle the exact formula for the leading coefficient of the L-function at 1, which the release notes describe as undetermined in general. Clay's rules require publication in a refereed venue, general acceptance by mathematicians and a two year wait before any $1 million prize can be awarded, according to Crypto Briefing and PBX Science.", "sources": [0, 2] },
+      { "kind": "fact", "text": "The same repository has carried several large claims this month, including a purported proof of Beal's conjecture on December 15 and a batch on December 12 that included claims about the Riemann and abc problems, according to Crypto Briefing and OfficeChai.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "If the proof holds, it would settle the rank question for every elliptic curve over the rationals, a problem number theorists have worked on since the 1960s. The pace and size of OpenAI's releases now exceed what human reviewers can quickly check, which makes formal verification in Lean the most likely route for the mathematical community to reach a verdict." },
+      { "kind": "why_it_matters", "text": "Watch for a confirmed Lean build of the WeakBSD file and for the first detailed public reviews from number theorists, which OfficeChai expects to take weeks at minimum." }
+    ]
+  }
+}
