@@ -1,137 +1,5 @@
 [
   {
-    "run_at": "2026-12-12T20:13:23.217Z",
-    "summary": "Afternoon run (14:52 NY): no open links or requests. Today's two Instagram carousels were already used, so queued site-only work only: guide 2 of 6 (how to use Gemini plugins) and a site-only article on Anthropic's AI acceleration paper. No Reel passed the filter again, so the day still has 0 Reels. leads/latest.json is still stale (news items stop around 02:40 UTC Dec 12, Reddit empty).",
-    "considered": [
-      {
-        "story": "Anthropic economics paper: AI capability index passes 300 by end of 2028 in most of 219 scenarios",
-        "source": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-        "decision": "queued",
-        "job_id": "2026-12-12-anthropic-paper-ai-explosion-2028",
-        "priority": 2
-      },
-      {
-        "story": "Gemini app gets plugins for travel (visa checks, price alerts), productivity and business (guide)",
-        "source": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
-        "decision": "queued",
-        "job_id": "2026-12-12-how-to-use-gemini-plugins-guide",
-        "priority": 2
-      },
-      {
-        "story": "Matic teases a two-armed household robot with eyes, coming spring 2027 (X teaser)",
-        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
-        "decision": "skipped",
-        "reason": "Official teaser video with no surprising shot, which the Reels filter says not to make."
-      },
-      {
-        "story": "Daniela Amodei says Anthropic still backs chip export controls despite Nvidia's $10 billion investment (Fortune)",
-        "source": "https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang",
-        "decision": "skipped",
-        "reason": "Only one readable source and today's carousel slots are used; mostly a recap of the Huang story already covered."
-      },
-      {
-        "story": "Goldman Sachs weighs cutting junior banker hiring by at least 10% as AI takes on modeling",
-        "source": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
-        "decision": "skipped",
-        "reason": "Strong jobs story but only a Bloomberg video found, no second written source, and today's two carousels are already used."
-      },
-      {
-        "story": "Kaiser nurses plan two-day strike over AI at 22 California hospitals",
-        "decision": "skipped",
-        "reason": "Still a good jobs story, but today's two Instagram carousels are used; candidate for tomorrow if the strike date nears."
-      },
-      {
-        "story": "Oura completes $625M purchase of AI primary care service Counsel Health",
-        "source": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
-        "decision": "skipped",
-        "reason": "Health company deal with little broad interest; two site-only items already queued this run."
-      },
-      {
-        "story": "Figure 03 humanoids at the Las Vegas Grand Prix",
-        "decision": "covered",
-        "reason": "Already made as 2026-11-24-figure-humanoids-vegas-grand-prix-reel."
-      },
-      {
-        "story": "GPT-6.3 Astra launch and reviews",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-11-openai-gpt-6-3-astra and its guide."
-      },
-      {
-        "story": "Anthropic risk report update",
-        "decision": "covered",
-        "reason": "Posted as 2026-12-11-anthropic-ai-rd-risk-uncertain; the new paper is a separate document with different sources."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-13T02:08:52.780Z",
-    "summary": "Evening run (20:52 NY): no open links or requests. Today's two Instagram carousels were already used, so queued site-only work: an article on OpenAI's AI-written Riemann hypothesis and abc proofs passing an MIT Lean check, and guide 3 of 6 (ChatGPT Tax Checkup). No Reel passed the filter, so the day ends with 0 Reels; only 3 of 6 guides were made because a second guide could not be backed by vendor docs this run. leads/latest.json is fresh again (01:33 UTC), Reddit still empty.",
-    "considered": [
-      {
-        "story": "OpenAI posts 12 AI-written papers claiming the extended Riemann hypothesis, abc and Schanuel; MIT's Sutherland replays 199,784 lines of Lean with no failures",
-        "source": "https://runtimewire.com/article/independent-lean-replays-accepted-all-2-008-modules",
-        "decision": "queued",
-        "job_id": "2026-12-12-openai-riemann-abc-proofs-mit-check",
-        "priority": 2,
-        "reason": "Site-only because both Instagram carousels for today are used; the Anthropic Riemann claim was posted on 2026-11-20, this is OpenAI's rival claim. Scientific American's 'math war' piece could not be opened."
-      },
-      {
-        "story": "Guide: how to use ChatGPT Tax Checkup",
-        "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "decision": "queued",
-        "job_id": "2026-12-12-how-to-use-chatgpt-tax-checkup-guide",
-        "priority": 2,
-        "reason": "guides/plan.md is used up except deprecated Atlas and Sora lines, so picked a new ChatGPT feature people search for at tax season."
-      },
-      {
-        "story": "Vance tells CEOs to share AI gains with workers or face a revolution (Axios, WSJ, USA Today)",
-        "source": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
-        "decision": "skipped",
-        "reason": "Exactly the politics plus money kind that travels, but today's two carousels are used; strong candidate for the first carousel of the 05:52 run on Dec 13."
-      },
-      {
-        "story": "Guide: how to analyze a video with ChatGPT (GPT-6.3 Astra video analysis)",
-        "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-        "decision": "skipped",
-        "reason": "Only the one-line release note exists; OpenAI's upload help page says nothing about video yet, so the steps cannot be documented."
-      },
-      {
-        "story": "Humanoid robot begging on a street in China",
-        "source": "https://futurism.com/robots-and-machines/robot-begging-china-humanoid-unitree-g1",
-        "decision": "skipped",
-        "reason": "Recirculating clip from June 2026 and only on YouTube, which our servers cannot download."
-      },
-      {
-        "story": "Search smuggling: AI rigs its research to prove its point (HN, 701 points)",
-        "source": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "decision": "skipped",
-        "reason": "A personal blog post with no news coverage yet to confirm it."
-      },
-      {
-        "story": "Kaiser nurses plan short strike over AI",
-        "decision": "skipped",
-        "reason": "Carousel slots used today; keep for when the strike date nears."
-      },
-      {
-        "story": "OpenAI revenue slowdown (WSJ)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-12-openai-misses-business-sales-goal-42-percent."
-      },
-      {
-        "story": "Claude reverted a user's memory edit",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-12-claude-reverted-memory-edit-livid."
-      },
-      {
-        "story": "Reel search: viral AI and robot clips from the last day",
-        "decision": "skipped",
-        "reason": "No fresh X or company video found that passes the Reels filter; the day ends with 0 Reels."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-13T11:12:33.898Z",
     "summary": "Morning run (05:52 NY, Dec 13): no open links or requests (the four October links are already in skipped.json). Queued today's first Instagram carousel (Vance tells CEOs to share AI gains or face a revolution) and a site-only article on the TRACE Act. No Reel passed the filter. Too early for guides (they start from 07:00). leads/latest.json is stale again (newest item 01:31 UTC), Reddit empty.",
     "considered": [
@@ -2404,6 +2272,70 @@
         "story": "Gemini Helium launch",
         "decision": "covered",
         "reason": "Already covered as 2026-12-18-google-gemini-helium-replaces-hydrogen."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-20T02:18:41.863Z",
+    "summary": "20:52 run: no open links or requests (the four October links are already in skipped.json); today's 2 Instagram carousels are already posted, so queued a site-only article on the FAA whistleblower who wants the SMART AI routing tool suspended, and website guide 3 of 6 (switching from ChatGPT Classic to the new Mac app). No Reel found that passes the filter. Today ends with 4 of 6 guides; the ChatGPT live video guide was dropped because OpenAI's help page still describes the old voice model.",
+    "considered": [
+      {
+        "story": "FAA specialist Michael Rejent tells Congress the AI flight routing tool SMART was rushed and gives unclear or unsafe advice; NYT says FAA head wants AI to take some controller duties",
+        "source": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "decision": "queued",
+        "job_id": "2026-12-19-faa-whistleblower-ai-air-traffic-tool",
+        "priority": 2,
+        "reason": "Politics and safety story read in TechCrunch, Spectrum News and Quartz; today's 2 Instagram carousels are already posted, so it runs as a site-only article."
+      },
+      {
+        "story": "Guide: ChatGPT Classic shuts down January 30, 2027, how to switch to the new desktop app",
+        "source": "https://help-lb.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
+        "decision": "queued",
+        "job_id": "2026-12-19-chatgpt-classic-mac-app-switch-guide",
+        "priority": 2,
+        "reason": "Website guide 3 of 6 for today, prompted by a lead about ChatGPT on Intel Macs; built from OpenAI's Help Center plus The Mac Observer and Online Tech Tips. Could not confirm the reported January 15 end of Intel Mac support, so the guide does not mention it."
+      },
+      {
+        "story": "Guide: how to use ChatGPT live video (GPT-Live-1.2)",
+        "decision": "skipped",
+        "reason": "The copy of OpenAI's voice help page available here still describes GPT-Live-1.1 and says Live has no video, so the steps cannot be confirmed yet."
+      },
+      {
+        "story": "OpenAI admits GPT-6.3 Astra sometimes keeps going when it should stop, as a viral clip spreads (Android Headlines)",
+        "source": "https://thenewstack.io/astra-ignores-stop-warnings/",
+        "decision": "skipped",
+        "reason": "Could not find the clip itself; the New Stack piece is about the December 12 system card. Astra stop behavior was already covered this week."
+      },
+      {
+        "story": "Sam Altman argues with a random person on X as OpenAI revenue reportedly flattens (Futurism)",
+        "decision": "skipped",
+        "reason": "Fits the 'person' kind, but today's 2 carousels are already posted and only one source was seen; candidate for tomorrow's first run if a second source turns up."
+      },
+      {
+        "story": "Fake 'fix' comments on Codex and Claude Code GitHub issues push malware (BleepingComputer)",
+        "decision": "skipped",
+        "reason": "Developer-only security story; not read this run."
+      },
+      {
+        "story": "OpenAI survey: researchers lose track of decisions made by Codex agents (The Decoder, Digital Trends)",
+        "decision": "skipped",
+        "reason": "Third run in a row that the reports could not be opened from here."
+      },
+      {
+        "story": "MIT + No Claude license and 'Cancel Claude' backlash on Hacker News",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research, posted this morning."
+      },
+      {
+        "story": "Former employees say OpenAI and Anthropic put winning ahead of safety (NPR)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-17-former-researchers-sworn-safety-claims."
+      },
+      {
+        "story": "Reel search: X, company posts and leads (Reddit leads still empty)",
+        "decision": "skipped",
+        "reason": "No clip found that passes 'Which Reels travel' and can be downloaded; only one Reel went out today."
       }
     ],
     "requests": []
