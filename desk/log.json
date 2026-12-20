@@ -1,142 +1,5 @@
 [
   {
-    "run_at": "2026-12-13T17:10:19.093Z",
-    "summary": "Midday run (11:52 NY, Dec 13): no open links or requests. Queued today's second and last Instagram carousel (hikers stranded or hurt after following ChatGPT and Gemini trip advice) and guide 1 of 6 for the site (Ask Family Link). No Reel and no site-only news article: every candidate was either old (over 72 hours, so it would expire before reaching the site) or already covered. Follow test (day 14): the newest follower reading is from check-instagram on 2026-11-30, 15,388 followers, down from 15,406 on 2026-11-29, so net followers were negative and the goal (25+ follows a day, net above 0) is NOT shown as met; no reading exists for today, so Mahir should run check-instagram.yml to confirm the final number.",
-    "considered": [
-      {
-        "story": "AI chatbots keep stranding hikers: a ChatGPT route led a hiker off a 25 foot drop on Carson Peak, Gemini under-packed a Mount Shasta trip",
-        "source": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-        "decision": "queued",
-        "job_id": "2026-12-13-chatgpt-route-hiker-falls-25-feet",
-        "priority": 2,
-        "reason": "Strange AI behavior anyone would send to a friend; Guardian (Dec 13), SF Chronicle and KPTV confirm. The injured hiker is not named, so it is not marked sensitive."
-      },
-      {
-        "story": "Guide: how to use Ask Family Link (Gemini chat in Google Family Link)",
-        "source": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls",
-        "decision": "queued",
-        "job_id": "2026-12-13-how-to-use-ask-family-link-guide",
-        "priority": 2,
-        "reason": "New Google feature parents search for; Google blog plus Family Link help, Android Authority and 9to5Google. story_time is the writing time because a Dec 1 story_time would expire the guide before it reaches the site (the Dec 12 tax guide expired that way)."
-      },
-      {
-        "story": "Anthropic cofounder Tom Brown pledges about $2.4 billion in Anthropic stock to nearly 20 million kids' Trump Accounts",
-        "decision": "covered",
-        "reason": "Already part of today's posted Vance carousel (2026-12-13-vance-share-ai-gains-or-revolution)."
-      },
-      {
-        "story": "UK CMA investigates Meta for blocking rival AI agents on WhatsApp",
-        "source": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-        "decision": "skipped",
-        "reason": "Announced Dec 9, more than 72 hours ago, so a site-only job with an honest story_time would expire before reaching the site."
-      },
-      {
-        "story": "Microsoft's Brad Smith warns AI agents talk in 'neuralese'",
-        "source": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about",
-        "decision": "skipped",
-        "reason": "Dec 9 story and the Brad Smith warning was covered on Dec 8 (2026-12-08-brad-smith-ai-slipping-beyond-control)."
-      },
-      {
-        "story": "Blumenthal asks FTC, DOJ and Education Department to probe Google's AI push in schools",
-        "source": "https://runtimewire.com/article/blumenthal-urges-federal-probe-after-google-tells-schools-they-can-drop-ai-by",
-        "decision": "skipped",
-        "reason": "Letter dated Dec 9, reported Dec 11: too old for the site feed window."
-      },
-      {
-        "story": "Kaiser nurses announce a two-day strike over AI",
-        "decision": "skipped",
-        "reason": "Only a low-quality aggregator in leads; searches found older Kaiser strikes but no confirmed new strike date from a real outlet."
-      },
-      {
-        "story": "Historian's test: GPT-6.3 Astra runs a microfilm scanner on its own",
-        "decision": "skipped",
-        "reason": "Only aggregator coverage found; could not confirm with two real sources. GPT-6.3 Astra already covered Dec 11."
-      },
-      {
-        "story": "Humanoid robot kicks at a man who pushed it in a Russian store (Reel candidate)",
-        "source": "https://www.tomsguide.com/ai/humanoid-robot-fights-back-after-man-pushes-it-in-store-is-the-beginning-of-the-uprising",
-        "decision": "skipped",
-        "reason": "Clip is from September and possibly staged; no fresh Reel video passed the filter this run."
-      },
-      {
-        "story": "WSJ: OpenAI revenue slowdown (Hacker News)",
-        "decision": "covered",
-        "reason": "Same story as 2026-12-12-openai-misses-business-sales-goal-42-percent."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-13T20:03:52.286Z",
-    "summary": "Afternoon run (14:52 NY, Dec 13): no open links or requests. Queued website guide 2 of 6 (interactive sites in Gemini Notebook). No new Instagram post: today's 2 carousels are used and no Reel video passed the filter. Dario Amodei's 60 Minutes interview airs tonight at 7 p.m. ET; the 20:52 run should cover what he says in the full broadcast as a priority 1 story, since the preview quotes were already skipped on Dec 11.",
-    "considered": [
-      {
-        "story": "Guide: how to make an interactive site in Gemini Notebook",
-        "source": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites",
-        "decision": "queued",
-        "job_id": "2026-12-13-how-to-make-site-gemini-notebook-guide",
-        "priority": 2,
-        "reason": "guides/plan.md is used up or obsolete (ChatGPT Atlas was folded into ChatGPT in July), so picked a feature people search for; Google blog, Workspace Updates, Engadget and Digital Trends."
-      },
-      {
-        "story": "Dario Amodei on 60 Minutes: tech leaders like Huang and Zuckerberg do not understand how unpredictable AI is",
-        "source": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
-        "decision": "skipped",
-        "reason": "Airs tonight at 7 p.m. ET; the preview quotes were skipped on Dec 11 and Dario was on our Dec 10 and 11 posts. Cover the new material from the full broadcast in the 20:52 run as priority 1."
-      },
-      {
-        "story": "Tracebit: AI hacking agents wasted hours on Tetris and NetHack traps (Qwen spent 104 of 120 minutes on NetHack)",
-        "source": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-        "decision": "skipped",
-        "reason": "Great strange AI behavior story, but first reported Dec 10, so it would pass the site feed's 72 hour window, and today's 2 Instagram carousels are used."
-      },
-      {
-        "story": "Kaiser nurses plan a strike over AI at 22 California hospitals on Dec 21 and 22",
-        "source": "https://www.yahoo.com/news/us/articles/nurses-plan-strike-over-ai-005554347.html",
-        "decision": "skipped",
-        "reason": "Strong jobs story kept for a carousel closer to the strike date; carousel slots for today are used."
-      },
-      {
-        "story": "Tom Brown pledges about $2.4 billion in Anthropic shares to children's Trump Accounts",
-        "decision": "covered",
-        "reason": "Already 2026-11-21-anthropic-tom-brown-trump-accounts and used in today's Vance carousel."
-      },
-      {
-        "story": "OpenAI reveals how much water a ChatGPT question uses",
-        "decision": "covered",
-        "reason": "Already 2026-12-10-chatgpt-query-water-electricity."
-      },
-      {
-        "story": "Robot freezes during a group dance in Shenzhen and is dragged off by staff (Yahoo, Caters)",
-        "source": "https://www.yahoo.com/lifestyle/videos/robot-dance-performance-takes-unexpected-130045583.html",
-        "decision": "skipped",
-        "reason": "Only a licensed Caters clip on YouTube, no X copy found, and the robot fail genre ran on Dec 11."
-      },
-      {
-        "story": "Matic teases a two-armed home robot (X teaser)",
-        "decision": "skipped",
-        "reason": "Official teaser with no surprising shot, as decided on Dec 12."
-      },
-      {
-        "story": "Gemini to get Apple Health access",
-        "source": "https://www.iphoneincanada.ca/2026/12/11/gemini-connected-apps-apple-health/",
-        "decision": "skipped",
-        "reason": "Not launched yet, and connected apps were covered in the Dec 11 guide."
-      },
-      {
-        "story": "UK CMA probes Meta over rival AI agents on WhatsApp",
-        "decision": "skipped",
-        "reason": "Announced Dec 9, past the site feed's 72 hour window."
-      },
-      {
-        "story": "Reel search: viral robot, gadget and smart glasses clips from Dec 12 to 13",
-        "decision": "skipped",
-        "reason": "Every clip found was already made, older, YouTube only, or an official teaser; no Reel today so far."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-14T01:58:32.976Z",
     "summary": "Evening run (20:52 NY, Dec 13): no open links or requests. Queued Dario Amodei's full 60 Minutes interview (extinction risk much lower than 10%, speed limit, Huang and Zuckerberg) as a priority 1 carousel, above the 2 carousel daily limit because priority 1 stories must go out; set timely false so it can post in the next window if tonight's is missed. Queued website guides 3 and 4 of 6 (export ChatGPT history, export Claude data). No Reel passed the filter today. Guides end the day at 4 of 6.",
     "considered": [
@@ -2412,6 +2275,78 @@
         "source": "https://news.cgtn.com/news/2026-12-19/Viral-badminton-rally-Chinese-shuttler-trains-with-AI-powered-robot--1T0CzQrOR4k/p.html",
         "decision": "skipped",
         "reason": "No downloadable X clip found, robot maker unnamed, and badminton robots have been shown before; nothing else new passed 'Which Reels travel'."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-20T20:09:05.474Z",
+    "summary": "14:52 run: no open links or requests; queued the Senate AI chip export bills as a site-only article (today's 2 Instagram carousels are already used) and two website guides (ChatGPT and Codex shared limits, blocking ClaudeBot and GPTBot). No Reel found that passes the filter.",
+    "considered": [
+      {
+        "story": "Senate passes AI OVERWATCH, Chip Security and MATCH Acts by unanimous consent, sends them to the House",
+        "source": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
+        "decision": "queued",
+        "job_id": "2026-12-20-senate-passes-chip-export-bills",
+        "priority": 2,
+        "reason": "Politics plus Nvidia, a carousel kind, but today's 2 carousels are used; site-only with Yahoo Finance, Political.org and Al Jazeera. Left out the personal allegations around Huang."
+      },
+      {
+        "story": "Guide: ChatGPT and Codex shared usage limits",
+        "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+        "decision": "queued",
+        "job_id": "2026-12-20-chatgpt-codex-shared-usage-limits-guide",
+        "priority": 2,
+        "reason": "Second guide of the day; MakeUseOf in leads shows people noticing the new limits; built from OpenAI's help center, TechRepublic and BleepingComputer."
+      },
+      {
+        "story": "Guide: how to block ClaudeBot and GPTBot with robots.txt",
+        "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+        "decision": "queued",
+        "job_id": "2026-12-20-block-claudebot-gptbot-robots-txt-guide",
+        "priority": 2,
+        "reason": "Third guide of the day; 'Block Anthropic traffic from your websites' is the top Hacker News lead (1,183 points); built from Anthropic's and OpenAI's crawler docs plus Search Engine Land. guides/plan.md tool lines are all covered."
+      },
+      {
+        "story": "Child First Policy Center ad: parents speak real AI chatbot lines to kids",
+        "source": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
+        "decision": "skipped",
+        "reason": "Considered as a Reel, but it is an official ad from December 15 with no X copy found, and the content touches on harm to children."
+      },
+      {
+        "story": "Microsoft's Nadella urges cheap AI access for cyber defenders (Bloomberg)",
+        "decision": "skipped",
+        "reason": "Could not open the Bloomberg piece; no second source for this specific statement found in time."
+      },
+      {
+        "story": "Bike theft victim uses Claude to search for his bike (The Times)",
+        "decision": "skipped",
+        "reason": "Could not open The Times story and no second source; carousels for today are used anyway."
+      },
+      {
+        "story": "Broadcom to backstop OpenAI's Jalapeno chip funding (FT via Crypto Briefing)",
+        "decision": "skipped",
+        "reason": "Insider finance follow-up to the OpenAI lenders story already queued today as site-only."
+      },
+      {
+        "story": "Jensen Huang, Elon Musk and others criticize Anthropic's research limits; DeClaude backlash on Hacker News",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research."
+      },
+      {
+        "story": "OpenAI Birch and Swinnerton-Dyer proof",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-20-openai-claims-bsd-millennium-proof."
+      },
+      {
+        "story": "Timothee Chalamet SNL plea for AI guardrails (TechCrunch, CBC)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-20-chalamet-snl-ai-guardrails."
+      },
+      {
+        "story": "Reels search (X, Reddit, company posts)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and no clip from today's stories passes the Which Reels travel filter; nothing queued rather than a weak Reel."
       }
     ],
     "requests": []

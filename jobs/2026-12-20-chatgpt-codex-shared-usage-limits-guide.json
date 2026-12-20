@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-20-chatgpt-codex-shared-usage-limits-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-20T20:15:00Z",
+  "story_time": "2026-12-20T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "OpenAI Help Center: ChatGPT and Codex shared usage limits", "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits" },
+    { "name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-chatgpt-codex-shared-usage-limits/" },
+    { "name": "BleepingComputer", "url": "https://bleepingcomputer.com/news/artificial-intelligence/openai-doubles-chatgpt-pro-usage-limits-after-backlash-over-planned-50-percent-cut" }
+  ],
+  "caption": "ChatGPT and Codex now draw from one usage allowance on Plus, Pro and Business.\nText chats on Instant stay unlimited, and Settings, then Usage shows what you have left.\n\nHave you hit a ChatGPT limit this month?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI Help Center · Photo: OpenAI via TechRepublic",
+  "threads_text": "ChatGPT and Codex now share one usage pool on Plus, Pro and Business. Voice, images, advanced models and Codex all count, but plain text chats on Instant do not. Do you check your usage or just wait for the wall?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "ChatGPT usage limits: how the *shared Codex allowance* works",
+      "image": {
+        "url": "https://assets.techrepublic.com/uploads/2026/11/codex-wordpress-fixed-1600.png",
+        "credit": "OpenAI via TechRepublic",
+        "fallback_urls": [
+          "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?w=1600"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. One pool for *ChatGPT and Codex*",
+      "paras": [
+        "On Plus, Pro and Business, advanced models, Voice, images and Codex all draw from one allowance, measured in tokens.",
+        "Text chats on Instant do not count."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp",
+        "credit": "9to5Mac",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Check *Settings, then Usage*",
+      "paras": [
+        "It shows what is left and when it resets.",
+        "Plus has a five hour and a weekly limit, and you need room in both. Pro has a weekly limit only."
+      ],
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2023/11/08/ChatGPT.jpg",
+        "credit": "BleepingComputer",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Out of usage? *Switch to Instant*",
+      "paras": [
+        "You can keep chatting on Instant after the limit.",
+        "For advanced models or Codex, wait for the reset, upgrade, or buy credits where offered."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to get the next ChatGPT plan change explained before it hits your account."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "ChatGPT usage limits: how the shared ChatGPT and Codex allowance works",
+    "dek": "On Plus, Pro and Business, ChatGPT and Codex now draw from one allowance. Here is what counts, what does not, where to check it and what to do when you run out.",
+    "summary": "Starting in December 2026, ChatGPT Plus, Pro and Business plans share one usage allowance across ChatGPT and Codex, measured in tokens. Text chats on Instant are exempt, and Settings, then Usage shows what is left and when it resets.",
+    "seo_title": "ChatGPT usage limits: how the shared Codex allowance works",
+    "seo_description": "ChatGPT and Codex now share one usage limit on Plus, Pro and Business. See what counts, what is free, how to check your usage and what to do at the limit.",
+    "answer_summary": "On Plus, Pro and Business, advanced models, Voice, image generation and Codex all use one shared allowance. Text chats on Instant do not count. Open Settings, then Usage to see what is left and when it resets.",
+    "tags": ["ChatGPT", "Codex", "OpenAI", "Usage limits", "ChatGPT Plus"],
+    "hero_alt": "OpenAI graphic for Codex on a dark background.",
+    "paragraphs": [
+      { "kind": "fact", "text": "ChatGPT usage limits changed in December 2026. On the Plus, Pro and Business plans, ChatGPT and Codex now share one usage allowance instead of counting separately. OpenAI's help center says the change comes with bringing the agentic features of Work into the main ChatGPT app. The short version: plain text chats on Instant stay unlimited, and almost everything heavier comes out of the same pool.", "sources": [0, 1] },
+      { "kind": "fact", "text": "TechRepublic reported that OpenAI had not announced the change for the Free, Go, Enterprise or Edu plans. Codex is available on Free and Go too, but its capabilities and limits vary by plan.", "sources": [1] },
+      { "kind": "heading", "text": "What counts toward the shared ChatGPT and Codex limit" },
+      { "kind": "fact", "text": "Usage is measured in tokens, so there is no fixed number of messages. How much a request uses depends on the model and the task. More advanced models and more complex tasks use more. According to OpenAI, these draw from the shared allowance: higher reasoning or advanced models, Voice, image generation, Codex activity, and tasks started in ChatGPT or Codex, such as working with your local files.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI also says the percentage left does not translate into a set number of images, reports, messages or Voice minutes. A long Codex session and a few image generations can use up the same week.", "sources": [0] },
+      { "kind": "heading", "text": "What does not count" },
+      { "kind": "fact", "text": "Text chats on Instant are unlimited, subject to abuse safeguards. That includes Instant chats that use web search, answer questions about files you uploaded, or run Python. File upload and storage limits still apply. Activity from your Work dot does not currently draw from the shared allowance, but tasks that the dot starts in ChatGPT or Codex do.", "sources": [0] },
+      { "kind": "heading", "text": "How to check your usage" },
+      { "kind": "step", "title": "1. Open Settings", "text": "In ChatGPT, open Settings." },
+      { "kind": "step", "title": "2. Go to Usage", "text": "Select Usage. It shows your remaining allowance and the time it resets." },
+      { "kind": "fact", "text": "How resets work depends on your plan. Plus and Business Standard have two limits, one for a five hour period and one for the week, and you need usage left in both. A five hour reset does not refill the weekly allowance. Pro and Business Premium have a weekly limit only. OpenAI says most people should not have to wait for a reset more often than before, and TechRepublic noted that this has not been tested at scale.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What to do when you hit the limit" },
+      { "kind": "step", "title": "1. Keep going on Instant", "text": "You can still start new chats on Instant after you hit the limit. For writing, quick questions, web lookups and questions about a file, that is often enough." },
+      { "kind": "step", "title": "2. Wait, upgrade or buy credits", "text": "To use higher reasoning, advanced models or Codex again, OpenAI lists three options: wait for the reset, upgrade your plan, or buy credits for eligible requests where they are offered." },
+      { "kind": "step", "title": "3. On Business, request more", "text": "Workspace credits cover only eligible requests, and spending limits still apply. On the web, select Request usage if you see it. If you do not, ask a workspace owner to check your spending limit and the workspace credit balance." },
+      { "kind": "tip", "text": "On Pro, if you are blocked but Settings, then Usage still shows weekly usage left, read the notice on screen. OpenAI says it may be a separate limit for one model or feature, with its own reset time." },
+      { "kind": "heading", "text": "How to make the allowance last" },
+      { "kind": "tip", "text": "Default to Instant for everyday text chats, since they do not touch the allowance. Switch to a higher reasoning or advanced model only when the task needs it, because those use the most." },
+      { "kind": "tip", "text": "If you code with Codex, remember that it now shares a pool with Voice and image generation. A heavy coding day can leave less for the rest of the week, so check Usage before a long session." },
+      { "kind": "heading", "text": "How the Pro tiers changed before this" },
+      { "kind": "fact", "text": "The shared allowance follows another limits change. On October 29, 2026, OpenAI doubled usage limits for its $100, $200 and $500 Pro tiers and Business Premium, according to BleepingComputer. OpenAI had planned to cut the included usage for existing Pro 200 subscribers and dropped that plan after customer complaints. OpenAI did not publish exact limits for each tier, and TechRepublic reported that numerical limits for the shared allowance were not published either.", "sources": [1, 2] },
+      { "kind": "analysis", "text": "The honest weak spot is visibility. Because usage is counted in tokens and the percentage does not map to messages or minutes, you cannot plan a week in advance with any precision. The Usage page is the only reliable gauge, so it is worth a look before you start anything long." }
+    ]
+  }
+}

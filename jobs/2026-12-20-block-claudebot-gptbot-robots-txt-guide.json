@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-20-block-claudebot-gptbot-robots-txt-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-20T20:20:00Z",
+  "story_time": "2026-12-20T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "sources": [
+    { "name": "Claude Help Center: does Anthropic crawl data from the web", "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" },
+    { "name": "OpenAI: overview of OpenAI crawlers", "url": "https://developers.openai.com/api/docs/bots.md" },
+    { "name": "Search Engine Land", "url": "https://searchengineland.com/anthropic-claude-bots-470171" }
+  ],
+  "caption": "Anthropic and OpenAI each run several web crawlers, and each one can be blocked separately in robots.txt.\nYou can keep your site out of AI training and still show up in Claude and ChatGPT search.\n\nWould you block AI crawlers from your own site?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, OpenAI · Photo: Search Engine Land",
+  "threads_text": "Blocking Claude or ChatGPT from your website takes two lines in robots.txt per bot. The catch: each company runs separate bots for training, search and user requests, and blocking one does not block the others. Would you rather be in AI search or out of AI training?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to *block ClaudeBot and GPTBot* from your website",
+      "image": {
+        "url": "https://searchengineland.com/wp-content/seloads/2026/02/anthropic-bots.png",
+        "credit": "Search Engine Land",
+        "fallback_urls": [
+          "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Block *ClaudeBot*",
+      "paras": [
+        "ClaudeBot collects content that may train Anthropic's models. In robots.txt add User-agent: ClaudeBot, then Disallow: /",
+        "Claude-User and Claude-SearchBot are separate bots."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Block *GPTBot*",
+      "paras": [
+        "GPTBot crawls for OpenAI model training. OAI-SearchBot is for ChatGPT search.",
+        "Block GPTBot and allow OAI-SearchBot to stay out of training but stay in ChatGPT search."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/chatgpt-orange.webp?w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Do not just *block IPs*",
+      "paras": [
+        "Anthropic says blocking its IP addresses can stop its bot from reading your robots.txt at all.",
+        "Make the opt out in robots.txt, on every subdomain."
+      ],
+      "image": {
+        "url": "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg",
+        "credit": "WinCentral",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for the AI settings that protect your own work, explained in 60 seconds."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to block ClaudeBot and GPTBot with robots.txt, and keep AI search traffic",
+    "dek": "Anthropic and OpenAI each run separate bots for training, search and user requests. Here is what each one does and the exact robots.txt lines to block the ones you do not want.",
+    "summary": "ClaudeBot and GPTBot are the crawlers Anthropic and OpenAI use to collect content that may train their models. Both follow robots.txt, and each company runs other bots for search and user requests that you can allow or block separately.",
+    "seo_title": "How to block ClaudeBot and GPTBot with robots.txt",
+    "seo_description": "Block ClaudeBot and GPTBot with robots.txt: what each Anthropic and OpenAI crawler does, the exact lines to add, and how to stay visible in AI search.",
+    "answer_summary": "Add \"User-agent: ClaudeBot\" and \"Disallow: /\" to the robots.txt at the top of your site to block Anthropic's training crawler, and the same two lines with \"GPTBot\" for OpenAI's. Each other bot, such as Claude-SearchBot or OAI-SearchBot, needs its own rule.",
+    "tags": ["ClaudeBot", "GPTBot", "robots.txt", "Anthropic", "OpenAI"],
+    "hero_alt": "Search Engine Land graphic about Anthropic's Claude web crawlers.",
+    "paragraphs": [
+      { "kind": "fact", "text": "If you want to block ClaudeBot and GPTBot, robots.txt is the tool both companies point to. ClaudeBot is the crawler Anthropic uses to collect web content that may be used to train its models. GPTBot does the same job for OpenAI. Both companies say their crawlers follow robots.txt, and both run other bots with different jobs, so one rule does not cover everything.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The useful part: the bots are independent. You can keep your pages out of future training data and still let Claude and ChatGPT find and cite you in their search answers. Or you can block everything. You decide bot by bot.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "Anthropic's three Claude bots" },
+      { "kind": "fact", "text": "Anthropic lists three bots. ClaudeBot collects content that may be used for training; blocking it signals that your future material should be left out of training datasets. Claude-User fetches a page when a Claude user asks a question that needs it; blocking it stops those fetches and may reduce your visibility in answers to user requests. Claude-SearchBot crawls to improve Claude's search results; blocking it stops indexing for search and may reduce your visibility there.", "sources": [0, 2] },
+      { "kind": "fact", "text": "Anthropic also says its bots space out requests to the same domain, respect the non-standard Crawl-delay rule, and do not try to get past CAPTCHAs. Browsers that Anthropic hosts to act for users identify as Claude-Agent and are covered in a separate help article.", "sources": [0] },
+      { "kind": "heading", "text": "OpenAI's crawlers" },
+      { "kind": "fact", "text": "OpenAI's documentation lists GPTBot for content that may be used to train its foundation models, and OAI-SearchBot for surfacing sites in ChatGPT search. Sites that block OAI-SearchBot will not appear in ChatGPT search answers, though they can still show up as navigational links. OpenAI says changes for search take about 24 hours to apply after you update robots.txt.", "sources": [1] },
+      { "kind": "fact", "text": "Two more OpenAI agents matter. ChatGPT-User fetches pages when a person asks ChatGPT or a custom GPT something, and OpenAI says robots.txt rules may not apply to it because a user starts the request. OAI-AdsBot only visits pages submitted as ads on ChatGPT, and OpenAI says its data is not used to train foundation models.", "sources": [1] },
+      { "kind": "heading", "text": "How to block ClaudeBot and GPTBot in robots.txt" },
+      { "kind": "step", "title": "1. Find your robots.txt", "text": "The file lives at the top level of your site, for example example.com/robots.txt. If you do not have one, create a plain text file with that name there." },
+      { "kind": "prompt", "title": "Block both training crawlers", "text": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /" },
+      { "kind": "step", "title": "2. Repeat it on every subdomain", "text": "Anthropic says the rule must sit in the top-level robots.txt of each subdomain you want to cover. A rule on example.com does not cover blog.example.com." },
+      { "kind": "step", "title": "3. Decide about the search bots", "text": "Leave Claude-SearchBot and OAI-SearchBot alone if you want to keep showing up in Claude and ChatGPT search. Add the same two lines with their names if you want out of AI search as well." },
+      { "kind": "prompt", "title": "Block everything from both companies' crawlers", "text": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: OAI-SearchBot\nDisallow: /" },
+      { "kind": "tip", "text": "If the problem is server load rather than training, you can slow ClaudeBot down instead of blocking it. Anthropic gives this example: \"User-agent: ClaudeBot\" followed by \"Crawl-delay: 1\"." },
+      { "kind": "heading", "text": "Why blocking IP addresses is the wrong fix" },
+      { "kind": "fact", "text": "Anthropic warns that blocking its IP addresses may not work reliably as an opt out, because it can stop the bot from reading your robots.txt in the first place. It asks site owners to opt out in robots.txt. Anthropic publishes its crawler IP addresses at claude.com/crawling/bots.json so you can confirm that a visitor really is its crawler. OpenAI publishes separate IP lists for GPTBot, OAI-SearchBot and ChatGPT-User.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Anthropic also says that, as of October 30, 2026, it recognizes a machine-readable \"no AI training\" signal based on an IETF draft, and is rolling that out over time. A robots.txt rule that names ClaudeBot takes priority over that general signal for the same path. If your robots.txt does not name ClaudeBot, the general setting applies.", "sources": [0] },
+      { "kind": "heading", "text": "What blocking will not do" },
+      { "kind": "analysis", "text": "Robots.txt only speaks to the future. It tells these crawlers not to collect your pages from now on; it does not remove anything already collected, and it only works with bots that choose to follow it. It is also all or nothing per bot, so blocking the search crawlers trades away a growing source of visitors. For most publishers the sensible middle ground is to block the training bots and keep the search bots." },
+      { "kind": "tip", "text": "If a crawler is not behaving as described, Anthropic asks site owners to email claudebot@anthropic.com from an address on the domain in question." }
+    ]
+  }
+}
