@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-20-chatgpt-gift-ideas-prompts-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-21T01:50:00Z",
+  "story_time": "2026-12-20T00:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "OpenAI Help Center: Prompt engineering best practices for ChatGPT", "url": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" },
+    { "name": "Minnesota Star Tribune via The Spokesman-Review", "url": "https://www.spokesman.com/stories/2026/dec/17/we-tested-this-years-ai-shopping-chatbots-this-is-/" },
+    { "name": "WRDW", "url": "https://www.wrdw.com/2026/12/03/how-use-ai-holiday-shopping-avoid-bad-links/" }
+  ],
+  "caption": "Five days to Christmas and still no gift? ChatGPT can sort ideas by interest and budget in seconds.\nThe catch: its prices and stock can be out of date, so check before you buy.\nThe full guide with copy and paste prompts is on neurafeedai.com.\n\nWould you let AI pick a gift for someone you love?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI, Minnesota Star Tribune · Photo: TechRadar",
+  "threads_text": "A Star Tribune reporter tested store chatbots and ChatGPT for gift ideas. ChatGPT sorted gifts by interest and price range, but an expert warns its prices and stock can be stale. Give it interests and a budget, never names or addresses. Would you trust AI to pick a gift?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "ChatGPT prompts for *last-minute gift ideas*",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/AzBxi4wjbDiMSGnV63DvKb.jpg",
+        "credit": "TechRadar",
+        "fallback_urls": [
+          "https://cdn.mos.cms.futurecdn.net/GST3q2jWskS8ToQcSrT8Dk.jpg"
+        ]
+      },
+      "badges": [
+        { "url": "assets/logos/openai.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "prompt",
+      "heading": "1. Interests plus a *budget*",
+      "paras": [
+        "Give an age, a few interests, the occasion and a price limit. Nothing more personal.",
+        "You get ideas grouped by interest, with prices to check."
+      ],
+      "prompt": "I need Christmas gift ideas for a [age] who loves [interest 1] and [interest 2]. Budget: under $[amount]. Group the ideas by interest and give a price range for each."
+    },
+    {
+      "kind": "prompt",
+      "heading": "2. Ask it to *check itself*",
+      "paras": [
+        "Chatbot prices and stock can be out of date.",
+        "Make it say which details you must confirm on the store's own site."
+      ],
+      "prompt": "For each idea, tell me what I should double check before buying (price, stock, shipping time) and what kind of store usually sells it."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for prompts that make the AI apps you already use work better."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "ChatGPT gift ideas prompts: 7 to copy for last-minute Christmas shopping",
+    "dek": "Copy and paste prompts that turn a few interests and a budget into a useful gift list, plus what to keep private and what to check before you buy.",
+    "summary": "ChatGPT can brainstorm gift ideas grouped by interest and price, but its prices and stock information can be out of date. This guide gives seven prompts built on OpenAI's own prompting advice and the safety tips from two December 2026 news tests.",
+    "seo_title": "ChatGPT gift ideas prompts: 7 to copy for Christmas",
+    "seo_description": "ChatGPT gift ideas prompts for last-minute Christmas shopping: seven prompts to copy, what details to keep private and how to check prices and links first.",
+    "answer_summary": "Tell ChatGPT the person's approximate age, a few interests, the occasion and your budget, and ask it to group ideas by interest with price ranges. Then confirm prices, stock and links on the store's own website before buying.",
+    "tags": ["ChatGPT", "Prompts", "Christmas", "Shopping", "Guides"],
+    "hero_alt": "Header image from TechRadar's Christmas chatbot test.",
+    "paragraphs": [
+      { "kind": "fact", "text": "ChatGPT is a fast way to get unstuck on a gift, as long as you treat its list as ideas and not as a shopping cart. When a Minnesota Star Tribune reporter tested store chatbots and ChatGPT in December 2026, ChatGPT grouped gifts by the person's interests, listed prices and places to buy, and suggested gift combinations in three price ranges, from $30 to $45, $50 to $75 and $75 to $100.", "sources": [1] },
+      { "kind": "fact", "text": "The same test found the limits. ChatGPT's separate shopping assistant has been retired, so the reporter used the regular chat, and Manjeet Rege of the University of St. Thomas warned that the prices and inventory it shows may be out of date. In a separate WRDW report on December 3, 2026, ConsumerAffairs writer Kyle James said chatbots can point to the wrong products, bad links or scams.", "sources": [1, 2] },
+      { "kind": "fact", "text": "The prompts below follow OpenAI's own prompting advice for ChatGPT: be clear and specific, give the model a role, split a task into steps, show an example of what you want, name the tone and refine the answer in follow-up messages instead of starting over.", "sources": [0] },
+      { "kind": "heading", "text": "What to tell ChatGPT, and what not to" },
+      { "kind": "fact", "text": "Rege's advice in the Star Tribune piece is to give only an approximate age, a few interests, the occasion and a budget, and to leave out names, addresses, phone numbers and payment details. The reporter's own prompt asked for gift ideas for a 24-year-old journalist who enjoys reading and making home-cooked meals, then added a favorite book and a dietary need.", "sources": [1] },
+      { "kind": "heading", "text": "Seven prompts to copy" },
+      { "kind": "prompt", "title": "Prompt 1: The basic gift list", "text": "I need Christmas gift ideas for a [age] who loves [interest 1] and [interest 2].\nBudget: under $[amount].\nGroup the ideas by interest and give a rough price range for each." },
+      { "kind": "prompt", "title": "Prompt 2: Three budgets at once", "text": "Same person as above.\nGive me three gift combinations: one around $[low], one around $[middle] and one around $[high].\nExplain in one line why each combination fits them." },
+      { "kind": "prompt", "title": "Prompt 3: Use a role", "text": "Act as a thoughtful personal shopper who hates generic gifts.\nThe person: [age], [job or hobby], [one thing they already own and love].\nSuggest five gifts they probably do not have yet. No gift cards." },
+      { "kind": "tip", "text": "Mentioning something they already own works like the example OpenAI recommends: it shows ChatGPT the kind of thing that lands, so the ideas get more specific." },
+      { "kind": "prompt", "title": "Prompt 4: Last-minute and no shipping", "text": "Christmas is in [number] days and I cannot count on shipping.\nGift ideas for a [age] who likes [interest] that I can find in a regular store, make at home or give as an experience.\nBudget: $[amount]." },
+      { "kind": "prompt", "title": "Prompt 5: The whole list in one go", "text": "Here is my gift list, one person per line:\n\"\"\"\n[relationship], [age], [two interests], budget $[amount]\n[relationship], [age], [two interests], budget $[amount]\n\"\"\"\nFor each person, give three ideas and a price range. Keep the total under $[total]." },
+      { "kind": "tip", "text": "The triple quotes are delimiters, which OpenAI suggests for marking off the text ChatGPT should work on. Use relationships like \"my sister\" instead of real names." },
+      { "kind": "prompt", "title": "Prompt 6: Make it check itself", "text": "For each idea above, list what I should confirm before buying: current price, stock, delivery date and return policy.\nTell me what kind of store usually sells it, so I can look it up myself." },
+      { "kind": "prompt", "title": "Prompt 7: Write the gift tag", "text": "I am giving my [relationship] a [gift] because [one real reason].\nWrite three short gift tag lines, under 15 words each.\nTone: [funny / warm / dry]. Use only the details I gave." },
+      { "kind": "heading", "text": "Before you click buy" },
+      { "kind": "fact", "text": "James suggested running links from a chatbot through security software such as McAfee or Norton before clicking or buying from an unfamiliar site, watching for ads that look like a real store but lead to a cloned site, and being wary of deals that seem too good to be true.", "sources": [2] },
+      { "kind": "tip", "text": "Search the store's name yourself instead of tapping a link in the chat. If the price on the real site differs from what ChatGPT said, trust the site." },
+      { "kind": "fact", "text": "Privacy is the other reason to keep prompts general. The Star Tribune piece notes that deleted ChatGPT items are typically removed within 30 days and that users can opt out of model training in their account settings. University of Minnesota researcher Delila Liu warned that agents connected to email and calendars can expose information about people who never agreed to use them.", "sources": [1] },
+      { "kind": "analysis", "text": "ChatGPT is good at the part people find hardest, turning a vague sense of someone into a short list of concrete ideas. It is weak at the part stores are good at: current prices, stock and delivery dates. Use it for the first job and the store's own site for the second." }
+    ]
+  }
+}

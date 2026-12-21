@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-20-gemini-bug-leaked-chat-titles",
+  "created_at": "2026-12-21T01:40:00Z",
+  "story_time": "2026-12-19T18:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "MLQ.ai", "url": "https://mlq.ai/news/gemini-bug-let-signed-out-users-stream-other-peoples-chat-titles-researcher-says/" },
+    { "name": "LavX News", "url": "https://news.lavx.hu/article/gemini-chat-titles-leaked-across-accounts-through-punctual-task-updates" },
+    { "name": "freenode", "url": "https://freenode.net/article/gemini-chat-titles-streamed-to-anyone-google-paid-31-337" }
+  ],
+  "caption": "A researcher says a Gemini bug let anyone, even people with no Google account, watch a live feed of other users' chat titles.\nGoogle fixed it in November and paid him $31,337.\n\nWould you still name your chats after what you ask?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: MLQ.ai · Photo: 9to5Google",
+  "threads_text": "A researcher says a Gemini bug let anyone, signed in or not, stream the titles of other people's chats as they typed. Google fixed it in November and paid him $31,337. Titles like \"Zurich salary after tax\" say a lot. Do you ever think about what your chat titles reveal?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "A Gemini bug let strangers *watch your chat titles*",
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Gemini-desktop-app-Windows.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": [
+          "https://mlq.ai/media/news_images/gemini-bug-let-signed-out-users-stream-other-peoples-chat-titles-researcher-says.jpg"
+        ]
+      },
+      "badges": [
+        { "url": "https://www.androidauthority.com/wp-content/uploads/2026/09/gemini-logo-november-2025-2-1000w-562h.jpg", "fit": "contain", "cutout": true }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "No account *needed*",
+      "paras": [
+        "Vienna researcher Paul Koeck says Gemini's live task updates could be opened by anyone, even signed out, with no cookies or login.",
+        "Titles of other people's chats then streamed in."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Gemini-text-email-cover.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What *leaked*",
+      "paras": [
+        "Chat titles, chat IDs, timestamps and a fixed code that grouped titles by account. Not names, prompts or Gemini's replies, he says.",
+        "Gemini writes titles from your prompt, so they can say a lot."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2025/02/Gemini-Utilities.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Fixed, and a *$31,337* reward",
+      "paras": [
+        "He reported it on September 7. Google marked it fixed on November 19 and confirmed the bounty on December 3.",
+        { "t": "Google has not said how many users were exposed.", "strong": true }
+      ],
+      "image": {
+        "url": "https://chromeunboxed.com/wp-content/uploads/2026/11/GeminiHydrogen.webp",
+        "credit": "Chrome Unboxed",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know when the AI apps you use leak what you type."
+    }
+  ],
+  "site_article": {
+    "headline": "Gemini bug let signed-out users stream other people's chat titles, researcher says",
+    "dek": "A flaw in Gemini's task update feed exposed chat titles and IDs to anyone, with no Google account needed, until Google fixed it in November and paid a $31,337 bounty.",
+    "summary": "Security researcher Paul Koeck says a Gemini web app flaw let anyone, including signed-out visitors, subscribe to a live feed of other users' chat titles. Google marked the issue fixed on November 19, 2026, and paid him $31,337 through its Vulnerability Reward Program.",
+    "seo_title": "Gemini bug exposed other users' chat titles, researcher says",
+    "seo_description": "A Gemini bug let signed-out users stream other people's chat titles and IDs, says researcher Paul Koeck. Google fixed it in November and paid a $31,337 bounty.",
+    "answer_summary": "A flaw in how Gemini sent task updates let anyone, even without a Google account, receive other users' chat titles, chat IDs and timestamps, according to researcher Paul Koeck. Full prompts and replies were not exposed, and Google fixed the issue in November 2026.",
+    "tags": ["Google", "Gemini", "Privacy", "Security", "Bug bounty"],
+    "hero_alt": "The Gemini app open on a desktop computer screen.",
+    "paragraphs": [
+      { "kind": "fact", "text": "A flaw in Google's Gemini web app let anyone, including people who were not signed in, subscribe to a live feed of chat titles from other users' accounts, according to a write-up by security researcher and developer Paul Koeck published on December 19, 2026. MLQ.ai, LavX News and freenode reported on the findings on December 20. Koeck rated the bug critical.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "How the feed worked" },
+      { "kind": "fact", "text": "Gemini sends updates on long-running tasks to the browser through Punctual, a Google service that streams changes to subscribers through requests Google calls watches. According to Koeck, his own user ID in the watch request acted only as a filter. When he removed it, the watch opened without an error and updates began arriving for chats that were not his.", "sources": [0, 2] },
+      { "kind": "fact", "text": "He then repeated the test while signed out, with no cookies and no OAuth token, and received the same feed. Punctual does reject signed-out requests for private objects, but Gemini's per-user task notifications had been marked as public, so the user ID decided which events matched rather than who was allowed to see them, LavX News reported. Koeck said he did not need a target's user ID, a link to their chat or even a Google account.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "What was exposed" },
+      { "kind": "fact", "text": "Each event carried the chat's title, which Gemini generates from the user's prompt, along with chat and turn IDs, timestamps and a status such as in progress or completed. A stable pseudonymous identifier tied successive titles to the same account, so an observer could group several titles by person. Names, full prompts, Gemini's replies and complete chat histories were not included, according to Koeck.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "LavX News listed example titles such as a train trip from Vienna to Zurich and a salary after tax in Zurich, while MLQ.ai noted that the examples in Koeck's post are invented. Koeck said he only counted incoming events with a script and did not read other users' titles or open their chats. Google has not said how many users had titles exposed, MLQ.ai reported.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "Timeline and Google's response" },
+      { "kind": "fact", "text": "Koeck reported the issue to Google on September 7, 2026, and Google filed a bug with the product team on September 10. Google marked it fixed on November 19. When Koeck reran his signed-out test on November 28, Punctual still accepted the subscription but no conversation events arrived. Google's Vulnerability Reward Program confirmed a $31,337 reward on December 3, and Koeck told Google on December 12 that he planned to publish.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Koeck's post contains no statement from Google, and he said he does not know what the company changed internally. He argued that a regression test should also confirm that the chat's owner still receives updates, because a silent feed looks the same whether access was locked down or delivery simply stopped.", "sources": [0, 2] },
+      { "kind": "analysis", "text": "The data exposed was narrow, but chat titles are short summaries of what someone asked, and a stable identifier that links them by account turns scattered titles into a profile of one person's questions about money, work or travel. The root cause described in the write-up, an ID used for routing being treated as a security boundary, is a common class of mistake, and it shows that the plumbing around AI chat apps can leak as much as the models themselves." },
+      { "kind": "why_it_matters", "text": "Whether Google publishes its own account of the flaw, including how long it was open and how many users were affected, will show how much of the exposure is known beyond the researcher's report." }
+    ]
+  }
+}

@@ -1,52 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T01:58:32.976Z",
-    "summary": "Evening run (20:52 NY, Dec 13): no open links or requests. Queued Dario Amodei's full 60 Minutes interview (extinction risk much lower than 10%, speed limit, Huang and Zuckerberg) as a priority 1 carousel, above the 2 carousel daily limit because priority 1 stories must go out; set timely false so it can post in the next window if tonight's is missed. Queued website guides 3 and 4 of 6 (export ChatGPT history, export Claude data). No Reel passed the filter today. Guides end the day at 4 of 6.",
-    "considered": [
-      {
-        "story": "Dario Amodei on 60 Minutes: AI extinction risk much lower than his alignment lead's 10%, calls for a speed limit, says people like Huang and Zuckerberg misread AI risk",
-        "source": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/",
-        "decision": "queued",
-        "job_id": "2026-12-13-amodei-60-minutes-extinction-risk",
-        "priority": 1,
-        "reason": "Priority 1 Anthropic story flagged by the afternoon run; CBS article and transcript plus Nacionale and Martin Cid confirm. Third carousel of Dec 13 if it posts tonight. CNBC's article could not be opened. Left out the Trump 'a little too super' line because sources disagree on who said the second half."
-      },
-      {
-        "story": "Guide: how to export ChatGPT chat history and data",
-        "source": "https://help.openai.com/en/articles/7260999-how-can-i-export-my-data-from-chatgpt",
-        "decision": "queued",
-        "job_id": "2026-12-13-how-to-export-chatgpt-history-guide",
-        "priority": 2,
-        "reason": "guides/plan.md is used up, export is a common search with no existing guide; OpenAI help center plus Tom's Guide."
-      },
-      {
-        "story": "Guide: how to export Claude data",
-        "source": "https://support.claude.com/en/articles/9450526-how-can-i-export-my-claude-data",
-        "decision": "queued",
-        "job_id": "2026-12-13-how-to-export-claude-data-guide",
-        "priority": 2,
-        "reason": "Companion search topic with no existing guide; Claude help center plus a Guideflow walkthrough."
-      },
-      {
-        "story": "Amodei tells 60 Minutes he asks Claude for advice on company decisions",
-        "source": "https://fourweekmba.com/ai-amodei-tells-60-minutes-he-asks-claude-for-company-advice/",
-        "decision": "covered",
-        "reason": "Preview clip from Dec 12; folded into the Amodei carousel's interview coverage rather than a separate post."
-      },
-      {
-        "story": "Reel search: viral robot and smart glasses clips from Dec 13",
-        "decision": "skipped",
-        "reason": "Search turned up only older clips (Optimus fail, robot pushed in store, Miami delivery robot) and articles, nothing fresh on X that passes the Reels filter; the day ends with 0 Reels."
-      },
-      {
-        "story": "60 Minutes Amodei interview as a Reel",
-        "decision": "skipped",
-        "reason": "Talking head interview clips are on the do not make list (median about 400 views), so it went out as a carousel instead."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-14T11:14:13.205Z",
     "summary": "05:52 New York run (December 14): no open links or requests. Queued the Joe Carnahan 'Bad Boys 5 drafted in 3.5 weeks with Claude' carousel (the day's first Instagram carousel) and a site-only article on OpenAI blaming Chinese open models for Australia's hacking wave after Albanese met Altman, Amodei and Pichai. No Reel video passed the filter; guides start from the 07:00 run.",
     "considered": [
@@ -2347,6 +2300,83 @@
         "story": "Reels search (X, Reddit, company posts)",
         "decision": "skipped",
         "reason": "Reddit leads are empty and no clip from today's stories passes the Which Reels travel filter; nothing queued rather than a weak Reel."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-21T02:09:15.911Z",
+    "summary": "20:52 run: no open links or requests; queued the Gemini chat title leak as today's fourth site-only article (both Instagram carousels already used) and the fourth and fifth website guides (Gemini Helium explained, ChatGPT gift idea prompts). No Reel found that passes the filter.",
+    "considered": [
+      {
+        "story": "Gemini bug let signed-out users stream other people's chat titles (Paul Koeck, $31,337 bounty)",
+        "source": "https://mlq.ai/news/gemini-bug-let-signed-out-users-stream-other-peoples-chat-titles-researcher-says/",
+        "decision": "queued",
+        "job_id": "2026-12-20-gemini-bug-leaked-chat-titles",
+        "priority": 2,
+        "reason": "Privacy scandal everyone using Gemini cares about (202 points on Hacker News), but today's 2 carousels are used; site-only with MLQ.ai, LavX News and freenode. Could not open Koeck's own write-up, so every claim is attributed to him through those reports."
+      },
+      {
+        "story": "Guide: what is Gemini Helium, price, who gets it and how to try it",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "decision": "queued",
+        "job_id": "2026-12-20-what-is-gemini-helium-guide",
+        "priority": 2,
+        "reason": "Fourth guide of the day; new model people will search for, also newly in GitHub Copilot; built from Google's announcement, DataCamp and AI TLDR's summary of the GitHub changelog."
+      },
+      {
+        "story": "Guide: ChatGPT gift idea prompts for last-minute Christmas shopping",
+        "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-20-chatgpt-gift-ideas-prompts-guide",
+        "priority": 2,
+        "reason": "Fifth guide of the day; seasonal search five days before Christmas; built from OpenAI's prompting help page, the Star Tribune chatbot gift test and WRDW's safety tips. guides/plan.md is fully covered."
+      },
+      {
+        "story": "WSJ reporter loses about a third of $1,000 after pushing Claude agents toward riskier trades",
+        "source": "https://cryptobriefing.com/wsj-claude-ai-agents-stock-trading-loss/",
+        "decision": "skipped",
+        "reason": "Good money story, but the day's 2 carousels and 4 site-only articles are now used; could not read the WSJ piece itself."
+      },
+      {
+        "story": "Post and Courier and 48 other publishers sue Microsoft and OpenAI (PPC Land)",
+        "decision": "skipped",
+        "reason": "Only a trade blog link in leads, no second source read; a publisher suit against OpenAI was already covered December 19."
+      },
+      {
+        "story": "OpenAI preparing a Persimmon loyalty program for ChatGPT Plus and Pro (TestingCatalog)",
+        "decision": "skipped",
+        "reason": "Unconfirmed leak from code, not an announcement."
+      },
+      {
+        "story": "Viral clips of GPT-6.3 Astra guessing PINs and rebuilding shredded documents",
+        "decision": "covered",
+        "reason": "Already made as Reels on December 16 (2026-12-16-gpt-astra-guesses-phone-passwords-reel, 2026-12-16-ai-rebuilds-shredded-documents-reel)."
+      },
+      {
+        "story": "Dune director says there is no AI in the film (TechCrunch)",
+        "decision": "skipped",
+        "reason": "A denial, not news about AI use; little to add after the Chalamet carousel today."
+      },
+      {
+        "story": "Walmart heiress Christy Walton speaks out against AI (Bloomberg, Gizmodo)",
+        "decision": "skipped",
+        "reason": "Commentary without a new event, and carousels for today are used; could not open Bloomberg."
+      },
+      {
+        "story": "Nadella says AI favors cyberattackers (The Decoder, Hindustan Times)",
+        "decision": "skipped",
+        "reason": "Statement story for insiders; site-only slots for today are used."
+      },
+      {
+        "story": "Senate chip export bills, Chalamet SNL plea, OpenAI lenders, Neel Nanda resignation, Anthropic research block",
+        "decision": "covered",
+        "reason": "Already queued today or December 19."
+      },
+      {
+        "story": "Reels search (leads, AI news digest, web search)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and the only viral clips found (GPT-6.3 Astra privacy demos) were already made as Reels; nothing new passes Which Reels travel."
       }
     ],
     "requests": []
