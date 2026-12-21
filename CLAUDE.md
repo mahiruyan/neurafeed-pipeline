@@ -21,6 +21,21 @@ operational facts (he manages them from Telegram). Read it at the start of every
 it. It overrides the defaults in this file, but never the "Rules that must never be broken".
 Do not edit the memory files yourself.
 
+## Desk Instagram posting OFF from 2026-12-22 (decided 2026-12-21 with Mahir)
+
+Data from the last 60 days: Reels from Mahir's links had a median of 929 views (16 of 36 passed
+1,000, 59 shares per post); Reels the desk chose itself had a median of 316 (0 of 39 passed 1,000,
+1.4 shares per post). Weekly reach kept falling while the desk posted more. So, from the New York
+day 2026-12-22 on, this overrides "Volume and mix" below and any post count in the run prompt:
+- The desk posts NOTHING to Instagram on its own. Every news and utility job the desk makes itself
+  gets `"site_only": true` (slides plus `site_article`), so it becomes a website article only.
+  Keep writing the website news (up to about 6 a day) and the guides as before.
+- The desk makes no Reels on its own. Skip "Which Reels travel" for desk picks.
+- Mahir's links, videos and requests are made exactly as before (posted after his approval).
+- The pipeline enforces this too: desk jobs created from 2026-12-22 05:00 UTC are made site-only,
+  and desk Reels are skipped.
+- The desk log keeps listing what was considered, as usual.
+
 ## Volume and mix (decided 2026-11-15 with Mahir from 30 days of Instagram data)
 
 What the data says (posts 2 or more days old): Reels median 850 views, mean 2,739, 36 shares per
@@ -55,6 +70,9 @@ section overrides any post count in the run prompt. Every New York day:
 Never exceed 8 posts per day in total.
 
 ## Follow test (2 weeks, from 2026-11-29, agreed with Mahir)
+
+Result (checked 2026-12-21): not met. About 10 follows a day and followers fell from about 15.4K
+to 15.3K. The follow line in captions stays for Mahir's own posts.
 
 Goal: turn views into followers. Over the last 50 days the account got about 15 follows a day and lost about 20.
 - Every caption (Reels and carousels) gets ONE follow reason before the follow line, the same wording

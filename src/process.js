@@ -90,6 +90,20 @@ function summary(job) {
       if (tg.enabled()) await tg.sendMessage(`⚠️ ${id}: ${blocked}.`);
       continue;
     }
+    // From 22 Dec 2026 (decided with Mahir on 21 Dec from 60 days of data) the desk posts nothing
+    // to Instagram on its own: its carousels become website-only and its own Reels are dropped.
+    // Posts from Mahir's links, requests and his own approvals are not affected.
+    const deskOwn = !job.link_id && !job.request_id && !job.owner_approved;
+    if (deskOwn && String(job.created_at || '') >= '2026-12-22T05:00:00Z') {
+      if (job.type === 'reel') {
+        setJobState(id, { status: 'skipped', by: 'desk Reels are off since 2026-12-22 (Mahir picks Reels himself)' });
+        continue;
+      }
+      if (!job.site_only) {
+        job.site_only = true;
+        fs.writeFileSync(path.join(ROOT, 'jobs', `${id}.json`), JSON.stringify(job, null, 2) + '\n');
+      }
+    }
     const outDir = path.join(ROOT, 'out', id);
     const sent = [];
     try {
