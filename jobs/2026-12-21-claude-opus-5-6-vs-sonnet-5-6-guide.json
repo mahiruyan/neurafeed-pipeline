@@ -1,0 +1,226 @@
+{
+  "id": "2026-12-21-claude-opus-5-6-vs-sonnet-5-6-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-21T20:35:00Z",
+  "story_time": "2026-12-21T18:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "models",
+  "sources": [
+    {
+      "name": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "name": "The New Stack",
+      "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/"
+    }
+  ],
+  "caption": "Claude Opus 5.6 or Sonnet 5.6? Sonnet costs half as much and is the new free default. Opus wins on hard coding, charts and 3D.\nThe full guide is on neurafeedai.com.\n\nWhich Claude do you use most?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, The New Stack · Photo: via The New Stack",
+  "threads_text": "Claude Opus 5.6 vs Sonnet 5.6, in one line: Sonnet for everyday work at half the price, Opus for hard coding, charts and 3D. On agentic coding the gap is 57.6 percent vs 52.1 percent. Which one will you default to?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Claude Opus 5.6 vs *Sonnet 5.6*: which one to use",
+      "image": {
+        "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "shape": "free"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. *Sonnet 5.6* for everyday work",
+      "paras": [
+        "Reports, reviews, bug fixes, inboxes and spreadsheets. It is the new Free plan default.",
+        "API price: $2 in, $10 out per million tokens."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg",
+        "credit": "via The New Stack",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. *Opus 5.6* for the hard stuff",
+      "paras": [
+        "Complex coding, dense charts, simulations, front end design and 3D models.",
+        "API price: $4 in, $20 out per million tokens."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/e32a94dc-benchmarks-claude-opus-5.6-and-sonnet-5.6-1024x576.png",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Watch the *new blocks*",
+      "paras": [
+        "Some biology, cryptography and, on Opus, AI training research requests go to an older model.",
+        "Claude tells you when it switches."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/3cbdf3e3-opus-sonnet-5.6-safeguards-1024x949.png",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides to every new AI model the week it lands."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Claude Opus 5.6 vs Sonnet 5.6: which one to use, prices and limits",
+    "dek": "Anthropic's two new models launched on December 21, 2026. Here is what each one is for, what it costs and when the more expensive one is worth it.",
+    "summary": "Claude Sonnet 5.6 is the cheaper everyday model and the new Free plan default; Claude Opus 5.6 is the stronger model for hard coding, analysis, design and visual work. On the API, Sonnet costs $2 and $10 per million tokens and Opus $4 and $20.",
+    "seo_title": "Claude Opus 5.6 vs Sonnet 5.6: which one to use",
+    "seo_description": "Claude Opus 5.6 vs Sonnet 5.6: what each model is best at, API prices, benchmark gaps, the new safeguards and a simple way to pick the right one for a task.",
+    "answer_summary": "Use Claude Sonnet 5.6 for everyday and high volume work, since it costs half as much and is the Free plan default. Use Claude Opus 5.6 for complex coding, dense analysis, design, simulations and 3D work, where it scores clearly higher.",
+    "tags": [
+      "Claude",
+      "Claude Opus 5.6",
+      "Claude Sonnet 5.6",
+      "Anthropic",
+      "Guides"
+    ],
+    "hero_alt": "Anthropic's announcement graphic for Claude Opus 5.6 and Claude Sonnet 5.6.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Short answer: use Sonnet 5.6 for everyday work and high volume tasks, and switch to Opus 5.6 for hard coding, deep analysis, design and anything visual or spatial. Anthropic released both models on December 21, 2026. Sonnet 5.6 costs half as much per token, and Opus 5.6 scores higher on almost every benchmark Anthropic published.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What each model is for"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic pitches Opus 5.6 at complex coding, analysis and design. It says the model got much better at vision and spatial work: building simulations and visualizations, front end web pages, reading dense charts and documents, and producing 3D models. It can also make images and videos by writing software, not as an image model. Anthropic describes it as more careful too: it reads sources more deeply and checks its own work.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Sonnet 5.6 is the workhorse. Anthropic points it at everyday reports, reviews, bug fixes and repetitive, high volume work like inbox and spreadsheet processing, and says it is more dependable at scale. In Anthropic's tests it found 94 percent of planted errors in 540 pages of documents, against 65 percent for Sonnet 5.5, and made all 1,048 edits in a slide deck test correctly.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Price and who gets which model"
+      },
+      {
+        "kind": "fact",
+        "text": "On the Claude Platform, Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10. Both prices are unchanged from the 5.5 models. Opus 5.6 also has a fast mode, up to 2.5 times quicker, at $8 and $40 per million tokens; Anthropic says it is on Google Cloud now and coming soon to its own platform.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "In the Claude apps, Free users get Sonnet 5.6 as the new default. All paid plans get both models. From December 21 until January 3 at 4 p.m. Pacific time, eligible Pro, Max, Ultra, Team and seat based Enterprise plans get up to double their usual usage limits, which makes this a cheap time to try Opus on real work.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How they compare on benchmarks"
+      },
+      {
+        "kind": "fact",
+        "text": "Opus 5.6 leads Sonnet 5.6 on every test in Anthropic's table. On FrontierCode 2.0, an agentic coding benchmark, it scores 57.6 percent against 52.1 percent. On Terminal-Bench 4.1 it scores 73.0 percent against 67.9 percent. On the Artificial Analysis Intelligence Index it scores 65 against 59. The gap is widest on robotics simulation, 82.2 percent against 59.6 percent, and on AutomationBench, 63 percent against 50 percent.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Look at how close the coding scores are. For most bug fixes and small features, Sonnet at half the price is the sensible default. Save Opus for the tasks where Sonnet stalls."
+      },
+      {
+        "kind": "heading",
+        "text": "How to choose, step by step"
+      },
+      {
+        "kind": "step",
+        "title": "1. Start every task on Sonnet 5.6",
+        "text": "It is the default on the Free plan and the cheaper model on the API. Reports, emails, reviews, spreadsheets and routine code all belong here."
+      },
+      {
+        "kind": "step",
+        "title": "2. Move to Opus 5.6 when the task is hard or visual",
+        "text": "Long multi step coding jobs, dense charts, simulations, front end design and 3D models are where Anthropic says Opus pulls ahead. If Sonnet gives a weak first answer on one of these, rerun it on Opus."
+      },
+      {
+        "kind": "step",
+        "title": "3. Try Claude 3D Builds on Opus",
+        "text": "3D Builds is a new artifact type: describe an object, Claude builds it, you refine it and export it for building or 3D printing. The New Stack reports it is in beta on Pro, Max and Ultra plans."
+      },
+      {
+        "kind": "step",
+        "title": "4. On the API, pick the ID and budget for thinking",
+        "text": "The model IDs are claude-opus-5-6 and claude-sonnet-5-6. Thinking is always on for both, and a request that turns it off returns an error, so plan for the extra output tokens. In Claude Code, Anthropic says Sonnet 5.6 uses more tools by default and costs around 10 percent more at default effort."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt: let Sonnet decide if you need Opus",
+        "text": "Here is my task: [describe the task]. Before you start, tell me in two sentences whether this needs deep multi step reasoning, visual or spatial work, or a long coding job. Then do the task as well as you can."
+      },
+      {
+        "kind": "heading",
+        "text": "The blocks to know about"
+      },
+      {
+        "kind": "fact",
+        "text": "Both models ship with stricter safeguards. Biology and cryptography requests that trip a classifier are handed to an earlier model and the user is told. Opus 5.6 alone also reroutes research on pretraining large language models, such as tokenizers, architectures, optimizers and scaling, to Opus 5.5. Anthropic says general coding, traditional machine learning and fine tuning are not blocked.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic says the cybersecurity and biology checks touched fewer than 0.5 percent of sessions in its testing and the newer ones fewer than 0.1 percent, but that some harmless requests will be blocked at first. Opus 5.5 and Sonnet 5.5 stay available.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "If your answer suddenly feels weaker in the middle of a research chat, a safeguard may have switched you to an older model. In the apps Claude tells you when this happens."
+      },
+      {
+        "kind": "analysis",
+        "text": "For almost everyone the choice is easy: Sonnet 5.6 by default, Opus 5.6 for the hard and the visual. The people who should test carefully before switching are researchers in model training, cryptography or biology, because the new safeguards are tuned to be strict first."
+      }
+    ]
+  }
+}

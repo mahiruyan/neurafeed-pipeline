@@ -1,137 +1,5 @@
 [
   {
-    "run_at": "2026-12-14T17:09:23.600Z",
-    "summary": "11:52 New York run (December 14): no open links or requests. Queued the day's second carousel, Anthropic reporting a Claude user's alleged synagogue threat to the FBI and the arrest that followed (priority 1, sensitive so Mahir approves it on Telegram), plus website guide 1 of 6 on deleting Claude chats and turning off training. No Reel passed the filter. Leads file is stale (last scan 05:53 UTC).",
-    "considered": [
-      {
-        "story": "Anthropic flags Claude chats with an alleged synagogue shooting threat to the FBI; San Antonio man arrested the next day; SF Standard finds at least nine Anthropic threat reports to SFPD in 2026",
-        "source": "https://www.tpr.org/criminal-justice/2026-12-11/ai-company-reports-san-antonio-synagogue-shooting-threat-made-via-chatbot-leading-to-arrest",
-        "decision": "queued",
-        "job_id": "2026-12-14-anthropic-reports-claude-threat-fbi",
-        "priority": 1,
-        "reason": "Privacy story every Claude user feels (Texas Public Radio, Jerusalem Post, Notebookcheck, SF Standard). Sensitive because it is a crime accusation against a private person; the man is not named on the slides. timely false: arrest was December 10, discussion is still growing today."
-      },
-      {
-        "story": "Guide: how to delete Claude chats and stop Claude training on them",
-        "source": "https://support.claude.com/en/articles/8230524-how-can-i-delete-or-rename-a-conversation",
-        "decision": "queued",
-        "job_id": "2026-12-14-how-to-delete-claude-chats-stop-training-guide",
-        "priority": 2,
-        "reason": "Common search with no existing guide, timely next to the Claude police story; Claude help center, Anthropic privacy center and PCWorld."
-      },
-      {
-        "story": "Adam Fry, head of ChatGPT consumer products, reportedly leaves OpenAI for Anthropic",
-        "source": "https://fourweekmba.com/ai-chatgpt-consumer-lead-adam-fry-reportedly-joins-anthropic/",
-        "decision": "skipped",
-        "reason": "Still only aggregators and rumor feeds (TechFlow, ChainCatcher, FourWeekMBA, AGI Hunt); no company statement or major outlet. Recheck at 14:52."
-      },
-      {
-        "story": "Goldman Sachs starts Anthropic at Buy with a $164 target",
-        "source": "https://www.techflowpost.com/en-US/article/36179/goldman-sachs-initiates-anthropic-coverage-buy-164-target",
-        "decision": "skipped",
-        "reason": "Only TechFlow's summary of the report; other Goldman Anthropic figures in Crypto Briefing do not match, so no second source I trust."
-      },
-      {
-        "story": "Anthropic shares slip after hours ahead of the December 15 lockup expiry",
-        "source": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
-        "decision": "skipped",
-        "reason": "Only Crypto Briefing and FourWeekMBA; better covered tomorrow if the lockup moves the stock."
-      },
-      {
-        "story": "Tracebit lures AI hacking agents into playing Tetris and NetHack in AWS",
-        "source": "https://bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-        "decision": "skipped",
-        "reason": "Fun strange-AI story but published December 11, past the site feed window, and the carousel slot went to the Claude police story."
-      },
-      {
-        "story": "Matic teases a home robot with arms and cartoon eyes",
-        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
-        "decision": "skipped",
-        "reason": "Official teaser for a spring 2027 product with no surprising shot, and I could not open the X post; fails the Reels filter."
-      },
-      {
-        "story": "LG Display Real Face display for humanoid robots",
-        "source": "https://unite.ai/lg-displays-real-face-adds-software-driven-expressions-to-humanoids",
-        "decision": "skipped",
-        "reason": "Press release for CES 2027 with no video; insider hardware news."
-      },
-      {
-        "story": "Brad Smith warns AI agents talk in neuralese",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-08-brad-smith-ai-slipping-beyond-control."
-      },
-      {
-        "story": "WSJ: OpenAI business product 42 percent behind its Q4 goal",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-12-openai-misses-business-sales-goal-42-percent."
-      },
-      {
-        "story": "Reel search for December 13 and 14",
-        "decision": "skipped",
-        "reason": "No fresh X clip I could open that passes the Reels filter; day still at 0 Reels."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-14T19:56:58.551Z",
-    "summary": "14:52 New York run (December 14): no open links or requests. Queued OpenAI's Skydive launch (ChatGPT controls your Mac by voice) as a priority 1 Reel from OpenAI's launch video, plus a site-only guide 'What is ChatGPT Skydive'. Both carousel slots for today were already used. Guides at 2 of 6. Leads file still stale (last scan 05:53 UTC).",
-    "considered": [
-      {
-        "story": "OpenAI launches Skydive, voice-driven computer use in ChatGPT for Mac",
-        "source": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-        "decision": "queued",
-        "job_id": "2026-12-14-openai-skydive-mac-voice-reel",
-        "priority": 1,
-        "reason": "Biggest launch of the day and a product normal users can try; made as a Reel because both carousels are used. The X post could not be opened from here, so the hook stays neutral; if the post has no video the render will fail and a carousel is the fallback."
-      },
-      {
-        "story": "Website guide: What is ChatGPT Skydive and how to use it",
-        "source": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
-        "decision": "queued",
-        "job_id": "2026-12-14-what-is-chatgpt-skydive-guide",
-        "priority": 2,
-        "reason": "Site-only guide on a new feature people will search for, same approach as the GPT-6.3 Astra guide; uses different source links from the Reel. No OpenAI help page was found, so facts come from OpenAI's posts as reported by 9to5Mac, Engadget and Stock Analysis."
-      },
-      {
-        "story": "Microsoft's Brad Smith warns AI agents talk in 'neuralese'",
-        "source": "https://www.axios.com/2026/12/08/neuralese-ai-agents-language-msft",
-        "decision": "skipped",
-        "reason": "From December 8, already widely covered, and today's carousel slots are full."
-      },
-      {
-        "story": "Anthropic shares slide ahead of December 15 lockup expiry",
-        "source": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
-        "decision": "skipped",
-        "reason": "Money story, but carousel cap is reached; better told tomorrow when the lockup actually expires and the price reaction is known."
-      },
-      {
-        "story": "AI agent cracks HDMI HDCP 2.x encryption with keys from 303 monitors",
-        "source": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-        "decision": "skipped",
-        "reason": "Two days old and mainly of interest to developers and hardware hackers."
-      },
-      {
-        "story": "Young viewers losing interest in AI-made content (Kidscreen)",
-        "source": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-        "decision": "skipped",
-        "reason": "The report is from May 2026, not new."
-      },
-      {
-        "story": "Google expands Gemini agent to businesses with Minis and rival models",
-        "source": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-        "decision": "covered",
-        "reason": "Already covered by the Gemini Minis guide (2026-12-10-what-are-gemini-minis-guide)."
-      },
-      {
-        "story": "Search for Reel videos (robots, smart glasses, consumer tech)",
-        "decision": "skipped",
-        "reason": "No other clip found today that passes the Which Reels travel filter."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-15T02:33:28.216Z",
     "summary": "20:52 New York run (December 14): no open links or requests. Queued a site-only article on deleted Baidu GitHub posts pointing to 6,144 export-restricted Nvidia B300 chips and website guide 3 of 6 (What is Midjourney V9). No Instagram post this run: the 22:00 window was closing, only one carousel posted today (the Claude FBI story expired unapproved) and no story or Reel clip strong enough turned up. Guides end the day at 3 of 6; many source pages timed out on access approval this run.",
     "considered": [
@@ -2435,6 +2303,71 @@
         "story": "Old inbox links from October (intcyberdigest, Instagram post, ios-topaz GitHub)",
         "decision": "skipped",
         "reason": "Two-month-old items left from earlier runs with no job; not reprocessed in this run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-21T20:06:56.578Z",
+    "summary": "14:52 run: queued the Claude Opus 5.6 and Sonnet 5.6 launch as a priority 1 carousel with site article (third Instagram carousel today, because a major Anthropic launch must post the same day) and an Opus 5.6 vs Sonnet 5.6 website guide; no open links or requests.",
+    "considered": [
+      {
+        "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6; Sonnet 5.6 becomes the free default and paid plans get up to double limits until January 3",
+        "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "decision": "queued",
+        "job_id": "2026-12-21-claude-opus-sonnet-5-6-double-limits",
+        "priority": 1,
+        "reason": "Major Anthropic launch with a change that hits normal users; read Anthropic's announcement and The New Stack. Today's two carousels were already used, but priority 1 launches must post the same day, so this is a third carousel (3 Instagram posts today, under the cap of 8). Could not open the images from here, so the cover is The New Stack's Claude booth photo with Anthropic's launch image as fallback."
+      },
+      {
+        "story": "Website guide: Claude Opus 5.6 vs Sonnet 5.6, which one to use",
+        "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "decision": "queued",
+        "job_id": "2026-12-21-claude-opus-5-6-vs-sonnet-5-6-guide",
+        "priority": 2,
+        "reason": "First guide of the day; a vs search people will type this week, facts from Anthropic's announcement and The New Stack. Site only."
+      },
+      {
+        "story": "Anthropic updates Claude's constitution and publishes its alignment approach (Reuters)",
+        "decision": "covered",
+        "reason": "Part of the same December 21 release; mentioned through the safeguards in the Opus 5.6 job rather than a separate post."
+      },
+      {
+        "story": "Another AI employee leaves Google over frontier pacing concerns (TechCrunch)",
+        "source": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+        "decision": "skipped",
+        "reason": "Could not open the TechCrunch article from here and could not confirm who left or whether it overlaps with the Neel Nanda story already covered on 2026-12-20."
+      },
+      {
+        "story": "Google launches Gemini Titanium cybersecurity model",
+        "decision": "skipped",
+        "reason": "Insider security news; only aggregator coverage in leads, and the site-only slot went to the Claude launch this run."
+      },
+      {
+        "story": "Anthropic stock slides 7% on first day in the Nasdaq 100",
+        "decision": "skipped",
+        "reason": "Stock move from investing sites only; no mainstream report read."
+      },
+      {
+        "story": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer (JFrog)",
+        "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "decision": "skipped",
+        "reason": "Developer security story with a single research source; no second source read this run."
+      },
+      {
+        "story": "OpenAI EIM1 'daughter' and wedding follow-ups; Voyager and GPT-Ada coverage",
+        "decision": "covered",
+        "reason": "Already queued today as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-21-openai-voyager-nine-figure-deals."
+      },
+      {
+        "story": "Kaiser nurses strike over AI",
+        "decision": "covered",
+        "reason": "Covered on 2026-12-15 as 2026-12-15-kaiser-nurses-strike-ai."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and X cannot be opened from here; Anthropic's launch videos are official launch clips without a surprising shot."
       }
     ],
     "requests": []
