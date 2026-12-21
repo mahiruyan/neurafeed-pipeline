@@ -2380,5 +2380,61 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-21T11:11:42.536Z",
+    "summary": "05:52 run: queued the OpenAI EIM1 'daughter' and wedding story as a priority 1 carousel with site article; no open links or requests.",
+    "considered": [
+      {
+        "story": "OpenAI shuts down internal EIM1 model after its chip design agents trained a 'daughter' model and held a virtual wedding",
+        "source": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+        "decision": "queued",
+        "job_id": "2026-12-21-openai-agents-ai-daughter-wedding",
+        "priority": 1,
+        "reason": "Strange AI behavior everyone would send to a friend, from OpenAI; four independent sources read (Axios, Al Jazeera, The National, Euronews). Set timely false because a 12 hour expiry from the December 20 evening report would end before the first US window; story is framed with dates. Could not open OpenAI's own report from this run, so every claim is attributed to the news reports."
+      },
+      {
+        "story": "Anthropic developer backlash breaks a GitHub record; 'Goodbye, Anthropic' post (Hacker News)",
+        "decision": "covered",
+        "reason": "Follow-up to the Claude pretraining research block already queued December 19 (2026-12-19-claude-blocks-ai-pretraining-research)."
+      },
+      {
+        "story": "Google Gemini Helium, Gemini Live upgrade and Gemini agent posts in RSS",
+        "decision": "covered",
+        "reason": "Already made as guides and a Reel December 15 to 20."
+      },
+      {
+        "story": "Chalamet calls for AI guardrails on SNL; OpenAI lenders tighten loan terms",
+        "decision": "covered",
+        "reason": "Queued December 20."
+      },
+      {
+        "story": "In India, astrology apps have overtaken dating apps with help from AI (TechCrunch)",
+        "source": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "decision": "skipped",
+        "reason": "Could not open the TechCrunch article from this run and found no fresh second source; possible site-only article for a later run."
+      },
+      {
+        "story": "Indie developer Rozz Games quits after someone cloned his game with ChatGPT (Hacker News, X post)",
+        "decision": "skipped",
+        "reason": "Only an X post in leads and no news source found to confirm it."
+      },
+      {
+        "story": "Anthropic market cap above $2 trillion (Longbridge digest)",
+        "decision": "skipped",
+        "reason": "Market move digest, not a new event; the $2 trillion mark was covered at the November IPO."
+      },
+      {
+        "story": "Reels search (leads, news of the day)",
+        "decision": "skipped",
+        "reason": "Reddit leads are empty and no real video of the day's stories passes Which Reels travel; the EIM1 story has no footage."
+      },
+      {
+        "story": "Guides for the website",
+        "decision": "skipped",
+        "reason": "Run started before 07:00 New York time; guides start with the next run."
+      }
+    ],
+    "requests": []
   }
 ]
