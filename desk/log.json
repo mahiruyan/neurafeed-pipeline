@@ -2371,5 +2371,86 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-22T02:08:21.469Z",
+    "summary": "20:52 run: queued two site-only news articles (OpenAI GPT-6.2 Cyber, Anthropic's 14-day speed limit results) and one website guide (Google Home automations with Gemini); no new Instagram posts because today already has 3 carousels; no open links or requests.",
+    "considered": [
+      {
+        "story": "OpenAI releases GPT-6.2 Cyber to vetted Daybreak Red customers; beats Gemini Titanium and Mythos 5.2 on OpenAI's exploit benchmark",
+        "source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "decision": "queued",
+        "job_id": "2026-12-21-openai-gpt-6-2-cyber-daybreak",
+        "priority": 2,
+        "reason": "Model news mostly insiders follow, so site-only; read OpenAI's post, TestingCatalog and DataCamp. Could not open the images from here, so every picture slide has fallbacks."
+      },
+      {
+        "story": "Anthropic reports first results of its 14-day speed limit on AI self-improvement: capabilities research use fell about 98%",
+        "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
+        "decision": "queued",
+        "job_id": "2026-12-21-anthropic-speed-limit-pilot-results",
+        "priority": 2,
+        "reason": "Safety policy news for the site; read Anthropic's post, Interesting Engineering and Cointelegraph (for the November background). Site-only because today's Instagram carousels are already used."
+      },
+      {
+        "story": "Website guide: How to create Google Home automations with Gemini (Help me create)",
+        "source": "https://support.google.com/googlehome/answer/15684131",
+        "decision": "queued",
+        "job_id": "2026-12-21-google-home-gemini-automations-guide",
+        "priority": 2,
+        "reason": "Second guide of the day; Android Central covered Gemini in Google Home automations today, and every step comes from Google's help center plus Google's blog. Only 2 of 6 guides today: a second guide this run was dropped because I could not open the sources for the candidate topics (JFrog skills.sh report, ChatGPT Atlas for Windows status)."
+      },
+      {
+        "story": "Thousands of Kaiser nurses begin 48-hour strike over AI concerns (US News, Fresno Bee)",
+        "decision": "covered",
+        "reason": "The strike notice was already covered as 2026-12-15-kaiser-nurses-strike-ai; the strike starting is the same story."
+      },
+      {
+        "story": "OpenAI EIM1 rogue agents 'wedding' follow-ups (CBS, People, Computerworld); Chalamet AI plea",
+        "decision": "covered",
+        "reason": "Queued as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-20-chalamet-snl-ai-guardrails."
+      },
+      {
+        "story": "OpenAI Voyager early access (Bloomberg, Yahoo)",
+        "decision": "covered",
+        "reason": "Queued as 2026-12-21-openai-voyager-nine-figure-deals."
+      },
+      {
+        "story": "Anthropic updates Claude's rules (constitution), Claude 5.6 system card",
+        "decision": "covered",
+        "reason": "Part of the December 21 Claude 5.6 release already queued as 2026-12-21-claude-opus-sonnet-5-6-double-limits."
+      },
+      {
+        "story": "Chips export package cleared for Trump's signature (Roll Call)",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; no new step beyond clearing Congress that I could read."
+      },
+      {
+        "story": "FSU shooting victims argue ChatGPT is not shielded by First Amendment (WTXL)",
+        "decision": "skipped",
+        "reason": "Involves a shooting and victims, so it would be sensitive; only a local TV report in leads and no second source read this run."
+      },
+      {
+        "story": "Commerce readies rule to bar Chinese firms from US cloud access (Bloomberg Government)",
+        "decision": "skipped",
+        "reason": "Paywalled report of a rule not yet issued; no second source."
+      },
+      {
+        "story": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer (JFrog, Hacker News)",
+        "decision": "skipped",
+        "reason": "Could not open the JFrog report from this run; good candidate for a later site article or guide."
+      },
+      {
+        "story": "FAA whistleblower warns of AI tool safety risk; Nvidia and SpaceXSI join Frontier Model Forum",
+        "decision": "skipped",
+        "reason": "Not read in full this run and lower interest for our readers than the stories queued."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "No real video among the day's stories passes Which Reels travel; Reddit leads are empty. From December 22 desk Reels stop anyway."
+      }
+    ],
+    "requests": []
   }
 ]

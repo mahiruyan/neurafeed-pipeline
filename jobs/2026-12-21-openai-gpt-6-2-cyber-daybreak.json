@@ -1,0 +1,101 @@
+{
+  "id": "2026-12-21-openai-gpt-6-2-cyber-daybreak",
+  "created_at": "2026-12-22T02:10:00Z",
+  "story_time": "2026-12-21T18:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak", "url": "https://openai.com/index/introducing-gpt-6-2-cyber/" },
+    { "name": "TestingCatalog", "url": "https://www.testingcatalog.com/openai-launches-gpt-6-2-cyber-for-daybreak-defenders/" },
+    { "name": "DataCamp", "url": "https://www.datacamp.com/blog/gpt-6-2-cyber-openai" }
+  ],
+  "caption": "OpenAI released GPT-6.2 Cyber, its strongest model yet for finding software exploits and patching them.\nIn OpenAI's Chrome exploit test it succeeded 82.7% of the time, ahead of Gemini Titanium and Mythos 5.2.\nOnly vetted security teams in its Daybreak Red program get it.\n\nShould AI this good at hacking be kept behind a gate?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI, TestingCatalog · Photo: OpenAI",
+  "threads_text": "OpenAI's new GPT-6.2 Cyber turned known Chrome bugs into working code execution 82.7% of the time in its own test, versus 63.5% for Gemini Titanium. Only vetted security teams get it for now. Should models like this ever be public?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI's new cyber model turned Chrome bugs into working attacks *82.7% of the time*",
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+        "credit": "OpenAI",
+        "fallback_urls": [
+          "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-51.webp",
+          "https://media.datacamp.com/cms/blog-45409-gpt-6-2-cyber-openai.webp"
+        ]
+      },
+      "badges": [ { "url": "assets/logos/openai.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "card",
+      "heading": "Built to find and fix *exploits*",
+      "paras": [
+        "GPT-6.2 Cyber is OpenAI's model for vulnerability research and reverse engineering binaries.",
+        "OpenAI says it finds exploits, patches the bugs behind them and red-teams its own patches."
+      ],
+      "image": {
+        "url": "https://cdn.openai.com/daybreak/ee25fc5a-8b88-4c38-bbad-51100fdb463a/dawn-hero-pre-dawn-bef6fd1e46bd.webp",
+        "credit": "OpenAI",
+        "fallback_urls": [ "https://media.datacamp.com/cms/blog-45409-gpt-6-2-cyber-openai.webp" ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Ahead of *Google and Mythos*",
+      "paras": [
+        "In OpenAI's ExploitBench Plus test it reached code execution in 82.7% of cases, versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2.",
+        { "t": "These are OpenAI's own numbers.", "strong": true }
+      ],
+      "image": {
+        "url": "https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&q=90&fm=webp",
+        "credit": "OpenAI",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Only for *vetted defenders*",
+      "paras": [
+        "Select customers in OpenAI's Daybreak Red program get it, including through Amazon Bedrock.",
+        "OpenAI says it tightened account security and misuse monitoring around it."
+      ],
+      "image": {
+        "url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/banner-51.webp",
+        "credit": "via TestingCatalog",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see which AI models get locked away, and why."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI releases GPT-6.2 Cyber to vetted security teams through Daybreak",
+    "dek": "The cybersecurity model beat Google's Gemini Titanium and Anthropic's Mythos 5.2 on OpenAI's own exploit benchmark, and access stays limited to approved defenders.",
+    "summary": "OpenAI released GPT-6.2 Cyber on December 21, 2026 to select customers in its Daybreak Red program, including through Amazon Bedrock. On OpenAI's ExploitBench Plus test it turned known Chrome vulnerabilities into code execution in 82.7% of cases.",
+    "seo_title": "OpenAI GPT-6.2 Cyber: Daybreak release and benchmarks",
+    "seo_description": "OpenAI released GPT-6.2 Cyber to vetted Daybreak Red customers. It scored 82.7% on ExploitBench Plus, ahead of Gemini Titanium at 63.5% and Mythos 5.2.",
+    "answer_summary": "GPT-6.2 Cyber is OpenAI's cybersecurity model for finding exploits, patching them and testing the patches. It is not public: only select Daybreak Red customers can use it, some through Amazon Bedrock.",
+    "tags": ["OpenAI", "GPT-6.2 Cyber", "Daybreak", "Cybersecurity", "AI models"],
+    "hero_alt": "OpenAI's announcement graphic for GPT-6.2 Cyber.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI released GPT-6.2 Cyber on December 21, 2026, a model built for vulnerability research and reverse engineering of compiled software. The company calls it its strongest model for finding exploits, patching the bugs behind them and red-teaming those patches before they ship. Early access goes to select customers in Daybreak Red, OpenAI's program for authorized security work, including customers on Amazon Bedrock.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI first previewed the model on December 1, 2026 at Amazon's re:Invent conference, according to DataCamp, which reported at the time that it would come to Bedrock and that no benchmarks or prices had been published. The December 21 release adds both the benchmark results and the access rules. OpenAI still has not listed a price.", "sources": [0, 2] },
+      { "kind": "heading", "text": "What the benchmarks show" },
+      { "kind": "fact", "text": "On ExploitBench Plus, a test that asks a model to turn a known vulnerability into code execution in Chrome's renderer, GPT-6.2 Cyber succeeded in 82.7% of cases. OpenAI said Google's Gemini Titanium reached 63.5% and Mythos 5.2 reached 36.5%, and that its model used more than five times fewer output tokens than the Gemini model.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI reported that GPT-6.2 Cyber and GPT-6.3 Astra each built working exploits in more than 75% of ExploitGym attempts and more than 90% of Binary ExploitBench attempts. On RemoteExploitBench, GPT-6.2 Cyber completed every task at maximum reasoning effort, while GPT-6.3 Astra completed none. With common defenses such as ASLR and stack canaries switched on, its ExploitGym success rate fell only from 78.3% to 75.4%, a drop of 2.9 points; the older GPT-6 Cyber lost 13.7 points under the same conditions.", "sources": [0, 1] },
+      { "kind": "fact", "text": "TestingCatalog highlighted two examples from OpenAI's write-up: the model found a firewall authentication bypass in about two hours after GPT-6 Cyber made little progress overnight, and it chained six vulnerabilities in a network security appliance to gain remote root access without credentials. OpenAI also said the models found Windows kernel flaws it estimates would earn bounties of more than $1 million.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Who gets access" },
+      { "kind": "fact", "text": "Access is tiered. GPT-6.2 Cyber goes only to select Daybreak Red customers. All Daybreak Red customers get GPT-6.3 Astra with fewer refusals, though it still restricts some offensive tasks. A larger group in Daybreak Blue is invited to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals, and OpenAI said that program will expand to many more defenders in the new year. Early partners named by OpenAI include Calif, Cathedral, Method Security, NETGEAR, Intel and Trail of Bits.", "sources": [0, 1] },
+      { "kind": "fact", "text": "OpenAI said it tightened account security, improved misuse monitoring and added controls that block high-risk activity even for approved users. It named three risks it is guarding against: compromised accounts, models being used to carry out attacks, and capabilities being copied into models without similar safeguards. It also added safeguards around cryptography and started a Daybreak for Cryptography pilot, plus a private preview of a binary scanning service for software companies, device makers and critical infrastructure operators.", "sources": [0, 1] },
+      { "kind": "analysis", "text": "The release shows how the top labs now handle their most capable security models: strong results are published, but the model itself stays behind vetting and monitoring. Every benchmark figure here comes from OpenAI, so the comparison with Gemini Titanium and Mythos 5.2 reflects tests OpenAI chose and ran, not an independent evaluation." },
+      { "kind": "why_it_matters", "text": "The next signal is the planned Daybreak Blue expansion in early 2027, which will show how far OpenAI is willing to widen access to models this capable at attacking software." }
+    ]
+  }
+}

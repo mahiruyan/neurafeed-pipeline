@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-21-anthropic-speed-limit-pilot-results",
+  "created_at": "2026-12-22T02:20:00Z",
+  "story_time": "2026-12-21T23:57:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "Anthropic: Piloting a speed limit on AI self-improvement", "url": "https://www.anthropic.com/news/piloting-a-speed-limit" },
+    { "name": "Interesting Engineering", "url": "https://interestingengineering.com/ai-robotics/anthropic-two-week-pause-model-self-improvement" },
+    { "name": "Cointelegraph", "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors" }
+  ],
+  "caption": "Anthropic kept its newest internal model away from work on building better AI for its first 14 days.\nThat work fell from about 12% of the last model's early use to 0.3%, a cut of roughly 98%.\n\nShould every AI lab be required to wait like this?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic, Interesting Engineering · Photo: Anthropic",
+  "threads_text": "Anthropic made its newest model wait 14 days before it could be used to build smarter AI. Use for that work fell from about 12% to 0.3%. Anthropic says a law requiring waits like this could work. Should it be mandatory?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic put a *speed limit* on its own AI",
+      "image": {
+        "url": "https://assets.claude.com/adcbf66d12375943bbea42264bb827ad5a1e7b38.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+          "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Claude-Logo.jpg"
+        ]
+      },
+      "badges": [ { "url": "assets/logos/anthropic.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "card",
+      "heading": "A *14-day* wait",
+      "paras": [
+        "For its first 14 days, Anthropic's internal Model 8 could not be used to build more capable AI.",
+        "Safety work, security fixes and product building were still allowed."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/a40e627a4f2ed72da55f9c990ea19f56b4e62e6f.png",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "From 12% to *0.3%*",
+      "paras": [
+        "Model 7 spent about 12% of its early use on that research. Model 8 spent 0.3%, a cut of roughly 98%.",
+        { "t": "Anthropic calls the results preliminary.", "strong": true }
+      ],
+      "image": {
+        "url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Claude-Logo.jpg",
+        "credit": "Anthropic via Interesting Engineering",
+        "fallback_urls": [ "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg" ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see how AI labs try to keep their own models in check."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic says a 14-day wait cut AI self-improvement work on its newest model by about 98%",
+    "dek": "The company kept its internal Model 8 away from research aimed at building more capable AI for two weeks and published what it learned for other labs and lawmakers.",
+    "summary": "Anthropic said on December 21, 2026 that a 14-day waiting period kept capabilities research to 0.3% of its new Model 8's compute, against about 12% for Model 7 in its first two weeks. The company called the pilot a proof of concept and said a law requiring such waits could work.",
+    "seo_title": "Anthropic AI speed limit pilot: 14-day wait cut work 98%",
+    "seo_description": "Anthropic's 14-day waiting period kept Model 8's capabilities research to 0.3% of use, down from about 12% for Model 7, a cut of roughly 98%. What it covered.",
+    "answer_summary": "Anthropic barred its newest internal model from research meant to build more capable AI for its first 14 days. Usage for that work fell to 0.3%, from about 12% for the previous model, a reduction of roughly 98%.",
+    "tags": ["Anthropic", "AI safety", "Recursive self-improvement", "Model 8", "AI policy"],
+    "hero_alt": "Anthropic's illustration for its post about piloting a speed limit on AI self-improvement.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Anthropic published the first results of its waiting period on AI self-improvement on December 21, 2026. For 14 days after its newest internal frontier model, called Model 8, finished training, staff could not use it for research aimed at making future models more capable. In that period, 0.3% of Model 8's usage by compute went to such work, against roughly 12% for the previous frontier model, Model 7, in its own first 14 days. Anthropic put the reduction at about 98%.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The company first described the idea at the end of November. Cointelegraph reported on December 1 that Dario Amodei called the wait a control rod on the speed of the AI automation loop and said Anthropic could lengthen it over time. According to Anthropic, Model 8 finished training on December 3 and the policy took effect on December 4.", "sources": [0, 2] },
+      { "kind": "heading", "text": "What was blocked and what was allowed" },
+      { "kind": "fact", "text": "The restricted work included research into compute multipliers, speeding up training with tools such as kernels, building environments or datasets mainly to improve capabilities, and directing other models to do that work. Safety research, security fixes, product building and evaluation of Model 8 itself stayed allowed, as did math and science research. Some areas, such as fixing reward hacks, reviewing code and interpretability research, were treated as gray zones.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Anthropic said the 0.3% figure has a 95% confidence interval of 0.1% to 1.1%, and the Model 7 figure 11% to 14%. A preliminary check found no training results that should have been held back, though the company said it may have missed some. It said more than 95% of staff questions about the policy were answered within 24 hours and that violations were generally minor and unintentional.", "sources": [0] },
+      { "kind": "fact", "text": "Interesting Engineering reported some of the problems Anthropic described: one researcher used Model 8 to build an automated search without realizing it was restricted, the company struggled to separate some safety research from work that could indirectly improve future models, and some research from the period could still end up in training datasets.", "sources": [1] },
+      { "kind": "heading", "text": "What Anthropic plans next" },
+      { "kind": "fact", "text": "Anthropic said it will set waiting period rules by where work happens, using digital compartments with broader limits around training, and will ask internal researchers to red-team the policy for loopholes. It may tighten the rules or extend the wait for future models, and it shared a redacted version of its internal policy. The company called the pilot a proof of concept and said legislation requiring such delays could be workable and effective.", "sources": [0] },
+      { "kind": "fact", "text": "In a November essay, Amodei called for waiting periods of 60 to 90 days set by law to guard against recursive self-improvement, according to Interesting Engineering and Cointelegraph.", "sources": [1, 2] },
+      { "kind": "analysis", "text": "The pilot turns a policy idea into a measured result, but the numbers come from Anthropic's own accounting and depend on where it drew the line between capabilities work and safety work. The open questions the company lists, such as which models should face a wait and how a law would measure them, are the ones regulators would have to answer first." },
+      { "kind": "why_it_matters", "text": "Watch whether Anthropic extends the wait for its next model and whether another major lab or a lawmaker adopts a similar waiting period in 2027." }
+    ]
+  }
+}

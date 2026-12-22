@@ -1,0 +1,224 @@
+{
+  "id": "2026-12-21-google-home-gemini-automations-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-22T02:30:00Z",
+  "story_time": "2026-12-21T23:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Google Home Help: Create automations with Help me create",
+      "url": "https://support.google.com/googlehome/answer/15684131"
+    },
+    {
+      "name": "Google Nest Help: Create home automation scripts with AI",
+      "url": "https://support.google.com/googlenest/answer/14125559?hl=en"
+    },
+    {
+      "name": "Google Blog: Gemini for Home",
+      "url": "https://blog.google/products/google-nest/gemini-for-home-launch/"
+    }
+  ],
+  "caption": "Google Home can now build automations from one sentence: describe it, and Gemini writes the starters, conditions and actions.\nYou need Google Home Premium, and you should test every automation before you rely on it.\nThe full guide is on neurafeedai.com.\n\nWhat would you automate first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google · Photo: Google",
+  "threads_text": "Google Home can now turn one sentence into an automation: \"At bedtime, dim all lights to 40%\" and Gemini builds it. It needs Google Home Premium. What is the first thing you would automate?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to make Google Home automations *with Gemini*",
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleHome_Social.width-1300.png",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GeminiforHome_Social.width-800.format-webp.webp"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Tap *Help me create*",
+      "paras": [
+        "In the Google Home app, tap Add, then Automations, then Help me create.",
+        "Type or say what you want in plain English."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleHome_Createautomations_UI.width-1200.format-webp.webp",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Check it, then *save*",
+      "paras": [
+        "Gemini fills in starters, conditions and actions. Edit anything that looks wrong.",
+        "Tap Save, then test it before you rely on it."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleHome_Createcomplexactions_.width-1200.format-webp.webp",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI features already on your phone."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to create Google Home automations with Gemini: steps, prompts and fixes",
+    "dek": "Help me create turns a plain sentence into a Google Home automation you can edit before saving. Here is what you need, the exact steps, prompts that work and what the error messages mean.",
+    "summary": "In the Google Home app, tap Add, then Automations, then Help me create, and describe the automation in plain English; Gemini for Home builds it for you to review and save. The feature requires a Google Home Premium subscription.",
+    "seo_title": "How to create Google Home automations with Gemini",
+    "seo_description": "Create Google Home automations with Gemini: what you need, the exact Help me create steps, 8 prompts that work, how to edit the result and how to fix errors.",
+    "answer_summary": "Open the Google Home app, tap Add, then Automations, then Help me create, and describe what you want, such as \"At bedtime every night, dim all lights to 40%.\" Review the starters, conditions and actions Gemini suggests, then tap Save. You need Google Home Premium.",
+    "tags": [
+      "Google Home",
+      "Gemini for Home",
+      "Smart home",
+      "Automations",
+      "Guides"
+    ],
+    "hero_alt": "Google's promotional graphic for the Google Home app with Gemini.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "You can create Google Home automations with Gemini by describing them in one sentence. The feature is called Help me create: you type or say something like \"Lock all the doors when everyone's away,\" and Gemini for Home builds the automation, which you can edit before you save it. It is a quick way to set up routines without picking every starter and action by hand.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What you need first"
+      },
+      {
+        "kind": "fact",
+        "text": "Help me create requires a Google Home Premium subscription. Google's blog lists creating automations by describing them as a Premium feature, says plans start at $10 a month, and says Premium is included at no extra cost with Google AI Pro and Ultra. Your home also has to be upgraded to Gemini for Home: when it is ready, the app shows an \"Introducing Gemini for Home\" notification. Tap it, tap Get started and accept the disclosures.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Only home admins who are not minors can use it. In the United States it works in English, and Google lists 19 countries in total, including the UK, Canada, Australia, Germany, France, Japan and Mexico. Not every device or behavior is supported yet, and Nest cameras only work if they are set up in or migrated to the Google Home app.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to create Google Home automations with Gemini"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Help me create",
+        "text": "Open the Google Home app and tap Add, then Automations, then Help me create."
+      },
+      {
+        "kind": "step",
+        "title": "2. Describe the automation",
+        "text": "Type or speak what you want in English. You can also tap one of the suggestions and edit the prompt it fills in. Name devices and times plainly."
+      },
+      {
+        "kind": "step",
+        "title": "3. Tap Create and read the overview",
+        "text": "Gemini shows an overview of the automation. Tap Ask again to rephrase, or Continue to review it."
+      },
+      {
+        "kind": "step",
+        "title": "4. Edit the details",
+        "text": "Check the title, description, starters, conditions and actions. Change anything that is wrong, then tap Save or Done to go back to the overview."
+      },
+      {
+        "kind": "step",
+        "title": "5. Save and test",
+        "text": "Tap Save to apply it. You can switch it on or off later from the Automations tab. Run it once while you watch, before you rely on it."
+      },
+      {
+        "kind": "fact",
+        "text": "Every automation has starters, which decide when it begins, optional conditions, which are checked each time it starts, and actions. It needs at least one starter and one action. If you add more than one starter, any of them can trigger it, and conditions can be set to Any or All.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Prompts that work"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Morning lights",
+        "text": "Turn on the lights at 7 AM every morning."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Bedtime",
+        "text": "At bedtime every night, dim all lights to 40%."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Away mode",
+        "text": "Lock all the doors when everyone's away."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Sunset reminder",
+        "text": "At sunset each night, send a notification with a reminder to lock the doors and close the windows."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 5: Dinner call",
+        "text": "Tell everyone when it's time for dinner through the speaker."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 6: Several actions at once",
+        "text": "At [11 pm] when someone is home, turn off lights, TV, change temp to [68] degrees, and broadcast bed time on all my speakers."
+      },
+      {
+        "kind": "tip",
+        "text": "Google also suggests open goals such as \"Help me sleep better\" or \"Save energy while I'm away.\" These give Gemini room to suggest, so read what it builds carefully before saving."
+      },
+      {
+        "kind": "heading",
+        "text": "When it goes wrong"
+      },
+      {
+        "kind": "fact",
+        "text": "If you see \"Can't generate an automation based on your prompt,\" the request was unclear or not about home automation: tap Ask again and name specific devices. A message that some features may not be available yet means you asked for a starter, condition or action Google Home does not support. \"Couldn't connect\" usually means a network problem or too many requests, so wait and retry. For \"Something went wrong,\" update the Google Home app.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "An automation can be saved with errors, but it stays inactive until they are fixed. Common causes are a missing home address, which you add under Home settings, a device that is not in the app or not supported, a missing permission such as presence sensing or location access, or a value outside what a device can do, such as a temperature it does not support.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "For scripts on the web"
+      },
+      {
+        "kind": "fact",
+        "text": "If you write automations as scripts, Google Home for web has a separate experimental tool called Help me script. Go to home.google.com/automations, click Add new, then Try it under Help me script, describe the automation, and copy the result into your script. Then edit it, click Validate and click Save. Google says generated scripts may not work as written, so check device names before you turn one on.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The honest limit is reliability. Google itself says to make sure an automation works before you depend on it, and its script help page warns against using automations for anything safety critical. Treat a Gemini-built automation like a first draft: it saves time on setup, but you still check every line."
+      }
+    ]
+  }
+}
