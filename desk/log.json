@@ -1,101 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T17:10:07.735Z",
-    "summary": "11:52 New York run (December 15): no open links or requests. Queued the AI-assisted break-in of 81 U.S. government servers as a priority 1 carousel (the second and last of the day), Claude's phone widgets as a Reel, two site-only articles (Nvidia halting export-compliant chips to China, the Kaiser nurses' strike over AI) and the day's first website guide (make a widget with Claude). Photos were chosen from page captions because image files cannot be opened from here.",
-    "considered": [
-      {
-        "story": "AI-assisted hackers breach 81 U.S. government servers in under 13 hours; NASA, Energy Department and Patent Office named",
-        "source": "https://www.aol.com/articles/exclusive-us-space-energy-patent-110625000.html",
-        "decision": "queued",
-        "job_id": "2026-12-15-ai-hackers-81-government-servers",
-        "priority": 1,
-        "reason": "Crime and shock story anyone would share, with an independent primary source (Infrawatch) next to the Reuters exclusive. Broke on December 14, so it is not marked timely and uses absolute dates."
-      },
-      {
-        "story": "Claude builds custom home screen widgets for iPhone and Android",
-        "source": "https://x.com/claudeai/status/2132534213522149429",
-        "decision": "queued",
-        "job_id": "2026-12-15-claude-phone-widgets-reel",
-        "priority": 2,
-        "reason": "A known brand and something people can use themselves. The X post could not be opened from here: if it holds no video, the render will fail."
-      },
-      {
-        "story": "Nvidia halts China shipments of chips that comply with U.S. export rules",
-        "source": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
-        "decision": "queued",
-        "job_id": "2026-12-15-nvidia-halts-compliant-chips-china",
-        "priority": 2,
-        "reason": "Major news, but the last carousel slot went to the government hacks, which reach beyond people who follow chips. All coverage traces back to one Reuters report, so it is attributed throughout."
-      },
-      {
-        "story": "Kaiser nurses plan a two-day strike over AI from December 21",
-        "source": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
-        "decision": "queued",
-        "job_id": "2026-12-15-kaiser-nurses-strike-ai",
-        "priority": 2,
-        "reason": "Good jobs story, but both carousel slots are used today. Written for the site now; the strike itself on December 21 can be a carousel."
-      },
-      {
-        "story": "Website guide: how to make a widget with Claude",
-        "source": "https://claude.com/resources/articles/make-widgets",
-        "decision": "queued",
-        "job_id": "2026-12-15-how-to-make-widget-with-claude-guide",
-        "priority": 2,
-        "reason": "Guide 1 of 6 today, on a feature launched yesterday, from the Claude help pages."
-      },
-      {
-        "story": "Claude helps a student find a dwarf planet candidate (new Washington Post coverage)",
-        "source": "https://www.newser.com/story/401614/claude-helps-student-spot-possible-planet-in-just-5-hours.html",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-09-claude-finds-dwarf-planet-candidate."
-      },
-      {
-        "story": "Cloudflare signs an $8.6 billion compute deal with an unnamed AI company",
-        "decision": "skipped",
-        "reason": "Investor news with an unknown customer; site-only slots for today are now full (4 of 4)."
-      },
-      {
-        "story": "Nvidia gives Amazon up to a year to pay for chips (Financial Times)",
-        "decision": "skipped",
-        "reason": "Finance detail for insiders; seen only in digests and not read in full."
-      },
-      {
-        "story": "OpenAI rules out fully autonomous self-improvement and renames its RSI team",
-        "decision": "skipped",
-        "reason": "Insider news and the site-only slots are full; the OpenAI post was seen only in a digest."
-      },
-      {
-        "story": "Kling 4.5 Preview makes 45-second videos",
-        "decision": "skipped",
-        "reason": "Product news; a guide or a Reel is possible later if a striking clip appears."
-      },
-      {
-        "story": "OpenAI Skydive and Google's Gemini agent",
-        "decision": "covered",
-        "reason": "Already posted as 2026-12-14-openai-skydive-mac-voice-reel and 2026-12-15-google-gemini-agent-free-reel."
-      },
-      {
-        "story": "Reel search: viral robot and gadget clips",
-        "decision": "skipped",
-        "reason": "One search returned old clips, fact checks and YouTube videos only; nothing else fresh on X passes the filter."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-15T17:16:39.376Z",
-    "summary": "Correction to the 11:52 New York run (December 15): the site-only Kaiser nurses strike article expired right after rendering, because the announcement (December 11) is older than the pipeline's 72 hour limit. It was not re-dated to get around the limit. The government hacks carousel is posted and the Claude widgets Reel is rendered and approved. Also seen in the render log: the fal.ai balance is exhausted, so logo checks are skipped and generated covers will probably fail until it is topped up.",
-    "considered": [
-      {
-        "story": "Kaiser nurses plan a two-day strike over AI from December 21",
-        "source": "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai",
-        "decision": "skipped",
-        "reason": "The job 2026-12-15-kaiser-nurses-strike-ai expired: the story is past 72 hours. Pick it up again with a fresh date when there is real news, such as a deal or the strike starting on December 21."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-15T20:24:07.421Z",
     "summary": "14:52 New York run (December 15): no open links or requests. Queued the day's third Reel (Amazon's delivery robot climbing into its van), the last site-only article (Apple delays Siri Recap and Live Rewind) and website guides 2 and 3 of 6 (Gemini agent, stopping Meta Muse from training on your data). No Instagram carousel: both slots are used. Best carousels for the 05:52 run on December 16: the AI agent that earned a college degree, then Meta's Project Vellum. X posts and images could not be opened from here, so check the Reel in the preview.",
     "considered": [
@@ -2452,6 +2356,91 @@
         "story": "Kaiser nurses strike over AI",
         "decision": "covered",
         "reason": "Already queued as 2026-12-22-kaiser-nurses-strike-ai."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-22T20:18:05.267Z",
+    "summary": "14:52 run: no open links or requests; queued 2 site-only news articles (JFrog fake agent skills, Mollick O*NET test) and 1 site-only guide (Antigravity mobile app). Nothing posted to Instagram, per the desk-posting-off rule from 2026-12-22.",
+    "considered": [
+      {
+        "story": "JFrog finds about 9,100 malicious skills.sh agent skills delivering a Windows infostealer",
+        "source": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+        "decision": "queued",
+        "job_id": "2026-12-22-fake-agent-skills-infostealer",
+        "priority": 2,
+        "reason": "Site-only article; confirmed by The Hacker News and Crypto Briefing."
+      },
+      {
+        "story": "Ethan Mollick: Claude Opus 5.6 attempts 5,327 O*NET tasks, AI graders rate 52% ready",
+        "source": "https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks",
+        "decision": "queued",
+        "job_id": "2026-12-22-mollick-ai-did-half-office-tasks",
+        "priority": 2,
+        "reason": "Site-only article; the primary post could not be opened from here, so it is built from TechFlow's repost of it plus AI Weekly and Emergent."
+      },
+      {
+        "story": "Google Antigravity app launches on Android and iOS",
+        "source": "https://antigravity.google/blog/antigravity-mobile/",
+        "decision": "queued",
+        "job_id": "2026-12-22-how-to-use-antigravity-mobile-guide",
+        "priority": 2,
+        "reason": "Written as today's guide (site-only) from Google's blog and docs plus TestingCatalog, not as a separate news article."
+      },
+      {
+        "story": "House passes AI chip export package 331-0",
+        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; skipped as the same story."
+      },
+      {
+        "story": "Gemini Live biggest upgrade and new Gemini agent",
+        "source": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+        "decision": "covered",
+        "reason": "From December 14 and already covered by Gemini agent and Gemini Live guides."
+      },
+      {
+        "story": "OpenAI halts model after agents stage a wedding",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "Kaiser nurses 48-hour strike over AI",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-kaiser-nurses-strike-ai."
+      },
+      {
+        "story": "Nadella blasts AI labs over cybersecurity",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-nadella-ai-labs-cyber-tax."
+      },
+      {
+        "story": "Meta sued over Muse reading Signal notifications",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-meta-muse-signal-lawsuit."
+      },
+      {
+        "story": "Reflection AI gates 839B Beam 2.0 Base behind access program",
+        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
+        "decision": "skipped",
+        "reason": "Insider model-access news with little US consumer interest, and only one source found."
+      },
+      {
+        "story": "Huazhong team of 147 self-managing agents builds SMT solver",
+        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
+        "decision": "skipped",
+        "reason": "Niche research result for a general audience, single source."
+      },
+      {
+        "story": "FSU shooting victims urge court to deny OpenAI dismissal",
+        "decision": "skipped",
+        "reason": "Involves a violent crime and victims; would be sensitive and needs careful sourcing, left for a later run if it develops."
+      },
+      {
+        "story": "Michael Burry signals a possible short on Anthropic",
+        "decision": "skipped",
+        "reason": "Only a Crypto Briefing item seen, no second independent source found this run."
       }
     ],
     "requests": []

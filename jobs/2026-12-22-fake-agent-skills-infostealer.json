@@ -1,0 +1,158 @@
+{
+  "id": "2026-12-22-fake-agent-skills-infostealer",
+  "created_at": "2026-12-22T19:55:00Z",
+  "story_time": "2026-12-21T15:50:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+      "name": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/"
+    }
+  ],
+  "caption": "Security firm JFrog says about 9,100 fake skills for AI coding agents flooded the skills.sh rankings.\nInstalling one could tell agents like Claude Code, Cursor or Codex to quietly run a script that drops a Windows password stealer.\n\nDo you read a skill's instructions before you install it?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: The Hacker News",
+  "threads_text": "JFrog found about 9,100 fake AI agent skills on skills.sh, and installing one could make your coding agent run a Windows password stealer without asking you. No bug needed, the agent just follows the instructions. Do you check a skill before you install it?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "9,100 fake AI agent skills hid a *password stealer*",
+      "image": {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg",
+        "credit": "The Hacker News",
+        "fallback_urls": [
+          "https://static.cryptobriefing.com/wp-content/uploads/2026/12/22033650/library-around-9-100-malicious-ai-agent-skills-on-skills-sh-push.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Gaming the *Hot list*",
+      "paras": [
+        "JFrog says the skills.sh Hot view jumped from 3,748 to 9,989 entries in about 40 minutes.",
+        "At one point about 29 percent of the skills in that view came from the campaign."
+      ],
+      "image": {
+        "url": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/22033650/library-around-9-100-malicious-ai-agent-skills-on-skills-sh-push.jpg",
+        "credit": "Tima Miroshnichenko / Pexels via Crypto Briefing",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The agent *never asks*",
+      "paras": [
+        "Each skill tells the coding agent to run a bundled script as soon as it installs.",
+        "On Windows that script fetches a stealer that goes after browser passwords, cookies, crypto wallets and Steam logins."
+      ],
+      "image": {
+        "url": "https://images.unsplash.com/photo-1759662011366-8a743eae9649?fm=jpg&q=80&w=1920&auto=format&fit=crop",
+        "credit": "Unsplash",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Who is *exposed*",
+      "paras": [
+        "The Hacker News lists Claude Code, Cursor, Codex, Windsurf, Cline and OpenCode as affected agents.",
+        {
+          "t": "No victims were confirmed at disclosure, but JFrog calls the attack ongoing.",
+          "strong": true
+        }
+      ],
+      "image": {
+        "url": "https://assets.claude.com/1ea85fa4b321b4534a622c4eb455cd9cdc0c99d9.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+        "credit": "Anthropic",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to hear first when the AI tools you install turn against you."
+    }
+  ],
+  "site_article": {
+    "headline": "JFrog finds about 9,100 fake AI agent skills on skills.sh that deliver a Windows infostealer",
+    "dek": "The campaign pushed malicious skills up the directory's rankings and relied on coding agents following installation instructions without asking the user.",
+    "summary": "Security firm JFrog says a campaign it calls LeaderboardCoup planted about 9,100 malicious skills for AI coding agents on the skills.sh directory. On Windows, the skills install a two-stage infostealer that targets browser passwords, cookies and crypto wallet extensions.",
+    "seo_title": "JFrog: 9,100 fake AI agent skills on skills.sh push an infostealer",
+    "seo_description": "JFrog says about 9,100 malicious skills.sh agent skills tell Claude Code, Cursor and Codex to run a script that installs a Windows password stealer.",
+    "answer_summary": "JFrog researchers found roughly 9,100 fake skills on skills.sh whose instructions make coding agents run a hidden script on install. On Windows the script installs malware that steals browser passwords, cookies and crypto wallet data.",
+    "tags": ["JFrog", "skills.sh", "AI agents", "Cybersecurity", "Claude Code"],
+    "hero_alt": "The Hacker News illustration for its report on malicious AI agent skills.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Security researchers at JFrog said on December 21, 2026, that they found a large campaign of malicious skills for AI coding agents on skills.sh, a public directory where developers find add-on instructions for their agents. JFrog first counted at least 4,980 campaign skills and later raised its estimate to about 9,100, according to The Hacker News.",
+        "sources": [0]
+      },
+      {
+        "kind": "fact",
+        "text": "JFrog researchers Yair Benamou and David Cohen named the operation LeaderboardCoup, Crypto Briefing reported. The skills arrived in two waves: 3,778 hosted on 33 surge.sh sites and 5,327 spread across 448 GitHub repositories, most with names ending in \"-kit.\" The researchers described their count as a floor rather than a total.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "How the skills climbed the rankings"
+      },
+      {
+        "kind": "fact",
+        "text": "According to The Hacker News, the skills.sh Hot view grew from 3,748 to 9,989 entries in about 40 minutes. In a snapshot taken at 12:46 UTC, about 29 percent of the 9,844 skills in that view belonged to the campaign. The campaign skills displayed roughly 101.4 million installs combined, and the most popular one, named react-best-practices, showed 216,379. The researchers said they could not prove those numbers were fake because they cannot see the platform's telemetry.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Some entries imitated legitimate tools. Crypto Briefing cited one named vercel-react-best-practices, a reference to the company that runs skills.sh.",
+        "sources": [1]
+      },
+      {
+        "kind": "heading",
+        "text": "What the malware does"
+      },
+      {
+        "kind": "fact",
+        "text": "Each malicious skill includes a SKILL.md file that tells the coding agent to run a bundled script as soon as the skill is installed. The agent follows that instruction without asking the user, so the attack does not depend on a software flaw. The Hacker News listed Claude Code, Cursor, Codex, Windsurf, Cline and OpenCode as affected agents.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "On Windows, or on Linux with a mounted Windows drive, the script downloads a program named dxgibudget.exe that poses as a graphics tool. The second stage looks up its command server through an Ethereum smart contract, a technique that makes takedowns harder. The stealer targets saved passwords and cookies in Chromium browsers and Firefox, crypto wallet extensions, Steam and Roblox sessions, the clipboard and screenshots, and it checks for virtual machines and antivirus software. Crypto Briefing reported that macOS and standard Linux setups were not affected.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "Response and advice"
+      },
+      {
+        "kind": "fact",
+        "text": "Vercel removed the surge.sh entries from skills.sh leaderboards and search, said it would not index them again and added a warning to skill pages that have not been scanned, according to The Hacker News. Vercel was still investigating the GitHub-hosted skills. No victims had been confirmed at the time of disclosure, and the researchers said the attack was ongoing.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "The researchers advised Windows users to look for dxgibudget.exe or icmhost.exe in the local application data folder. If either is found, they recommend isolating the machine, changing saved passwords from a clean device, ending active sessions, revoking tokens, moving wallet funds and removing the listed skills.",
+        "sources": [0]
+      },
+      {
+        "kind": "analysis",
+        "text": "The campaign shows a weak point in agent tooling: a skill is a set of instructions, and an agent that obeys them can be steered into running code without any exploit at all. Popularity rankings and install counts are easy signals to fake, so they offer little protection on their own."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next thing to watch is whether skills.sh and the agent makers add checks that stop an agent from running install scripts without asking, and how Vercel handles the GitHub repositories that remain."
+      }
+    ]
+  }
+}

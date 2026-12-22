@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-22-how-to-use-antigravity-mobile-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-22T19:55:00Z",
+  "story_time": "2026-12-21T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Google Antigravity blog",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+    },
+    {
+      "name": "Antigravity docs: Get started with Antigravity Mobile",
+      "url": "https://antigravity.google/docs/mobile/getting-started/"
+    },
+    {
+      "name": "Antigravity docs: Mobile workflows and UI",
+      "url": "https://antigravity.google/docs/mobile/workflows/"
+    },
+    {
+      "name": "TestingCatalog",
+      "url": "https://www.testingcatalog.com/google-launches-native-antigravity-app-on-android-and-ios/"
+    }
+  ],
+  "caption": "Google Antigravity is now a phone app: start a coding agent in the cloud, or steer the one running on your computer.\nIt works on free personal Google accounts, but not in the EEA, UK or Switzerland.\nThe full guide is on neurafeedai.com.\n\nWould you approve code from your phone?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google · Photo: Google",
+  "threads_text": "Google's Antigravity coding agents now have an Android and iPhone app. You can start a run in the cloud with no laptop, or pair your computer and approve its commands from your phone. Would you ship code from your phone?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use the new *Antigravity app* to run coding agents from your phone",
+      "image": {
+        "url": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/antigravity-mobile-wide.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Start a *Remote* run",
+      "paras": [
+        "Tap the composer on Home, keep \"Remote\" selected and send your task.",
+        "It runs in a Google-managed sandbox, so no laptop is needed."
+      ],
+      "image": {
+        "url": "https://antigravity.google/assets/image/blog/antigravity-mobile-wide.png?v=cd1bda78",
+        "credit": "Google",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Pair *your computer*",
+      "paras": [
+        "Turn on Remote Control in the desktop app, or run agy remote-control start in the CLI.",
+        "Then scan the QR code in the app to steer that machine from your phone."
+      ],
+      "image": {
+        "url": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/antigravity-mobile-wide.png",
+        "credit": "Google via TestingCatalog",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI tools that just landed on your phone."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use the Antigravity mobile app: remote agents, Remote Control and setup",
+    "dek": "Google's Antigravity coding agents now run from an Android or iPhone app. Here is who can use it, how to start a cloud run, how to pair your computer and what the app cannot do.",
+    "summary": "Google released Antigravity as a native app for Android, iOS and iPadOS on December 21, 2026. You can start coding agents in Google-managed cloud sandboxes or pair the app with the Antigravity desktop app or CLI and steer your own computer from your phone.",
+    "seo_title": "How to use the Antigravity mobile app on Android and iPhone",
+    "seo_description": "How to use Google Antigravity on Android and iPhone: requirements, starting a Remote run, pairing Remote Control with your computer, approvals and limits.",
+    "answer_summary": "Install Google Antigravity from Google Play or the App Store, sign in with a personal Google Account and tap the composer on Home with Remote selected to start a cloud run. To control your own computer, turn on Remote Control in the desktop app or CLI and scan the pairing QR code in the app.",
+    "tags": ["Google Antigravity", "Antigravity Mobile", "AI coding agents", "Google", "Guides"],
+    "hero_alt": "Google's announcement image for the Antigravity app on Android and iOS.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Google Antigravity, Google's tool for running AI coding agents, is now a native app on Android, iOS and iPadOS. Google announced it on December 21, 2026. The app does two things: it starts agents that run in Google-managed cloud environments, with no laptop needed, and it lets you steer agents running on your own computer through a feature called Remote Control. Push notifications fire only when an agent is blocked or finished, even when your phone is locked.",
+        "sources": [0, 3]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use it"
+      },
+      {
+        "kind": "fact",
+        "text": "You need a personal Google Account or an eligible Google Workspace account. Google lists Gemini Team plans and Google Workspace pay-as-you-go as eligible Workspace accounts, and TestingCatalog reports that personal accounts on the Free, Google AI Plus, Google AI Pro and Google AI Ultra plans can sign in. Gemini Enterprise accounts are not supported. The app is available where Antigravity is supported, except the EEA, the UK and Switzerland.",
+        "sources": [0, 1, 3]
+      },
+      {
+        "kind": "fact",
+        "text": "Your phone needs Android 14 or later, or iOS 26 or iPadOS 26 or later. Remote Control also needs a recent version of the software on your computer: desktop app 2.11.0 or later (2.40.0 for work accounts), Googlebook 2026.11.30 or later, or Antigravity CLI 1.1.18 or later (1.5.28 for work accounts).",
+        "sources": [1, 2]
+      },
+      {
+        "kind": "heading",
+        "text": "Install and sign in"
+      },
+      {
+        "kind": "step",
+        "title": "1. Get the app",
+        "text": "Search for Google Antigravity in Google Play on Android or the App Store on iPhone and iPad, and install it."
+      },
+      {
+        "kind": "step",
+        "title": "2. Sign in",
+        "text": "Open the app and sign in with your Google Account. On iPhone, tap Continue with Google."
+      },
+      {
+        "kind": "step",
+        "title": "3. Turn on notifications",
+        "text": "Tap Turn on notifications during setup. The app uses two channels, Needs you for questions and approval requests and Finished runs for completed work, so you can silence one and keep the other. You can change this later in Settings."
+      },
+      {
+        "kind": "heading",
+        "text": "Start a cloud run with Remote agents"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open the composer",
+        "text": "On the Home dashboard, tap the composer that says Ask anything, or start a run."
+      },
+      {
+        "kind": "step",
+        "title": "2. Check that Remote is selected",
+        "text": "In the devices and environment picker, make sure Remote is selected. That sends the task to a cloud sandbox instead of your computer."
+      },
+      {
+        "kind": "step",
+        "title": "3. Pick a project",
+        "text": "Use the project selector to connect GitHub and choose a repository and branch, or start with No project. GitHub connections are not available on Google Workspace accounts."
+      },
+      {
+        "kind": "step",
+        "title": "4. Choose settings and send",
+        "text": "Optionally pick a model, a thinking effort and a permission preset, then tap Send. New Remote runs default to the Turbo preset; choose Request review if you want the agent to ask before acting. You can attach up to 10 files or photos per turn, up to 8 MiB each."
+      },
+      {
+        "kind": "tip",
+        "text": "The Turbo default means a cloud run can move ahead without stopping for you. For anything that touches a real repository, switching to Request review is the safer choice."
+      },
+      {
+        "kind": "heading",
+        "text": "Steer your own computer with Remote Control"
+      },
+      {
+        "kind": "step",
+        "title": "1. Turn on Remote Control on your computer",
+        "text": "Enable Remote Control in the Antigravity desktop app, or run agy remote-control start in the CLI. Sign in with the same Google Account you use on your phone."
+      },
+      {
+        "kind": "step",
+        "title": "2. Pair the phone",
+        "text": "Scan the pairing QR code with the app's built-in scanner. You can also open the pairing link, or tap the All devices picker on Home and choose Connect a Computer."
+      },
+      {
+        "kind": "step",
+        "title": "3. Pick a machine and send a task",
+        "text": "Unlock with your fingerprint, face or screen lock if asked, choose an online computer, pick a repository and branch and send your prompt. The connection is encrypted, and you can switch between paired machines and cloud environments from Home."
+      },
+      {
+        "kind": "fact",
+        "text": "Remote Control connections are protected by your phone's biometrics or screen lock by default. You can change that with Require authentication under Settings, Connected machines. Lock screen approval summaries and prompt details are hidden by default.",
+        "sources": [1]
+      },
+      {
+        "kind": "heading",
+        "text": "Review and approve work"
+      },
+      {
+        "kind": "fact",
+        "text": "When an agent wants to run a terminal command, the app shows options including Allow once, Allow for this conversation and Deny, plus Deny with instructions if you want to explain what to do instead. Review Changes opens a diff of the code with a View File action, and plans appear as cards you can comment on inline before tapping Proceed. View options on the dashboard filters runs by Needs you or Archived and groups them by Status or Project.",
+        "sources": [0, 2]
+      },
+      {
+        "kind": "fact",
+        "text": "The app also has a plugin marketplace that lets agents work with Gmail, Google Docs, Sheets and Slides. Typing a slash opens commands and typing @ opens mentions. Phones get a one-handed layout, while iPad, iPhone Duo and unfolded Android foldables get a two-pane view.",
+        "sources": [0, 2]
+      },
+      {
+        "kind": "heading",
+        "text": "What it cannot do"
+      },
+      {
+        "kind": "fact",
+        "text": "Live Voice with Gemini Live is not supported in the mobile app. Localhost previews do not support WebSockets or Server-Sent Events. Archives, audio and video cannot be attached inline to Remote runs, and the total attachment limit is 80 MiB per turn. Marketplace plugins that use OAuth on Remote runs work only with personal Google Accounts.",
+        "sources": [2]
+      },
+      {
+        "kind": "analysis",
+        "text": "The app is best for checking on agents you already started and answering their questions while away from your desk. Writing a large task from scratch on a phone is still awkward, so start big jobs on the computer and use the phone to approve, review and nudge."
+      }
+    ]
+  }
+}

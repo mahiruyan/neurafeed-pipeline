@@ -1,0 +1,154 @@
+{
+  "id": "2026-12-22-mollick-ai-did-half-office-tasks",
+  "created_at": "2026-12-22T19:55:00Z",
+  "story_time": "2026-12-21T18:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "TechFlow (repost of Ethan Mollick, One Useful Thing)",
+      "url": "https://www.techflowpost.com/en-US/article/36310/machines-i-built-in-my-sleep"
+    },
+    {
+      "name": "AI Weekly",
+      "url": "https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks"
+    },
+    {
+      "name": "Emergent",
+      "url": "https://emergent.sh/news/mollick-tests-claude-opus-5-6-job-tasks"
+    }
+  ],
+  "caption": "Wharton professor Ethan Mollick had Claude Opus 5.6 try 5,327 real job tasks from 806 occupations.\nAI graders said 52 percent needed no human fixes. Stricter graders said 42 percent, and on hard versions only 8 to 11 percent.\n\nWould you trust an AI to grade AI's work?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: One Useful Thing",
+  "threads_text": "Ethan Mollick had Claude Opus 5.6 attempt 5,327 tasks from 806 real jobs, and AI graders called 52 percent ready with no human fixes. On harder versions it fell to 11 percent, and he says to be skeptical of his own benchmark. How much of your job could pass that test?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "AI just finished *half* of 5,327 real job tasks",
+      "image": {
+        "url": "https://upload.techflowpost.com/upload/images/ai/da7e1e10-fb56-4470-8851-4abb0134a18d.jpg",
+        "credit": "via TechFlow",
+        "fallback_urls": [
+          "https://blog.pebblous.ai/report/mollick-onet-tasks-grader-2026-12/en/image/index.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "806 jobs, *one model*",
+      "paras": [
+        "Ethan Mollick pulled 5,327 computer tasks from O*NET, the U.S. government's list of what each job involves.",
+        "Claude Opus 5.6 agents tried every one, and other AI agents graded the results."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "52% *ready to ship*",
+      "paras": [
+        "Graders said 52 percent of everyday tasks needed no human changes and 33 percent needed under half an hour of fixes.",
+        "On harder versions, only 11 percent were ready as is."
+      ],
+      "image": {
+        "url": "https://upload.techflowpost.com/upload/images/ai/64872867-75a6-4b84-a848-8eee0ace4ad4.jpg",
+        "credit": "via TechFlow",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The *catch*",
+      "paras": [
+        "Stricter graders from OpenAI, Meta and DeepSeek scored the same work 42 and 8 percent.",
+        {
+          "t": "Mollick says to be skeptical of any AI benchmark, including this one.",
+          "strong": true
+        }
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/e32a94dc-benchmarks-claude-opus-5.6-and-sonnet-5.6-1024x576.png",
+        "credit": "Anthropic via The New Stack",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see which parts of your job AI can really do, test by test."
+    }
+  ],
+  "site_article": {
+    "headline": "Ethan Mollick tests Claude Opus 5.6 on 5,327 job tasks, and AI graders rate 52 percent ready to use",
+    "dek": "The Wharton professor's experiment covers computer tasks from 806 occupations, but the results depend heavily on which AI does the grading.",
+    "summary": "Wharton professor Ethan Mollick had Claude Opus 5.6 attempt 5,327 computer-based tasks drawn from 806 occupations in the U.S. O*NET database. AI graders judged 52 percent of everyday outputs usable with no human changes, while stricter graders put the figure at 42 percent.",
+    "seo_title": "Mollick: Claude Opus 5.6 did 52% of 5,327 O*NET job tasks",
+    "seo_description": "Ethan Mollick had Claude Opus 5.6 try 5,327 O*NET tasks from 806 jobs. AI graders rated 52% ready as is, stricter graders 42%, and hard versions 8 to 11%.",
+    "answer_summary": "In Ethan Mollick's test, AI graders said 52 percent of Claude Opus 5.6's work on everyday job tasks needed no human fixes. On harder versions of the tasks, the share dropped to 11 percent, and stricter graders gave lower scores.",
+    "tags": ["Ethan Mollick", "Claude Opus 5.6", "AI and jobs", "O*NET", "AI agents"],
+    "hero_alt": "Header illustration from TechFlow's repost of Ethan Mollick's post on AI agents doing job tasks.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Ethan Mollick, a professor at the Wharton School who writes the newsletter One Useful Thing, published an experiment in which Claude Opus 5.6 attempted 5,327 work tasks drawn from 806 occupations. The tasks come from O*NET, the U.S. government's database of what each job involves, and Mollick kept only those that can be done entirely with a keyboard and mouse. AI Weekly reported the results on December 22, 2026.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "According to the post, one group of AI agents carried out each task, a second group scored the outputs and a third estimated how much time the work would save. Some of the graders were models from other companies. Mollick wrote that he mostly supervised while Opus 5.6 did the rest, including an interactive map and a 125-page report.",
+        "sources": [0, 2]
+      },
+      {
+        "kind": "heading",
+        "text": "What the graders found"
+      },
+      {
+        "kind": "fact",
+        "text": "On the standard version of the tasks, the graders judged 52 percent of the outputs usable with no human changes, and another 33 percent as needing less than half an hour of fixes. Each task was also run in a harder version with distracting material buried in the files, and on those only 11 percent of outputs were judged ready as is.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "The score depended on the judge. Stricter grader models from OpenAI, Meta and DeepSeek rated the same work at 42 percent ready on the standard tasks and 8 percent on the harder ones, according to the post. In a separate test, agents reviewed and revised their own work on a sample of hard tasks with no human involved, and the share of usable outputs in that sample rose from 13 percent to 35 percent.",
+        "sources": [0, 1, 2]
+      },
+      {
+        "kind": "fact",
+        "text": "Mollick gave an example from his own field. Of 25 tasks listed for business school professors, the AI attempted 9, and 4 met the standard outright, including course assignments, grade records, textbook orders and course websites. A research grant proposal that the graders estimated at 62 hours of human work took the AI 17 minutes, though Mollick said it still needed hours of human correction.",
+        "sources": [0]
+      },
+      {
+        "kind": "heading",
+        "text": "The limits Mollick points out"
+      },
+      {
+        "kind": "fact",
+        "text": "Mollick stressed several caveats. The assignments were fictional scenarios, most of the grading was done by AI, and he could check only a sample by hand. The task set covers only the share of work that can be done fully at a computer, which the coverage puts at about 28 percent of job tasks. He wrote that readers should be skeptical of any AI benchmark, including his, and declined to turn the numbers into a forecast about jobs.",
+        "sources": [0, 1, 2]
+      },
+      {
+        "kind": "fact",
+        "text": "Mollick also released the data and code. AI Weekly and Emergent reported that the materials include the 125-page paper, the interactive map and three GitHub repositories.",
+        "sources": [1, 2]
+      },
+      {
+        "kind": "analysis",
+        "text": "The gap between graders is the most useful finding. A 10-point difference on everyday tasks shows how much any claim about AI doing a share of jobs depends on who, or what, decides that the work is good enough. Until humans audit a large sample, the results are best read as a rough upper range."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "Watch for independent human reviews of Mollick's open data, which would show whether the AI graders were too generous or close to how people would judge the same work."
+      }
+    ]
+  }
+}
