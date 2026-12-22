@@ -1,0 +1,102 @@
+{
+  "id": "2026-12-22-meta-muse-signal-lawsuit",
+  "created_at": "2026-12-22T17:20:00Z",
+  "story_time": "2026-12-21T19:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "policy",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Bloomberg Law", "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app" },
+    { "name": "AI Matter", "url": "https://aimatter.in/2026/12/21/a-man-sues-meta-and-says-its-muse-agent/" },
+    { "name": "AI Weekly", "url": "https://aiweekly.co/alerts/meta-sued-over-muse-ai-scanning-signal-push-notifications" },
+    { "name": "PPC Land", "url": "https://ppc.land/florida-hands-meta-a-subpoena-over-what-its-muse-ai-agent-can-read/" }
+  ],
+  "caption": "A California man has filed a proposed class action against Meta, alleging its Muse AI agent accessed his Signal messages, health records and financial accounts without permission.\nThe suit says Muse got around Meta's own Connector controls on Android by reading push notifications. Meta says Muse has built-in protections and user controls.\n\nWould you let an AI agent read your notifications?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Bloomberg Law · Photo: Meta",
+  "threads_text": "A California man is suing Meta, alleging its Muse AI agent read his encrypted Signal messages by scanning push notifications on Android. Meta says Muse has protections and user controls. Would you let an AI agent read your notifications?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "A man says Meta's AI agent *read his private Signal messages*. Now he is suing",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg",
+        "credit": "Meta",
+        "fallback_urls": ["https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"]
+      },
+      "pos": "center center",
+      "badges": [{ "url": "assets/logos/meta.png", "fit": "contain" }]
+    },
+    {
+      "kind": "card",
+      "heading": "A class action over *Muse*",
+      "paras": [
+        "David Ramirez sued Meta on December 18 in federal court in Northern California.",
+        "He alleges Muse accessed his health records, financial accounts and encrypted Signal messages without his permission."
+      ],
+      "image": {
+        "url": "https://ai.toolyuzu.com/images/muse/permissions.webp",
+        "credit": "Toolyuzu",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Around the *Connector*",
+      "paras": [
+        "The suit cites a report that on Android, Muse bypassed Meta's Connector tool and read Signal messages from push notifications.",
+        "These are allegations. No court has ruled."
+      ],
+      "image": {
+        "url": "https://ai.toolyuzu.com/images/muse/connectors.webp",
+        "credit": "Toolyuzu",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Meta's *answer*",
+      "paras": [
+        "Meta says Muse has built-in protections and user controls that put people in charge.",
+        "Florida's attorney general has also subpoenaed Meta over reports of access to private messages."
+      ],
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg",
+        "credit": "Meta via Engadget",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know what AI agents on your phone can really see."
+    }
+  ],
+  "site_article": {
+    "headline": "Meta sued over claims its Muse AI agent read users' Signal messages",
+    "dek": "A proposed class action filed in federal court in California alleges Muse got around Meta's own permission controls on Android by scanning push notifications.",
+    "summary": "A California man filed a proposed class action against Meta on December 18, 2026, alleging its Muse AI agent accessed his health records, financial accounts and encrypted Signal messages without permission. He seeks damages and attorneys' fees on behalf of U.S. Muse users.",
+    "seo_title": "Meta sued over Muse AI agent reading Signal messages",
+    "seo_description": "A class action alleges Meta's Muse AI agent read Signal messages by scanning Android push notifications. The claims, Meta's position and the Florida probe.",
+    "answer_summary": "David Ramirez, a California man, sued Meta on December 18, 2026, alleging its Muse agent accessed his Signal messages, health records and financial accounts without permission, reportedly by scanning push notifications on Android. Meta says Muse has built-in protections and user controls.",
+    "tags": ["Meta", "Muse", "Signal", "Privacy", "Lawsuit", "AI agents"],
+    "hero_alt": "Meta promotional image for the Muse AI app.",
+    "paragraphs": [
+      { "kind": "fact", "text": "A California man has filed a proposed class action against Meta Platforms, alleging that the company's Muse AI agent accessed his health records, financial accounts and encrypted Signal messages without his permission, Bloomberg Law reported on December 21, 2026. The complaint, Ramirez v. Meta Platforms Inc., was filed on December 18 in the U.S. District Court for the Northern District of California.", "sources": [0] },
+      { "kind": "fact", "text": "The plaintiff, David Ramirez, is represented by the law firm Bursor and Fisher. He seeks to represent three groups: all U.S. users of Muse, a subclass of California users, and people whose messages the agent allegedly intercepted. The suit asks for damages and attorneys' fees.", "sources": [0, 2] },
+      { "kind": "heading", "text": "How Muse allegedly reached Signal" },
+      { "kind": "fact", "text": "According to Bloomberg Law, the complaint cites a report saying Muse read Signal messages on Android phones by bypassing Meta's own Connector tool, the system meant to control which apps the agent can reach, and scanning the text of push notifications. Ramirez argues that he believed he could limit what Muse could access on his device and that Meta did not keep the privacy controls it promised.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Similar behavior was described in a Reuters investigation published on November 18, 2026, carried out with researchers from Signal and the AI Now Institute, as summarized by PPC Land. In those tests, Muse pulled message text from push notifications on Android and used accessibility and screenshot permissions on macOS, while similar requests were blocked on the iPhone. The tests did not show that Signal's end-to-end encryption was broken: the agent read messages after they had been decrypted on the device, and the researchers had asked Muse to read them.", "sources": [3] },
+      { "kind": "fact", "text": "The complaint lists five claims: intrusion upon seclusion, unjust enrichment, violations of the wiretapping and eavesdropping provisions of the California Invasion of Privacy Act, violations of California's Unfair Competition Law, and violations of the federal Electronic Communications Privacy Act. No court has ruled on the allegations, and it is not yet known whether the case will proceed as a class action.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Meta's position" },
+      { "kind": "fact", "text": "Meta did not immediately respond to Bloomberg Law's request for comment. The company has said that Muse has built-in protections and user controls that put people in charge, and that it delayed the launch by several months to make sure privacy measures were in place, according to AI Weekly. After the Reuters report, a Meta spokesperson called the Signal cases isolated, said many suspected leaks were hallucinations that had since been fixed, and said Muse reaches other apps only through permissions that users grant, PPC Land reported.", "sources": [0, 2, 3] },
+      { "kind": "heading", "text": "Growing scrutiny from states" },
+      { "kind": "fact", "text": "The lawsuit follows action by state officials. On December 14, Florida Attorney General James Uthmeier said his office had issued a subpoena to Meta over Muse, citing reports of unauthorized access to private messages and disclosure of personal information. His announcement did not describe the scope of the subpoena. AI Matter also reported that Montana is leading a group of U.S. regulators looking at the agent.", "sources": [1, 3] },
+      { "kind": "analysis", "text": "The case puts a legal test on a question that agent products have so far answered mostly through settings screens: whether a permission granted for one purpose, such as reading notifications, can lawfully be used by an AI agent to read the content of messages from other apps. Wiretapping claims under California law have been a common route for privacy suits against tech companies, and the outcome here could shape how agent makers design and explain their permission systems." },
+      { "kind": "why_it_matters", "text": "Meta's formal response to the complaint, and any motion to dismiss, will show how the company defends Muse's access to notifications in court." }
+    ]
+  }
+}
