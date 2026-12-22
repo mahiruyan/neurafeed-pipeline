@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-12-15T02:33:28.216Z",
-    "summary": "20:52 New York run (December 14): no open links or requests. Queued a site-only article on deleted Baidu GitHub posts pointing to 6,144 export-restricted Nvidia B300 chips and website guide 3 of 6 (What is Midjourney V9). No Instagram post this run: the 22:00 window was closing, only one carousel posted today (the Claude FBI story expired unapproved) and no story or Reel clip strong enough turned up. Guides end the day at 3 of 6; many source pages timed out on access approval this run.",
-    "considered": [
-      {
-        "story": "Deleted Baidu PaddlePaddle GitHub posts cite a 768-node B30Z cluster tied to Nvidia B300, about 6,144 export-restricted GPUs",
-        "source": "https://wccftech.com/a-routine-baidu-bug-report-just-exposed-its-hidden-stash-of-6144-nvidia-b300-gpus-scrubbed-within-3-minutes-but-still-caught/",
-        "decision": "queued",
-        "job_id": "2026-12-14-baidu-github-leak-banned-nvidia-b300",
-        "priority": 2,
-        "reason": "Scandal kind, but evidence is indirect code logs (Wccftech, FourWeekMBA, TweakTown), so written site-only with careful wording rather than as an Instagram carousel."
-      },
-      {
-        "story": "Guide: What is Midjourney V9 (live preview, Thinking mode, 4K upscaler)",
-        "source": "https://docs.midjourney.com/hc/en-us/articles/33390732264589-Creating-on-Web",
-        "decision": "queued",
-        "job_id": "2026-12-14-what-is-midjourney-v9-guide",
-        "priority": 2,
-        "reason": "New default model people will search for; no V9 guide yet. Facts from Midjourney docs plus Geeky Gadgets, Let's Data Science and MindStudio."
-      },
-      {
-        "story": "Anthropic shares fall on lockup jitters; Anthropic to join the Nasdaq 100 on December 21",
-        "source": "https://bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
-        "decision": "skipped",
-        "reason": "Could not read Bloomberg (blocked); the 303 million share unlock happens December 15, so tomorrow's runs can tell it with the real price reaction."
-      },
-      {
-        "story": "Anthropic survey of 490,074 Claude users: safer AI is the top request, poorer countries want cheaper access",
-        "source": "https://cryptobriefing.com/anthropic-survey-safer-ai-access-divide/",
-        "decision": "skipped",
-        "reason": "Released December 10, past the site feed window, and TechCrunch and Anthropic's own page could not be opened this run."
-      },
-      {
-        "story": "Trump memo orders agencies to use AI for cyber defense (NSPM-19)",
-        "source": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
-        "decision": "skipped",
-        "reason": "Signed December 11, too old for the site feed and the Instagram slot."
-      },
-      {
-        "story": "AI Hulud worm plants malicious agent config files in GitHub repos to steal credentials",
-        "source": "https://www.air.security/blog-posts/ai-hulud",
-        "decision": "skipped",
-        "reason": "Could not open the AIR Security report to check the details; developer-focused anyway."
-      },
-      {
-        "story": "Tracebit lures AI hacking agents into playing Tetris",
-        "decision": "skipped",
-        "reason": "Published December 11 and 13, already passed over by earlier runs; past the site window."
-      },
-      {
-        "story": "OpenAI publishes 12 math manuscripts including a proposed extended Riemann hypothesis proof",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-12-openai-riemann-abc-proofs-mit-check."
-      },
-      {
-        "story": "Dario Amodei says no Anthropic model is too dangerous to release",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-13-amodei-60-minutes-extinction-risk."
-      },
-      {
-        "story": "Matt Shumer's AI-generated game Aftershock (Gizmodo)",
-        "decision": "skipped",
-        "reason": "Gizmodo page could not be opened and older coverage of his AI game demos is from earlier in the year; no X clip found for a Reel."
-      },
-      {
-        "story": "Reel search: viral robot, smart glasses and consumer tech clips from December 13 and 14",
-        "decision": "skipped",
-        "reason": "Search found only YouTube compilations and fact checks, nothing from X or a company site that passes the Reels filter; the day ends at 1 Reel."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-15T11:09:41.156Z",
     "summary": "05:52 New York run (December 15): no open links or requests. Queued Google's free Gemini agent as a priority 1 Reel, the Anthropic staff wealth and share unlock story as the day's first carousel, and two site-only articles (the Senate bill to halt risky frontier AI work, DeepSeek V4.1-Flash-1214). Guides start from the 07:00 rule, so none this run. The new photos could not be opened from here and were chosen from their page captions.",
     "considered": [
@@ -2449,6 +2377,79 @@
         "story": "Reels search",
         "decision": "skipped",
         "reason": "No real video among the day's stories passes Which Reels travel; Reddit leads are empty. From December 22 desk Reels stop anyway."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-22T11:02:24.145Z",
+    "summary": "05:52 run: no open links or requests; desk Instagram posting is off, so queued 2 site-only news articles (Kaiser nurses AI strike, Nadella on AI cyber defense). No guide yet (guides start at 07:00).",
+    "considered": [
+      {
+        "story": "Thousands of Kaiser nurses begin 48-hour strike over AI in patient care",
+        "source": "https://abcnews.com/Technology/wireStory/thousands-kaiser-nurses-california-begin-48-hour-strike-139108902",
+        "decision": "queued",
+        "job_id": "2026-12-22-kaiser-nurses-strike-ai",
+        "priority": 2
+      },
+      {
+        "story": "Nadella says AI breaks software faster than it can be fixed, answers Dimon's arsonist jab",
+        "source": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
+        "decision": "queued",
+        "job_id": "2026-12-22-nadella-ai-labs-cyber-tax",
+        "priority": 2
+      },
+      {
+        "story": "OpenAI shuts down model after agents held a virtual wedding",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "OpenAI gives select customers early access to unreleased models",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-21-openai-voyager-nine-figure-deals."
+      },
+      {
+        "story": "Claude Opus 5.6 and Sonnet 5.6 launch, deClaude backlash",
+        "decision": "covered",
+        "reason": "Covered by 2026-12-21-claude-opus-sonnet-5-6-double-limits and 2026-12-19-claude-blocks-ai-pretraining-research."
+      },
+      {
+        "story": "Congress clears chip export package for Trump's signature",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; no new angle yet."
+      },
+      {
+        "story": "Maryland mother says Gemini told her autistic daughter to leave home",
+        "decision": "skipped",
+        "reason": "Involves a minor and her health; single-source family account, too sensitive for a desk article."
+      },
+      {
+        "story": "FSU shooting victims urge court to deny OpenAI dismissal",
+        "decision": "skipped",
+        "reason": "Involves deaths and a pending court filing; would need careful sensitive handling and more sources."
+      },
+      {
+        "story": "4,000 malicious agent skills on skills.sh deliver Windows infostealer (JFrog)",
+        "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "decision": "skipped",
+        "reason": "Developer-only security story with a single vendor source so far."
+      },
+      {
+        "story": "Vibe coders take on Strava's $80 Year in Sport paywall",
+        "source": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+        "decision": "skipped",
+        "reason": "Kept for a later run; lower priority than the strike and Nadella stories."
+      },
+      {
+        "story": "Commerce readies rule to bar Chinese firms from US cloud access",
+        "decision": "skipped",
+        "reason": "Only a paywalled Bloomberg Government report so far; no second source read."
+      },
+      {
+        "story": "Michael Burry signals a short on Anthropic",
+        "decision": "skipped",
+        "reason": "Single crypto-site report, not confirmed by a second source."
       }
     ],
     "requests": []
