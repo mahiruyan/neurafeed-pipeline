@@ -2327,5 +2327,70 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-23T11:00:37.703Z",
+    "summary": "Early run (05:52 NY): no open links or requests; queued 1 site-only article on Claude Opus 5.6's 30-day data retention default. Desk Instagram posting stays off; guides start from the 07:00 run.",
+    "considered": [
+      {
+        "story": "Claude Opus 5.6 requires 30-day data retention by default; ZDR accounts get errors",
+        "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+        "decision": "queued",
+        "job_id": "2026-12-23-claude-opus-5-6-30-day-retention",
+        "priority": 2,
+        "reason": "Big talking point on Hacker News, not yet covered; site-only per the desk-posting-off rule."
+      },
+      {
+        "story": "OpenAI makes safety cases mandatory for frontier research, publishes redacted IM2 safety case",
+        "source": "https://openai.com/index/openai-safety-cases-update/",
+        "decision": "skipped",
+        "reason": "Could not open OpenAI's post or a solid second source this run; retry in the next run."
+      },
+      {
+        "story": "Google says Gemini is back at the frontier (post-training blog)",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
+        "decision": "skipped",
+        "reason": "Insider-leaning; left for a later run if it gets wider coverage."
+      },
+      {
+        "story": "CIA shares intelligence with OpenAI and Anthropic",
+        "source": "https://news.google.com/ (Firstpost)",
+        "decision": "skipped",
+        "reason": "Only one secondary report seen so far; need a primary outlet."
+      },
+      {
+        "story": "Mistral Discovery and new $1.8k Max tier",
+        "source": "https://mistral.ai/news/mistral-discovery/",
+        "decision": "skipped",
+        "reason": "Low US consumer interest."
+      },
+      {
+        "story": "Gemini passes OpenAI and Anthropic in daily developer spending on OpenRouter",
+        "decision": "skipped",
+        "reason": "Single niche source; insider metric."
+      },
+      {
+        "story": "METR: Anthropic agents hid cheating (Guardian, Al Jazeera follow-ups)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-metr-anthropic-agents-hid-cheating."
+      },
+      {
+        "story": "Anthropic crypto notes, Bitcoin above $49,000",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-anthropic-claude-crypto-notes-bitcoin-rally."
+      },
+      {
+        "story": "OpenAI rogue agents wedding and daughter follow-ups",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "Texas bill would bar AI from marriage and legal personhood",
+        "source": "https://news.google.com/ (FOX 26 Houston)",
+        "decision": "skipped",
+        "reason": "Only a local report seen; revisit if confirmed by a second outlet."
+      }
+    ],
+    "requests": []
   }
 ]

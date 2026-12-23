@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-23-claude-opus-5-6-30-day-retention",
+  "created_at": "2026-12-23T11:10:00Z",
+  "story_time": "2026-12-21T20:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/15425996"
+    },
+    {
+      "name": "RuntimeWire",
+      "url": "https://runtimewire.com/article/opus-5-6-policy-keeps-bedrock-prompts-and-completions-at-least-30-days-by"
+    },
+    {
+      "name": "The Daily Brief (Rajesh Beri)",
+      "url": "https://www.beri.net/article/claude-opus-5-6-sonnet-5-6-launch-same-price-4-20-2-10-30-day-retention-medium-effort-default-breaking-api-changes-fallback-opt-in-vs-5-5-migration-checklist"
+    }
+  ],
+  "caption": "Anthropic's new Claude Opus 5.6 keeps prompts and outputs for 30 days by default, even for many business customers who had zero data retention.\nAnthropic says some attacks only show up across many requests, so it needs the data to spot them.\n\nWould you trade 30 days of your prompts for a safer model?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: via RuntimeWire",
+  "threads_text": "Claude Opus 5.6 keeps your prompts and outputs for 30 days by default, and companies on zero data retention now get errors until they switch retention on. Anthropic says misuse only shows up across many requests. Fair trade for a more capable model, or a dealbreaker?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "New Claude *keeps your prompts* for 30 days",
+      "image": {
+        "url": "https://runtimewire.com/api/storage/uploads/hero-images/19128c50-1864-468d-b859-eb7ffbd226e2.png?w=1600&fmt=webp",
+        "credit": "via RuntimeWire",
+        "fallback_urls": [
+          "https://runtimewire.com/og/opus-5-6-policy-keeps-bedrock-prompts-and-completions-at-least-30-days-by.16x9.jpg?v=og2-uo5qw",
+          "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "shape": "free"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Retention is now *the default*",
+      "paras": [
+        "Anthropic's changelog says Claude Opus 5.6 requires data retention by default, whether used directly or through a cloud provider.",
+        "Prompts and outputs are kept for 30 days, then deleted unless flagged or legally required."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Zero retention users *get errors*",
+      "paras": [
+        "On the Claude API, accounts with zero data retention that are not eligible to keep it get errors until they turn retention on.",
+        "Consumer plans are not affected, since they already retain data."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/f91967cc-anthropic-claude-logo-booth-at-awsreinvent-2026-las-vegas-scaled-e1796869340626-1024x614.jpg",
+        "credit": "via The New Stack",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Why Anthropic *wants the data*",
+      "paras": [
+        "Anthropic says some attacks, like jailbreak attempts and extortion campaigns, only become visible across many requests.",
+        "It says no staff can read retained chats by default, and every human review is logged."
+      ],
+      "image": {
+        "url": "https://runtimewire.com/api/storage/public-objects/inline-images/bedrock-s-standard-opus-5-6-setup-allows-up-to-30-days-of-pr-4cb290b7.jpg",
+        "credit": "RuntimeWire, AI-generated diagram",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know what every new AI model does with your data before you use it."
+    }
+  ],
+  "site_article": {
+    "headline": "Claude Opus 5.6 keeps prompts and outputs for 30 days by default",
+    "dek": "Business customers who relied on zero data retention must switch retention on or qualify for an exception before they can use Anthropic's newest Opus model.",
+    "summary": "Anthropic requires data retention by default for Claude Opus 5.6, keeping prompts and outputs for 30 days before automatic deletion. The company says the data helps it detect misuse that only becomes visible across many requests.",
+    "seo_title": "Claude Opus 5.6 data retention: 30 days by default",
+    "seo_description": "Claude Opus 5.6 keeps prompts and outputs for 30 days by default. Who is affected, what happens to zero data retention accounts, and why Anthropic wants it.",
+    "answer_summary": "Yes. Anthropic retains prompts and outputs sent to Claude Opus 5.6 for 30 days by default, including through cloud providers, and zero data retention accounts that are not eligible for an exception get errors until they enable retention.",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "Claude Opus 5.6",
+      "Data retention",
+      "Privacy"
+    ],
+    "hero_alt": "Illustrated display showing paths linking Amazon Bedrock to labels for Claude Opus 5.6 and Sonnet 5.6.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Anthropic now requires data retention by default for Claude Opus 5.6, its newest Opus model, according to a changelog entry dated December 21, 2026. The requirement applies whether customers call the model directly from Anthropic or through a cloud provider.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Under the company's policy for what it calls covered models, prompts sent to Opus 5.6 and the outputs it generates are kept for 30 days and then deleted automatically. Data can be held longer when Anthropic's automated trust and safety systems flag it or when the law requires it, the Claude Help Center says.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Who is affected"
+      },
+      {
+        "kind": "fact",
+        "text": "The change mostly lands on business customers. Consumer plans, including Free, Pro, Max and Ultra, are unaffected because they already retain data, according to the help center. Claude chat and Cowork used through Claude for Enterprise also already run on standard retention. The groups that feel the change are organizations with legacy zero data retention in the Claude Console, teams using Claude Code with zero data retention in Claude Enterprise, and customers using Claude through Amazon Bedrock, Google Cloud or Microsoft Foundry with zero data retention.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "For those accounts the change can break existing software. The changelog says that on the Claude API, a customer with zero data retention who is not eligible to keep it for Opus 5.6 will see requests return an error until retention is turned on. The Daily Brief, an industry newsletter, reported that such requests can fail with a 400 error and noted that Claude Opus 5.5 remains available until at least September 22, 2027.",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic lists some exceptions. Eligible enterprises with legacy zero data retention can use Opus 5.6 without retention for internal work and for products whose end users cannot prompt Claude. RuntimeWire reported that Anthropic's Enterprise Frontier Safeguards beta can give eligible organizations zero data retention on covered Messages API requests, with encrypted safety data stored for 30 days in storage the customer controls and flagged cases reviewed by the customer's own team.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Anthropic's reasoning"
+      },
+      {
+        "kind": "fact",
+        "text": "The help center says Mythos-class and other covered models are far more capable and can be put to benign or malicious use. Some kinds of misuse, such as best-of-N jailbreaking, state-sponsored espionage and data extortion campaigns, only show up when many requests are analyzed together, which the company says requires keeping prompts and outputs for a limited time.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic says that by default no employee can read retained conversations. Human review happens only through a controlled access path, for example after automated systems flag content, and only a small set of approved reviewers can perform it. Each access is recorded in a tamper-proof log, and eligible organizations can add customer-managed encryption keys and access transparency logs.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Opus 5.6 is priced at $4 per million input tokens and $20 per million output tokens, according to RuntimeWire, which also reported that AWS announced the model on Amazon Bedrock on December 21, 2026. The Daily Brief reported that Sonnet 5.6 is not on Anthropic's covered models list.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "In NeuraFeed's reading, the policy makes retention part of the price of access to the most capable Claude model. Companies that chose zero data retention for legal or contractual reasons now have to decide between enabling it, applying for an exception, or staying on Opus 5.5 or Sonnet 5.6 for sensitive workloads."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next thing to watch is how many enterprise customers qualify for the zero data retention exceptions and whether Anthropic extends the covered model rules to future Sonnet releases."
+      }
+    ]
+  }
+}
