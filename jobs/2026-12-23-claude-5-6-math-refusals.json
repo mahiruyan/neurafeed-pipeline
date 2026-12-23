@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-23-claude-5-6-math-refusals",
+  "created_at": "2026-12-23T17:20:00Z",
+  "story_time": "2026-12-23T15:13:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "models",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6"
+    },
+    {
+      "name": "MLQ.ai",
+      "url": "https://mlq.ai/news/mathematicians-say-claude-opus-56-safeguards-block-their-research"
+    }
+  ],
+  "caption": "Mathematicians say Anthropic's new Claude Opus 5.6 is turning away questions in number theory, arithmetic geometry and more.\nAnthropic says its new safeguards against attacks on encryption are deliberately strict for now and will be narrowed.\n\nShould an AI refuse math to protect encryption?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: The Verge · Photo: Anthropic",
+  "threads_text": "Claude Opus 5.6 is bouncing number theory and other pure math questions to older models, and mathematicians are not happy. Anthropic says the new encryption safeguards start strict on purpose and will loosen. Fair tradeoff, or too much?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "New Claude is *refusing to do math*",
+      "image": {
+        "url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "shape": "free"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Math gets *sent back*",
+      "paras": [
+        "Anthropic added classifiers to Opus 5.6 and Sonnet 5.6 that send some questions to the older 5.5 models.",
+        "It says they will trigger for most research on cryptography, number theory, complexity theory and quantum algorithms."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/d85fd08fd580021ba479d142046de99122b8f816.png?w=2560&q=70&fm=webp&fit=max",
+        "credit": "Anthropic",
+        "fit": "contain",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Mathematicians *push back*",
+      "paras": [
+        "Researchers posted refusals in number theory and arithmetic geometry within hours of launch, The Verge reports.",
+        "One researcher said the safeguards flagged 10 of the first 25 benchmark problems he ran."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Georg_Friedrich_Bernhard_Riemann.jpeg",
+        "credit": "Public domain via Wikimedia Commons",
+        "fallback_urls": []
+      },
+      "note": "Bernhard Riemann, whose work shaped modern number theory."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know what every new AI model will and will not do for you."
+    }
+  ],
+  "site_article": {
+    "headline": "Mathematicians say Claude Opus 5.6 safeguards block ordinary math research",
+    "dek": "Anthropic's new classifiers aimed at protecting encryption are also catching questions in number theory and arithmetic geometry, researchers say.",
+    "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on December 21, 2026 with classifiers that redirect most research on cryptography, number theory, complexity theory and quantum algorithms to the older 5.5 models. Mathematicians say the filters reach far beyond cryptography, and one researcher said they flagged 10 of the first 25 benchmark problems he ran.",
+    "seo_title": "Claude Opus 5.6 refuses math: researchers push back on safeguards",
+    "seo_description": "Claude Opus 5.6 sends most number theory and cryptography questions to older models. Mathematicians say the filters block ordinary research. What changed.",
+    "answer_summary": "Claude Opus 5.6 and Sonnet 5.6 use new classifiers that redirect most research on cryptography, number theory, complexity theory and quantum algorithms to Opus 5.5 and Sonnet 5.5. Anthropic says the filters are deliberately conservative and that it will work to reduce false positives.",
+    "tags": [
+      "Anthropic",
+      "Claude Opus 5.6",
+      "Mathematics",
+      "Cryptography",
+      "AI safety"
+    ],
+    "hero_alt": "Anthropic's launch graphic for Claude Opus 5.6 and Claude Sonnet 5.6.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Mathematicians say the newest Claude models are refusing a wide range of research questions that have little to do with breaking encryption. Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21, 2026, and within hours researchers began posting examples of number theory and arithmetic geometry questions that the models would not answer, according to The Verge.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Anthropic changed"
+      },
+      {
+        "kind": "fact",
+        "text": "In its launch post, Anthropic said it had added classifiers to Opus 5.6 and Sonnet 5.6 that redirect some queries to Opus 5.5 and Sonnet 5.5 instead. The company wrote that the classifiers will trigger for most research on cryptography, number theory, complexity theory and quantum algorithms. A diagram on the same page estimates that fewer than 0.1 percent of cryptanalysis sessions are affected.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The math filter is part of a wider set of new safeguards. Anthropic said biology requests blocked on Opus 5.6 go to Opus 5, and that a separate Opus 5.6 classifier reroutes work on pretraining data, tokenizers, architectures, optimizers and scaling to Opus 5.5. Researchers in biology and cybersecurity can apply to verification programs for broader access. MLQ.ai notes that Anthropic has not said whether a similar route will exist for cryptography research.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How researchers responded"
+      },
+      {
+        "kind": "fact",
+        "text": "Daniel Litt, a mathematics professor at the University of Toronto, wrote on X on December 21 that an arithmetic geometry question had been bumped to the older model and called the result absurd, MLQ.ai reported. MIT computer scientist Ryan Williams wrote a day later that nothing remotely related to his work got through Opus 5.6.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Jasper Dekoninck, an ETH Zurich PhD student who works on the MathArena benchmark, said the safeguards flagged 10 of the first 25 problems he ran, and told The Verge that a preliminary test saw refusals on about half of the questions. He said the benchmark's topics are almost all unrelated to cryptography. Bartosz Naskręcki of Adam Mickiewicz University in Poznań told The Verge that the model blocked a basic number theory question, and Álvaro Lozano-Robledo of the University of Connecticut described the limits as research censorship.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Critics also pointed to the timing. The Verge noted that Anthropic has been promoting Claude's own results in the same areas of mathematics that the new safeguards now restrict. The change follows a December 8 update to Anthropic's usage policy that barred using Claude to develop new attacks on widely used cryptography, a move cryptographers had already criticized.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Anthropic says"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic describes the safeguards as conservative and says it would rather start too strict and narrow them over time. Its launch post says the company expects to work quickly to reduce false positives in the new classifiers and will narrow the policy once its full framework is in place. It gave no timeline. Opus 5.5 and Sonnet 5.5 remain available for the work the new models turn away.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "In NeuraFeed's reading, the dispute shows the cost of drawing a safety line around a whole field rather than a specific misuse. Number theory underpins modern encryption, but most of it is ordinary research with no path to an attack. A filter tuned to catch the rare dangerous request will also stop many harmless ones, and for working mathematicians the fallback to an older model means slower or weaker help on exactly the problems where frontier models had become useful."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next signal is whether Anthropic publishes a narrower math policy or opens a verification program for cryptography and number theory researchers, as it already offers for biology and cyber defense."
+      }
+    ]
+  }
+}

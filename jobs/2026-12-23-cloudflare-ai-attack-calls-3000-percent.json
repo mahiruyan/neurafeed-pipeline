@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-23-cloudflare-ai-attack-calls-3000-percent",
+  "created_at": "2026-12-23T17:25:00Z",
+  "story_time": "2026-12-23T16:43:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "name": "Unite.AI",
+      "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/"
+    }
+  ],
+  "caption": "Cloudflare says calls to its attack response team are up about 3,000% since December 1, as hackers turn to autonomous AI tools.\nThe AI attackers go after the weakest spots first: test, staging and preview sites.\n\nIs your company's test site locked down?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: TechCrunch · Photo: Sundry Photography / Getty Images",
+  "threads_text": "Cloudflare says calls to its breach response team jumped about 3,000% this month as hackers hand attacks to AI agents. The agents skip the front door and go for forgotten test and staging sites. How many forgotten subdomains does your company have?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "AI hackers sent Cloudflare's emergency calls *up 3,000%*",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg",
+        "credit": "Sundry Photography / Getty Images",
+        "fallback_urls": [
+          "https://upload.wikimedia.org/wikipedia/commons/5/5d/BalticServers_data_center.jpg"
+        ]
+      },
+      "pos": "center center"
+    },
+    {
+      "kind": "card",
+      "heading": "Attackers pick *the test sites*",
+      "paras": [
+        "Cloudflare says AI attack tools hit staging, development, test and QA sites first, since they often lack strict monitoring and patching.",
+        "In one case, a single read-only token pulled out more than 28 GB of data in about ten hours."
+      ],
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/BalticServers_data_center.jpg",
+        "credit": "BalticServers.com / CC BY-SA 3.0",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see how AI is changing hacking before it reaches your accounts."
+    }
+  ],
+  "site_article": {
+    "headline": "Cloudflare says calls to its attack response team rose 3,000 percent in December",
+    "dek": "The company links the surge to hackers using autonomous AI tools that probe test and staging systems before production sites.",
+    "summary": "Cloudflare says calls to its REACT incident response unit have risen about 3,000 percent since December 1, 2026, as attackers adopt autonomous AI tools. The company says those tools go after weakly protected non-production systems first.",
+    "seo_title": "Cloudflare: AI attack response calls up 3,000% in December",
+    "seo_description": "Cloudflare says calls to its incident response team jumped 3,000% since December 1 as AI agents attack test and staging sites. What it saw and what it advises.",
+    "answer_summary": "Cloudflare reported that calls to its REACT incident response unit have risen about 3,000 percent since December 1, 2026. It attributes the jump to attackers using autonomous AI frameworks that target staging, development and test sites with weaker defenses.",
+    "tags": [
+      "Cloudflare",
+      "Cybersecurity",
+      "AI agents",
+      "AI hacking"
+    ],
+    "hero_alt": "Cloudflare's headquarters building in San Francisco.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Cloudflare says calls to its cyberattack response team have risen about 3,000 percent since December 1, 2026, and it ties the increase to attackers using autonomous AI tools. The company disclosed the figure in a blog post about its REACT Incident Response Unit, according to TechCrunch, which reported the numbers on December 23.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "REACT launched in October 2025 and pairs organizations with experienced security staff during a breach. Cloudflare has millions of customers but does not say how many use the service, and it did not respond to TechCrunch's request for more detailed growth data, so the 3,000 percent figure has no published baseline.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "AI tools aim at the weakest systems"
+      },
+      {
+        "kind": "fact",
+        "text": "Cloudflare says a range of actors, including nation-states going after government targets, are using what it calls agentic offensive frameworks. These tools let attackers run campaigns faster and tend to hit the softest targets first: staging, development, test and QA sites, public pull request previews and forgotten APIs, which often lack the monitoring, patching and access controls of a production site.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Cloudflare described one anonymized incident in detail, as summarized by Unite.AI. The attacker spent about three and a half hours trying SQL injection, debug paths and more than 1,000 guessed names without getting past the protected perimeter. It then worked through sequentially numbered pull request previews and reached more than 4,200 compressed test reports and internal SDK documentation. Within five hours it returned with a valid API token and spent ten hours inside the account. Rate limiting produced about 10,000 error responses, but access was never revoked.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The company also reported agents adapting in seconds. One switched its browser identity from a Python library to Chrome five seconds after being blocked, and another rotated through 35 Tor exit addresses over 22 minutes against a password update endpoint, using error messages to learn the expected format. In a separate case, a single read-only token was used to pull out more than 28 GB of data in roughly ten hours.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Cloudflare recommends"
+      },
+      {
+        "kind": "fact",
+        "text": "Cloudflare advises organizations to inventory every domain, subdomain, API endpoint and public server, including shadow IT and legacy domains, and to give non-production systems the same protection as production, ideally behind an identity check at the network edge. It also recommends active blocking rules rather than log-only ones, and rate limits keyed to tokens or sessions instead of IP addresses, with tokens revoked automatically after repeated violations.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The report follows a Reuters story from November 30, cited by TechCrunch, which said overwhelmed cybersecurity firms were turning away hack victims as AI-powered attacks surged.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "In NeuraFeed's reading, the report describes a shift in economics more than a new kind of attack. Probing every forgotten preview site and every old token used to take human time that attackers spent only on valuable targets. Automated agents make that patient work cheap, so assets that were safe because nobody bothered to look at them are now exposed. The growth figure is a vendor's own number without a baseline, but the attack patterns it describes match the warnings other security firms have issued this year."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "Watch whether other incident response firms publish comparable December numbers, and whether Cloudflare's Autonomous WAF, now in closed beta for Enterprise customers, moves to general availability."
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "id": "2026-12-23-how-to-save-logins-in-claude-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-23T17:30:00Z",
+  "story_time": "2026-12-18T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Help Center: Save logins so Claude can sign in for you",
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+    },
+    {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch/"
+    }
+  ],
+  "caption": "Claude can now save a website login and sign in for you during browser tasks.\nBy default every sign-in needs your passkey; \"Always allow\" skips that, but then Anthropic holds the key.\nThe full guide is on neurafeedai.com.\n\nWould you give an AI your passwords?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: Anthropic",
+  "threads_text": "Claude can now remember your website logins and sign in for you in its cloud browser. The default asks for your passkey every time; Always allow skips that, but Anthropic then holds the key. Would you hand an AI your passwords?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to let *Claude sign in for you* with saved logins",
+      "image": {
+        "url": "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "shape": "free"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Check *Save for next time*",
+      "paras": [
+        "Ask Claude for a task that needs a sign-in, enter your details in the sign-in card and check \"Save for next time\".",
+        "Then pick \"Ask every time\" or \"Always allow\"."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/DT-2026-12-06T124214.266.jpg",
+        "credit": "Unsplash via Digital Trends",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Manage them *in Settings*",
+      "paras": [
+        "Go to Settings, Capabilities, Saved logins to switch modes, update a password or remove a login.",
+        "Saved passwords expire 90 days after you last saved them."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Claude-Anthropic-Featured.jpg",
+        "credit": "Digital Trends",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI features that just landed in your apps."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to save logins in Claude so it can sign in to websites for you",
+    "dek": "Claude's new saved logins let its browser sign in to sites during tasks. Here is how to set one up, how the two permission modes differ and what the feature cannot do.",
+    "summary": "Anthropic added saved logins to Claude in beta on December 18, 2026, for Pro, Max and Ultra plans in the US. Claude's cloud browser can enter a saved password for you, locked by default behind your passkey.",
+    "seo_title": "How to save logins in Claude: let Claude sign in for you",
+    "seo_description": "How to save logins in Claude so its browser signs in for you: setup steps, Ask every time vs Always allow, passkeys, 90-day expiry and how to remove a login.",
+    "answer_summary": "When Claude asks you to sign in during a browser task, enter your details in the sign-in card, check \"Save for next time\", choose \"Ask every time\" or \"Always allow\" and continue. Manage or remove saved logins under Settings, Capabilities, Saved logins.",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Saved logins",
+      "Passwords",
+      "Guides"
+    ],
+    "hero_alt": "Anthropic's announcement graphic for saved logins in Claude's browser tasks.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "How to save logins in Claude: you save a website's username and password once during a browser task, and on later visits Claude's cloud browser signs in for you. Anthropic added the feature in beta on December 18, 2026. The browser types the password itself, and password fields are hidden from Claude, so the password does not go into the chat.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Saved logins are rolling out gradually to Pro, Max and Ultra plans in the US. They work in Claude on the web, Claude for Mac on macOS 15 or later, Claude for iOS and Claude Duet, except Duet's Android app. They do not work yet in Claude for Android, Claude for Windows or the Claude in Chrome extension. Some sites cannot be saved at all, including many banks and single sign-on providers, and you will simply not see the save option there.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to save a login in Claude"
+      },
+      {
+        "kind": "step",
+        "title": "1. Start a task that needs a sign-in",
+        "text": "Ask Claude to do something on a site where you have an account, such as checking an order or downloading an invoice. When the site asks for a login, Claude shows a sign-in card."
+      },
+      {
+        "kind": "step",
+        "title": "2. Enter your details and check Save for next time",
+        "text": "Type your username and password into the sign-in card, check \"Save for next time\" and select \"Continue\". If you only want to sign in once, leave the box unchecked or select \"Sign in without saving\"."
+      },
+      {
+        "kind": "step",
+        "title": "3. Choose a permission mode",
+        "text": "Pick \"Ask every time\" or \"Always allow\", then select \"Save and sign in\" or \"Always allow and sign in\". The next section explains the difference. You can change your choice later."
+      },
+      {
+        "kind": "step",
+        "title": "4. Set up a passkey if Claude asks",
+        "text": "\"Ask every time\" needs a passkey. On your first save, Claude helps you create one with Apple Passwords, 1Password or Google Password Manager. Google passkeys work only in Chrome."
+      },
+      {
+        "kind": "tip",
+        "text": "You can save one login per site. If the site rejects the password you just saved, Claude may remove that login, so check that you typed it correctly."
+      },
+      {
+        "kind": "heading",
+        "text": "Ask every time vs Always allow"
+      },
+      {
+        "kind": "fact",
+        "text": "\"Ask every time\" is the default. Each sign-in needs your approval with your passkey, through Face ID, a fingerprint, your screen lock or your phone. The password is encrypted with a key that your passkey unlocks, and Anthropic does not hold that key. When Claude needs the login, you see the site and username and choose \"Allow once\", \"Enter manually\" or \"Deny\".",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "\"Always allow\" lets Claude sign in to that one site without asking. Setting it up requires signing in to Claude again. Claude may still ask in some cases, such as on a new device or when a sign-in is split across pages. The trade is real: with Always allow, Anthropic holds the decryption key and can open the password, and Claude can act on that site for you without confirming first.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Use Ask every time for anything that holds money, personal records or work data. Save Always allow for low-risk sites where an unattended action could not cost you much."
+      },
+      {
+        "kind": "heading",
+        "text": "Saved logins in scheduled tasks"
+      },
+      {
+        "kind": "fact",
+        "text": "Scheduled tasks that run in the cloud browser can use logins set to Always allow. You approve each task the first time, and later runs usually go ahead without asking. Claude asks again if you edit the task or the login, log out of all devices or go about 45 days without using Claude. Digital Trends points out that this means Claude can be inside an account while you are away. With Ask every time, every sign-in still needs your approval.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to manage or remove a saved login"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Saved logins",
+        "text": "Go to Settings, then Capabilities, then Saved logins, and select the login you want to change."
+      },
+      {
+        "kind": "step",
+        "title": "2. Change, update or remove it",
+        "text": "Switch between \"Ask every time\" and \"Always allow\" (this needs your passkey), select \"Update password\" after you change the password on the site, or select \"Remove\". Removing is permanent, but it does not sign you out of the site."
+      },
+      {
+        "kind": "fact",
+        "text": "Saved passwords expire 90 days after you last saved them, in either mode, and are then deleted. The site and username stay until you remove them. A signed-in session can outlast the password: cloud browser sessions last up to seven days after last use in chats and Cowork. Changing your password on the site does not update Claude's copy until you select Update password.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Anthropic can see"
+      },
+      {
+        "kind": "fact",
+        "text": "Passwords and usernames are encrypted at rest with AES-256-GCM, and Anthropic says saved passwords are not used to train its models. Anthropic can still see which site and username a login belongs to, in either mode. Claude may see a password if a site displays it on the page, and in the cloud browser the password is entered on Anthropic's servers. Removed or expired passwords can stay in encrypted backups for up to about three weeks.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Saved logins are US-only for now. While you travel outside the US they are unavailable until you return, although scheduled tasks you already approved keep running. If you lose your passkey and select \"Start over\", the logins it locked are deleted.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Saved logins remove the most common reason Claude's browser tasks stall, the sign-in screen. The default mode is a sensible balance, because nothing happens without your fingerprint or face. Always allow is where the risk sits: it turns a saved password into standing permission for an AI agent to act in that account, so it is worth using sparingly."
+      }
+    ]
+  }
+}

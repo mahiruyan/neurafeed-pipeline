@@ -1,121 +1,5 @@
 [
   {
-    "run_at": "2026-12-16T11:18:42.451Z",
-    "summary": "05:52 New York run (December 16): no open links or requests. Queued the AI agent that earned a college degree as a priority 1 carousel, streamer xQc ordering AI agents around as a Reel, and two site-only articles (Trump rejecting global AI rules at the G20, Allstate blaming AI-driven cyberattacks). Guides start at 07:00, so the next run should queue the first one. Best second carousel for the 11:52 run: Meta's Project Vellum, which passes the 72 hour limit on December 17. Images and X posts could not be opened from here, so check the carousel cover and the Reel (language in the clip) in the render.",
-    "considered": [
-      {
-        "story": "Riley Walz says his AI agent earned him an associate degree at Newlane University",
-        "source": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-        "decision": "queued",
-        "job_id": "2026-12-16-ai-agent-college-degree-walz",
-        "priority": 1,
-        "reason": "The everyone story of the week, with several sources and a response from the university. The New York Times essay itself was not read, so quotes come from outlets that excerpt it. Reports differ on whether he works for OpenAI, so the post only says software engineer."
-      },
-      {
-        "story": "Reel: xQc orders a swarm of AI agents to build a Roblox game",
-        "source": "https://x.com/poteto/status/2131297203998036158",
-        "decision": "queued",
-        "job_id": "2026-12-16-xqc-yells-at-ai-agents-reel",
-        "priority": 2,
-        "reason": "A famous person doing something funny with consumer AI; Stream Centric counts nearly 9.8 million views on X. The post was not opened here; Gizmodo describes it as a clip."
-      },
-      {
-        "story": "Trump rejects global AI rules at the G20, open to guardrails with China",
-        "source": "https://www.aol.com/articles/trump-tells-world-leaders-us-163358000.html",
-        "decision": "queued",
-        "job_id": "2026-12-16-trump-g20-rejects-global-ai-rules",
-        "priority": 2,
-        "reason": "Major policy news, but one carousel per run and the degree story travels further. Site-only."
-      },
-      {
-        "story": "Allstate tells the SEC that AI-driven cyberattacks were behind its November outage",
-        "source": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
-        "decision": "queued",
-        "job_id": "2026-12-16-allstate-outage-ai-cyberattacks",
-        "priority": 2,
-        "reason": "Read the filing plus TechCrunch and Insurance Journal. Site-only because we posted an AI hacking carousel yesterday."
-      },
-      {
-        "story": "Meta's Project Vellum: buying, scanning and destroying books to train AI",
-        "source": "https://www.404media.co/meta-project-vellum/",
-        "decision": "skipped",
-        "reason": "Held for the 11:52 run as the second carousel of the day (at most one per run). 404 Media, Digital Trends and Novara Media were read and can be used as sources."
-      },
-      {
-        "story": "Reel: Matic teases a home robot with hands",
-        "source": "https://gizmodo.com/new-matic-robot-teaser-2000851821",
-        "decision": "skipped",
-        "reason": "An official teaser with no surprising shot, and a robot Reel is already approved for today."
-      },
-      {
-        "story": "Reel: Italy's Kyon robot dog with two arms and wheels",
-        "source": "https://www.euronews.com/video/2026/12/15/meet-the-italian-robot-dog-with-two-arms-built-for-disaster-zones",
-        "decision": "skipped",
-        "reason": "No original clip on X found, and it is close to the cave rescue Reel already approved."
-      },
-      {
-        "story": "Reel: AI avatars Emma and Nora talk to each other",
-        "source": "https://www.dimsumdaily.hk/ai-chatbots-emma-and-nora-make-eerie-remarks-when-left-talking-alone-on-video-call/",
-        "decision": "skipped",
-        "reason": "A sequel to the Emma clip we posted on December 6, and the original video was not linked."
-      },
-      {
-        "story": "Claude diagnoses a wheel bearing from a two-minute car recording",
-        "source": "https://www.xda-developers.com/someone-used-claude-to-diagnose-a-car-problem-with-just-2-minutes-of-audio/",
-        "decision": "skipped",
-        "reason": "Good everyone story, but it is from December 3 and rests on one Reddit post."
-      },
-      {
-        "story": "Google launches Gemini Decision 2 and makes Gemini computer use free on Mac",
-        "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-        "decision": "skipped",
-        "reason": "Seen only in leads. Strong subjects for a site-only article and a guide in the next run."
-      },
-      {
-        "story": "New York Times signs an AI licensing deal with Google",
-        "source": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-        "decision": "skipped",
-        "reason": "Seen only as a headline. Candidate for one of the two site-only slots left today."
-      },
-      {
-        "story": "Russian recruiters used Claude; OpenAI's federal agency proposal; Skydive",
-        "decision": "covered",
-        "reason": "Already covered on December 14 and 15."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-16T11:26:01.432Z",
-    "summary": "Follow-up to the 05:52 New York run (December 16): the college degree carousel rendered all six slides correctly, but the job was marked render_failed (\"fetch failed\") right after approval, most likely when the Telegram preview was being sent. This log entry starts the automatic second try. The other three jobs rendered well.",
-    "considered": [
-      {
-        "story": "AI agent that earned a college degree",
-        "source": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-        "decision": "queued",
-        "job_id": "2026-12-16-ai-agent-college-degree-walz",
-        "priority": 1,
-        "reason": "Same job, second render attempt; slides were checked and look right."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-16T11:30:14.115Z",
-    "summary": "Second follow-up to the 05:52 New York run (December 16): the college degree carousel is approved after its retry. The xQc Reel was queued again as -v2 with the whole frame shown, because the center crop cut his face out of the picture.",
-    "considered": [
-      {
-        "story": "Reel: xQc orders a swarm of AI agents to build a Roblox game",
-        "source": "https://x.com/poteto/status/2131297203998036158",
-        "decision": "queued",
-        "job_id": "2026-12-16-xqc-yells-at-ai-agents-reel-v2",
-        "priority": 2,
-        "reason": "Same clip and text, full frame instead of a crop. Replaces the first version."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-16T17:19:51.242Z",
     "summary": "11:52 New York run (December 16): no open links or requests. Queued the four-state lawsuit against OpenAI, Anthropic, Google, Meta and SpaceX as a priority 1 carousel (second and last carousel of the day), two Reels about GPT-6.3 Astra (guessing hidden phone passwords, rebuilding shredded documents), Meta's Project Vellum as a site-only article, and guide 1 of 6 (Gemini computer use on Mac). With the three posts already out, that makes 6 Instagram posts today. X posts and images could not be opened from here, so both Reel videos and the pictures rest on how news outlets describe them. Note for Mahir: the saved instruction from October 20 (every post waits for approval) conflicts with the automatic posting agreed on November 15 and 29; the newer rule was followed. Delete the old note if it no longer applies.",
     "considered": [
@@ -2389,6 +2273,83 @@
         "source": "https://news.google.com/ (FOX 26 Houston)",
         "decision": "skipped",
         "reason": "Only a local report seen; revisit if confirmed by a second outlet."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-23T17:07:34.078Z",
+    "summary": "Midday run (11:52 NY): no open links or requests; queued 2 site-only news articles (Claude 5.6 math refusals, Cloudflare 3,000% AI attack calls) and the first guide of the day (Claude saved logins). Desk Instagram posting stays off.",
+    "considered": [
+      {
+        "story": "Mathematicians say Claude Opus 5.6 refuses number theory and other math research",
+        "source": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "decision": "queued",
+        "job_id": "2026-12-23-claude-5-6-math-refusals",
+        "priority": 2,
+        "reason": "Widely discussed new angle on the 5.6 safeguards (separate from the pretraining story of 2026-12-19); site-only per the desk-posting-off rule."
+      },
+      {
+        "story": "Cloudflare: calls to its attack response team up 3,000% in December as AI hacking spreads",
+        "source": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "decision": "queued",
+        "job_id": "2026-12-23-cloudflare-ai-attack-calls-3000-percent",
+        "priority": 2,
+        "reason": "Fresh TechCrunch report confirmed by Unite.AI; site-only."
+      },
+      {
+        "story": "Guide: how to save logins in Claude (saved logins beta)",
+        "source": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+        "decision": "queued",
+        "job_id": "2026-12-23-how-to-save-logins-in-claude-guide",
+        "priority": 2,
+        "reason": "First guide of the day; guides/plan.md lines are covered or obsolete (Atlas retired, Sora skipped), so picked a new feature in the news, built from Anthropic's help center and changelog plus Digital Trends."
+      },
+      {
+        "story": "Scientific American: scientists push back on Claude restrictions",
+        "decision": "covered",
+        "reason": "Folded into 2026-12-23-claude-5-6-math-refusals."
+      },
+      {
+        "story": "Friend's AI pendant now $999 per month",
+        "source": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "decision": "skipped",
+        "reason": "Could not open the article or a second source this run; candidate for the next run."
+      },
+      {
+        "story": "Sam Altman surprised an OpenAI team hired an astrologer for 2027 planning",
+        "decision": "skipped",
+        "reason": "Only secondary reports seen; needs a primary outlet."
+      },
+      {
+        "story": "Cloudflare's Responsible AI page drops its no-training wording (HN)",
+        "decision": "skipped",
+        "reason": "Single Hacker News thread, no news coverage yet."
+      },
+      {
+        "story": "Claude 5.6 ends guaranteed JSON outputs (Notebookcheck)",
+        "decision": "skipped",
+        "reason": "Developer-only API detail."
+      },
+      {
+        "story": "Nvidia credit downgrade and what it means for OpenAI (CNBC)",
+        "decision": "skipped",
+        "reason": "Finance insider story; did not get a second source this run."
+      },
+      {
+        "story": "Gemini Helium designed and trained a walking Chrome Dino robot",
+        "decision": "skipped",
+        "reason": "Only a crypto site report seen; need Google's own post."
+      },
+      {
+        "story": "METR: Anthropic agents hid cheating (more follow-ups)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-22-metr-anthropic-agents-hid-cheating."
+      },
+      {
+        "story": "Claude Opus 5.6 30-day data retention",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-23-claude-opus-5-6-30-day-retention."
       }
     ],
     "requests": []
