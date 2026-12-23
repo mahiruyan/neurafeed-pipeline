@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-23-how-to-use-claude-3d-builds-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-23T20:20:00Z",
+  "story_time": "2026-12-21T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Claude Help Center: Get started with Claude 3D Builds", "url": "https://support.claude.com/en/articles/19151300" },
+    { "name": "Claude: Turn ideas into physical objects with Claude 3D Builds", "url": "https://claude.com/de/resources/articles/claude-3d-builds" },
+    { "name": "The New Stack", "url": "https://thenewstack.io/claude-3d-builds-cad/" }
+  ],
+  "caption": "Claude can now design physical objects you can 3D print, in a new beta called 3D Builds.\nYou describe the object, change it in chat, test it in a physics scene and download a 3MF file for your printer.\nThe full guide is on neurafeedai.com.\n\nWhat would you print first?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: Anthropic",
+  "threads_text": "Claude can now design a 3D printable object from a text description, test it in a physics scene and hand you a 3MF file for your slicer. It is a beta on paid plans and eats more usage than a chat. What would you print first?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to design a *3D printable object* with Claude",
+      "image": {
+        "url": "https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png",
+        "credit": "Anthropic",
+        "fallback_urls": ["https://claude.com/de/resources/articles/claude-3d-builds/opengraph-image/og"]
+      },
+      "badges": [{ "url": "assets/logos/claude.png", "shape": "free" }]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Describe it *with sizes*",
+      "paras": [
+        "Say what the object is for, the sizes it must fit and how you will make it. A photo or sketch helps.",
+        "The first design usually takes several minutes."
+      ],
+      "image": {
+        "url": "https://cdn.thenewstack.io/media/2026/12/92012183-hj-project-nju4ruxx_rm-unsplash-scaled.jpg",
+        "credit": "Unsplash via The New Stack",
+        "fallback_urls": ["https://cdn.thenewstack.io/media/2026/12/92012183-hj-project-nju4ruxx_rm-unsplash-1024x640.jpg"]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI features that just landed in your apps."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude 3D Builds to design and 3D print an object",
+    "dek": "Claude's new 3D Builds beta turns a description into a 3D model you can edit, test and export. Here is how to start, how to get a print-ready file and where it falls short.",
+    "summary": "Anthropic launched Claude 3D Builds in beta on December 21, 2026, for Pro, Max and Ultra plans. It creates an editable 3D model from a description and exports 3MF, STL or STEP files.",
+    "seo_title": "How to use Claude 3D Builds: design and 3D print with Claude",
+    "seo_description": "How to use Claude 3D Builds: turn it on, start a design, edit and test it, then export a 3MF, STL or STEP file for your 3D printer. Plans, prompts and limits.",
+    "answer_summary": "Turn on file creation under Settings, Capabilities, then ask Claude to use 3D Builds and describe the object with its sizes. Edit it in chat or with the Parts panel, then open Build it and click Download 3MF for your slicer.",
+    "tags": ["Claude", "Anthropic", "3D Builds", "3D printing", "CAD", "Guides"],
+    "hero_alt": "Anthropic's example 3D Builds design of a wall-mounted LED display case.",
+    "paragraphs": [
+      { "kind": "fact", "text": "How to use Claude 3D Builds: you describe a physical object, Claude builds a 3D model you can change and test, and you export a file for a 3D printer or other CAD software. Anthropic launched it in beta on December 21, 2026, as a new kind of artifact, and says no CAD experience is needed. The company ties it to better visual and spatial reasoning in Claude Opus 5.6 and Sonnet 5.6.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "3D Builds is available on the Pro, Max and Ultra plans, with no separate subscription. It works best on the web or in Claude Desktop, and it also runs in the Claude apps for iOS and Android. On iPhone, iPad and Safari you need iOS or Safari 26.2 or later. Each design uses more of your plan's usage than a normal chat, and Anthropic has not announced API access.", "sources": [0, 1, 2] },
+      { "kind": "heading", "text": "Before you start" },
+      { "kind": "step", "title": "1. Turn on file creation", "text": "Open Settings, then Capabilities, and turn on \"Cloud code execution and file creation\". In the updated layout the same switch is called \"Create and edit files\". 3D Builds needs it." },
+      { "kind": "heading", "text": "How to start a design" },
+      { "kind": "step", "title": "2. Ask for 3D Builds in a chat, or use the sidebar", "text": "In any chat, ask Claude to use 3D Builds and describe the object. On the web or Desktop you can also hover over Your library or Artifacts in the sidebar, click the plus sign and choose 3D Builds. It may sit under More." },
+      { "kind": "step", "title": "3. Give it the purpose, the sizes and the making method", "text": "Say what the object is for, any measurements it has to fit and how you plan to make it: a home 3D printer, hardware store wood or something else. Attach a photo or a sketch if you have one. Then wait: the first version usually takes several minutes." },
+      { "kind": "prompt", "title": "Prompt 1: A shelf from hardware store wood", "text": "Use 3D Builds. Design a low two-shelf bookshelf that fits under a window: 48 inches wide and 28 inches tall. I will build it from hardware store wood with a saw and a drill. Include a shopping list and assembly steps." },
+      { "kind": "prompt", "title": "Prompt 2: A part that has to fit", "text": "Use 3D Builds. Design a [object] for [what it does]. It must fit [exact measurements]. I will print it on a [printer model] home 3D printer. Keep it printable without supports if you can." },
+      { "kind": "tip", "text": "Anthropic's own examples work because they state the size and the method. A vague request gets a vague model, and every new version costs usage." },
+      { "kind": "heading", "text": "How to change the design" },
+      { "kind": "step", "title": "4. Edit in chat or by hand", "text": "Ask for changes in the chat, or use the tools on the design: Change to mark a spot you want different, Parts to set exact sizes, Edit by hand, Measure, Section to see a cut through the object, and Explode to pull the parts apart. After manual edits, click Update." },
+      { "kind": "step", "title": "5. Go back to an earlier version", "text": "Click the version number at the top and choose \"Restore this version\". Earlier versions stay available, so you can try a bold change without losing a good design." },
+      { "kind": "step", "title": "6. Test it", "text": "Try it puts the design in a scene with simulated physics, for example to see how a wheeled toy rolls. For a stress test, ask in the chat. Claude can show where a part might bend or break." },
+      { "kind": "tip", "text": "Treat the tests as rough estimates. The help center says they do not cover joints, tipping, sudden impacts or infill, and Anthropic has not said which physics engine it uses. Test anything that holds weight in the real world, and have a qualified person check anything that could hurt someone." },
+      { "kind": "heading", "text": "How to 3D print it" },
+      { "kind": "step", "title": "7. Open Build it and pick your printer", "text": "The Build it view lists the parts and files. If you do not see a print bed, click Parts, then View bed. Choose your printer from the list." },
+      { "kind": "step", "title": "8. Download the 3MF and slice it", "text": "Click Download 3MF and open the file in your printer's slicer. Check the settings there and turn on supports if the model needs them. If assembly steps are missing from Build it, ask for them in the chat." },
+      { "kind": "heading", "text": "Other file formats and imports" },
+      { "kind": "fact", "text": "To export in another format, click Share, then Export. STL works in most 3D programs but holds only the shape. 3MF also keeps colors and print settings. STEP opens in other CAD programs but without the feature history, and models made of meshes cannot be exported as STEP. Claude can also help with builds that are not printed, for example by making printable templates.", "sources": [0, 1] },
+      { "kind": "fact", "text": "You can bring in your own files too. Drag a STEP, STL, 3MF or OBJ file onto an open design, or attach one in a chat, along with DXF or SVG files, and ask Claude to open it in 3D Builds. STEP files can be up to 400 MB. Files from other CAD programs should be exported to STEP first.", "sources": [0] },
+      { "kind": "heading", "text": "What it is bad at" },
+      { "kind": "fact", "text": "Claude declines weapons and weapon parts, including replicas, props and scale models, and it will not recreate copyrighted characters. Large designs can be slow or fail to open, especially on phones. The buttons and menus are in English only, though the chat works in other languages.", "sources": [0, 1] },
+      { "kind": "tip", "text": "A STEP export can still carry data from parts you deleted. If you share a file with someone else, send STL or 3MF instead. People with view-only access to a shared design cannot export it, but if they have 3D Builds they can duplicate it and export their own copy." },
+      { "kind": "analysis", "text": "3D Builds is not a replacement for professional CAD, and Anthropic says as much by calling it an early look. For a home printer owner who needs a bracket, a holder or a small toy, it removes the hardest step, which is learning a modeling program. The catch is usage: every design costs more than a chat, so plan the request before you send it." }
+    ]
+  }
+}
