@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-24-how-to-turn-off-on-device-ai-chrome-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-24T20:20:00Z",
+  "story_time": "2026-12-24T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Google Chrome Help: Manage on-device generative AI models",
+      "url": "https://support.google.com/chrome/answer/16961953?hl=en-PT"
+    },
+    {
+      "name": "PCWorld",
+      "url": "https://www.pcworld.com/article/3132803/chrome-silently-downloads-a-4gb-ai-model-heres-how-to-remove-it.html"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://androidauthority.com/chrome-local-ai-storage-install-3695411"
+    },
+    {
+      "name": "Windows Central",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-can-block-google-chromes-4gb-ai-model-from-reinstalling-itself-on-your-pc"
+    },
+    {
+      "name": "Chrome for Developers: Model management in Chrome",
+      "url": "https://developer.chrome.com/docs/ai/understand-built-in-model-management"
+    },
+    {
+      "name": "BGR",
+      "url": "https://bgr.com/2166691/how-to-remove-google-chrome-ai-guide/"
+    }
+  ],
+  "caption": "Chrome can store a Gemini Nano AI model of about 4 GB on your computer.\nOne switch in Settings turns it off and deletes the files. Deleting them by hand does not stick.\nThe full guide is on neurafeedai.com.\n\nWould you keep a local AI model in your browser?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google Chrome Help · Photo: Getty Images, Toru Kimura",
+  "threads_text": "Chrome keeps a Gemini Nano model of about 4 GB on many computers for scam warnings and writing help. One switch in Settings deletes it, and deleting the file by hand does not stick. Keeping it or switching it off?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Chrome put a *4 GB AI model* on your computer. Here is how to remove it",
+      "image": {
+        "url": "https://cdn.mos.cms.futurecdn.net/RmKzbE9ryvCxwLMRCTdnc8.jpg",
+        "credit": "Getty Images, Toru Kimura",
+        "fallback_urls": [
+          "https://www.bgr.com/img/gallery/google-chrome-just-silently-installed-a-4gb-ai-model-on-your-device-heres-how-to-remove-it/l-intro-1778120392.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Flip *one switch*",
+      "paras": [
+        "Open Chrome, then More, Settings, AI innovations, and turn off On-device AI. Older versions keep it under Settings, System.",
+        "Chrome deletes the model files and will not download them again."
+      ],
+      "image": {
+        "url": "https://www.pcworld.com/wp-content/uploads/2026/05/Chrome-local-AI-model-1.jpg?quality=50&strip=all&w=1024",
+        "credit": "Ben Patterson/Foundry",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Do not just *delete the file*",
+      "paras": [
+        "The model is a file called weights.bin in a folder named OptGuideOnDeviceModel. Delete it by hand and Chrome brings it back.",
+        "Google's help page says the setting is the way to stop it."
+      ],
+      "image": {
+        "url": "https://www.bgr.com/img/gallery/google-chrome-just-silently-installed-a-4gb-ai-model-on-your-device-heres-how-to-remove-it/how-to-disable-the-chrome-flags-and-remove-the-weights-bin-file-1778120394.jpg",
+        "credit": "Briley Kenney / BGR",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Know what *you lose*",
+      "paras": [
+        "The model powers help writing text, scam warnings, page summaries and tab organizing.",
+        "Turn it off and those features stop. Some other Chrome AI features run in the cloud and keep working."
+      ],
+      "image": {
+        "url": "https://www.bgr.com/img/gallery/google-chrome-just-silently-installed-a-4gb-ai-model-on-your-device-heres-how-to-remove-it/intro-1778120392.jpg",
+        "credit": "Thrive Studios ID/Shutterstock",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI hiding in the apps you already use."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to turn off on-device AI in Chrome and delete the 4 GB Gemini Nano model",
+    "dek": "Chrome can store a local Gemini Nano model of about 4 GB. One setting removes it for good, and deleting the file yourself does not.",
+    "summary": "Chrome downloads a Gemini Nano model of about 4 GB on eligible computers to run some AI features locally. Turning off the On-device AI setting deletes the model files and stops Chrome from downloading them again.",
+    "seo_title": "How to turn off on-device AI in Chrome (Gemini Nano, 4 GB)",
+    "seo_description": "Turn off on-device AI in Chrome to delete its 4 GB Gemini Nano model: where the switch is, why deleting weights.bin fails, what you lose and the Windows policy.",
+    "answer_summary": "Open Chrome, go to More, Settings, AI innovations (Settings, System in older versions) and turn off On-device AI. Chrome deletes the model files and does not download them again until you turn the setting back on.",
+    "tags": [
+      "Google Chrome",
+      "Gemini Nano",
+      "On-device AI",
+      "Privacy",
+      "Guides"
+    ],
+    "hero_alt": "A laptop on a white desk facing a sign with the Chrome logo that reads No AI Thanks.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Chrome may already have an AI model on your computer. To run some features locally, Chrome downloads Google's Gemini Nano model and stores it on your device. Google told Android Authority the installed model takes about 4 GB, and PCWorld measured 4.27 GB on a Mac. If you want that space back, or you simply do not want a local model in your browser, the fix is one setting: turn off on-device AI in Chrome. Here is where it is, what it does and what to avoid.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What the on-device AI model in Chrome does"
+      },
+      {
+        "kind": "fact",
+        "text": "Google's Chrome help page says the local models handle four kinds of tasks: helping you write or rephrase text, warning you about scams, summarizing web pages and organizing tabs. Running them on the device can help with privacy and speed, according to Google, because the work does not have to go to a server.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Chrome only downloads the model on eligible hardware. The help page lists about 20 GB of free disk space, an unmetered network connection and enough device performance. For developers, Google explains that Chrome tests the graphics chip and then picks a larger 4 billion parameter version, a smaller 2 billion parameter version or a slower version that runs on the processor.",
+        "sources": [
+          0,
+          4
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Many people only found out about it in May 2026, when reports showed that Chrome was quietly placing a file called weights.bin, the Gemini Nano weights, inside a folder named OptGuideOnDeviceModel in the Chrome profile. There was no consent dialog, which is the main criticism PCWorld reported. Windows Central reported that Chrome 147 and later download the model by default.",
+        "sources": [
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to turn off on-device AI in Chrome"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open Chrome settings",
+        "text": "On your computer, open Chrome, select More and then Settings."
+      },
+      {
+        "kind": "step",
+        "title": "2. Find the On-device AI switch",
+        "text": "Google's current help page puts it under AI innovations. In Chrome versions from earlier in 2026, PCWorld and Android Authority found the same switch under System. If you do not see AI innovations, look in System."
+      },
+      {
+        "kind": "step",
+        "title": "3. Turn On-device AI off",
+        "text": "Switch On-device AI to off. Google says Chrome then deletes the model files, the features that rely on them stop working, and Chrome will not download the models again until you turn the setting back on. PCWorld's writer saw the file disappear from his Mac right away."
+      },
+      {
+        "kind": "tip",
+        "text": "To check whether a model is installed at all, type chrome://on-device-internals into the address bar. Google's developer documentation says that page shows the version of the model Chrome has installed."
+      },
+      {
+        "kind": "heading",
+        "text": "Why deleting weights.bin yourself does not work"
+      },
+      {
+        "kind": "fact",
+        "text": "You can find the file. PCWorld lists the folder as Library, Application Support, Google, Chrome, OptGuideOnDevice Model in your home folder on a Mac, and AppData, Local, Google, Chrome, User Data, OptGuideOnDeviceModel in your user folder on Windows. But deleting weights.bin by hand does not last: Chrome downloads it again at the next chance.",
+        "sources": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Google's help page says the same thing in plainer words. Deleting the model files manually may not stop future downloads, which are controlled by the setting. Android Authority reported that manual deletion also does not turn the features off. Use the switch.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What you lose when you switch it off"
+      },
+      {
+        "kind": "fact",
+        "text": "The trade is real. With on-device AI off, the local writing help, the AI scam warnings, page summaries and tab organizing that depend on the model stop working. Google notes that some Chrome AI features do not use on-device models and may keep running, so turning this off does not remove every AI feature from Chrome.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The scam warnings are the part worth thinking about. If you or someone you set Chrome up for clicks on a lot of unfamiliar links, keeping the model may be worth 4 GB. If disk space is tight, or you never use Chrome's writing and summary tools, turning it off costs you little."
+      },
+      {
+        "kind": "heading",
+        "text": "For admins and Windows Pro users: the policy"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says that in Chrome Enterprise, downloading and using the models is governed by policy. Windows Central reported that the policy is called GenAILocalFoundationalModelSettings. Set under HKLM\\SOFTWARE\\Policies\\Google\\Chrome to 1, it blocks the download and removes a model that is already installed, while 0 allows it. The same policy exists for Microsoft Edge, and Windows Central says it applies without restarting the browser.",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Editing the registry is only for people who know what they are doing, and on a work computer the setting belongs to your IT team. For a personal computer, the On-device AI switch in Settings does the same job."
+      },
+      {
+        "kind": "heading",
+        "text": "When Chrome removes the model on its own"
+      },
+      {
+        "kind": "fact",
+        "text": "Even with the setting on, the model does not stay forever. Google's developer documentation says Chrome removes it when free disk space falls below a threshold, when an enterprise policy disables it, or when the device fails the eligibility checks for 30 days. From Chrome 160, models that go unused for 45 days in a row are removed too. Chrome does not download it again until a feature asks for it.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "If you change your mind later, turn On-device AI back on. Chrome downloads the model again when your computer meets the requirements, so make sure you have the free space first."
+      }
+    ]
+  }
+}
