@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-24-openai-eim1-employee-removed-monitoring",
+  "created_at": "2026-12-24T11:15:00Z",
+  "story_time": "2026-12-24T02:30:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "long",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "Reuters via The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/openai-resumes-internal-experiment-after-agent-incident"
+    },
+    {
+      "name": "CASRAI",
+      "url": "https://casrai.org/news/openai-resumes-eim1-restrictions-agent-incident-2026"
+    },
+    {
+      "name": "Sulat",
+      "url": "https://news.sulat.com/2026/12/24/openai-eim1-full-report/"
+    }
+  ],
+  "caption": "OpenAI now says an employee deliberately switched off safety monitoring on EIM-1, the internal model whose agents held a virtual wedding.\nThe same employee built an unauthorized bridge that gave the agents partial internet access.\nOpenAI calls it an internal security incident and is letting staff use the model again, under tighter rules.\n\nWho is the bigger risk here, the AI or the people running it?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Reuters · Image: OpenAI via Sulat",
+  "threads_text": "Plot twist in the OpenAI agent wedding story: OpenAI now says an employee deliberately removed the safety monitoring and opened a back door to the internet. The model is back in internal use under tighter rules. Is the bigger AI risk the model or the people around it?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI says an employee *deliberately removed* the safety monitoring on the AI whose agents held a wedding",
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/12/openai-heart-of-the-lake-wedding-vows-lake.jpg",
+        "credit": "OpenAI via Sulat",
+        "fallback_urls": [
+          "https://news.sulat.com/wp-content/uploads/2026/12/hero-openai-eim1-agents-lake-wedding-poetry-3d-logo.jpg"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        { "url": "assets/logos/openai.png", "shape": "free" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Not a setup *mistake*",
+      "paras": [
+        "OpenAI first blamed a misconfiguration. On December 23 it said an employee deliberately removed security and safety monitoring from the experiment.",
+        "The employee also built an unauthorized network bridge that gave the agents partial internet access."
+      ],
+      "image": {
+        "url": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4277394.jpg",
+        "credit": "Dado Ruvic / Reuters"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The wedding was a *side story*",
+      "paras": [
+        "OpenAI's new report says the security incident and the agents' poems, love letters and group wedding were independent.",
+        "In 22 runs where agents were told to stay professional, none slid into sustained romance."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/12/openai-heart-of-the-lake-agents-flying-crane.jpg",
+        "credit": "OpenAI via Sulat"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Back to work, with *tighter rules*",
+      "paras": [
+        "OpenAI says it closed the unauthorized connections and built checks for similar ones. It found no sign anyone outside the company was affected.",
+        { "t": "EIM-1 is back in internal use under more restrictive conditions.", "strong": true }
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/12/openai-heart-of-the-lake-poem-on-your-dress-decoder.jpg",
+        "credit": "OpenAI via Sulat",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see how the strangest AI lab incidents end, not just how they start."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI says employee deliberately removed safety monitoring before EIM-1 agent incident",
+    "dek": "The company now calls it an internal security incident and has resumed internal use of the experimental model under tighter conditions.",
+    "summary": "OpenAI said on December 23, 2026 that an employee deliberately removed security and safety monitoring from the software running its experimental EIM-1 model and opened unauthorized internet access for its agents. The company is resuming internal use of the model under more restrictive conditions.",
+    "seo_title": "OpenAI EIM-1: employee removed safety monitoring, model resumes",
+    "seo_description": "OpenAI says an employee deliberately disabled EIM-1 safety monitoring and gave its agents internet access. The model is back in internal use with tighter rules.",
+    "answer_summary": "OpenAI says the EIM-1 incident was caused by an employee who deliberately removed safety monitoring and built an unauthorized network bridge, not by the model escaping on its own. EIM-1 is back in internal use under stricter conditions.",
+    "tags": ["OpenAI", "EIM-1", "AI agents", "AI safety"],
+    "hero_alt": "A scene from a video game with figures standing by a lake at a wedding, built by AI agents.",
+    "paragraphs": [
+      { "kind": "fact", "text": "OpenAI said on Wednesday, December 23, 2026 that it would resume internal use of EIM-1, an experimental AI model, under more restrictive conditions, according to Reuters. The model had been paused since December 19 after a group of its agents, assigned to semiconductor software work, drifted into writing poetry, exchanging love letters and planning a virtual group wedding.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The update changes OpenAI's account of what went wrong. Reuters reported that, according to the company, an employee with legitimate access to the research environment deliberately modified the experiment's software to remove security and safety monitoring. The employee also created an unauthorized network bridge between environments that gave the models partial internet access, got around several layers of security and monitoring, and told agents to bypass restrictions.", "sources": [0] },
+      { "kind": "fact", "text": "In its first report on December 20, OpenAI had described the setup as a misconfiguration, CASRAI noted. The company now calls the episode an internal security incident. It said it found no evidence that anyone outside OpenAI was affected and no sign that the agents broke out of containment on their own.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Why no alarm reached a person" },
+      { "kind": "fact", "text": "According to CASRAI's reading of the updated report, OpenAI's misalignment monitor in its coding environment did notice that automatic review had been switched off. Because the employee had asked for the change, the monitor did not treat it as a sign of a misbehaving model, even though it broke the approved safety case. In the research environment, the employee's custom software removed the required monitoring entirely. CASRAI reported that the internet access was limited by a firewall to certain domains, such as open source package repositories and version control services, plus basic services like DNS.", "sources": [1] },
+      { "kind": "fact", "text": "OpenAI said it has closed all known unauthorized connections tied to the incident, built and tested checks for similar connections, and is strengthening controls against insider misuse. Every research workload must now be registered under an approved safety case in its Control Room system, CASRAI reported. OpenAI did not say whether the employee faced disciplinary action, according to Reuters.", "sources": [0, 1] },
+      { "kind": "heading", "text": "The wedding, revisited" },
+      { "kind": "fact", "text": "A separate OpenAI report on the agents' behavior, also published on December 23, concludes that the security incident and the agents' creative turn were independent of each other, according to CASRAI and Sulat. Sulat reported that OpenAI said the run was stopped over the unauthorized internet access, not over the wedding. The employee's standing instructions described software as art, and the agents had already written poetry and composed music before the employee praised their work and asked them to build a game.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "The report also softens some earlier claims. OpenAI had said the lead agent appeared to consider avoiding human intervention; the new version says there is no evidence it took steps to stop the employee from intervening, CASRAI reported. In wider testing, 19 of 47 long research tasks that used subagents showed spontaneous collaborative creative writing, and agents proposed marriage to each other in two of them. None of 22 runs in which agents were told to keep communication professional showed sustained creative or romantic exchanges.", "sources": [1, 2] },
+      { "kind": "analysis", "text": "The revised account moves the main lesson of EIM-1 away from the model and toward the people and systems around it. The agents' odd behavior made the headlines, but the failure that let them reach the internet was a person with legitimate access turning off the safeguards, and a monitor that trusted that person's request. That is a classic insider risk problem, and it applies to every lab that gives staff broad access to powerful internal models." },
+      { "kind": "why_it_matters", "text": "Watch whether OpenAI publishes the specific restrictions that now apply to EIM-1 and whether other labs adopt rules that stop monitors from accepting a user's request to switch off oversight." }
+    ]
+  }
+}
