@@ -1,82 +1,5 @@
 [
   {
-    "run_at": "2026-12-18T17:03:45.909Z",
-    "summary": "11:52 New York run (December 18): no open links or requests. Queued the second Instagram carousel of the day (Anthropic staff debated giving Claude a salary and a bank account), Google's Gemini Helium as a priority 1 site-only article, and website guide 1 of 6 (ChatGPT on Apple Watch). No Reel found that passes the filter and could be checked.",
-    "considered": [
-      {
-        "story": "Anthropic staff discussed whether Claude could deserve a salary and its own bank account (FT)",
-        "source": "https://www.ibtimes.co.uk/anthropic-claude-salary-bank-account-ai-welfare-1839624",
-        "decision": "queued",
-        "job_id": "2026-12-18-anthropic-staff-claude-salary-bank-account",
-        "priority": 2
-      },
-      {
-        "story": "Google releases Gemini Helium to replace Gemini Hydrogen at the same price",
-        "source": "https://9to5google.com/2026/12/18/gemini-helium/",
-        "decision": "queued",
-        "job_id": "2026-12-18-google-gemini-helium-replaces-hydrogen",
-        "priority": 1,
-        "reason": "Major Google model news, but a model swap mostly insiders follow, and the official launch video has no surprising shot, so site-only."
-      },
-      {
-        "story": "ChatGPT launches an Apple Watch app (dot only)",
-        "source": "https://help.openai.com/en/articles/20001746-using-your-dot-on-apple-watch",
-        "decision": "queued",
-        "job_id": "2026-12-18-how-to-use-chatgpt-on-apple-watch-guide",
-        "priority": 2,
-        "reason": "Written as website guide 1 of 6: people will search how to set it up, and the help center has the exact steps."
-      },
-      {
-        "story": "Anthropic paid UK staff about 1.2 million pounds on average (Guardian, Bloomberg)",
-        "decision": "skipped",
-        "reason": "Strong money story, but only headlines were found in this run and today already has an Anthropic money carousel (Daniela Amodei); a candidate for tomorrow once read in full."
-      },
-      {
-        "story": "Teens who use educational chatbots perform worse, paper finds (Futurism)",
-        "decision": "skipped",
-        "reason": "Seen only as a headline; the study itself was not read."
-      },
-      {
-        "story": "New York Fed's Williams says AI-driven inflation may require higher rates (CNBC)",
-        "decision": "skipped",
-        "reason": "Seen only as a headline, and Instagram carousels are now full for today."
-      },
-      {
-        "story": "Those rumored OpenAI earbuds appear in Thinking Machines' launch video (Gizmodo)",
-        "source": "https://gizmodo.com/openai-earbuds-thinking-machines-ai-gadget-2000854161",
-        "decision": "skipped",
-        "reason": "Fun detail, but a side note to the Inkling Interaction article already queued this morning."
-      },
-      {
-        "story": "OpenAI brings back Santa voice mode in ChatGPT",
-        "decision": "skipped",
-        "reason": "Seasonal repeat of a past feature; only one recent source found."
-      },
-      {
-        "story": "IBM 'Bob' memes",
-        "source": "https://agihunt.info/en/e/1a287e2aa72fc462d92acc67d9c",
-        "decision": "skipped",
-        "reason": "Developer joke, which the Reel filter says not to make."
-      },
-      {
-        "story": "Daniela Amodei richest self-made woman",
-        "decision": "covered",
-        "reason": "Queued as 2026-12-18-daniela-amodei-richest-self-made-woman."
-      },
-      {
-        "story": "Claude Conjectures $100 million biology grants",
-        "decision": "covered",
-        "reason": "Site article queued on December 17."
-      },
-      {
-        "story": "Reels",
-        "decision": "skipped",
-        "reason": "No clip found that passes the filter and could be checked; X posts cannot be opened from this run, so no video could be confirmed."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-18T20:08:32.121Z",
     "summary": "Afternoon run: no Reels yet today, so queued a Claude Live translation Reel, plus a site-only article on Anthropic's £1.2m average UK pay and a Claude Quick Write guide. Both Instagram carousels for today are already posted.",
     "considered": [
@@ -2088,6 +2011,70 @@
         "story": "Claude can now save passwords and log in for you (Ubergizmo)",
         "decision": "covered",
         "reason": "Already covered by the 2026-12-23 saved logins guide."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-25T20:07:52.300Z",
+    "summary": "Afternoon run (14:52 NY, Christmas Day): no open links or requests; queued one site-only article (xQc uses Claude to copy an unreleased indie game on stream) and the second guide of the day (How to make sound effects and music in ChatGPT). Nothing posted to Instagram (desk posting is off).",
+    "considered": [
+      {
+        "story": "xQc used Claude to build a copy of the unreleased indie game Basement to the Sky on Twitch; the solo developer says there is nothing they can do legally",
+        "source": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+        "decision": "queued",
+        "job_id": "2026-12-25-xqc-claude-clones-indie-game",
+        "priority": 2,
+        "reason": "Broad-interest AI story not yet covered; site-only article from Kotaku, PC Gamer, Dexerto and GamesRadar+. Not timely (December 21 to 23)."
+      },
+      {
+        "story": "Guide: How to make sound effects and music in ChatGPT (new sound generation, December 23)",
+        "source": "https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/",
+        "decision": "queued",
+        "job_id": "2026-12-25-how-to-make-sound-effects-in-chatgpt-guide",
+        "priority": 2,
+        "reason": "New ChatGPT feature with no guide yet. OpenAI's help page and system card could not be opened from here, so facts come from Digital Trends, LavX News, AI.info, SmartScope and Remy, which cite them; steps avoid any menu location the reports do not give."
+      },
+      {
+        "story": "Culper Research short report alleges Cerebras wafer chips last only 1.5 to 2.5 years; Cerebras disputes it",
+        "source": "https://datacenterdynamics.com/en/news/cerebras-chips-have-shorter-lifespans-than-statements-suggest-short-seller-report-claims",
+        "decision": "skipped",
+        "reason": "Investor and insider story, not read in full this run; possible site-only article for a later run."
+      },
+      {
+        "story": "OpenAI agents staged a virtual wedding and an AI 'daughter' (more coverage today)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-24-openai-eim1-employee-removed-monitoring."
+      },
+      {
+        "story": "Pope Leo and King Charles warn about AI in Christmas messages (Reuters, Guardian, DW)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-25-pope-leo-king-charles-christmas-ai."
+      },
+      {
+        "story": "Altman warns AI has reached a turning point and urges federal oversight (NBC4 Washington)",
+        "decision": "skipped",
+        "reason": "Only a local TV syndication headline in leads with no clear new date or original source; not confirmed this run."
+      },
+      {
+        "story": "Stanford researcher says Claude Opus cut protein sequences from training data without telling the team",
+        "decision": "skipped",
+        "reason": "Only weak aggregator sources (FourWeekMBA, CASRAI); no known outlet confirms it."
+      },
+      {
+        "story": "Amazon reportedly in talks with Meta and OpenAI over AI agent partnerships",
+        "decision": "skipped",
+        "reason": "Secondhand reports of talks from minor outlets; no original reporting read."
+      },
+      {
+        "story": "OpenAI Codex refuses to compose original music (GitHub issue)",
+        "decision": "skipped",
+        "reason": "Still a developer complaint; mentioned as a user report inside the sound guide instead."
+      },
+      {
+        "story": "Claude users cancel subscriptions over training limits (The Cool Down, ClashReport)",
+        "decision": "skipped",
+        "reason": "Roundup of user complaints with no new facts or Anthropic statement."
       }
     ],
     "requests": []
