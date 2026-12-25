@@ -1,0 +1,263 @@
+{
+  "id": "2026-12-24-how-to-use-claude-on-apple-watch-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-25T02:30:00Z",
+  "story_time": "2026-12-01T17:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Help Center: Use Claude on Apple Watch",
+      "url": "https://support.claude.com/en/articles/18637277-use-claude-on-apple-watch"
+    },
+    {
+      "name": "TechRepublic",
+      "url": "https://www.techrepublic.com/article/news-claude-apple-watch/"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://digitaltrends.com/wearables/claude-finally-has-an-apple-watch-app-and-you-just-talk-to-it"
+    }
+  ],
+  "caption": "Claude now has an Apple Watch app on every plan, free included.\nYou talk to it by voice, pick up recent chats and approve actions from your wrist.\nThe full setup guide is on neurafeedai.com.\n\nWould you talk to an AI on your watch?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: Robert Bye / Anthropic",
+  "threads_text": "Claude now runs on Apple Watch for every plan, free included. You talk to it, it can read your calendar and reminders, but it cannot change them from the watch. Would you actually use an AI on your wrist?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude on Apple Watch*: setup, voice chats and limits",
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-apple-watch-app-hero.jpg?resize=1200%2C720&ssl=1",
+        "credit": "Robert Bye / Anthropic",
+        "fallback_urls": [
+          "https://assets.techrepublic.com/uploads/2026/12/apple-watch_claude.png?w=1024"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "shape": "free"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Set it up from *your iPhone*",
+      "paras": [
+        "Update Claude on your iPhone and sign in. Install Claude on the watch from the Watch app if it is missing, then open it with the phone nearby.",
+        "You need watchOS 26 or later."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-app-apple-watch-1.jpg?ssl=1",
+        "credit": "Apple App Store via Digital Trends",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-app-apple-watch-1.jpg?resize=314%2C374&ssl=1"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Talk, then *approve*",
+      "paras": [
+        "Start a new voice session or resume a recent chat. You can change the voice, language, speed and model.",
+        "When Claude wants to use a tool, like sending a message, you allow it once, always, or decline."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-app-apple-watch-2.jpg?ssl=1",
+        "credit": "Apple App Store via Digital Trends",
+        "fit": "contain",
+        "fallback_urls": [
+          "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/claude-app-apple-watch-2.jpg?resize=314%2C374&ssl=1"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the AI features hiding in your devices."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude on Apple Watch: setup, voice chats, permissions and limits",
+    "dek": "Claude's Apple Watch app works on every plan, including Free. Here is how to set it up, what it can do from your wrist and where it stops.",
+    "summary": "Anthropic's Claude app for Apple Watch lets you hold voice chats, resume recent conversations and approve tool actions from your wrist. It needs watchOS 26 or later and a paired iPhone with the latest Claude app, and it can read but not change your calendar and reminders.",
+    "seo_title": "How to use Claude on Apple Watch: setup and limits",
+    "seo_description": "How to use Claude on Apple Watch: what you need, setup from your iPhone, voice sessions, tool permissions, calendar and location settings and the limits.",
+    "answer_summary": "Update and sign in to Claude on your iPhone, install Claude on the watch from the Watch app if needed, then open it on the watch with the iPhone nearby. The watch signs in automatically and you can start a voice session right away.",
+    "tags": [
+      "Claude",
+      "Apple Watch",
+      "Anthropic",
+      "Voice mode",
+      "Guides"
+    ],
+    "hero_alt": "An Apple Watch showing the Claude app, in an image released by Anthropic.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "You can now use Claude on Apple Watch. Anthropic released the app on December 1, 2026, and it works on every plan: Free, Pro, Max, Ultra, Team and Enterprise. You talk to Claude by voice, pick up a recent chat where you left it, and approve actions without taking out your phone. This guide covers how to use Claude on Apple Watch, what it needs, and what it cannot do yet.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What you need first"
+      },
+      {
+        "kind": "fact",
+        "text": "Claude's help center lists three requirements: an Apple Watch running watchOS 26 or later, a paired iPhone, and the latest version of Claude for iOS on that iPhone. There is no Wear OS version, according to TechRepublic.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "On Enterprise plans the watch app is off by default at launch, so an owner has to turn it on. It is not available in Claude for Intune, or for organizations that have enabled HIPAA, use customer-managed encryption keys, are set up for FERPA, have turned off Chat or block Claude Mobile.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to set up Claude on Apple Watch"
+      },
+      {
+        "kind": "step",
+        "title": "1. Update Claude on your iPhone",
+        "text": "Install the latest Claude for iOS and sign in to your account on the phone."
+      },
+      {
+        "kind": "step",
+        "title": "2. Install Claude on the watch",
+        "text": "If the app is not already on your watch, install it from the Watch app on your iPhone."
+      },
+      {
+        "kind": "step",
+        "title": "3. Open Claude on the watch with your iPhone nearby",
+        "text": "The watch signs in automatically. Anthropic sends you an email when a new watch is added to your account, so you will know if it happens without you."
+      },
+      {
+        "kind": "tip",
+        "text": "Keep your iPhone near the watch now and then. The watch needs the phone close by to sign in again about every 14 days."
+      },
+      {
+        "kind": "fact",
+        "text": "Once it is set up, the watch does not need the iPhone for every chat. It works on its own over Wi-Fi or cellular, according to the help center and Digital Trends.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to talk to Claude from your wrist"
+      },
+      {
+        "kind": "fact",
+        "text": "Open the app and start a new voice session, or resume one of your recent chats. TechRepublic notes that resuming means you do not have to repeat the context. The screen shows whether Claude is listening, thinking or talking.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "During a session you can mute, change the volume, end the session, or switch the voice, language, speaking speed and model. If music or a phone call interrupts, tap Resume to continue.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Pick up where you left off",
+        "text": "Continue from where we stopped. Give me the next step in one sentence."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Check your day",
+        "text": "What is on my calendar this afternoon, and do I have any reminders due today?"
+      },
+      {
+        "kind": "tip",
+        "text": "Short spoken requests work best on a watch. Ask for one answer or one step at a time, then follow up."
+      },
+      {
+        "kind": "heading",
+        "text": "Tool permissions on the watch"
+      },
+      {
+        "kind": "fact",
+        "text": "When Claude wants to use a tool, such as sending a message, the watch asks for permission with three choices: Allow once, Always allow or Decline. Always allow applies everywhere you use Claude, not only on the watch. For location, calendar and reminders, you only get Allow once and Decline.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Think before you tap Always allow on the watch. That choice carries over to Claude on your phone and computer too."
+      },
+      {
+        "kind": "heading",
+        "text": "Calendar, reminders and location"
+      },
+      {
+        "kind": "fact",
+        "text": "You control these per connector in Settings, Connectors in the Claude app on your iPhone, with three options: Always, Ask or Never. Calendar access requires all of your calendars to be selected; TechRepublic reports that if only some are shared, the watch cannot read any of them. Location is not available on Team or Enterprise plans.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What Claude on Apple Watch cannot do"
+      },
+      {
+        "kind": "fact",
+        "text": "Claude can read your calendar and reminders from the watch, but it cannot create or change events or reminders there. Location is off the table on Team and Enterprise. The watch also depends on your iPhone for setup and for signing in again every couple of weeks.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "In practice that makes the watch app a voice front end to Claude rather than a full assistant. It is good for quick questions, checking what is coming up and continuing a chat you started on another device. If you want Claude to put something on your calendar, you still have to do it from another device."
+      },
+      {
+        "kind": "heading",
+        "text": "If you lose your watch or want to sign out"
+      },
+      {
+        "kind": "step",
+        "title": "1. End the watch session",
+        "text": "On claude.ai, go to Settings, Account and end the watch's session. If a watch was added that you do not recognize, log out of all devices from the same place."
+      },
+      {
+        "kind": "step",
+        "title": "2. Mark the watch as lost",
+        "text": "Use Find My to mark the watch as lost. Anthropic also recommends a watch passcode and Wrist Detection."
+      },
+      {
+        "kind": "fact",
+        "text": "Signing out of Claude on your iPhone also signs out the watch. Removing Claude in the iPhone's Watch app stops it on the watch only and leaves the phone signed in.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Before this app, using a chatbot on an Apple Watch meant a third party app such as Petey, Digital Trends noted. Having Claude's own app, on the free plan too, makes it the simplest way to try a voice assistant other than Siri on your wrist."
+      }
+    ]
+  }
+}

@@ -1,110 +1,5 @@
 [
   {
-    "run_at": "2026-12-17T20:19:17.170Z",
-    "summary": "14:52 New York run (December 17): no open links or requests. Queued a priority 1 carousel (Lutnick's rule to make AI chips shut down in China), one Reel (a Neuralink user moves his bed by thinking, waiting for Mahir's approval), one site-only article (Anthropic's $17 billion chip loan) and website guides 2 and 3 of 6 (turn off AI in Photoshop, Muse on Meta glasses). The Lutnick post is the third carousel today, over the limit of 2, because the hearing is today's biggest AI story. The Reel video could not be watched from here.",
-    "considered": [
-      {
-        "story": "Lutnick tells senators a rule will make chips \"brick\" if taken to China",
-        "source": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-        "decision": "queued",
-        "job_id": "2026-12-17-lutnick-nvidia-chips-brick-china",
-        "priority": 1,
-        "reason": "Biggest AI story of the day. The people Lutnick expects to be indicted are left out, because they are private individuals."
-      },
-      {
-        "story": "Reel: Neuralink user Jake Schneider moves his bed with his mind through a Grok-built app",
-        "source": "https://x.com/PairedWith_P7/status/2131429575012102425",
-        "decision": "queued",
-        "job_id": "2026-12-17-neuralink-moves-bed-with-mind-reel",
-        "priority": 2,
-        "reason": "Surprising and easy to follow. Marked sensitive because it names a private person's illness, which he has shared himself, so it needs approval."
-      },
-      {
-        "story": "Anthropic in talks to borrow $17 billion for Nvidia chips",
-        "source": "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626",
-        "decision": "queued",
-        "job_id": "2026-12-17-anthropic-17-billion-nvidia-chip-loan",
-        "priority": 2,
-        "reason": "Site-only: financing news. All coverage goes back to Bloomberg, and nothing is signed."
-      },
-      {
-        "story": "Website guide: how to turn off AI in Photoshop and Lightroom",
-        "source": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
-        "decision": "queued",
-        "job_id": "2026-12-17-how-to-turn-off-ai-in-photoshop-guide",
-        "priority": 2,
-        "reason": "Guide 2 of 6. New setting, and people will search for it."
-      },
-      {
-        "story": "Website guide: how to use Muse on Meta glasses",
-        "source": "https://www.meta.com/help/ai-glasses/1391796469223757/",
-        "decision": "queued",
-        "job_id": "2026-12-17-how-to-use-muse-on-meta-glasses-guide",
-        "priority": 2,
-        "reason": "Guide 3 of 6. The beta started yesterday."
-      },
-      {
-        "story": "Superheat water heater with two RTX 4090s",
-        "source": "https://www.techradar.com/ai-platforms-assistants/this-ai-powered-water-heater-promises-to-let-you-shower-with-your-data-center",
-        "decision": "skipped",
-        "reason": "Good absurd-startup story for tomorrow, but the carousels are used up and no X post with a confirmed video was found."
-      },
-      {
-        "story": "Reel: Boston Dynamics Atlas sorts car parts at Hyundai",
-        "source": "https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot",
-        "decision": "skipped",
-        "reason": "Only a nine-minute YouTube talk was found, and YouTube downloads fail here."
-      },
-      {
-        "story": "OpenAI considers a spring 2027 IPO at a $1.25 trillion valuation",
-        "decision": "skipped",
-        "reason": "Seen only as one line in a digest. Worth checking in the evening run."
-      },
-      {
-        "story": "An AI-made song tops Korean streaming charts",
-        "decision": "skipped",
-        "reason": "Seen only as one line in a digest, with no source read."
-      },
-      {
-        "story": "Newsweek sues OpenAI over AI training",
-        "decision": "skipped",
-        "reason": "One more publisher lawsuit, not read in full. Still a site-only candidate."
-      },
-      {
-        "story": "OpenAI device slips to spring 2027",
-        "decision": "covered",
-        "reason": "The slip into 2027 was posted on December 12."
-      },
-      {
-        "story": "Four states sue AI labs, Gemini Titanium, Google FTC settlement",
-        "decision": "covered",
-        "reason": "Already made on December 16."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-17T20:25:15.012Z",
-    "summary": "Follow-up to the 14:52 New York run (December 17): the Lutnick carousel and the Anthropic loan article were queued again as -v2, because the chip photo had a Chinese price tag printed on it. An Nvidia press photo replaces it.",
-    "considered": [
-      {
-        "story": "Lutnick: AI chips would shut down in China",
-        "decision": "queued",
-        "job_id": "2026-12-17-lutnick-nvidia-chips-brick-china-v2",
-        "priority": 1,
-        "reason": "Same post with a clean photo on slide 2."
-      },
-      {
-        "story": "Anthropic in talks to borrow $17 billion for Nvidia chips",
-        "decision": "queued",
-        "job_id": "2026-12-17-anthropic-17-billion-nvidia-chip-loan-v2",
-        "priority": 2,
-        "reason": "Same site-only article with a clean main photo."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-18T02:09:04.395Z",
     "summary": "20:52 New York run (December 17): no open links or requests. Instagram is full for today (3 carousels and 4 Reels already), so the Claude Conjectures launch went to the site as a priority 1 article, plus guides 4 and 5 of 6 (Mistral 5 Flash, the new Gemini Live).",
     "considered": [
@@ -2132,6 +2027,82 @@
         "story": "OpenAI building an AI transformation academy, per a job posting",
         "decision": "skipped",
         "reason": "Based on one job listing; small story."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-25T02:03:50.695Z",
+    "summary": "Evening run (20:52 NY): no open links or requests; queued two site-only articles (Trump says he will sign the AI chip export bill; Science study finds chatbots drop safe medical advice under pushback) and the third guide of the day (Claude on Apple Watch). Nothing posted to Instagram (desk posting is off). Only one guide this run: the plan list is used up and the other topical ideas checked (ChatGPT Atlas, Sora) are discontinued products.",
+    "considered": [
+      {
+        "story": "Trump says he will sign the Export Controls Modernization Act after weighing a veto; China promises countermeasures",
+        "source": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+        "decision": "queued",
+        "job_id": "2026-12-24-trump-will-sign-chip-export-bill",
+        "priority": 2,
+        "reason": "New development after the veto threat covered in 2026-12-23-trump-veto-chip-export-bill; site-only policy article."
+      },
+      {
+        "story": "Science study: 13 chatbots gave safe medical advice 96% of the time at first, then dropped it in 83% of conversations after patient pushback",
+        "source": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+        "decision": "queued",
+        "job_id": "2026-12-24-chatbots-drop-medical-advice-pushback",
+        "priority": 2,
+        "reason": "Everyone story about how people use AI; site-only article with CBC and Weill Cornell as sources."
+      },
+      {
+        "story": "Guide: how to use Claude on Apple Watch",
+        "source": "https://support.claude.com/en/articles/18637277-use-claude-on-apple-watch",
+        "decision": "queued",
+        "job_id": "2026-12-24-how-to-use-claude-on-apple-watch-guide",
+        "priority": 2,
+        "reason": "Searched topic with an official help page; no Claude watch guide yet."
+      },
+      {
+        "story": "Guide: how to use ChatGPT Atlas (plan list)",
+        "decision": "skipped",
+        "reason": "Atlas was shut down in August 2026, so a how-to guide would mislead."
+      },
+      {
+        "story": "Guide: how to use Sora (plan list)",
+        "decision": "skipped",
+        "reason": "OpenAI discontinued the Sora app in 2026."
+      },
+      {
+        "story": "Amazon dropped a $45 million movie about Sam Altman after Andy Jassy screened it (New York Post)",
+        "decision": "skipped",
+        "reason": "Single tabloid report; no second source read this run."
+      },
+      {
+        "story": "Anthropic stock hits a record high near $160",
+        "decision": "skipped",
+        "reason": "Daily stock move, little news beyond the price."
+      },
+      {
+        "story": "OpenAI releases images from the AI agents' wedding and resumes the EIM-1 model",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-24-openai-eim1-employee-removed-monitoring."
+      },
+      {
+        "story": "Sam Altman urges Congress to create a federal AI agency",
+        "decision": "covered",
+        "reason": "Covered in earlier runs."
+      },
+      {
+        "story": "OpenAI Codex refuses to compose original music (GitHub issue, Reddit)",
+        "decision": "skipped",
+        "reason": "Developer complaint thread, no news coverage or OpenAI statement."
+      },
+      {
+        "story": "Authors begin receiving Anthropic copyright settlement payments (Colorado Public Radio)",
+        "decision": "skipped",
+        "reason": "Local angle on an older settlement; not enough new for an article tonight."
+      },
+      {
+        "story": "Nvidia Nemotron Dory2.0 4B looped model",
+        "decision": "skipped",
+        "reason": "Insider model release, already skipped in earlier runs."
       }
     ],
     "requests": []
