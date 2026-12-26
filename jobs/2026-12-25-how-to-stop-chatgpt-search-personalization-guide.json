@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-25-how-to-stop-chatgpt-search-personalization-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-26T02:25:00Z",
+  "story_time": "2026-12-25T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "OpenAI Help Center: Searching the web with ChatGPT",
+      "url": "https://help.openai.com/en/articles/9237897-chatgpt-search"
+    },
+    {
+      "name": "OpenAI Help Center: Memory in ChatGPT",
+      "url": "https://help-lb.openai.com/en/articles/8590148"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/"
+    },
+    {
+      "name": "AI.info",
+      "url": "https://ai.info/news/openai-chatgpt-search-personal-context-ranking"
+    }
+  ],
+  "caption": "OpenAI has explained what shapes ChatGPT's web search results: your location, your chat, your memory and more.\nTurning memory off does not stop all of it. A temporary chat set to Unpersonalized gets closest.\nThe full guide is on neurafeedai.com.\n\nDo you want personalized search results from ChatGPT?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI Help Center · Photo: The Decoder",
+  "threads_text": "OpenAI now spells out what shapes ChatGPT's web search: location, the chat so far, memory, custom instructions and connected apps. Turning memory off still leaves location, instructions and apps in play. Do you want search that knows you, or plain results?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "ChatGPT search still uses your data with *memory turned off*. Here is how to stop it",
+      "image": {
+        "url": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+        "credit": "The Decoder",
+        "fallback_urls": [
+          "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Know what *still counts*",
+      "paras": [
+        "With memory off, ChatGPT search can still use your location, earlier messages in the same chat, custom instructions and connected apps.",
+        "That is from OpenAI's own help page on search personalization."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/chatgpt-blue.webp?w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Use an *Unpersonalized* chat",
+      "paras": [
+        "Start a temporary chat and pick Unpersonalized before your first message. It skips memories, custom instructions and plugins for that chat.",
+        "You cannot change it after the chat starts."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Turn off *location sharing*",
+      "paras": [
+        "Open Settings, Data controls, Location to review device location sharing. It is off by default.",
+        "ChatGPT can still estimate a rough area from your IP address."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/chatgpt-android-1.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the settings that decide what AI knows about you."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to stop ChatGPT search from using your personal data, even with memory off",
+    "dek": "OpenAI has described the personal signals that shape ChatGPT's web search. Memory is only one of them, and switching it off leaves several others in place.",
+    "summary": "OpenAI's help center now explains that ChatGPT search can use your location, the conversation so far, memory, custom instructions, files and connected apps. A temporary chat set to Unpersonalized, plus the memory and location settings, removes most of that.",
+    "seo_title": "How to stop ChatGPT search from using your personal data",
+    "seo_description": "How to stop ChatGPT search using your memory, location, instructions and apps: what stays on with memory off, the Unpersonalized chat and settings to change.",
+    "answer_summary": "Turning off memory is not enough: ChatGPT search can still use location, earlier messages, custom instructions and connected apps. For a search with no personal context, start a temporary chat and choose Unpersonalized before the first message, and review location sharing under Settings, Data controls, Location.",
+    "tags": [
+      "ChatGPT",
+      "ChatGPT search",
+      "OpenAI",
+      "Privacy",
+      "Memory",
+      "Guides"
+    ],
+    "hero_alt": "A pattern of repeated OpenAI and ChatGPT logos on a plain background.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "If you want to stop ChatGPT search from using your personal data, turning off memory will not do it on its own. OpenAI has published a help article on how ChatGPT search ranks and personalizes web results, and it lists several personal signals besides memory. Here is what each one is, what stays on when memory is off, and how to run a search with as little personal context as ChatGPT allows.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What shapes ChatGPT search results"
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI says results are ranked on relevance, freshness and the intent behind your question, according to The Decoder and AI.info. On top of that, personal context can change what ChatGPT searches for and what it shows. The help article lists your latest message and the conversation so far, which are turned into search queries; your location; and, when memory is on, saved memories and past chats. It also lists custom instructions, files in your Library or a Space, and connected apps. What applies depends on your plan, region and settings.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI's main search help page adds that if memory is enabled, ChatGPT may use relevant saved memories when it rewrites your question into a search query, and that saved memories can influence results, including through location.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What stays on when memory is off"
+      },
+      {
+        "kind": "fact",
+        "text": "This is the part most people miss. According to OpenAI's search personalization article, as reported by The Decoder and AI.info, search can still use your location, earlier messages in the same conversation, your custom instructions and your connected apps after memory is switched off. Memory is off by default in the European Economic Area.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to search ChatGPT without personalization"
+      },
+      {
+        "kind": "step",
+        "title": "1. Start a temporary chat set to Unpersonalized",
+        "text": "This is the closest thing to a clean search. OpenAI's memory help page says that before you start a temporary chat, you can choose whether it uses existing memories, custom instructions and plugins, and that selecting Unpersonalized turns all three off for that chat. You have to choose before the first message; you cannot change it afterward. Temporary chats also do not create or update memories."
+      },
+      {
+        "kind": "step",
+        "title": "2. Turn off memory, or just the chat history part",
+        "text": "Open Settings, select Personalization, then Memory. Depending on your account you may see separate switches for Reference saved memories and Reference chat history. Turning off Reference saved memories also turns off Reference chat history. If you turn off Reference chat history, OpenAI says what it remembered from past chats is scheduled for deletion within 30 days, while the chats themselves stay in your history."
+      },
+      {
+        "kind": "step",
+        "title": "3. Delete what memory already holds",
+        "text": "Turning memory off does not delete past chats or saved memories. To clear the memory summary and switch memory off in one go, use Delete and turn off memory from the more options menu in the memory settings. Deleting a saved memory stops it from being used, but mentions of it in old conversations remain until you delete those chats."
+      },
+      {
+        "kind": "step",
+        "title": "4. Review location sharing",
+        "text": "OpenAI's search help page says device location sharing is optional and off by default. To check it, open Settings, select Data controls, then Location. On iPhone and Android you can turn off precise location and keep sharing only an approximate one. ChatGPT may still estimate a rough location from your IP address for local results, and OpenAI says it may pass an approximate location to outside search providers, but not your IP address or account details."
+      },
+      {
+        "kind": "step",
+        "title": "5. Check custom instructions and connected apps",
+        "text": "Because these still apply with memory off, open your custom instructions and remove anything you do not want steering searches, and disconnect apps you no longer use. Starting a new chat also drops the context of the old one."
+      },
+      {
+        "kind": "tip",
+        "text": "Know the limits of these switches. Your plan, region and workspace decide which memory controls you see, so a work account may not show all of them. Files you keep in your Library or in a Space are also listed among the inputs search can draw on, so move anything sensitive out of a project before you search inside it."
+      },
+      {
+        "kind": "tip",
+        "text": "To force a web search instead of waiting for ChatGPT to decide, select the plus button in the message box and choose Web search, or type @ and pick Web search, according to OpenAI's help page."
+      },
+      {
+        "kind": "analysis",
+        "text": "Personalized search is useful when you ask for a nearby restaurant or a follow-up on a project. It gets in the way when you want a neutral answer, such as comparing products or checking news. The Unpersonalized temporary chat is the practical middle ground: keep memory on for everyday use and open a clean chat when you want results that are not shaped by what ChatGPT knows about you."
+      }
+    ]
+  }
+}
