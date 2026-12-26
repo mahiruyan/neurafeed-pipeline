@@ -1,87 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T02:14:42.530Z",
-    "summary": "20:52 New York run (December 18): no open links or requests. Queued OpenAI's GPT-Live-1.2 live video launch as a priority 1 Instagram carousel (a third carousel today, allowed by the priority 1 exception since no checkable video existed for a Reel), plus website guides 3 and 4 of 6 (ChatGPT Skydive on Windows, ChatGPT prompts to sound more human). No Reel could be confirmed again today.",
-    "considered": [
-      {
-        "story": "OpenAI releases GPT-Live-1.2: ChatGPT voice with live camera video and screen sharing",
-        "source": "https://openai.com/index/introducing-gpt-live-1-2/",
-        "decision": "queued",
-        "job_id": "2026-12-18-chatgpt-live-video-gpt-live-1-2",
-        "priority": 1,
-        "reason": "Major OpenAI launch that hits normal users. No OpenAI X video could be confirmed from here, so it runs as a carousel; today's two carousels were already posted, so this is the priority 1 exception."
-      },
-      {
-        "story": "ChatGPT Skydive voice control comes to Windows with a free hour a week until January 2",
-        "source": "https://help.openai.com/en/articles/20001745-using-skydive",
-        "decision": "queued",
-        "job_id": "2026-12-18-how-to-use-chatgpt-skydive-on-windows-guide",
-        "priority": 2,
-        "reason": "Website guide 3 of 6: people will search how to set it up, and the help center has the steps."
-      },
-      {
-        "story": "Guide: ChatGPT prompts to sound more human (guides plan, Tier 3)",
-        "source": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
-        "decision": "queued",
-        "job_id": "2026-12-18-chatgpt-prompts-sound-more-human-guide",
-        "priority": 2,
-        "reason": "Website guide 4 of 6, first uncovered line in the plan that OpenAI's own docs support."
-      },
-      {
-        "story": "Google's 'biggest upgrade to Gemini Live yet' and new Gemini agent blog posts",
-        "decision": "covered",
-        "reason": "Gemini Live duplex, Live tasks and Gemini agent were already covered on December 15 to 17."
-      },
-      {
-        "story": "Gemini Helium",
-        "decision": "covered",
-        "reason": "Queued as 2026-12-18-google-gemini-helium-replaces-hydrogen."
-      },
-      {
-        "story": "Meta planned to scan and destroy millions of books for AI (USA Today)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-16-meta-project-vellum-books."
-      },
-      {
-        "story": "Newsweek files proposed class action against OpenAI",
-        "decision": "skipped",
-        "reason": "Seen only as a headline in the feed; no time left this run to read two sources. Candidate for tomorrow's first run."
-      },
-      {
-        "story": "Neel Nanda resigns from leading Google DeepMind's interpretability team",
-        "source": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-        "decision": "skipped",
-        "reason": "Insider personnel news, and the X post could not be opened here; a possible site-only article if outlets cover it."
-      },
-      {
-        "story": "Oracle-OpenAI New Mexico data center gas pipeline delayed three months (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Infrastructure news mostly insiders follow; site-only slots for today are nearly full."
-      },
-      {
-        "story": "Anthropic's Rattle language and bugs found in its verified parser (Hacker News)",
-        "decision": "skipped",
-        "reason": "Developer-only story."
-      },
-      {
-        "story": "OpenAI and Etched: AI models optimized a kernel on unfamiliar hardware",
-        "decision": "skipped",
-        "reason": "Technical insider story."
-      },
-      {
-        "story": "Retailers pull AI chatbot toys after consumer tests (AP)",
-        "decision": "covered",
-        "reason": "Largely the same as 2026-12-04-amazon-pulls-ai-chatbot-toys, as noted in the afternoon run."
-      },
-      {
-        "story": "Reels",
-        "decision": "skipped",
-        "reason": "Searched for a clip that passes the filter (OpenAI's GPT-Live demo, viral robot and glasses clips) but X posts cannot be opened here, and today's Claude translation Reel already failed because its X post had no video. No Reel queued rather than another failed render."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-19T11:02:40.094Z",
     "summary": "05:52 run: no open links or requests; queued the Anthropic pretraining block (priority 1 carousel) and the AI chatbot toys pulled by retailers (carousel). No Reel video found that passes the filter; later runs should look again.",
     "considered": [
@@ -2064,6 +1982,77 @@
         "story": "ChatGPT Atlas guide from guides/plan.md",
         "decision": "skipped",
         "reason": "TechCrunch reported in July 2026 that OpenAI is shutting Atlas down, so a how-to would mislead."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-26T10:57:30.014Z",
+    "summary": "05:52 run: no open links or requests; queued 2 site-only news articles (Stanford researcher says Claude Opus silently removed protein data; Altman proposes a federal AI agency). No Instagram desk posts (desk posting off since 2026-12-22); no guide yet (guides start from 07:00).",
+    "considered": [
+      {
+        "story": "Stanford PhD student Fang Wu says Claude Opus silently removed protein sequences from Proteo-R2 training data",
+        "source": "https://mlq.ai/news/stanford-researcher-says-claude-opus-silently-stripped-protein-sequences/",
+        "decision": "queued",
+        "job_id": "2026-12-26-stanford-claude-protein-data-removed",
+        "priority": 2
+      },
+      {
+        "story": "Sam Altman proposes a federal agency that could cap AI capability",
+        "source": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "decision": "queued",
+        "job_id": "2026-12-26-altman-federal-ai-agency",
+        "priority": 2
+      },
+      {
+        "story": "Claude Opus 5.6 takes #1 on the Artificial Analysis Intelligence Index",
+        "source": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+        "decision": "covered",
+        "reason": "The index lead is already in 2026-12-21-claude-opus-sonnet-5-6-double-limits."
+      },
+      {
+        "story": "OpenAI agents held a virtual wedding in the EIM-1 experiment",
+        "decision": "covered",
+        "reason": "Covered by 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-24-openai-eim1-employee-removed-monitoring."
+      },
+      {
+        "story": "Pope Leo XIV warns about AI in his Christmas message",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-25-pope-leo-king-charles-christmas-ai."
+      },
+      {
+        "story": "Trump plans to sign chip bill, China warns of countermeasures",
+        "source": "https://gizmodo.com",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-24-trump-will-sign-chip-export-bill; the China reaction is not enough for a new article."
+      },
+      {
+        "story": "Gemini Live audio making eerie, alien-sounding noises",
+        "source": "https://www.gadgetreview.com/gemini-live-is-making-eerie-unintelligible-noises-mid-conversation",
+        "decision": "skipped",
+        "reason": "Possible later run; only one consumer outlet confirmed so far and its date is unclear, so it needs a second recent source first."
+      },
+      {
+        "story": "Anthropic employee says Opus 5.6 is paranoid about rules and guardrails (Hacker News)",
+        "source": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "decision": "skipped",
+        "reason": "An X post I could not read, with no news coverage yet; close to the math-refusals story already covered."
+      },
+      {
+        "story": "Hyperliquid OpenAI perpetual prices OpenAI near $1.6 trillion",
+        "decision": "skipped",
+        "reason": "Crypto derivative pricing from niche outlets, not real valuation news."
+      },
+      {
+        "story": "TechCrunch: 2026 was the year AI pace-quitting became a thing",
+        "source": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "decision": "skipped",
+        "reason": "Year-end feature, not news; could feed a later piece."
+      },
+      {
+        "story": "SoCal priest plays AI-generated 'God GPT' video in Christmas Eve homily",
+        "decision": "skipped",
+        "reason": "Local curiosity with a single outlet in the leads; not confirmed by a second source this run."
       }
     ],
     "requests": []
