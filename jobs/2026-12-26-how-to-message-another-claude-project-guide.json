@@ -1,0 +1,187 @@
+{
+  "id": "2026-12-26-how-to-message-another-claude-project-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-27T02:40:00Z",
+  "story_time": "2026-12-23T18:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Code Docs: Let Claude coordinate ongoing work with Projects",
+      "url": "https://code.claude.com/docs/en/claude-projects"
+    },
+    {
+      "name": "Digital Trends",
+      "url": "https://digitaltrends.com/computing/claude-just-saved-you-the-trouble-of-playing-messenger-between-projects"
+    },
+    {
+      "name": "WeRSM",
+      "url": "https://wersm.com/claude-projects-message-between-projects/"
+    }
+  ],
+  "caption": "Claude Code Projects can now message each other.\nName another project, say what to ask or hand over, and the reply lands back in your current conversation. It is in beta on Pro, Max and Ultra.\nThe full guide is on neurafeedai.com.\n\nWould you let your AI projects talk to each other on their own?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Code Docs · Photo: Anthropic",
+  "threads_text": "Claude Code Projects can now message each other: ask one project a question from another and the answer comes back to you. You approve the first message, or tap Always allow. Would you give your AI projects a standing permission to talk?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Your Claude projects can now *talk to each other*. Here is how",
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/Claude.jpg?resize=1798%2C1079&ssl=1",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://wersm.com/wp-content/uploads/2026/12/Claude.jpg.webp"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Name the *other project*",
+      "paras": [
+        "In a project conversation, say what to send and which project gets it: \"Ask my Docs site project which pages still mention the old endpoint.\"",
+        "The reply shows up where you asked."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/10/claude-dashboard-motions-feature.jpg?resize=1200%2C720&ssl=1",
+        "credit": "Anthropic",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Approve the *first message*",
+      "paras": [
+        "Claude shows the message first. Pick Allow once, Always allow or Deny.",
+        "To stop it later: Project settings, General, turn off \"Let this project and other projects message each other\"."
+      ],
+      "image": {
+        "url": "https://wersm.com/wp-content/uploads/2026/12/Claude.jpg.webp",
+        "credit": "WeRSM",
+        "fallback_urls": []
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides to the new Claude features as they ship."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Claude Projects message another project: how to set it up and control it",
+    "dek": "Claude Code Projects can now send questions and work to each other. Here is how to send a message, what the permission choices mean and how to switch it off.",
+    "summary": "Anthropic now lets Claude in one Claude Code project message Claude in another of your projects, to ask a question, pass on a decision or hand over a task. The feature is in beta on Pro, Max and Ultra, and you approve the first message before anything is sent.",
+    "seo_title": "Claude Projects message another project: how to set it up",
+    "seo_description": "How to make Claude Code Projects message each other: the prompts, what Allow once and Always allow do, how projects read each other and how to stop it.",
+    "answer_summary": "Open a project at claude.ai/code or in the desktop app's Code tab, tell Claude what to send and name the other project. Approve the first message with Allow once or Always allow. Turn it off in Project settings > General.",
+    "tags": ["Claude", "Claude Code", "Anthropic", "Claude Projects", "AI agents"],
+    "hero_alt": "A promotional Claude image from Anthropic.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Claude projects can now message another project. If you use the new Projects in Claude Code, Claude in one project can ask Claude in another project a question, tell it about a decision or hand it work, and the answer comes back into the conversation you started from. Anthropic documents the feature in its Claude Code docs, and Digital Trends reported the rollout on December 23, 2026.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Messages between projects are available on the Pro, Max and Ultra plans. Projects themselves are in public beta on Pro, Max, Ultra, Team and Enterprise, and they are rolling out gradually on the individual plans, so some paying users will not see them yet.",
+        "sources": [0, 2]
+      },
+      {
+        "kind": "heading",
+        "text": "First, what a Claude Code project is"
+      },
+      {
+        "kind": "fact",
+        "text": "These are not the older projects in Claude chat that group conversations and files. Anthropic now calls those classic projects. A Claude Code project is one long-running conversation where Claude acts as a coordinator: you send it tasks, and it starts a separate thread for each one. Threads usually run as cloud sessions and keep going after you close your laptop. Every thread starts with the project's instructions, memory, repositories and files.",
+        "sources": [0]
+      },
+      {
+        "kind": "step",
+        "title": "1. Find Projects",
+        "text": "Go to claude.ai/code or the Code tab of the Claude desktop app and select Projects in the left sidebar. If it is not there, open the More menu. On Pro, Max and Ultra, if you cannot find Projects at all, Anthropic offers a waitlist."
+      },
+      {
+        "kind": "step",
+        "title": "2. Create at least two projects",
+        "text": "Select New project, give it a name, and optionally add a one-line goal in the field that asks what you want to work on, plus the GitHub repositories or files it should use. Click Create project. Do this for each stream of work you want to keep separate, for example an API and a mobile app. Names matter, because you will refer to projects by name."
+      },
+      {
+        "kind": "step",
+        "title": "3. Send a message from one project to another",
+        "text": "In the project conversation, say what to send and name the project it goes to. You do not need a special command. Plain sentences work."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Pass on a decision",
+        "text": "Tell my [Payments API] project that the [v2 endpoint is live] and that new work should target it."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Ask a question and get the answer here",
+        "text": "Ask my [Docs site] project which pages still mention [the old endpoint], and bring me the list."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Hand over a bug",
+        "text": "Send this stack trace to my [Mobile app] project and ask it to find and fix the cause:\n[paste the stack trace]"
+      },
+      {
+        "kind": "step",
+        "title": "4. Approve the first message",
+        "text": "The first time one project messages another, Claude shows you the message and asks before it sends anything. Allow once sends just this message. Always allow sends it and lets the two projects message each other from then on without asking. Deny sends nothing. If the other project replies, the reply appears in the conversation you sent from."
+      },
+      {
+        "kind": "tip",
+        "text": "Start with Allow once. Read a few messages before you give two projects a standing permission, especially if one of them can open pull requests."
+      },
+      {
+        "kind": "heading",
+        "text": "How to stop projects from messaging each other"
+      },
+      {
+        "kind": "step",
+        "title": "Turn messaging off for a project",
+        "text": "At claude.ai/code or in the desktop app, open the project, go to Project settings, then General, and turn off \"Let this project and other projects message each other\". This also clears any Always allow choices that project had."
+      },
+      {
+        "kind": "heading",
+        "text": "Messaging versus reading another project"
+      },
+      {
+        "kind": "fact",
+        "text": "There is a second, broader permission. If you turn on access to a project, Claude in all your other projects can read its conversation, threads, files and instructions, and in some cases its memory. It can also stop, rename, archive or restore that project's threads. This access is off for every project by default. You can ask for it by naming the project, for example \"Check my Payments API project for how it handles retries\". Choosing Always allow there turns on the project's \"Let Claude access this project from elsewhere\" setting, which you can switch off again in Project settings > General.",
+        "sources": [0]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Read another project instead of messaging it",
+        "text": "Check my [Payments API] project for how it handles [retries], and summarize the approach in five bullet points."
+      },
+      {
+        "kind": "tip",
+        "text": "Use messaging when you want the other project to do something. Use read access when you only need to look something up. Read access opens a project to all your other projects at once, so keep it off for anything sensitive."
+      },
+      {
+        "kind": "heading",
+        "text": "Limits worth knowing"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic warns that a project uses your plan faster than a single session, especially on Pro, because each thread is a full session and the coordinating conversation uses tokens of its own. Projects work at claude.ai/code, in the desktop app and in the Claude mobile app, but not in the terminal CLI, the VS Code extension or the JetBrains plugin. A project belongs to one user and cannot be shared.",
+        "sources": [0]
+      },
+      {
+        "kind": "analysis",
+        "text": "The feature is most useful if you already split work into several projects and keep copying notes between them by hand. If everything you do fits in one project, you gain little, and every cross-project message is more usage on your plan. It is a beta, so expect the menus and limits to change."
+      }
+    ]
+  }
+}

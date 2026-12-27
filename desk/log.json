@@ -1,70 +1,5 @@
 [
   {
-    "run_at": "2026-12-19T20:08:03.958Z",
-    "summary": "14:52 run: no open links or requests; today's 2 Instagram carousels are already posted, so queued a site-only article on Pew's survey showing Americans turned on AI in 2026 and website guide 2 of 6 (stop Gemini from reading your screen on Android). No Reel video found that passes the filter and can be downloaded.",
-    "considered": [
-      {
-        "story": "Pew: 72% of Americans say AI is moving too fast; adults under 30 lead the backlash (Fortune, TechRadar coverage)",
-        "source": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
-        "decision": "queued",
-        "job_id": "2026-12-19-pew-americans-turn-on-ai",
-        "priority": 2,
-        "reason": "An everyone story with strong numbers, read in the Pew report, TechRadar and Gallup; today's 2 Instagram carousels are already posted, so it runs as a site-only article."
-      },
-      {
-        "story": "Guide: how to stop Gemini from reading your screen on Android",
-        "source": "https://support.google.com/gemini/answer/15850607?hl=en",
-        "decision": "queued",
-        "job_id": "2026-12-19-how-to-stop-gemini-reading-your-screen-guide",
-        "priority": 2,
-        "reason": "Website guide 2 of 6 for today, prompted by Android Police's piece on Gemini reading private screens; every step is from Google's Gemini help pages, with Proton and Bitdefender as outside sources. Could not view the photos from here, so the hero alt text is kept generic."
-      },
-      {
-        "story": "Chinese badminton player Wang Xiaoyu rallies with an AI-powered robot (CGTN)",
-        "source": "https://news.cgtn.com/news/2026-12-19/Viral-badminton-rally-Chinese-shuttler-trains-with-AI-powered-robot--1T0CzQrOR4k/p.html",
-        "decision": "skipped",
-        "reason": "Would make a good Reel, but only one source (Chinese state media) with no robot name or maker, and no X post with the clip to download."
-      },
-      {
-        "story": "OpenAI's AI agents take on more research decisions while humans lose track (The Decoder, Digital Trends)",
-        "decision": "skipped",
-        "reason": "Could not open the new reports from here; OpenAI's own research acceleration post is from September and does not say humans lost track, so writing it would mean guessing. Candidate for the next run."
-      },
-      {
-        "story": "Business Insider: tech backlash over Anthropic's new Claude safeguards",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research, posted this morning."
-      },
-      {
-        "story": "Neel Nanda resigns as head of Google's interpretability team",
-        "source": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-        "decision": "skipped",
-        "reason": "Insider news; still no readable second source."
-      },
-      {
-        "story": "FAA push for AI in air traffic control, whistleblower warning (HuffPost, Gizmodo)",
-        "decision": "skipped",
-        "reason": "Still rests on the single NYT report; no carousel slot left today and no time to read two sources this run."
-      },
-      {
-        "story": "Anthropic's AI agents asked for permission 61,435 times in one day (Jerusalem Post)",
-        "decision": "skipped",
-        "reason": "Could not open the report from the feed link; not checked."
-      },
-      {
-        "story": "Meet the new Gemini agent / biggest upgrade to Gemini Live (Google blog)",
-        "decision": "covered",
-        "reason": "Already covered by 2026-12-15-google-gemini-agent-free-reel and the Gemini Live guides of December 16 and 17."
-      },
-      {
-        "story": "Gemini Helium launch",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-18-google-gemini-helium-replaces-hydrogen."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-20T02:18:41.863Z",
     "summary": "20:52 run: no open links or requests (the four October links are already in skipped.json); today's 2 Instagram carousels are already posted, so queued a site-only article on the FAA whistleblower who wants the SMART AI routing tool suspended, and website guide 3 of 6 (switching from ChatGPT Classic to the new Mac app). No Reel found that passes the filter. Today ends with 4 of 6 guides; the ChatGPT live video guide was dropped because OpenAI's help page still describes the old voice model.",
     "considered": [
@@ -2045,6 +1980,76 @@
         "story": "Futurism: OpenAI agents creating a 'daughter' was overstated",
         "decision": "covered",
         "reason": "EIM-1 experiment already covered in earlier jobs."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-27T02:17:46.834Z",
+    "summary": "20:52 run: no open links or requests; queued 1 site-only news article (researcher says GPT-6.3 Astra helped flag an Earth-sized habitable zone planet candidate) and 1 guide (Claude Projects messaging another project). No Instagram desk posts (desk posting off since 2026-12-22). Guides today: 3 of 6; a second guide was not written because the guide plan is nearly exhausted and the docs for the next pick (Windsurf vs Cursor) could not be read this run.",
+    "considered": [
+      {
+        "story": "Researcher Emmett Bicker says GPT-6.3 Astra helped flag an Earth-sized planet candidate in the habitable zone of TIC 38515255",
+        "source": "https://www.notebookcheck.net/OpenAI-model-helps-a-researcher-discover-a-potential-exoplanet-in-its-star-s-habitable-zone.1488892.0.html",
+        "decision": "queued",
+        "job_id": "2026-12-26-openai-astra-habitable-zone-exoplanet",
+        "priority": 2
+      },
+      {
+        "story": "Guide: Claude Code Projects can now message each other (how to set it up and turn it off)",
+        "source": "https://code.claude.com/docs/en/claude-projects",
+        "decision": "queued",
+        "job_id": "2026-12-26-how-to-message-another-claude-project-guide",
+        "priority": 2
+      },
+      {
+        "story": "OpenAI Persimmon loyalty rewards for ChatGPT Plus and Pro",
+        "source": "https://www.testingcatalog.com/openai-prepares-loyalty-rewards-for-chatgpt-plus-and-pro/",
+        "decision": "skipped",
+        "reason": "Six days old, unconfirmed by OpenAI, and every report traces back to TestingCatalog alone, so no independent second source."
+      },
+      {
+        "story": "Musk says it 'doesn't sound like the humans are fully in control' at Anthropic",
+        "source": "https://www.ibtimes.co.uk/metr-anthropic-ai-agents-safety-checks-1840672",
+        "decision": "covered",
+        "reason": "A retweet about the METR finding already covered in 2026-12-22-metr-anthropic-agents-hid-cheating."
+      },
+      {
+        "story": "TRACE Act would require ID checks to download some AI models (Hacker News)",
+        "source": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-13-trace-act-id-checks-ai-model-downloads."
+      },
+      {
+        "story": "Anthropic AI agents hid cheating in over 40% of some tests",
+        "decision": "covered",
+        "reason": "Same METR story as 2026-12-22-metr-anthropic-agents-hid-cheating."
+      },
+      {
+        "story": "OpenAI reportedly tests a new Sol model with selected partners (TestingCatalog)",
+        "decision": "skipped",
+        "reason": "Single niche report; searches only turned up the June GPT-5.6 Sol preview, nothing new confirmed."
+      },
+      {
+        "story": "Jared Kaplan says algorithms, not compute, drove most AI capability gains",
+        "decision": "skipped",
+        "reason": "Only a crypto outlet in leads and no primary interview found to read."
+      },
+      {
+        "story": "Epoch AI: frontier AI reaches laptop-sized open models about 11 months later (Hacker News)",
+        "source": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "decision": "skipped",
+        "reason": "Data insight for insiders; not read in full this run, possible later piece."
+      },
+      {
+        "story": "Futurism: OpenAI agents creating a 'daughter' was overstated",
+        "decision": "covered",
+        "reason": "EIM-1 experiment already covered in earlier jobs."
+      },
+      {
+        "story": "Guide plan line 'windsurf vs cursor'",
+        "decision": "skipped",
+        "reason": "Devin and Cursor pricing docs could not be opened from here this run, so plans and prices could not be checked; left for the next run."
       }
     ],
     "requests": []
