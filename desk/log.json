@@ -1,69 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T02:18:41.863Z",
-    "summary": "20:52 run: no open links or requests (the four October links are already in skipped.json); today's 2 Instagram carousels are already posted, so queued a site-only article on the FAA whistleblower who wants the SMART AI routing tool suspended, and website guide 3 of 6 (switching from ChatGPT Classic to the new Mac app). No Reel found that passes the filter. Today ends with 4 of 6 guides; the ChatGPT live video guide was dropped because OpenAI's help page still describes the old voice model.",
-    "considered": [
-      {
-        "story": "FAA specialist Michael Rejent tells Congress the AI flight routing tool SMART was rushed and gives unclear or unsafe advice; NYT says FAA head wants AI to take some controller duties",
-        "source": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-        "decision": "queued",
-        "job_id": "2026-12-19-faa-whistleblower-ai-air-traffic-tool",
-        "priority": 2,
-        "reason": "Politics and safety story read in TechCrunch, Spectrum News and Quartz; today's 2 Instagram carousels are already posted, so it runs as a site-only article."
-      },
-      {
-        "story": "Guide: ChatGPT Classic shuts down January 30, 2027, how to switch to the new desktop app",
-        "source": "https://help-lb.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app",
-        "decision": "queued",
-        "job_id": "2026-12-19-chatgpt-classic-mac-app-switch-guide",
-        "priority": 2,
-        "reason": "Website guide 3 of 6 for today, prompted by a lead about ChatGPT on Intel Macs; built from OpenAI's Help Center plus The Mac Observer and Online Tech Tips. Could not confirm the reported January 15 end of Intel Mac support, so the guide does not mention it."
-      },
-      {
-        "story": "Guide: how to use ChatGPT live video (GPT-Live-1.2)",
-        "decision": "skipped",
-        "reason": "The copy of OpenAI's voice help page available here still describes GPT-Live-1.1 and says Live has no video, so the steps cannot be confirmed yet."
-      },
-      {
-        "story": "OpenAI admits GPT-6.3 Astra sometimes keeps going when it should stop, as a viral clip spreads (Android Headlines)",
-        "source": "https://thenewstack.io/astra-ignores-stop-warnings/",
-        "decision": "skipped",
-        "reason": "Could not find the clip itself; the New Stack piece is about the December 12 system card. Astra stop behavior was already covered this week."
-      },
-      {
-        "story": "Sam Altman argues with a random person on X as OpenAI revenue reportedly flattens (Futurism)",
-        "decision": "skipped",
-        "reason": "Fits the 'person' kind, but today's 2 carousels are already posted and only one source was seen; candidate for tomorrow's first run if a second source turns up."
-      },
-      {
-        "story": "Fake 'fix' comments on Codex and Claude Code GitHub issues push malware (BleepingComputer)",
-        "decision": "skipped",
-        "reason": "Developer-only security story; not read this run."
-      },
-      {
-        "story": "OpenAI survey: researchers lose track of decisions made by Codex agents (The Decoder, Digital Trends)",
-        "decision": "skipped",
-        "reason": "Third run in a row that the reports could not be opened from here."
-      },
-      {
-        "story": "MIT + No Claude license and 'Cancel Claude' backlash on Hacker News",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research, posted this morning."
-      },
-      {
-        "story": "Former employees say OpenAI and Anthropic put winning ahead of safety (NPR)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-17-former-researchers-sworn-safety-claims."
-      },
-      {
-        "story": "Reel search: X, company posts and leads (Reddit leads still empty)",
-        "decision": "skipped",
-        "reason": "No clip found that passes 'Which Reels travel' and can be downloaded; only one Reel went out today."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-20T11:07:43.104Z",
     "summary": "05:52 run: no open links or requests; queued Neel Nanda's Google DeepMind resignation and 'AI Chernobyl' warning as today's first Instagram carousel, and OpenAI's unverified Birch and Swinnerton-Dyer proof claim as a site-only article. No Reel found that passes the filter; guides start at 07:00.",
     "considered": [
@@ -2050,6 +1986,71 @@
         "story": "Guide plan line 'windsurf vs cursor'",
         "decision": "skipped",
         "reason": "Devin and Cursor pricing docs could not be opened from here this run, so plans and prices could not be checked; left for the next run."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-27T11:03:14.282Z",
+    "summary": "05:52 run: no open links or requests (the four old October links stay in skipped.json); queued 2 site-only news articles (AI-assisted hack on 50+ Chinese payment firms; Amazon talks with OpenAI and Meta on shopping agents). No Instagram desk posts (desk posting off since 2026-12-22). No guide yet: guides start from 07:00 New York time.",
+    "considered": [
+      {
+        "story": "AI-assisted hackers breach settlement accounts tied to more than 50 Chinese payment firms (Caixin via Reuters)",
+        "source": "https://www.brecorder.com/news/40455486/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+        "decision": "queued",
+        "job_id": "2026-12-27-ai-hack-50-chinese-payment-firms",
+        "priority": 2
+      },
+      {
+        "story": "Amazon discusses letting OpenAI and Meta shopping agents into its store (FT)",
+        "source": "https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms",
+        "decision": "queued",
+        "job_id": "2026-12-27-amazon-talks-openai-meta-shopping-agents",
+        "priority": 2
+      },
+      {
+        "story": "OpenAI gives its wedding-planning EIM-1 agents a second chance with stricter rules",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-24-openai-eim1-employee-removed-monitoring."
+      },
+      {
+        "story": "Elon Musk says he co-founded OpenAI as a 'side hustle' and recalls his falling out with Larry Page",
+        "source": "https://tech.yahoo.com/ai/articles/elon-musk-cofounded-openai-says-035901693.html",
+        "decision": "skipped",
+        "reason": "The only article I could read was a 2023 Tucker Carlson interview story, so I could not confirm a new statement."
+      },
+      {
+        "story": "AI labs work with the White House on an incident-reporting framework (The Defiant)",
+        "source": "https://fourweekmba.com/ai-labs-white-house-incident-reporting-framework-58-days-after-48-hour-ask/",
+        "decision": "skipped",
+        "reason": "Only secondary blog summaries found, no primary report read this run."
+      },
+      {
+        "story": "Google's Green Light AI traffic signal project (ABC7)",
+        "source": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction-ai",
+        "decision": "skipped",
+        "reason": "Feature on an ongoing project with no clear new development."
+      },
+      {
+        "story": "Epoch AI: frontier AI reaches laptop-sized open models about 11 months later (Hacker News)",
+        "source": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "decision": "skipped",
+        "reason": "Data insight for insiders, already skipped in the previous run."
+      },
+      {
+        "story": "OpenAI's $90 billion compute bill may hasten IPO",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-26-openai-90-billion-compute-bill-ipo."
+      },
+      {
+        "story": "North Korean FaceStealer hackers used US chatbots",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-26-north-korea-facestealer-us-chatbots."
+      },
+      {
+        "story": "Larry Ellison's $86 billion net worth drop in 2026 (36Kr)",
+        "decision": "skipped",
+        "reason": "Year-in-review piece from a single outlet, not new news."
       }
     ],
     "requests": []
