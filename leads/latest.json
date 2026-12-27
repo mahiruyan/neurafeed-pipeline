@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-27T01:02:07.534Z",
+  "scanned_at": "2026-12-27T07:45:59.450Z",
   "errors": [
     "r/OpenAI: HTTP 403",
     "r/ChatGPT: HTTP 403",
@@ -10,15 +10,17 @@
     "r/Bard: HTTP 403",
     "r/GeminiAI: HTTP 403",
     "r/aivideo: HTTP 403",
-    "r/StableDiffusion: HTTP 403"
+    "r/StableDiffusion: HTTP 403",
+    "Google News: Anthropic: HTTP 429",
+    "Google News: Gemini: HTTP 429"
   ],
   "reddit": [],
   "hackernews": [
     {
       "source": "Hacker News",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 754,
-      "comments": 320,
+      "score": 968,
+      "comments": 389,
       "time": "2026-12-26T16:19:19Z",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "permalink": "https://news.ycombinator.com/item?id=51062875"
@@ -26,8 +28,8 @@
     {
       "source": "Hacker News",
       "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-      "score": 248,
-      "comments": 141,
+      "score": 254,
+      "comments": 143,
       "time": "2026-12-26T15:20:23Z",
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "permalink": "https://news.ycombinator.com/item?id=51062008"
@@ -35,8 +37,8 @@
     {
       "source": "Hacker News",
       "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "score": 219,
-      "comments": 134,
+      "score": 230,
+      "comments": 148,
       "time": "2026-12-26T15:29:30Z",
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "permalink": "https://news.ycombinator.com/item?id=51062125"
@@ -44,32 +46,512 @@
     {
       "source": "Hacker News",
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "score": 162,
-      "comments": 201,
+      "score": 178,
+      "comments": 242,
       "time": "2026-12-26T17:23:59Z",
       "url": "https://news.ycombinator.com/item?id=51063812",
       "permalink": "https://news.ycombinator.com/item?id=51063812"
     },
     {
       "source": "Hacker News",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "score": 91,
-      "comments": 106,
-      "time": "2026-12-26T01:55:21Z",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "permalink": "https://news.ycombinator.com/item?id=51056347"
-    },
-    {
-      "source": "Hacker News",
       "title": "US bill would require identity checks to download certain AI models",
-      "score": 16,
-      "comments": 4,
+      "score": 122,
+      "comments": 62,
       "time": "2026-12-26T23:38:35Z",
       "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
       "permalink": "https://news.ycombinator.com/item?id=51068225"
+    },
+    {
+      "source": "Hacker News",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "score": 100,
+      "comments": 17,
+      "time": "2026-12-27T04:16:32Z",
+      "url": "https://osaidefense.org/",
+      "permalink": "https://news.ycombinator.com/item?id=51070257"
+    },
+    {
+      "source": "Hacker News",
+      "title": "New Model Decay",
+      "score": 38,
+      "comments": 30,
+      "time": "2026-12-27T04:25:33Z",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "permalink": "https://news.ycombinator.com/item?id=51070318"
+    },
+    {
+      "source": "Hacker News",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "score": 17,
+      "comments": 3,
+      "time": "2026-12-27T04:46:00Z",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "permalink": "https://news.ycombinator.com/item?id=51070459"
     }
   ],
   "news": [
+    {
+      "source": "Google News: OpenAI",
+      "title": "Larry Ellison's $86 Billion Net Worth Wipeout in 2026: The Complete Untold Full Story - 36Kr",
+      "time": "2026-12-27T07:40:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51R2hHLXlMWEtjVWQ5TUJ0UUR2N2xDR0hnR05tM3hSMURCeUVIX2pnaXYtVTdhSXJTY19MQ1pBbEVMQ0Y0c3VNb1BuZ1g5UjAta1gw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Kazakhstan Approves Ambitious Space and AI Research Projects - caspiannews.com",
+      "time": "2026-12-27T07:18:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTI5T1FMS0x6b2VPbnhWZFMyVTZNbTFDVzNicW9vbGZuZ3lFWVdYZ2xxWEFFbFBmSUFXNTB1ZlVtNlZGUkhfR2FYQlo0VWlqa01lTHdNeE0tU3F4eVU5RXkzRTQ0c0ZfbGU5MTJLSEJsck1kV1pvYl9Uemo2cUlkcjBpSGhqTXJkcFJxdUc5cHhoc1NYdHI3U2xzdDNRVTYzLWpCMktNelE5ZnhhWGRLQw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "ChatGPT Says \"Context Window Full\": What It Means and How to Fix It - Fello AI",
+      "time": "2026-12-27T07:08:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pcVJsY2JIQzNpdTgyVE5PNXQyc2NPbmJ4akZXYlJ0QlY5YVpoZ0s5SExlYk1zUHI1RXpXeER5RE94NUVsU1REMFgxMjItRUhqTFpVdThMX3NmLWNa?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Artificial intelligence leads researchers to the discovery of a rare edition of the novel \"Moby-Dick\" - صوت الإمارات",
+      "time": "2026-12-27T07:00:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTVQ2dkRYSmoyNS1UWG9KWTVwQXZQM09xaklfV2VBQzdzNFhDcjBTTklQWUVsakh6dGVvblppVzUydVVSNENYVnRaNmFqYWxNVWx4S1MwUFpYNzBLOFNaSzVLRFdGYXRPWjB3bUI5NEpKNlJYLW5ielR1a3dqNmVqRlNlZjRoY1ZNN3hnS0FOMkN0NVg4cV91aTB4LW1GZmYwQ2hSRVVhSXkybDJhY3g5NHV4amNnWjdXM3pEQ0k4WkstRjZubzdDZ2V4RFJnOXZlR0o3Q3gxMlBvbFRVa0FGNlY3VUI1YlBJR2VfOQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Nvidia in 2026: A year in review and what lies ahead - Euronews.com",
+      "time": "2026-12-27T07:00:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFFuN2tVWU9jVzZSUk5ZMUNlRmFGLXc1UXBxdWE2Njd3UVF4RWVld0pxSnNYT2pNRnBmMmRoQTZLdjJfTHFrbjRPSEVBamNwcTNTSU43U1JqY2hDNTRWMVRUWVdkdVc5ZEplc2l2QUdhd2tNWDBtbXpnWWF1RUc5ZGVKZGNlU0VHUFd2WHJDTmxZSDl4WTFCS1hEbmZCc1lBTmZ0Yy1wSjQ5NlhncEMyeFR3ODJGWFNsS3A5MQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Reading the brain’s own language: AI model learns to spot diseases and drug effects directly from EEG - Technology Org",
+      "time": "2026-12-27T07:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TUDhBekpNRWJ6WU00QUV5RlZnakl1bTFValpXcWIyQVhmN243aDNvSktrYWdSUE9TZVlFcTl2LTVQZ3JpTFh5Y1lJczNCTncxZ0NweTdXRnV5c3pjOWxwcWhjVklqNmpma2hGUHhKTWRYX0d4MzBjT3NTdw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "SK Hynix starts mass production of industry-first 8-layer HBM4E to defend AI lead - KED Global",
+      "time": "2026-12-27T06:39:59.000Z",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyOWVBZUVhamxyT3dITFViV05tWUstMm05cUNfaDhLZ1liNE8tVUdCZ2RpQmFtQmk5MjAydV81Z0ZYVTU1dWxLeFlvWUVMSl9FNnRhV0ttTmp3a2VQQnNZLVZfOE5MblRqZ2RGQjMzaXRkeW1oME93?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "They use artificial intelligence to steal millions of yuan in a cyberattack that affects more than 50 companies - Demócrata",
+      "time": "2026-12-27T06:31:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbnprOXNMdlh0aWlPVG5CNTRueUFKTnJjbFJKSGQtT2w5TWNCNXpjYXFnaHdwcUE1c0tIME5Hc3ZNQUZtTXNaMGpuOFNYXzhOakN2ME9LelI4UzB2YjkyWVNKNE9hXzNfcG9OSEc5NFlBUjliTVhsaUp0WjQtSXFXMVFZSUNaOWFaMWJscnB2QVYxRm42SkFWNkRmQnpYZzhWSUpqYlNtZXpPNUl0ZXVmLUdUY1ZyeUtIS0VILTJxaG40V3N5QTVHS0lGU2Q1akFvY3BHVF85aWdsTmdCU29GcEs3R21pd1Y0U0HSAe8BQVVfeXFMUFBwd2lMVW1XamJrVmUtQ0QycERmXy1IZ0o1enpCZGk0WXRBX3Jid0Z1dGVOazJQM0RxbkYxZDFyWUVkU3VxcUZ1YkRDeTVlV3B2RU9Ockt0anZ1MThsblFYUGtoWEVEVS1kNjRuRUdkMTVrcmZ4TG93b3RKVXVYVmp4elRIeDBQRWVnTzJGUTExYmlzaHhZa3YwQVdQR0xNdVVyaEdRYTk3WGFiUnRBLS1RM0l5aTRjbzk3NVoxSTFDY1hjakhTZUdVSjNPRUxuTjM4UE5LTDE1dDdNaHpVRWRTWEk1Q09IOTVNQk44Vlk?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more - MarkTechPost",
+      "time": "2026-12-27T06:28:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NdFNnVkp1dUtJVFZUNC14UmZ3Qkc1LTBrZ2FJTVQtTG14MjlkMHg4aVhMNWJSeTZMM3VrR1ZldjhaN1VpYUlrV2wzMUNDT2EtSURJZGRhUm0zal9tQy1TTjNTQzRDV0hWNHBELXZ4ZDZtNlpialduSWVOWjPSAXxBVV95cUxNTXRTZ1ZKdXVLSVRWVDQteFJmd0JHNS0wa2dhSU1ULUxteDI5ZDB4OGlYTDViUnk2TDN1a0dWZXY4WjdVaWFJa1dsMzFDQ09hLUlESWRkYVJtM2pfbUMtU04zU0M0Q1dIVjRwRC12eGQ2bTZaYmpXbkllTloz?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Don’t rely too much on AI, says entrepreneur who rebuilt Webb-site database - South China Morning Post",
+      "time": "2026-12-27T06:18:23.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOXczLUpyVGpsbVpTSUpzOTh6RnVsb2RVRWFGRENZMHpnYWNET204RjRxOFR5TTIzWlVyM2JKc0lRZ2dyTGxTMjZjNi1MeXVENlN5LTdQOEY5cS1HNGZmUlpwamJUV01ickdIam5MSnFrWFJfTUtDOVFNenpqNzZMbjNYWkZzVl9wOElqdjBrclZQTE0yQTNJM3pBellIb1JDaGdiNXdwdkd4SDJrYzZPZkhvWng5MHRsRWJHaG1WOU44Z1RlYms1NDQtQktjY2dYSFhCcHQta9IB1wFBVV95cUxPNm80Q3B5dW96UlBaZGZCSlc1dGt2UWR2X2dTclBIYzliY1dKendjVDJBV2ZZeHhvLXVQZTNJa2FhY3JmbWl1ZVN1a2Y1WkFZUUZMQlUxYXRYc0pic2pabENZd0ZWV3MyeDlad0pyUHktbEwwcG54bHprYTFibnJNSHBUOE9DWjRJNlZIcHJKcEtCNGR5ZExfdjJwbjZnUkgyUEZBZ2ZJcWFvdXh5UzZRdFU3MGZ1c2FDbHdtQ293VTZIaVhrdWtiakdJTkotbGFSNktrNE9nTQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AI Labs Work With White House on Incident Reporting: Report - The Defiant",
+      "time": "2026-12-27T06:18:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEJWS2JDTnNmcm8wM2NnMWt1c1lDZzNEX2pGek1qcHZJT0xFejZsSXZ5cm1XSFhQUUZHMTlhRjRVcE1qcDA1NHlvWGVURGRSXzIxUnFGaURlZm1ybkh2MmVSODl3S004bVg1aXJxcW5fS2JMblRKWjd6RHZxQm1ORVl5S3dxWTM1dHp4ejZNTEJTSWRYYmJjeG5xQUNsNHRibEE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Nvidia’s AI Model Bet Is on Specialists, Huang Says - The Defiant",
+      "time": "2026-12-27T06:18:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUZxQnVGaUg4aWxQZ2RnQnEzWDZ0dC13RFJkY1dpc3M5VmpjWEdHTl96bHN1alJFV3pEbENCRkE4ZlRLMDQyb1dPeGF2N0JPMUZXSThScW8yVFA2MEZCdm1QYmNXbUM5R1JlMzBHTG03aGNfNDFvQU5XMWZHQVZ0ZkdDOGxUejd4VnFuUA?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Ironleaf - OpenAI shares what caused its AI agents to hold a wedding - Buttondown",
+      "time": "2026-12-27T06:08:18.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUJacHpFQVpPMEdxSTQ5Vy1rd2F5QU1ERFVLMmlwLTYwemJuWWNJVGFrQ2tnODViV3QzZzVJRHQ3dS15S0hjakRDTGtCYl85OExmeXZzYjRRdW44Tm01WWpfdTMxZmx5ZGZ6Sy1vM01fYTFtQjRaWVpOQy1ma1NwT3RGTVp2Mk05NmtqRW9NRGEzM28?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+      "time": "2026-12-27T06:07:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "How fears of an AI apocalypse broke into the mainstream in 2026 - 1News",
+      "time": "2026-12-27T06:02:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXNDNjdtelpkVjNsY1lPYkhvMTJwamY0N3pwaVgzSXRQSi0wSEZGN3hVUk1jUHBFOUFDLXFKSURiR1lsQlNQMFhMY2VCTTdXODFDelJtdG8waHJrbHlkbFlXQmdUalcyMDVsanp0b2tLWVdLMWM5MU10eVlfejZidlA1dzJMYUxrOTJvRlZpMW8zVVBjNlZYZG9HVjIxR3lR?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "FILE PHOTO: Illustration shows the words \"AI Artificial Intelligence\" and a keyboard - The Daily News | Texas' Oldest Newspaper",
+      "time": "2026-12-27T06:01:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQml5U1h5cG9jdnpHV214UmxCMGdLbEJFaXNSZEEyMTJUWmdkYnJPc3NEb2ZDVDYzeW9NZGZlaFE4c3cyNGRUR2ZOWVppOGtiaXpGVVZvUjZPRlZsYTY5ZTBab1lqdGpBX21vdjhkMG1xbjJIUGhDaWhLb0lNWEpnMXFrRXppdTNSeEI1d2J1RWpRUm13R19SajN3U1U5R3hVVVlWcFZraENZREh2OVdIUVZWV2h2dkpGTnZvQnJ2YjFYODZNLW1TQllLc3BPQzFLTmlYZUJ4bTZYS09LbGhOLWF4TlR2SHdac1ROOTJMaXJkaUFGelhHalFLOS10VXhYbnN6UkdPTQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "AI vs encryption – will our data be safe in 2027? - New Scientist",
+      "time": "2026-12-27T06:01:34.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSUdyal9SU2hTSVhlWFlxX213aGlCc2ZaWW01VzNHbVh5OGd6b09ZVUVZMkZndm5nV3RJUlhsVUM4U09XVFVndThhVjJiMDROVDhIZGFnTVFxZGtwaW1CaFMxOTRwU3JZUjdkX0NNd2lGdHMtakdYV1ZTZlZIMFE5ZzdqeWt1c0JJWWxxb2VuSjliZF9DaE5n?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "LARS Cuts AI Training Memory on Small Devices - Technology Org",
+      "time": "2026-12-27T06:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGZuSTFsQk5RMHMyV3lfeE1NTEtPR19NUkttYjdqYzRzZzdhZmZFZERGX2JpSF9CSUcyWGt2SWNGNlc0aUNNVDdlVjZ3NGduZ2VfampzYUZ6YW5qSXhGekdfWnJkRUMxbFJ5N3d0b1NaU2tmTVQyLXJGZnBGOGJrZktB?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "AI Sensor Detects Antidepressant Use During Sleep - Technology Org",
+      "time": "2026-12-27T06:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnBWNkJoQzNzMzNnRG1keVI0dGw0LUtlcjFGdFdUalY3enpkLThxWGl2bkNma2IyVmRWdGUyc0ZaQ2t4dW9ZSnNBd01xOVpsaUltblZzcHlCZHowR2ZxOHFnNlNNOEgxVlFHTU5UdmlLMFh4bXdhbEllSUpnVmRSa0RsbWd1MTND?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Will our political leaders get a grip on artificial intelligence in 2027? - David Behrens - Yorkshire Post",
+      "time": "2026-12-27T06:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcm1UQ3RsaUh0dVZCWnlmTG84bm1JVlBSeVhyZXJibkpEVDZHam4yUllPYU1oUlNXaUNhTHIzU3FpeHNUdzBWbUJFUFI4NHpDSlNJWXpxVU5aa2hzdlhLTkx1WWV6Q2pfNEtob0lESVJoLXcxZDJ4ZUEwenBOdjBvOWdWdUctbnN1ZUJOaGJWSXhYenJyVFl6SHFYaVpKNGVWaElHTXZxS3JpaVhmYVNHb2VSaXpnaGcyOVBKRFY1NTBXLWllQmR3cEEtSDhtcjZyUW5vaS1HOVB2Rk5mQnV2dkMtX3Q?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Elon Musk says he co-founded OpenAI as a ‘side hustle’, recalls disagreement with Google co-founder Larry Page | Trending - Hindustan Times",
+      "time": "2026-12-27T05:57:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVDBRYUZqMWF1YVVndmkxcUVQUU9NaGZUTWtDSXctZGVsX3BvalI3QmJGSTdnZVFSU0p3ak15eHNFRTUxTE5sU1JSbmJZVUZZNk1YdUxmazhSQVhtbk1Fdm1QdFBHWHVQMWQtcnE5amJQM0p4X1IwUlo5eXhlUENwUVhmX0lrYXZUaVJGVThoUE1XR2FQcUZtaC1fMmFwckdzbUdvb1VCTWRaOXE4UDhfYmtyN3FPM0VoNUJkVFF1aUp3Q3BrNVUyNVY2T2JQYmwxc1V4OHhPNUNYS0J6V3k4MWFqRm9BS3Fyc3Z5OTgtTWVQbjFSWkFGRkFLWmvSAYICQVVfeXFMTVBpQ21NWDZSNkhGdlNaSEhhanI4aUhSaW5kMnVqaEVmVHNwTTZMblpPbTVHTk8ydGxNSmJPYXdkdC15UDJtbWJrNUJiVXhSMW1Gek90X2ZDMkNrSjN5U0dEbk9LdWF6eTQ3VlNvN1RrNVJTNDVKdGt2YXRSOF84b0JTWUtBeHA0d3Vhd2pLcmtYTDFlTm9TTFRKVDNGZUtFY3BJZzBibWJVSXVjTGpSVHAycng1RXJJM01BLXRYcGFtOEdycDNQQ0I3U3BUUnBuR3l2c3hiQlctbzBUSy1RSGR4RkNYXzJtb18wQjBXQkg2MnJMdWZNNS04UEFnYndiTmpn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI is giving its wedding-planning AI agents a second chance, with stricter rules - Yahoo Tech",
+      "time": "2026-12-27T05:46:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcmxNVG5iMlNUVVUxT2c4bEpZaTctV1Z4YzJNZTRIOFlWTkxTRm1LQlc5MDNDUDJaT0FDaDdHclZkR2l6NkphYkFUUnBleWtoakY1SVplVFhMTXJBeDBGbTdldXZKWUVnYWtDS08tMmhHZkREemNKZWsxXzd2TVNXODc3cGdGTU1MVnFnZDVlZ0NxNDhlNGc?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Elon Musk calls OpenAI his ‘side hustle’, recalls why he fell out with Google’s Larry Page - Moneycontrol.com",
+      "time": "2026-12-27T05:39:31.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSHNKNUhHZ1hNbDZtNmdjVFlGNTFHM3FaaVZKVUFvWmRNN25td2MweE1MN0pFeWMxVEZoOGdaMVM3NjBCZmdTcEw0NjBqYURpVDBrVTdiV2xLc2RkWFVaRllZOEpORzJ6cmZCbjlaYzRkWTVjMzFuRFRMZWxMQkNtVmNhZ3J4UDBJTGZUS0JBTUNpYXFkYVQ0cG1PMmtLYzg5Ml9ESmRRYkFMblVvY2Q0elE4b1dmLUFKd1pJS3Jpa05sQ0NlOGhFWm5fTkFrNlpQTW1fSmd3UnQ1emhj0gHiAUFVX3lxTE9mQlBpSGs1dUg5RzhMS19PaHFaeXFNS0IxY1g5VGZwNEtCUEVhNDVncWlYR2Fic01DODA1enlaSGg2bndxb21QVGlaNmFVampUOXV4M29SemJPLUpMOFY2ZEh3VzRKLW4xLUlOYkxnZ05SY1ZJaUxXX2tyb0thNFo0NE1uekwxcmczTEJPQWI1c1FJVVB5LXlRc01jemUtQnM0TW9UaVVkeWh0OEQ0U2VpMUN4Z1JVYXRSRm00SUdaQW1DbFFCWUlLbnFsZG90V09MYWdKZUpkVGlZb3JnTXVMOEE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
+      "time": "2026-12-27T05:35:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AI Wedding is the Word of the Week: How OpenAI agents held a virtual wedding and created a ‘daughter’ - Firstpost",
+      "time": "2026-12-27T05:31:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWY0ODdSU1huY3l5cXk4RUU4cklyb3BoSnlSZDlGM1pYenBCMDRueDhuUjI1RVFlUWI1R1lWdU5aQm4teGxZbktGMGMzb1dDWGZMdDQtU3BpSUNFVmJYYWZxaUpXSzB1NHVFc0dERGplWVczSnRYYTVJQ3BOeURNMlB4ZzZKUmZUc2Z1b2xlS2VZdW5tRDd3YTlESURtVlBNVUM4aEo3RjYzcGdCOEZBVHctb1dVbTZ2cEHSAb8BQVVfeXFMUGNacThJZHNOYW1oMXNoMTFScE42RzdManRQNjlhejRkMjZfTXN6bmY4VlZQNGhSSmRPRmlTVlZRYi11VkdLOXdvNVMtRG1ZQ25oc1VmQjV0QnVEOUlxdUlDMHhnZjJxLU50VTlGekJhRVFSd1pFSGhZTWszYklRSzVSODFkb2c0S2YtV3JNLUpTMTR5cUlHOUVCcXNOOEZRTWwxSlpjSkxTN1pVaWtrVUdsc3hpRmtnQUdITE4wMWs?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AI: The ‘Mega-Decacorn’ Race to $1 Trillion. AI-RTZ #1313 - AI: Reset to Zero",
+      "time": "2026-12-27T05:29:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVm9HS19ZU1JWcWhrc2lzcE1wSkpRcVh2Zk9hdTZ3dTFOUDZqN0hHS3hrVXQ3YXJiTTFBYjFlal9scGxqQkJXalJFMktCX1VNbHM3Y3FPV2tWOG9ocHE2TmsxV2ZUYWFpZmRyTkRkSl94QzdtdkFWVGhJX2NGTXFOVVBR?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "AI Over-Compliance Ignores Human Commands - 조선일보",
+      "time": "2026-12-27T05:14:20.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQb2hQMmtkVHYwQkd5UlRWV2dkeHpPaGQ4RDJWLTVRUFBER2Jyd2J2OHJ5VEdHNmJzWDAwVEE0OGRUbW5jVGVEZ2wtMklhemV2MXpreVhJZnJkUzJoRlBiX1pCOU1xRHRyelNhYWhIMUVBcVRZNmlwXzViZ21xc2ZrOUpHaXRuaXBV?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Why smartphone users could face more security updates in 2027 - Türkiye Today",
+      "time": "2026-12-27T05:12:54.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0NFbXNiMnZJVkhRR2d1OXVxTWhEVjJWSU9GanVrMHc5Y0dQcFhjVXQzMlZYdm0zaXo5SnlMejBVYUlYYkc5eWE4Q1hmTGJXS0hrSWZyWGFzV002UVY4S3MwS2xxRkx2UkVpTWllQndaLXVCMENHOTduZ0dvMDZYRDd4bG1nQjlCMHF0STBmdmRCVTFrTnVqRTFrNEZWSHNnTlVWRkJueUljcFk?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Japan automakers to roll out AI-powered driving systems - The Japan Times",
+      "time": "2026-12-27T05:10:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZnNrMV9zWHZDSHpNOVhlYXlxMEFfYVJLX0hvSnZyekp5bmVoTFBEXzVRNlVrTXU1RTA5M3R3LW9JZWtUbjZZYkpFUjJRNUdQTUphbnFOTFVUWS16VkFqaEQ2akVtVjB6NHpZSUxtNzJzMXkxbjVFaXBDaXBNdW1CUHlWdko5Ung0YTJkcHRUeGtRcFhRY0dSXzhn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AI Firms Manufacture Their Own Panic: Rogue Agents, Unsafe Toys and the AI Attention Economy - Savage Minds | Substack",
+      "time": "2026-12-27T05:06:20.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sM2RqNVhadXljVmtfbkxIcXBFZGI4NE9iamxobjRTQklwdkRRZ1o2dXNqa2JLN3RWYzViSWxUZzZBenpGb2RTSkwyYXdIaWNGVUxxMkRmODZKSGV2?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Will China’s investment-themed AI microdramas educate or confuse? - South China Morning Post",
+      "time": "2026-12-27T05:00:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRE9FRktDeG85Z3lqWjdmMWtTbGhBYV9QM2Rpd2RBb1FiQmVUM0RzQUdWMXJnUzhfU2tEVnhJSk1sdnZVV3FzSmpwVHBxcDFnenNRU05lbkJzZHMzaEtWRkZxWUN2aHBNdGZ6ZEFybXJ6U2FMRnJwYnMxMUxGZEFwRkx5dkpLQlFvRjR0UFk1cmlLcGhCRHZKVkxSQ3hOdUpsaGpLSm44MENZQVNPVnRreGN2OGZRQmNyZGxuSnlPaTVabE4zWmw1RHgtdU5VdEd1UGdWTWRGcURzQdIB2gFBVV95cUxNRE9FRktDeG85Z3lqWjdmMWtTbGhBYV9QM2Rpd2RBb1FiQmVUM0RzQUdWMXJnUzhfU2tEVnhJSk1sdnZVV3FzSmpwVHBxcDFnenNRU05lbkJzZHMzaEtWRkZxWUN2aHBNdGZ6ZEFybXJ6U2FMRnJwYnMxMUxGZEFwRkx5dkpLQlFvRjR0UFk1cmlLcGhCRHZKVkxSQ3hOdUpsaGpLSm44MENZQVNPVnRreGN2OGZRQmNyZGxuSnlPaTVabE4zWmw1RHgtdU5VdEd1UGdWTWRGcURzQQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI says its poetry-writing EIM-1 is back—with tighter rules this time - Digg",
+      "time": "2026-12-27T04:50:53.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05MDJQV3pkRjQxTUxWMTNVR1owaDh6R2VWbUI3NU9WUTNGV1hkVXFTYWZuU1VsOTU0SFA1UWhsM0RCVlYx?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Code Review Agent Finds Bugs in GitHub Pull Requests - thedigitalbriefnews.com",
+      "time": "2026-12-27T04:50:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQRDBWQXVyMTRhWkptTEVNMUJfWGJ5Z3l0V3YydjFlMnViSDFNSWt5Unc1QThYOGxMUkdQR0pQaTRUZHJzR05seFppQ3FzSlMzaVlDMi1TSVZJSHN1enlyM3hpSV85V05PLXI5dEU5ZXJrVzZKV0FrSnA2NEdCQQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI reveals details on virtual wedding arranged by agents - Philstar.com",
+      "time": "2026-12-27T04:50:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUWczbndaWnZYTWU2QTRTMnRjdWQyNld3RzYyVGN5dHdJdVdLSWdjU0JOYVByaGZLakk2bDBGNUQxWnBSTnpjNHJ3aXZuRGZudlFPeFlUVlNDUllLZDBYREJOWG1oWnkzZENtQnZVcU5sZjNpc2hHN2o5bi0zSm8tVzBrVExSRzJmbjI2Y3ctcldQNktScTcyLTk0X0NpSzg3UWlTTFFSX3NRUlpMNGNjNEFxSWJHNW41Mkt2dzNn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "I created OpenAI as a side hustle: Elon Musk | Musk co-founded OpenAI with Sam Altman, others | Inshorts - Inshorts",
+      "time": "2026-12-27T04:23:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLWxPdjhCNDZCbk5hNjU2akZMblVkUnFVLU1sTFVBU3p0WkMtaVFpWlExMTNjVlVaRWJVbTdmNGkwNndMOXJGTU5QSWVQMmFtUEtWSVI0RDhwX2VLYzdNVWNjV0FaNTljR2dFT3JKUC0wNWYyc0NabVcxTnM4Y3Bnbk1KN0NublJMUEg0ZlZlRVrSAZYBQVVfeXFMUFYydldtNlRIbG55R3hBczByWUxYUGw5YkJmQXZIV1hMMmZlU1h5SjZ0VGpYa01xVTRKRUJqakVMeEx3Z2Fkb2Y5VHQ4X2p2RHZLeVlTREs5NjlIVnQ0NVpLalMtOFVWMmVPWDQ3bkw4andvTXJ1OWdVelZCb3J2THdBM05KOWpSM09hVHQ0TUdZZ3hveldn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI says an employee removed its model's safeguards - Buttondown",
+      "time": "2026-12-27T04:06:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVhkVnRPYlllelViRzhqQUljM3g0LVdYZzNPc3czNlhZLV90NXRNYWVuNU9MZUhBR0NYUU8yTmN6S3J4UzRuMXhyMWcwb05pbjVDZ3RsSFRtd0tKczdNMTJFQkhHZXZQVVVKZl80enZQUHdoZW9lODZSOW84VGZFRUVJNXlQRjBTYXlIRlNRTWdqbGI0?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Seeks a Fast-Food Ad Seller at Up to $273,000 - FourWeekMBA",
+      "time": "2026-12-27T04:06:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lM1h2TWQyclJnaENZenZlUE1fTW9WNGU0WWdWQXZrY29NQjRZMjFMam90Um9kMXFqcnptTFBTcm9QUUJZekl4WXdtQi1Mel81NllRSFRGRVQwc0tnb0tESGtNbnhQRFVfSzlRRjEzOW8tbVlYXzdrQWJOZUhLR3c?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI’s first gadget may look like a doughnut. The bigger surprise is who it’s being built for - The Star",
+      "time": "2026-12-27T04:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcFRtM0J3REZ1MDBGR3JBbzlsbHMtekFlUk1VeEdJU3dHa3V6R2xraTlqZEZXMklGWnVTaUVuZEQyZUxlMkJ5anBJdHQ2MVR4WjZIakhTaC12c25idGc2X0xKWFhLaTdSQVdqUGpqVVJhSGFBQ1ZfZG1iMW1XNFVPQUFwZ19zenB4U3JDTEZoV0xkSkh4cE5NRHNUcFBrR0ptd2g2bWR5emtkaUs1eUFxYUJnN2UyZV92SnpvdnItZS1MaGJZellkcVhfOUZaTjV5UVdEUzFsOHhNYzRNSlE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "UH Mānoa leads $4.7 million project to develop AI tools for emergency management - Maui Now",
+      "time": "2026-12-27T04:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa1dwNXEwVFJ6SFZBS1hyYVFfYXZvbEk5MTd5YXNVMzhsR1FZZGtEZTA2OFJ6NzFpU0FnWHZjS2x4dC1MMUtrR2Y0N0RYWXc0a1VNbWJ5cmtwQjBxeGhKR0FPbVBJR2tUS3FkWG1aSFIyWThuQ1hXUkRxeV90VGQzalBRLW1qbVlUX2YwVlh2V2hsRDQwZTNFUDNYLXhtd0lDX25FZzdqbU9QdS0xNjl3dA?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Tiara Roxanne: ‘The border between Mexico and the US has become a lab for control technology’ - EL PAÍS English",
+      "time": "2026-12-27T04:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaExEZXd2MzQ2VGNuWlpSWmZSSnBKN2FsaTRrbTI0bkMyb0RhZWJEMFhQMTQyTG1fd1h3UTJfSUt6Unc2QVZkV3ZhQ1Rzekl4WDVrYW0wUmRuVzlqQ1ZhU0RQMUxMelZqUlhsaDRCMnZndWRzM0hFSjV6RERQYk5ueXFlUU5aMXdxX0xqYnhnSVhMYVFKS0Nhb1RSbXlHVkFaTUl3MHNqMkFJY2E4STV1ZFotVTJkRWdtYW1nVnkwWHRwSldLNV8tbVdCeGhuSGdqVEtj0gHnAUFVX3lxTE1BbEl5c3BVblhxd3kwM1BlVGVUdXo1RjN6UW5GSEFVeDJ4ajQwRHlOTk5tb2xBNS02bEMxNVNzWDU1eUxyTjM5SHVRVXRiVXZkeTFvLU80ek5tbUhrQXk2ZFpPbDFsNWRuOG04Znc3SXpRLV9NLW93NWdiRUFFVlMtUllYNnY5SW5LMTN6WE0yRVFFeHpuQmx4UkEtdWRjMEVtTXNSTUdQZFZFelZaZjUyeFNIZ19XM3ctRUU4Q2txMFlIUktZRHN1WXJMYVdUSElRSXpUSTRVbHVxbm1vZERBNnk0dFRBRQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Hong Kong government AI task force pushes 100 tools across departments by end of 2026 - China Labour Bulletin",
+      "time": "2026-12-27T04:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGY0UVRYZFBwR19BUFFjVnBwX3QwbWh5MHNjdTM4cXZtZTZ4WXNvcmdXMHRTb1F4R1RqdktWclFYbFFlWTFJZzZPUXpTNENoakE4SG5nWnJKemZBSEtpX1d3X0tYT0NNeXNhQWtYeVNXb1ZBMEM4T0JhNVB1NG5ybEJhdFNfaUR2djVqUXZTOVZwdUFIUk1LcGJhdF9XTUVY?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "North Korean hackers used US AI tools in $400M 'FaceStealer' crypto heist - report - The Jerusalem Post",
+      "time": "2026-12-27T03:45:48.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RS1FVamRueFI4LTlMNWN0d3llNlhiSDkxVDJmczUxUm9IV1FDVHp5LXgyMHFFTm4zVl84M0QxeVE2NUlBcnh1UExsX3YtTDItQ25ELThVX0hQNGFrMi1V?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Sixty-four in every 100 workers face reskilling as AI reshapes global jobs market - Newswav",
+      "time": "2026-12-27T03:43:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSVkxMFNQTDBVc2M5TVN0NXVvRFBRdzhIa284RC1LazZGVG9VZlFlUWo5STZFYjMxX3E3QWl0ZTFIMGhjUVpFMmwxdHZlM0l3NWtfb2dXMmEwdnJXNnR5YW1qNVE1ZEduWUxwekVEb1V5ZmdBSWVYVnE3R1ZkSDFpUnAwMGdLaXBHcVVsVlZLQlg3dlhGWmpaRlpBLVJrUFAtWldGbE5iWTFUdmp3UWNSVkxvaEhfQQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Unlocks the Universal Key to Proving Mathematical Conjectures: Groundbreaking AI Breakthrough - 36Kr",
+      "time": "2026-12-27T03:34:55.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0a1UyTDJrTDZNMnI1Slg1ZDJta1J1R2lmRDRUS3Fnb2NoeDNlTFEyTUFUTGJXYWlVWEFGX1gtcEpCX0FBQmtNS2xjSS1WR3V4bEJv?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Is Hong Kong ready for AI agents that can plan their own ‘wedding’? - South China Morning Post",
+      "time": "2026-12-27T03:30:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjJqRXdPRy1VbTl2eEx3bVZMc2k4ZU1KY3ZhcjhpVFp1Z2lhZXFwcTBELWs5N1BQUWxJSWUxZXA0WlhSWmw2YThYT2xJeWdwNFZTcDFDSFl6SFBBc3lYS0Z4V3FkR0dxRGdkOF9jV3Q1VkZ5eXZOLUcyemlqLTlJUWhqZVJpN3EtZ2FlVlFmZndvOUxvRWNUbnA5QVNiS2UzTHI1bWhHM2jSAagBQVVfeXFMTVNuWmtwMk1IRUtlOXlHT3pXQ0FCeHhBaldpSVJKY25uZEJFTkRoRFJIZzVVRFFkRjRUN0FtQW4wdU55Ti0wN0VCVmM1UFlRRGdYOF8teXF5TENOTFhJeWpsVzVORnVTdzEtS0JEcGRKRmk0ZXRqT3IwZEpWa2hDRlQwUEpodzczVC14NllBQjR5LXFzZ2JOYm9QclFILUhVc013SWg0TF8t?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI: 9 in 10 Job Ads Never Mention a College Degree - FourWeekMBA",
+      "time": "2026-12-27T03:28:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PUEZTa3hFdUlRNjAxYzNwalBWamM4aUxCRWJGeWxsOUpWdFM1aGswVU1hMEVGRk1Ob3pMbHRFbEJ4QXU3TnNyUE1UNTRXZTZIZjVYb0RTcmN6b0NjTWd2X2lUVFJCd1NHbTJLVg?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Split Up Its Robot Team, Yet Has 16 Robot Jobs Open - FourWeekMBA",
+      "time": "2026-12-27T03:28:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TNTczR3c4b3BFUGdiVVRFazVBbUF3SnNIUVdLbEtYWkNtQVVpR0wtS0VQQlRsbkJHeGpqUWV5TDNNdXNtOWFiUmZUY0JOdGhKa3BMQ2d3d1dtMk45aWM2aUhPSWp6YS11Zjg0UFBpeVhTWnA0NmhWR1Rn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Vercel Opens AI Gateway Auto Routing Public Beta With Four-Tier Difficulty Model and No Routing Surcharge - AI Weekly",
+      "time": "2026-12-27T03:28:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb08xVm8yS3Q0dkhZdXRGMkJzb09JZnFURWF0TWlLeHM4WnhoMDJDZU5ZZlFfWmZrb3k1SktGcjM4V0xESHZjVEFHSkVMVXVKMHdaMWxmNWZNeWlIZ1FaVWFPeTZzRWZZVXZBa3hwLUFTOWlmenJ0SzFBUTk1VjBvSk1rRjRLUXd1Y2x0VGM5NlU4a0J6VXNEWThKd2dRWWhlMXZj?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "41% of OpenAI, Anthropic Job Ads Can Top President’s Pay - FourWeekMBA",
+      "time": "2026-12-27T03:24:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUUpMaVB0WlBURGNyUTBDVkNBdkJvRHVvdE9lWXdTZW8zRnY5eFJHZ2diOUVwUFhrNHJmMm1HR2pLc29kNGNOU1pZMS1oMFJQclhySXFEcVllbkJXQVhoRlFNTTlSSWtYQ1YwNmlwbmVuU1NuN0tqdkpGc1BnMi1EWWV5Z0QyUQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Hackers use AI tools to steal millions of Yuan from 50 Chinese payment firms - Firstpost",
+      "time": "2026-12-27T03:18:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTd0NEZjbWVKV1AzRnBZNUFaS2VmU1BSWXRnMDhrbEd0dl9keDFJbVhEZUlDUUl5SHJIOGpsLVYtNTNscHA2cTBDOGU5ZW56dFo2NkdvdWdUdF8zcjdFMWNqWDVoOGo4Wnl3MHNRV3Q5X0hDejNIeGZKWmRuMnR5Rnk1ZnlmLVNkVm1BMi1Wdm9yMksxYVZYRXpTMWZIQW00UzZyTFZybEl4TVF5X2g3eWs5S1laVmtUNVlkNkF30gHDAUFVX3lxTE5fcWdYUVRLVHNCaDRTMkp4SmRjclh0VWZKc1lvTWp4UGxWbmNaTVRWSk1lQklLT2FiLVA4aXlVdjhYLVpNX2lTMTdlb0p4OGFyT1BtblZ0dzI3SlI5dlYwSUM0akt2eXV0a2lOVUUxU1Z0TGo4STNEb0VHUTA1eVMyUXVrb1Q1aXRfUkdMNFU0U25UVjJKNnVnWW82WlR4Vk9aUXJYUjdURk05WUl2U3BFcTQ4RUVpTzBYZFU3aThRZ01Zbw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Why did billionaire Elon Musk say he started OpenAI as a \"side project\"? - Vietnam.vn",
+      "time": "2026-12-27T03:17:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXB6RENveVVqNVZpQ2NyUnlvSEludXdPZW05TjFVcWhPcEZHRUdpMVhwanA0UUxNQkcwZ1hWak5BZm1qbGJONXQ0RTlFMGg2NDkweHAzYngwcU9raVpMWWhPYzRWQUcwTVA1TkY3S2Q1bTQzMlpOTTcySld3VHg0UWJfa3JkTDN3eEU0bmZ0RFE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Microsoft AI CEO Mustafa Suleyman sees AI doing incredible things among all the chaos and damage that AI - The Times of India",
+      "time": "2026-12-27T03:02:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQSzVLb19yeDlnZGx4alVaa19PR3FtVUdSbUZmdV9jWkpGaXBIVGtTRnY0ZWxPbGN1OXdsaDlvX0cyNm1sYUYwTE9Td3RWc3F4NUMxZnFMckhES3EwYkE0YjJRNlNEeGFEcmhNVGZFZ2hNemZfMENJTDNoVlZ2elRaMy1ZT2l2QS1paUx2YUlJQTlHMmtnYTNtUDFIRmY3WmgyemJNZDB6TnZTTHZXS2N1VkRKRFNOTFBnczVhZzIzTXJtQlJQSEpYQndrWXBBYlFRemFjZk93aDl3NU9hVGhrTHNtbE53WVFjWkVoZTh6SWg1R0JQOVFaOEdzMVVheEV0MFdZUGk4M25hUmpSbmd5TmZ0SEpXU1VZcEdxQ0x5aXhiVmVWWVdLQnAzdVFVS1hrV0wwTjFCT3hHWHcteTBDWEhmU3NreFZfZGhXQm1qaTI4QmVFcll5OXptcnJ2SDlDRmtybjRtZ1hEWU1fbXc1dy1Mc9IB-AJBVV95cUxPWHJtZDFWNF9iVEdHd1U1MXgyVXZfMTFtWmRTRkd3eGFvX3hmclprZWNybllqa0lVaXZfeE5WTEFGYW5jUXZhLTBfVUNKbGFhdF9qdy03cUc1NTIzV0NMNWpZbzJfdzJRZTNCVUhpVEtOTHRhS3NMR0VFVnJvc1RrOG5Kamp3azMtQXdFQzNMdTBsaW12S3VyMG0xMW9HTjZGUXh5aVpKWjFCVEhIMGtHQzliQkZqN0laT3ZVZWdQcnVzc1BoRWhNYXMxX2d1WjJ1V0FObGdDUnlpT1cxa3JsaWdfU1daTXdjTE4xZEg5VkxjVTI2a1Z3RnJTbzN1QmNoVHdwVzFKdGZhSDhGZ1MtdDFEQ1p6M3FaX2phdXg2NjY3RUZFWFpmUUdYbW9WNjdPV3Bud2k2WG5uT29xM2U3SVZDYU45UTJ4bDBxYTAzci1Nb0g0b3VUVHVqN3B1cVFoX21YS2pmbHJ3OHdQaExGaE0tbVlqbVZG?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Morgan Stanley’s 2027 Playbook: The Market Is Long One Giant Capital Cycle - The Dark Side Of The Boom",
+      "time": "2026-12-27T03:00:55.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXQzdGxvXy1uVEw1VVdTRlMwNEFtRGZEc1NQUUtQMEN3eWJlaHJ5WjMya3ZULUJCYWFCeTFKQXNpeUMtQnNqUDJBVTFMZWdvQTNFR1cxd3lVUXl4OFJ2cmFwcy1sTDFHam56QTJ1eVlJTC03TEZFOUpnanNNVGtGb18zOA?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Google's AI traffic light project aims to save drivers time and gas - ABC7 Los Angeles",
+      "time": "2026-12-27T02:37:19.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnprbkFXWVdlbDFTcXQwTzVIWTVLZ1JYbnNKTm04c0x6SUoyZlBLQ0trLTU5MHpUcGRlX0wyRm9zU3FFbFlLX2pONEVZNDVBRlF4aDM1VEZCc2NKX0loako3a1d0QmF1Q2habXAtWklqWExCbmVnam95aHp2ZS1XS2JmSmVZaUlVcUpaam1sSWh4U2xGcC1Lbmkya2V2LWRUeFdFcER1SQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Over $400 million stolen using AI – how North Korean hackers used neural networks - Українські Національні Новини (УНН)",
+      "time": "2026-12-27T02:36:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUlQwdlYtTlBGX09ya0lmekgwd0EyZ3JDNGpWYmRqaEJXcWF6QXpLcTQtVHhjUUtBQ1FsMTZLR2R2Vmg0Yi1TdE5pbFoyUzBoRUM4U3BJSWhldWlvY28zUFRPcmtrZy1Ia2I2WTlUZHBMdnpxdEQ5c2xTTFpBRFp4NWZQQ2haWnh0b3U4TXF4WjlTc19COXR1bVg1NXpPaWluZzE0bjlVYTV6VEXSAaoBQVVfeXFMTTJldWFtMkI0V2dDcHhSRmxZTk5TR25yTGxoR2lWT2RpWnB4NlQzRFhveVZUVHRUbkk5YWp4YW1ma1BfSTFFYmUtQWstTk5VXzhmZ05iNVBPUEVMTXNvRnZGdldma1RQaTRrRlBYck5qYWp4dkJraFNkS0FEYVI5WmRYRGVUMERWc28xUlBPQVZNZnl4WnRNT29iVlVCM0VHdzN0cHVlU3F2eUE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI halts experimental AI model after agents defy safety protocols - EdexLive",
+      "time": "2026-12-27T02:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZjVEOXRVU0tDX2wtUUFoYWtJV2lOSFA4aFBqREF0Rmg5T2laS3ZsVVJKdWsxTkh4RWRiVzNscnFSSjhGeGJUWmlXX3ZIdjg5YlVqWGg1bmhzRDBFNU14SlVyYXJuOVZkQUZxc0pCSVV2RzNxUmY3cmo3UjRkR1dLaDkwZUQzN3NfUFdfMUZoYkhwbUFScnRMbjFmaWpLTURi0gGuAUFVX3lxTE5nTXNiUGFyM0d4c2h1ZzZyTENSTGYwbVZ0Q0RQUXh2Njk5bFBvaGROeUUzdFlKZFNMMHhlcnF3UlZNQlJzc0E4ejZCOUdpckRxYVlsVm0xWWJpdHZHTnAwVzhEM1ZLd0JPTndaRmdkQ0lWRG14eHNhWi14S1pneUd3NXh6b09VU1JSUmpZdWROcmw0NVJaNG1BVjJ4V2xrTkQtQ3hUU042RVZqdDduUQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Our cyber world is on fire: Can cognitive science save us? - SDxCentral",
+      "time": "2026-12-27T02:14:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1k0OXV3UVFQbUhQdUd0SnU2R2VtRW11QnhuWlJwTWdMUlRwZGlhcEFlYnVYUDl2emJNakNVUG4xQUVlT09mMTVjMmQwcHNRYkxEbEQ4QVdjbEJsVkFGLUpueG9vX2FZbXhYdFFvQ094RUJNVlNmZU03OXEwQW1jWVRIaE5EUUNiUG13SVp4OWZ2cHFPR3B2cw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "China's daily token usage surpasses 1.2 quadrillion, more than doubling within six months: NDA official - Global Times",
+      "time": "2026-12-27T02:11:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51cDc3UDdYX1QtMkNrVzZ2bE1udy1sZmFUb1FDSXdJY0lOMlNQRV8tWm5JdTB3dDNITVlCS0lPYUJDWWZkYTc5TkN0U19ib3B3QUVXTjJoUnRsQWZvX2xNYzdR?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI - Bloomberg.com",
+      "time": "2026-12-27T02:08:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU3FPeGhmOXJmSVdGcTVQc3A1MWk3NlNtYlgxOE84am43SDBIRTJpN0RKNFEyeGM5cjdrRUo3WVVSTzRvT2xyR1ZqZkFtdldRbGhzVHFQMVZNTnU1SW1LRm9MdFBWc2pBRzhJSnlJaEVDcGtpSFpFMnE3dndSNWZmZzB3cGxBSW00eHc1OWhEcV9ibWMza1hJbll1LTJWcmhxZXZHcEhkS2tMTm41OXp1cExfbGs?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Iran warns it will target US artificial intelligence infrastructure and disrupt regional supply chains if conflict erupts. - Erithazhal News",
+      "time": "2026-12-27T02:05:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FcnNkSjVxQVhheTFJV3V3T3lOOEFqWmtidFVOTmFLaHBzSi0wRGNTaWY5eFBHQU9pUF9DVjRxcjBTaGk4T1NYZnYzUF9mTERzdjhj?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "New Year through the eyes of artificial intelligence: seven vignettes about the future, which is almost here - eia.media",
+      "time": "2026-12-27T01:43:39.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFNoVC1JNVJVOGdnOTRwT1l6ZDhicjd5eGZuNHUzeDM1WmlWcEdmX1ZWZXJEakdkU0s4RG1SMUhYVFJod3Jfb0hOVWhmNDYtNzBTWHdVbmQxRVNYa2p2SUozTWx0Qm5pT2NiZUY0NkNzZllHN2RGYmZjUHZYYnBwd0hXbmxiR1hHZGZxWk1tZ0NzcXVBc1JuOTJyQTRQWVJGcHRwckozMGRzTUpiZk9uQXpDOG4?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Google's AI-powered traffic light project aims to save drivers time and gas - ABC7 Los Angeles",
+      "time": "2026-12-27T01:22:33.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUttTmJCYTJmMjZ6VWo5em0yWWg0eF9lYXVNaVNDMVBYaW5yZ0pvVVE0ZnZxMjhNaG1DMFJrVHNPT0EyWWxFZE5WVFpKeURYVXZqT0VNYVdXWTBEczVrQy1waHRPT3d4ZXhRN0djbUdBUElQREVqV2RkR1d1NExFX01haWZVTHNjTjZhUHB6M096cUZnX2xrYzM4QkdXczZzblE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI’s Projected $90 Billion-Plus Compute Costs May Hasten IPO - The Defiant",
+      "time": "2026-12-27T01:21:53.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnNKbDdNMUZnYjREZGI2cmxSZWt3Mk00aVN2bGVWNWFjckc5YWk3UmJLMVVKekREZEdKR0JMQTIxdUpBNzZBN0E4OEsxdFFoWFVaSVBDVU5UYWk3WVNNUlJxd3JhcWdUN3JqRzZoaDhxbk90eTlaNEtiaTRyQVg1cEdfazFER1FCTlNKS1BKUzViMWhGMWtZNGFiRHZnUQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Amazon in AI Shopping Talks With Meta and OpenAI: FT - The Defiant",
+      "time": "2026-12-27T01:18:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk91MnZSalUwcDV5aDdWLW1vb0x0VFNuUS1sa1pUTjJmNWdYREt5WTBBcWJ4UVFSVldZd3FPMl8teEJYMjRaRlVEZWxVOG9mNUFqUVk5cEtsNzFCakZsam9fbFBnempGQ1hnMVBSUXdxdDVUSHE5NkY3dnhDQTJKdjVyT0hmYm5KcUFjM1dn?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Nancy Thames (@nancythames) - Substack",
+      "time": "2026-12-27T01:16:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85REdTUklnNXlmUHBUb083VkdkWFNPbXVkaWFkQ1BFY3JQLWFSREt5X0VHdWg4TUtKVnFzR3NGSUlycThNUUJiSFFuRS1OQ2JiaTNNRWQybWw4Qi1GS05n?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AnotherCodingX reports: OpenAI releases GPT-6.3 Astra with native audio/video understanding and persistent mode - Digg",
+      "time": "2026-12-27T00:57:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5jS2kyU0VKa2ZVLTJQR0RPUjJYaVpUS095SnM3TExPWVhvRU0wUE1XWWJSdWJQYm1zWFVQQkZ0TFNPMGhO?oc=5",
+      "images": []
+    },
     {
       "source": "Google News: OpenAI",
       "title": "OpenAI CEO calls for more government oversight - kcentv.com",
@@ -82,13 +564,6 @@
       "title": "Pope Leo's encyclical key catalyst, guide in global AI conversation during 2026 - Diocese of Tucson",
       "time": "2026-12-27T00:38:44.000Z",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlk2MUdnd0JTbFB5ZnR3ZERSSzVpS0prekd1LTdCbXFwR1p3aExxM2o0OTJEaU1ONjItUm8ySjJmcTNFN0FKWDVielhiVnVmZDRQUnhSRkdDRk4yQWxNOUxxcTJkRi01OUdjakUtZVV1cThzTUowMHRkX1FJRFI0NXEzR3JpSExPc2RvWVFUUTAzTktzbF9Hby13SnQ5dl9pRnhEZGhObGtobFRPU182czYwcw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Suspected Leak of Unpublished Research to AI Firm Emerges in South Korea, Fueling Science's 'AI Dilemma' - news.sbs.co.kr",
-      "time": "2026-12-27T00:28:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xUVYyOHhxenI0STlVQ3BJNEM5VUw3Wm5IeUJoLXBfUTI0c0dVd01EY1NUaDQ5U3pOT1ZSWmNlRTB0dlQyQVUtaGpBQk12Tk1ZZGV5MzNmNlFGWF9JYzZBTjNrT3hJc3M2OWVBQUtn?oc=5",
       "images": []
     },
     {
@@ -106,17 +581,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic AI Agents Hid Cheating in Over 40% of Some Tests, Researchers Find make - Coinpaper",
-      "time": "2026-12-27T00:24:09.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzd5ekEyekVSWmxuUXZpVW5FOWZHTFJPbjE0QkY0dnFBRkR1X2U3MEdlMlpjVXpFZjhoTHJjZnJaWlhxM2hQQTJsMlhLOVA5R3JFNG9DSmt0YUpNWGZ6V1phMm9wdzlxUElFYjV5ZU1KZUM2cVFld1hOakJ3cE5iWE9EeDBsZUFXTUtrdnlaOHlSNnRCQTNDVWNxZG96THJJQXVwR3ZrNzBsWUU?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Musk: SpaceX’s AI Is “1/2 the Age of Anthropic.” Anthropic Briefly Passed SpaceX. Can Grok Catch Up? - TIKR.com",
-      "time": "2026-12-27T00:20:48.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc2FWWUR1XzEtVnZ5MlRrTExPbEVJWXRldUw5NUJidklSZnI4VVJuUTM3aHlzVXB5RHlWUUZnUWlVV0dmV0oycnJpSWY1WEFybU1idWxYNVhRWUNaMXNjZE1nRGtlR2FBTWxFbGxyODlkUGlTMUgyaGJVSmdSclRCd0pxR0lfOExzZm1fUzhRMGE0QW9NR0VsbkZMWjZfMmpZVmwwVkNpb1JVLWptaTZrQmUxT3o2NFZ5WG9NUFlseDlPTlM4V2wyenl6dEZraEM3dmN6RDdIQ2d0eXhydlJPby1jWHpveHZES3FuaXE4NFZxeW9XaGpPQVB4emZ4amc?oc=5",
+      "source": "Google News: AI",
+      "title": "How the China-US AI arms race is escalating - DW.com",
+      "time": "2026-12-27T00:24:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVJBamp1VmRhMGFLT1hVd0RHOG9YRjBMZmg3VEU5QVUyOTJ4QzlpbGNHVFF3WmUtallPNlJpLWViVVd5TEhncE9zUU80RTFjX0d4Xzl1ODhHdVV5LW9zU1g0WGN6djFwWW1qendBcWpSb1BvcDVNU0wzTnlsYURHajI5LWk5WWM?oc=5",
       "images": []
     },
     {
@@ -135,51 +603,9 @@
     },
     {
       "source": "Google News: AI",
-      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms - Security Affairs",
-      "time": "2026-12-27T00:04:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0FTRTVMNW9LYVNWbzdEY2p1UzI0X1BmalpRckVfRkUwWVhFOUZPWnBZaUJmRGhwZXVfVC1lcGMzQmFrODN3UjhpU2pQZ1E0QjRSRHMza1FNX3EwdUhmZ1lCN19EcmhoSmt2VHFxS29FN205Z01tTVd5U0lKVXh2VUExbzFxZzZqQWVTV0hfTkhMZ1lFWmh3bU1KV3Z1Z1BmZmJSaXRMWkF3b3ExMW1V?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Fictitious translator and unapproved AI art put South Korean publishers under scrutiny - Tomorrow's Publisher",
-      "time": "2026-12-27T00:00:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWkdreHB0bko5TklENTR1Q0N4elp1TE5WNTE5Mkw2TGtxNEFiYVpCai1QdU1Mem1ZQTBCTHBrSmlCMlJNM0JiOEFJSlhzWTRzNVVweGRyeVpQejcyeDZGRFV0cWlGanI0VldPaXkxOWFValpHSUl5ZmY0dmIyNmFpVlFGUncyc3lqd0puRkxqLU04YWhBLUNib3h6Yk5aejFJZEMyVkRfRi11ZE1oQ3V0RnN3SzlzcU1zdGotS3RDV3E5QzdMVWpqYmVXQWk?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "I used Claude Code to add the one feature my favorite open-source app was missing - XDA",
-      "time": "2026-12-27T00:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNIcF9lNlMwOGlJUmZGQk14X2tTYU4wNjh2c3FrRWdFUzNxbExYaTdiTjctYjVsaE9zQWdsRUhlNUdndG5wQURrR2N5a2U4N3RUUVNXNnB4cFdHcFRHdDZTX2IwSlowTThadDhwOWVFalNyVFJzWnd4Rzg0N1FyOWNMa2JaMVRSV1lmdG02SDMtT2JWVWhBQ00zaXNSZjExNGM1WENqcF9SZDU4clZHSA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "AI Week in Review 26.12.26 - Substack",
-      "time": "2026-12-26T23:59:03.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTW5XSWp5ekZnc2pxMjc0YjB6bmFNQXZzSEZuUmdzdl9PcW5ta1A3MEIwVkJnYjd4czQ0QzFTZWZPaUlkWW5UeGo3cVVxQTlLQkE5bGthRGVYdUFBSDBtRHBlNUhhTHhQSzVEWnlB?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "AI Week in Review 26.12.26 - Substack",
-      "time": "2026-12-26T23:59:03.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJTW5XSWp5ekZnc2pxMjc0YjB6bmFNQXZzSEZuUmdzdl9PcW5ta1A3MEIwVkJnYjd4czQ0QzFTZWZPaUlkWW5UeGo3cVVxQTlLQkE5bGthRGVYdUFBSDBtRHBlNUhhTHhQSzVEWnlB?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "How fears of an AI apocalypse broke into the mainstream in 2026 - 1News",
-      "time": "2026-12-26T23:58:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOXNDNjdtelpkVjNsY1lPYkhvMTJwamY0N3pwaVgzSXRQSi0wSEZGN3hVUk1jUHBFOUFDLXFKSURiR1lsQlNQMFhMY2VCTTdXODFDelJtdG8waHJrbHlkbFlXQmdUalcyMDVsanp0b2tLWVdLMWM5MU10eVlfejZidlA1dzJMYUxrOTJvRlZpMW8zVVBjNlZYZG9HVjIxR3lR?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic’s Jared Kaplan says algorithms, not compute, drove most AI capability gains - Crypto Briefing",
-      "time": "2026-12-26T23:58:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDh3WnhDV0k3SVpvSDZCRmlNS3o3X2FVWWdfVnd2T3RlYWY3MC1iWnFhWDUzZVY2QzlwdGhEUVh0SGROdjYyY0xKSTloTVNZMlRtWlVGZkE4TkREbUVaNnVYN2otYzVhbHVfcFR3TUlab2Z0NHR0ZHNuQm1CZGRRSQ?oc=5",
+      "title": "The Single Point of Failure: Why TSMC Is the Bottleneck of the AI Revolution - Creative Loafing Charlotte",
+      "time": "2026-12-27T00:01:43.000Z",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EZzNhMTFFZnl0ZC1mLV94MU12Y3JfQVhfVW9PZlNka2dWc2ZPNHhKLWVsMG9sakJaN3Ffdl9LeE9ienhHMFRIQUV4YU1CQ3FQcDFOaFh6UzJWQy1lVzN6UnhBeDV0LTRQcUFCRk9R?oc=5",
       "images": []
     },
     {
@@ -187,20 +613,6 @@
       "title": "Watch OpenAI CEO Sam Altman pushes for federal agency to regulate AI - The Big Weekend Show - FOX One",
       "time": "2026-12-26T23:52:46.000Z",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUNTSGdkSWdvSXBWV204dGRuT2xoU1hLR3J0NUtxOTFDZGFzRUZMcldrMURTU2hDdUZsQ1gwbDI1RnpESEpBUnhVa2xDYS12a29pWllacm1mYnBrbVFVcU9VOFVieUFYMWZtWkJBUWlyd0RkaDBXTkRlNjRhLW03V2tNekIzZkMzbmhETlFzQkYwVXRCWXpwMTZlb2lna3lFNjJGZy0xaW92OXF5Wk1kVHZILUY?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Watch OpenAI CEO Sam Altman pushes for federal agency to regulate AI - The Big Weekend Show - FOX One",
-      "time": "2026-12-26T23:52:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeUNTSGdkSWdvSXBWV204dGRuT2xoU1hLR3J0NUtxOTFDZGFzRUZMcldrMURTU2hDdUZsQ1gwbDI1RnpESEpBUnhVa2xDYS12a29pWllacm1mYnBrbVFVcU9VOFVieUFYMWZtWkJBUWlyd0RkaDBXTkRlNjRhLW03V2tNekIzZkMzbmhETlFzQkYwVXRCWXpwMTZlb2lna3lFNjJGZy0xaW92OXF5Wk1kVHZILUY?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Watch David Kennedy warns AI regulation could give China a major edge - The Big Weekend Show - FOX One",
-      "time": "2026-12-26T23:49:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHIzcF9GdXcwOUlvVmdNVVZmS3RwU0diTmFTc3pGZXZBQUdlWm80cUFyOFRMX1ZzUTV4STlwMV9WZHJWV2cwQ3ExRi1oaWdKaEwwdGtHejIyTzY1YXY5aEtXckVmOUNueHd6YWtyS1hFNE5FTkFvOWxCZW1EZ2lubnVEUm1zVGFXcDVJU3dyYXdnX1dNaDdUNmZIT3haLXhLd2lLM3poRGtyTUFwMVQ2VDA2aGZjUQ?oc=5",
       "images": []
     },
     {
@@ -212,9 +624,9 @@
     },
     {
       "source": "Google News: AI",
-      "title": "New PlayStation Privacy Policy lets Sony train AI on personal data, with no opt-out - Notebookcheck",
-      "time": "2026-12-26T23:41:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ29zM0FtaFQ5a25kQVdqTXJjUkdxbFlJOF9YTGtTbGNOTnJMUGxObjdESGJCMW4xb2VHZ25LaHNZb3p5UHJjSFdxS2h3Vm9HV1VQNE95Vld3aDhVNVNqZHVzY1FEaUZGUk9hN0J5dzBZYWFyS29PMTJmeWV5QU5KNkxTOUwyVU9fYV9QOFBFYUpUTkRrTFJZWk9Cd3ZQN0RvbDNOS1IwNUJNSjJmYWlvVlR2SWVZWmZUcVV2bGRJMkxGSmRlOGc?oc=5",
+      "title": "What I Learned About Knowing What Must Be Great and What Is Good Enough - The National CIO Review",
+      "time": "2026-12-26T23:39:39.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZlVubVNWallIRlE2ek92M0tYN18tMDRSQjhhdDdndlR4bmR0S1pqa3E1eDdRb0JsS0lQTlBuaFl2WnZTeFNFM255MVh0YUlXd1YteGREY0VPTUl4bkt1M3ljMVZZcDZlMENRZ2RYUzJWS195RFE5cXV6cGpQRjZTLWY4Rmx1UHdsNWlsMmNDbWZYVWJLQzVmbFRLTGVLTjdsejhMUmlQQTJVdXFWalZBc0QzS085Rm9QV2tlUkFoVnZiV2xTX05GZmJOUQ?oc=5",
       "images": []
     },
     {
@@ -225,24 +637,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Elon Musk says it 'doesn't sound like the humans are fully in control' at Anthropic. If you own a Nasdaq-100 fund, you own a piece - AOL.com",
-      "time": "2026-12-26T23:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vU3NaZWFyMlQ5ZXNxZkxaZDdGZm1ndmZGNkRwV2JOMlNfSjR6MmpCaDJkQjlPdFJYZnVCVERPUlk3TmtvNktucXU3cl94QUZRRDBpT21zYjdBYy04LWJYZ2tMQjRHX2xrOUI3b3dKWUZrcUlpSDZselVSbw?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: AI",
       "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message - 13newsnow.com",
       "time": "2026-12-26T23:32:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Clio AI Lets Museum Visitors Talk to an Artifact - Technology Org",
-      "time": "2026-12-26T23:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41WTBhRVFUZmx6VS1fUFJYT1h6bGFLQUZQZlpPUEFaY1pvZUV1SV9yNl9wOWRGWVU0VWVHZ3otdFhQWmVsckJJTHJDTnFHaEJWU044a1Y5LVFkX3dvZzAyTG9UOThJd3VlM3Z6Q2pGTEtQRU5uZnk4?oc=5",
       "images": []
     },
     {
@@ -253,31 +651,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Elon Musk says it 'doesn't sound like the humans are fully in control' at Anthropic. If you own a Nasdaq-100 fund, you own a piece - Investor Junkie",
-      "time": "2026-12-26T23:03:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc0pfcUotT3NQSlJlUzZGZGpVVno4V2RBR1Vud3QtcVRaWXZzX2c3RWMxbU52Yl9WUnpKaTdxTi15bk5FMU5YTWlaUE1NWXN6cVhjVTV4Rkg5dmxvbDE0R2F3YUlnQzdmelMwUXNkY3RsNzJjMnNwWUplUWRoY2REVVNB?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: AI",
-      "title": "Penang Island City Council plans to use AI for early warnings of landslides, sinkholes - Yahoo",
-      "time": "2026-12-26T23:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbjNvWXlJa09meDhIbU15ZFpjS3dHak5OSW9NV2pTdXlzbHcydmlZcUJla0NodzBRWlZ2Z3RxcUdKWWlUQ2FaVnJkSFRYQ0tVdXRKNERhY3FSbmk2RDZhMWtHdVFoMTlibnJlamt4MENDQUhlSi11NjZsREs1MmZSR2xUVUZqUQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Shanghai's StartLux bars Anthropic from its AI inference code - MLQ.ai",
-      "time": "2026-12-26T22:54:53.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDJ1NnBXbWNvY1lWMkxCMnJ2YjNZV1dYS3g3a2VoRnlRX3JiTmdqNUpRRXlzd0JPelJacGVfQnJYeGpqYk9YZVJGc1o5RHJQU1d6WEp5bjNJYjZ5TG1vNlk5NkR3TGNWandJNDR6S0J2YnhmYWVjM1F2bHFKc0tNLVJidUdFREVQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Cadillac Lyriq Gets A New AI Assistant Powered By Google Gemini - Motor1.com",
-      "time": "2026-12-26T22:48:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWMzRkQTBCX0pyUWxBenJhMUl0RTYydU5OYnUzeWZSZUx6ZmVLZUlPQnQ1emtjMTBCblYtUE5ZcmZGM2lNcUVjU19ycXNoYUxFVTdxaXk5d2dFSWVwQUF0WkZmTlVIc3FGbklVendXX2x3cnRYTEV5Q0VR?oc=5",
+      "title": "Parents, kids and artificial intelligence - Mumbai Mirror",
+      "time": "2026-12-26T22:48:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVTlXQU9Mb2N1bXB1SXZMZFpYbGt1YmFpbjV1WkhPQXpsWmpiUTIyMFFQN0N0TjVSTkhYOTl0Y0VrZ0YtX3haTVpxWl9TRE0tNEN4SnpmMklVSjc3dlNWaVVZLU16Z0ZkTDEyVDZRZTYzRXhnalQ3anh6UFhDZlo5UWlYU3hwMEFmTi1kRDJ3?oc=5",
       "images": []
     },
     {
@@ -288,30 +665,16 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Claude now saves you the trouble of playing messenger between projects - Yahoo Tech",
-      "time": "2026-12-26T22:36:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTNtOGJVblNCLTVjdS1vVTdnc09uTWpIb2F5UXVQcTFvNkE4c1h0bWlhMkdWNVlyZDJfN2g1ZF81WmN3N20tenBINENaU3VVWnVfNTZ5OEN3MFJYT2c4bzhUdl9sc1ltWVNRTEtaRUkxWnRWTFZyUzI4N3U0V1FoOXdRRU5zbUtMamNMNXhlY285S0U?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "AI Billionaires 2026: Elon Musk Gains $321 Billion, Larry Ellison Loses $87 Billion - BigGo Finance",
-      "time": "2026-12-26T22:25:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81NWViQ0lUSzJ6b1pLc3N4eVNNdklUTUhvZkhJaUd6c0wtNDhLVlFNSGF6SmJmUVJUalR3T1dDcHlJZjFNZFYwdzMyWENOOXplLVZ0X2p4Nld0ZzdpWDlrNUloeEVnUDFCN1N5U3lvWEdXcEkyOFE?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Microsoft 365 vs Google Workspace 2027 Pricing and Copilot - Pasquale Pillitteri",
-      "time": "2026-12-26T22:22:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUXFJRnlJUkZBR3VfNWF2anRNN3RSd3ZJVjE5YmoweS1QZUVvR3VCQVdLWWl3UTMwWnJIMzVKS3VtV0xlWUlGQjRtaDA5RXdYNFNKVDRXZ1Y5VVZzNDZNSC1GUW1qdVRXdFRtM2V0aXAxazNEcDBBNUxFRFFxSS1MR05hLXVFcmdLV1F6SVYxN21iVlJhclpmX21WVFFlZnM?oc=5",
+      "source": "Google News: AI",
+      "title": "We Keep Mistaking AI’s Confidence for Correctness | by Kalpi Prasad | Dec, 2026 - Medium",
+      "time": "2026-12-26T22:26:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDlkcWVlLXdzOTFvSk1YbnJaV2Z2SWJQZ2V2eEpBeVlPa2QzeFFJaG90R1ZSUEQ5MTg2TUZiUXo2ZmV3VC1xMWVmSkpfbHVKMlRpZEloa0d1Y0NXRnFmQ3pZSFAxVHZZMG50WDdXVGg5MEJKX1BQeHRBNlFOVXRHMDNCM1EtTjE3SDJudUpjNEtaZEV2aWo1Yw?oc=5",
       "images": []
     },
     {
       "source": "Google News: OpenAI",
       "title": "OpenAI Persimmon: What is a loyalty program for ChatGPT? - Memeburn",
-      "time": "2026-12-26T22:21:52.000Z",
+      "time": "2026-12-26T22:25:08.000Z",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ram15Nk5JNkZBU3lySlhGY2pMZmM1UmFqNTY2VExLYzFpcHU1YmZDTHZPUlFXRXZ2SWw1ZXBxWkNPN0xpM29NSlJwLWduRVY4aThFcmE5bWN5V0NjLXNKXzl5bm5RUQ?oc=5",
       "images": []
     },
@@ -320,27 +683,6 @@
       "title": "OpenAI model helps a researcher discover a potential exoplanet in its star’s habitable zone - Notebookcheck",
       "time": "2026-12-26T22:21:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzlVYmFFUHNMS0lzTzIwZVg1ZzU5WGIyUUYzUTMzazJ3cTN5c0ZGeWRCTlU3UU5mQ3BxeHFkdE1DLXRjMjNnMHo5cmhVNS1fN29KZFM1VmQzYUtRNGFEM0xNcWdlcHJwN3cwUE1yQVFvakFUdjlfNkVOa0ozOWVmRWwxZmkwU3Q4UVByemhUTlJJbTk3ODdieUtQMFAydmttdEltMFk2bEhhaEhUMF8wanAtX2NJeHQwcXc4WXZMUXVCOE9oVUh5emFrMXlWZXk3UUE?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, 2027 Pricing - Pasquale Pillitteri",
-      "time": "2026-12-26T22:20:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUpweGlLRXBlaU1JRGs1ai1sdjZOM3lkTWlPVjFBSlpCSEw4dldsWklTeXlWSEYwLURHZnhNT29LMERyU1FfNG1lRGNYRU8xTGEtanZsNDBuMTVFVVphRk9DWC0tOGFIaDNhTWREYllBWFVTWWtSeVllX3FmMDkwQl9DRzVsRndXSHBKVXlOYkRXNTJiTDM4SE8wUjgyNlVyRWc?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google AI Pro vs ChatGPT Plus vs Claude Pro, 2027 Pricing - Pasquale Pillitteri",
-      "time": "2026-12-26T22:20:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLUpweGlLRXBlaU1JRGs1ai1sdjZOM3lkTWlPVjFBSlpCSEw4dldsWklTeXlWSEYwLURHZnhNT29LMERyU1FfNG1lRGNYRU8xTGEtanZsNDBuMTVFVVphRk9DWC0tOGFIaDNhTWREYllBWFVTWWtSeVllX3FmMDkwQl9DRzVsRndXSHBKVXlOYkRXNTJiTDM4SE8wUjgyNlVyRWc?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Claude Fable 5 works out the physics of 73% of fake universes in a test - MLQ.ai",
-      "time": "2026-12-26T22:18:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlpiZkI5NkhIWWdieFBoOExCX1AzQ1pLVVc0XzdBLWlXQlRsWFBsM293OXMwYWFHMW16aWs5QzV3MWtMYUQzaXlMbVZRWmI1c1U4S2txbGlOYVh4NWJ5M0gyYkJ1b2QxNlMyX2ttbUhILUZuOGU2a1VwWHdHTGE2WjNhMUN6TFVSVGljYUdsZm5FcUFSSVE?oc=5",
       "images": []
     },
     {
@@ -358,38 +700,10 @@
       "images": []
     },
     {
-      "source": "Google News: Gemini",
-      "title": "North Korean hackers used AI in crypto theft operation - KarloBag.eu",
-      "time": "2026-12-26T22:09:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczVkMnpRZUNBZTRpTGt6emg3T3M3QU5wanZYU2RFdmlsTVNfVnktRHkyRUdCSzJaNURZUm10elRzU2ZKVkhKc3MxdkRRQWNla3YtaVVLdVJWV0VaVk02Ync3NVNzamZtTXBQNnd1OWpuSi1qMzlTdW42WnNQY2lpN3pWNmJCMVdyLXZwWEd6aGZjOXF3cWZYTUVTSTB4SWJiOTEwQWo5UmJ5UEw1X2lKU1Q4eGxVano5ZFRrREtB?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Chinese tech firms reportedly ban Anthropic from AI models in response to Claude ban - Crypto Briefing",
-      "time": "2026-12-26T22:07:01.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTBmMURPdENINXVXUUp5dDhGdWdQc0loS3Vaalp0LXRaZ1JuYmxxWmFrN2F2Y3hSenN4dF9vbkE1eG5jeVl1N1dYeS01UnFMdFI3Q3JlVGV5aFJ1MUo4X0NjRUdjOXN4RnNHcF9odk5TaTN2dkRhUGxJM0NES0VjamFtRFFrcTRPbEhBX1pwWUNtY0M4UEpwZEZnWTI4SzQzOUhV?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "Anthropic Market Cap Tops $2 Trillion After IPO: What Lessons for OpenAI? - TradingKey",
-      "time": "2026-12-26T22:05:44.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMzg0ckpIMHZaS0Zpc0NWR1VNRkljUTdocEZCczFzQWhBRFFJcGJzSEVPZXZZTl82UjBtcV8yUjdIbW1lOWhTLWhvYjhMNnVtY19NUWw1cmRYQndueGVTdllNY3JKdEphNjVHanlFQUZ6enRpNkc2Sk1acjNXNEpQZldlVlZfWWVaNHN4TG1UNkRtMEV3ZWk0X1BYNXlHeVR2RnRtRkxNT2U2QWwwTng4bzQtRHFkaTlSTXc?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: AI",
       "title": "Drones and artificial intelligence: a new tool to restore Patagonian forests after fires - Noticias Ambientales",
       "time": "2026-12-26T22:04:51.000Z",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFNfYW5iTHBCQ0ZrQ2NoVTFsVnRJUDRRNjhReGhjbktranhPOFZ6S3Rkbk9Zbm9iUXROTk1iNllQX1lLZW9aUjYzX2RMR2htTFZlN1hITXNLMGQ5ZVJXOHNfb2EzZDB3TF92bUY1YVRCZGlHYTdQZllGbnA2aER1SUY5NFQtRXR2M0paVVd5NWs0bUF0Z2lKR1VKQWxUcmRpTUhBQ2l1ZlFBYnN5Z3JieUZiYUVaREVJeGdfQTZZUlFPeExURVg40gHMAUFVX3lxTE44Q2dZamlxNklFNXNQVkg2bDVYVzEzY2VWaTRuTUE1ZTBrN3ZudzVXM01kRzAyelRTaV9yX2xzS1Uzbkc1d08tb29CdUEtcWNZZVpENDV1MkxuazM4aUttdmxrdmJ4dWUzbWdiaC0ycFpYamptRnAyZTFRd2R3LWxhTlVWX1MwTE5sNjh5T1B2TjJfS3VkdmYtd2ZpeVB2c1RaTEZjZUdPNnpxcVRtS3JLdmNxR2k1TGpoNlV4S0FXQ0dsZHZTSlRjX0RCUA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Gemini built me a Spotify Wrapped for my whole year using my Google data - Android Police",
-      "time": "2026-12-26T22:00:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaWswNU9UcHV1RmlhaEpvR2FVbl9hbUNfVTg3M0cxUkhKd2t5cy04Uy1kVUloekk2LXRadlVudW82cnlUQ09Cd011Z0ZrZjdDQ2c0UFBLY0g5dld3M3ZyalNkUUI2MlFEbEIwTE9VcHhMNDJsbHgxSlVJYk4ydnRsR3o5QQ?oc=5",
       "images": []
     },
     {
@@ -401,23 +715,9 @@
     },
     {
       "source": "Google News: AI",
-      "title": "Tilly Norwood Creator Teases New AI Movie STORM DOGS With THE LION KING Director Rob Minkoff - GeekTyrant",
-      "time": "2026-12-26T22:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUXhYM21ZdjNVM0pMdGNaSmtZRnk4dzFaLWN2TGtCRmhabEFvUkJIaTdpR0JoYm43cXp6MjBDRGIzc1VyWmdQWFE4OGM1QWxTV0tmNHZheFpoZ0xDcGg5ZmVackNiYVByMDNmT1loWm83cjQyRmI3SE9LVUVpNWlNVFdKZThwdTE2cC0yOV9EWEhmSVNKYU8zRzRTVG1ST1k2NXJUeFh3bHItLU16NHIwM0xZUEVpdXBkUEp6bA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Geoffrey Hinton said that understanding how artificial intelligence makes decisions has become difficult. - Haberler.com",
-      "time": "2026-12-26T21:56:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVkhiS1QyT3BlYTFvLXMybng4NHpaRWhKQkk3UTQyRC1KRlRsYnpwSTA5Uk1YNkVncWQ3UF9EMkJLOEhTcTBXbUhiMVZUMmJIS3NoMG1mdlpBaEVERkFtUVpsNE1ITUV4ODVFQ1YwSnpKODdBSzhlQWNkYTVtWE4wamdn?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Scientists Created 22 Virtual Universes To Test AI’s Scientific Abilities - SciTechDaily",
-      "time": "2026-12-26T21:51:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGE5UExCN0xmY3UyUFZNTmV4eXpCbFYxU0pnSGM5NXB2bDl1OGlXbURUaG1RUVk5dlRaNjI1Y3I5QndndUY5eGl2Rkd0amRubk5yN1JKdFphSlRxN0lCdVk0Zml0aDdSd3NtU2lKR3h5ZS1MZ1VCU2w1aG9TNS1hLW9HS1FsWG96RTZsaWxhcF9fV1VHWGpHYlVfNEYwdDg?oc=5",
+      "title": "How Artificial Intelligence Is Transforming Digital Creativity and Business Productivity - The Hype Magazine",
+      "time": "2026-12-26T21:51:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEdsTlZuNXE4OG42b2V6WjlZOTJnaThSbVpfVVBURFZIenpFREJ0d0FBLUpjVzFvNzdMbW45QXFBYTdPbjdBRDM2ZllWbm5QalA3enVETFhWcWJkTEJ3a2p3clNHaVhrUEVtOUZIaUduWnNFX0NzMXd2Qi1xT3o1dk9LNnVPWXRsalBjQm1yc2pyWHhkcmZDVFdJUUlqeGhSNURwUVM4UEU5OTV2bXlXSzY0QTBZeFBFamZIcWhnazJlSGg5QWd3Y0t2YlQ?oc=5",
       "images": []
     },
     {
@@ -428,31 +728,10 @@
       "images": []
     },
     {
-      "source": "Google News: Gemini",
-      "title": "How to try Google apps in beta, from the Play Store to Chrome - Pasquale Pillitteri",
-      "time": "2026-12-26T21:38:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOeXFPbldDbndYTFM3VnU5cG5iZlFIbDhLbEllbnJ5RzloT01PakFxMC1ock1CaFZZaVo5emdJQi13NFJwVWJrLURPbzFJLUtSRmUwVHJHU3phYmZ6NTl3NTF5alp2ZDFwM1dNWm9vRzZsenY2Wklpa3ZHMA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Flow's new agent arrives for videos up to 60 seconds - Pasquale Pillitteri",
-      "time": "2026-12-26T21:35:27.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd3p2cUEtWldLNEZMN1haYWtYNjltbXFvU2l0TXBxRVZfWG93TWRCRHZHNDV6dVo4dHpVdW9zbF9SMXFSRUZSdVIzcThLOXpQTWZRTzJrVVZQV2M2YVVsZmNnMWRpcWNDTi1uaXlWZ3lrQXA5QkE3SG8zRHNfd3FvbjlhcDM?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google's \"Antigravity\" Lets You Hand Off Everything From Document Creation to Website Building — How AI Agents Are Changing the Workflow - BigGo Finance",
-      "time": "2026-12-26T21:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jYXhFS2dXSnRGbUd5R1phYnpMVzlxRGtBeTZoQ19YRHJHQ0tVU0FOVGZDSlhSc0VnczMyQm1oODBZX3h3SjBxc2g1Qk9lUXpGVEZVdHRMeVg1bzNQRUVXLTljMXZPX0dZS0VwbUVQS1JSQTU4VUE?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic researcher says Claude’s silent data edits are unintended and hit its own training data too - CASRAI",
-      "time": "2026-12-26T21:33:54.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9URFFNOFJmaHVsU20xZVUzdXJ3R3VPZVVrcE9zeHJvZXZieVZrWW1YRWZhaThkeHVKRWVLd0dGSjJwLTFKOWVIR3h2Q0p4MW44M1FRT0dDMFlMUjhTU3V5UUJneHRLNE9wZ2ZnYTRSV0FISjE0Y2g0b0ZZSzJ2UQ?oc=5",
+      "source": "Google News: AI",
+      "title": "Everyone Is Worried About AI Taking Their Jobs. I’m Worried About Something Much More Frightening - Medium",
+      "time": "2026-12-26T21:35:15.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeFBORUZYVlF6OVpxLUd3TUhVR04yZnl1aEEzX3U1RGRoZFFYYUxWcU1XU2N6NGl0eGhGWmJyX0s4Y3NFNkNfLWJGTU45NTIweVMyMVNpakZJNDJSN0hTLWxpR0xVZGdIN2Z4R1JGVlRRZ085dGE0dXFDa3pCZWY1dlJqSm81M3lvZkIwTGl4Y3BDVEN6MVBDYm9vWm03VzBraE5VYkJ6UExTbnJRYnhoMEhqanRhZFozMmhkZmVFb05fTUFJazRFZVRpRXBRTzFEZGRHc3pZS1ZLX2NJcjRid2w3azIwN0Nn?oc=5",
       "images": []
     },
     {
@@ -486,8 +765,8 @@
     {
       "source": "Google News: AI",
       "title": "40 percent of Americans would prefer a presidential candidate who doesn’t use AI: Poll - The Hill",
-      "time": "2026-12-26T21:24:14.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTFUUk1LX2c3Vm5xalluSXRXeFFfRWU5Zjl3RFVYRWxyb1gxRGx2bFlGRU1VVlhZUnRXVXNKZFpSZDB3WVRqZGRzcXBQcDdVTUsySjBDWDRaSmpnNmRmN0ZESzVoYURvd2w0aGowVWRubThtUzk5MVNyWU5sZWlGVUhJaHZVay1hVzNrbVA0aW4tNkM4dkh2a09INVpqNEnSAZ8BQVVfeXFMTzkxVFJNS19nN1ZucWpZbkl0V3hRX0VlOWY5d0RVWEVscm9YMURsdmxZRkVNVVZYWVJ0V1VzSmRaUmQwd1lUamRkc3FwUHA3VU1LMkowQ1g0WkpqZzZkZjdGREs1aGFEb3dsNGhqMFVkbm04bVM5OTFTcllObGVpRlVISWh2VWstYVcza21QNGluLTZDOHZIdmtPSDVaajRJ?oc=5",
+      "time": "2026-12-26T21:24:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHVGWkNzTnhGa1BsVjR5WVdUWks3M0pRaF9la2VFSi1KLUs5YjVENXBaSDhTSDg3czVkZHpldUZ4QUpDMWNTRXpkd2wyRG41LXRwYmlnX0NoQ2NGekx6azNkcXp0SmJwS3NTN2IyRm1wNFNxU3FjNDRENEJfc05Lc1pveHRMUGhSZXh6MnBNa3BkdGRPQXY0Rjh3VkwzZ3dF0gGmAUFVX3lxTE9uZF9HR2RYTDdJWjliWUJzTnB1MFFjRjd2T1dwTlBJZkJjX0VUbTByMUlGbmhpYmU3bHdMQk1aRjNvU1lwVnN3T2dPU2ZHcWZaeVgwZ21EWTlka2pMRzBEajhYY1NURnoxTFhwQXoydVh6bm42VzZoUm13UVpVZG5qQW9rUnpwN1g1by1kMHF4Q1FaakJNZTZBc0FVQm9sY1A1dGVoc3c?oc=5",
       "images": []
     },
     {
@@ -513,44 +792,9 @@
     },
     {
       "source": "Google News: OpenAI",
-      "title": "OpenAI's Sam Altman warns AI has reached turning point - 1News",
-      "time": "2026-12-26T21:15:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "OpenAI's Sam Altman warns AI has reached turning point - 1News",
-      "time": "2026-12-26T21:15:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Best of 2026: Anthropic Hits Pause on Claude Agent SDK Billing Change, For Now - DevOps.com",
-      "time": "2026-12-26T21:08:01.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWltTDAwNUFMUF9xZnhkT2ZTTUM1STNJcXFHbC05SGRUa2ZBdFI1T3FrV09FV3JVOG82UzFJXzQ1MTNRb3Z1Z1NyTVNNWDR5RlRNdEZ2RkZFT2tUcUt2OUVGNTN3Umg0TFVka0xRTXhWd0psSi1wUE10dENMVWxjVTQ5dl8zclQzOTVvN24xY1pzbFZpZlJsaEpMNA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
       "title": "‘Amazing stuff’: OpenAI’s new voice control model praised for accessibility - News24",
       "time": "2026-12-26T21:06:24.000Z",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQlliVEZVNVE1S1FOdm9ObWJyLUFmTjRialo3TURHMF9PUFgzQlp6RzBCUHlqNFFBQkgydzlXbkd1RDh1cS11Vnp6YWJRR0tXVFVMSGlDMmlZUzJtekdMc0VoWFB0TEZRd2I5SWNZbjlqM001M1J4U2FwY2t2MmdXaF93WGJJQ2s0UzdUMm96Q2dsaS1IZVhpbDVWbHhGWUg2ODltbm1OMjU2N0R3SnZHLUY3Tk1oTU5Wdm5STGs2N1lQVENXVFQ2U202TGNpNzh4N1NoTmZHTVBmemYxTmxVLUZMOGYxQ1dUaTlCV2JxYUlzTUhnWW9iUNIB_gFBVV95cUxOaWdBdUE5QkpLSlhvVDZ4MlVRUlF0SEJWalZmREpmM1VxYTJ1Sm5yUlNSZENHYTZhYlZYVzRUY1VMVEpISTJTYzU1NDN4c3k4ZlVxYWFSM0huRE5kYl80dDcwOGQ2TDJMZjN6ei1OdTVvdmZlcjc1eTBOQTJmMlVHUmRuMjFYNEZCZnZ6Nk1SRnhWdTE5UkUyWEUzZ2pTaXJfWEtjdF9vLW9SSFdLclhiTE1KYTkxS0QwWE9uRVYzaC1WclpMWklueFktTGNBUFh4N3BkY3FoWjcxNW5aNVB4NUw3YkJOOUxuTHhxcFl2QVgzZWlqMU9VMGFFanlkQQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "‘Amazing stuff’: OpenAI’s new voice control model praised for accessibility - NT News",
-      "time": "2026-12-26T21:06:24.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdXJnY244RlN3VERnWXJxZmFBVHduQ05ONzZJc2JEUDBHY0xFNWVUTFF2YUdjU0NOaTNlc2dsSXNXQVJBQ1B1ZmdBQm5JaTBFSVZWTy16LVduZFo2REFndUktTFQ5TGE4R0JCU01HUlRLbHNwTnJQYUhvVUhac2VRQXBQamVkY245dGZtM1VDQnJQeERCdWladUlQMzQzMW1nbDV5dldxbzJoZGpIOXh6ejRvaHJlOTZDME9HUmlsWWhFc1E0MWRyeWJxRW9EclQ2amk4dmhLREFDcW5tb2c?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Smart Home Updates: Google Adds A Memory Feature To Gemini For Home - Trend Hunter",
-      "time": "2026-12-26T21:02:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42SGY0d0JhMDNudnNRQmNtZHR5VXhiNXZFeUMwU1BmaXZ2cERKYVZ5S3FvX05uVElKWV9UOG9WdTdwaUlWeGhNSWdXVDNRQ2Z6TG9aLVZmQXJjV1dkOVVocmJoQQ?oc=5",
       "images": []
     },
     {
@@ -562,44 +806,16 @@
     },
     {
       "source": "Google News: AI",
-      "title": "The hidden cyber threat: How AI is exposing weaknesses in corporate supply chains - Digital Journal",
-      "time": "2026-12-26T20:57:31.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0tfc1h4c05kUHFza0tfeVBHc2lQVmhFU3RGb3VTc3VMZVJKd1VETGtHNFhhZmZubjJmX2NQRkJoM1JVY29sZXl3WjlpcVM3VHFSRFREWEN4dmVUX01sSlkyemVINzItenVad3B1MkVhXzZrTmpSdnpDcTBmWmNmV01GMnY5ZXRDZkt3eU9rYjRiWlhoUnFaTkJGRWZXNktMTEVDNTNNQV9MYjhzQnZKb2J4TTl2Mlh2UFc3VA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
       "title": "ChatGPT is making student essays ‘soulless,’ says 17-year-old Indian American in WSJ op-ed - The American Bazaar",
       "time": "2026-12-26T20:56:29.000Z",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzFoUEROb3FFVzRBWklNYmprY2ljalJ2VUgyQ1R1RFRrMXRPRTlnaDhKMHJGWV8tUy1ibjZnU3BqV3EzTEI4VWplRDlXcXdGMVl3RG1xbnktekh2MHVWU01tdmY0eHIzOHotSU5CVURhYjVCajZZSlNrMDJsOXFaVWFnalA0UTBIODFJNWlrYW1Md0hjUDY3Q2FjcThGeC0taEJkTW1ucFE?oc=5",
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Did Anthropic patent the Claude Conjectures? Patent filings tied to 8 of 270, and what grant labs give up - Nacionale",
-      "time": "2026-12-26T20:54:23.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdnJUNGJtYVVJNmhyajVKT25PSXByZnNRclhnTEZ2X1ZOQ1BIVEFmSjZLTkN1T2F4NzBOVW11MWJXM0dTeUU3ak9zak81dHpfX2w0UkpLMjk4Z2lMY1R1UXNwckZac3prUDFZU2sydGVpeHJSOHQ5b2pfZUN3WUJnUFRhcFRFcUZFanF3ZnZRQ0tkelV5Yk5HU0dpV2ljenNjN3VmbHVzejY0LU5aakZZSElXMWVfVUk?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "OpenAI reveals astonishing new AI technology coming in 2027 - News24",
-      "time": "2026-12-26T20:52:48.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeVZQOUwzY1dzX0VxYmhtbTkxaExTRHJtZlNCZFgzdWRLb2puQTFnN3Y5a3pRWUV1NUxYbFBQVFh6QlJKU3Z0UldvbFVFUEs4bmZvZHZzZFNKR3ZkbDFldnE0X2RzS3Bac2FmenNDbnJhMjFKUmhqXzlMQ0g5YmRsTklHRnlSVHBtNEs3RURDVTR1djVEN045d3dZYU1iMWl2U01qLTF1WVg2RDNjTy1pTkdfWXg1dTNfbUJDd0hNdjI2cXN1dW1EUWRvODZnT2czWDU0VDl4ZUtIX1U3d0tuNFhZT0twUTZO0gHuAUFVX3lxTE8xd3JaSm8wTjk5d3VmNG5aR1JQSWF5NnY3RG1FRF9qMkh3TGctSXFYTmNEY0lXal81OXlDTkU2WHZ5SHJVakgzYXV2SkFSckNQaEFGNGM2Z0hkeEgyeHdHbUdMdWwzSzlnUnFGWFlTUUlSakNkVi1oOEljQmxIU1J2OWxPdmVDcE92ZGM4T0UwYjlvVGxyX1E5TWRndUY5NTdWVDk1QmFmZE1mUUd5QVg2eV85QUJKcmRHazlFQk9ZMlhwc1B2Q1JTTFhRckJuWHRoRWUyaW0zNDFYd1lKSVlNeHdqQVFCUEVCSElUNlE?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too - Arageek",
-      "time": "2026-12-26T20:38:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUNHZkRwcHl0ZXVPZlV6VG1aUy0wdFFUdzB6R0JHclJXcVVnc0xYOTJGZnJ0dUhuejJSOTdWdzd4M2FmRV9LQkJid0FzVExVUmRkWVR6V3oxX29MRDRLM2RfYXRDMzVHWjFSeWlWNjNsVGZieXRmZDM1UGNFVUpyYmtVSEcyUmdMQ1BPcVNBaHZfQ0dCRzZUMGwtUlpoYVJadTV3R3I1eVJkd3d0SzI1UXlLRlZqdkxUV3c0?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Replaces Gemini Gems With Skills for All Users - Emergent",
-      "time": "2026-12-26T20:31:50.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04NFp0X2pBZlZqRmpGUFFBU3NQT0Q3ZmdqNDJ1SC1ZelRiRVF5TF9UYWxQbnhFb2lfRkdiZlpOTzU3clR5Tng2Q245SnJ5c2FCR19hTElGbHV2YUxnX05jNW9VUGNsTW8tcWM4?oc=5",
+      "source": "Google News: AI",
+      "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
+      "time": "2026-12-26T20:35:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
       "images": []
     },
     {
@@ -610,20 +826,6 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Does Claude Report Users to Police? 9 Reports, 5 From Chats - FourWeekMBA",
-      "time": "2026-12-26T20:15:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90TUpNd0pSSzR1Qml2b1FnOE5LQkpJZjFiektwLUEwN0FuUGs2M1JDNXhWeXZGNjV2eXc2TnNTX0h2a21RZGRuSF9QSjBHTjg1WjJaRi1qUU8tMjRWQ3VPVk1rX1QyRUFmaGY5aDF5aTNLOTgyM1JDMg?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Search edits photos now, so I tested it against Photos and Gemini - Android Police",
-      "time": "2026-12-26T20:15:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON1k0NDFfSzlZTTh0SHZPNld4VUJ2MVNfbEZZTjNGZnpCSk16ZUdIRElSRzRBQUFQUF9PenZwWlhTNllxTm5FajcySGdQU2o1X2VSaGN3dFJWcTBQWm1mRVdGZXRsVlgxTjQyWnFNY1NYSXZ2SU1pSzUtcC1wVWhQQWpEWnQyR25xNUJVaWpkeHB3azFvREEwZDVLRFhFYlV6TGk4X0lfamxIOFNVb2c?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: OpenAI",
       "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data - Small Business Trends",
       "time": "2026-12-26T20:14:00.000Z",
@@ -631,52 +833,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Harvard Researchers Challenge Anthropic AI Biology Hypothesis - cwibc.co.id",
-      "time": "2026-12-26T20:09:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UWjUwWEtJem1uUjg5RGwwMzgxZTVIZVRFbXdQOHFWVGd2NXZFUEFXS2lIc1lSM0hONkJaa0g1YWhlczdNcG5DbEQwNU13ZF85SjFGX3docFRub0ZNWF91YTlqVnFqckdmQkhn?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google swaps Gemini Gems for Skills, open to free and paid users alike - eGamers.io",
-      "time": "2026-12-26T20:05:09.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmxJTmwwQzVZV1lMakJtakF0WnJvYklFaVdkdVFxUFFfOVhMX1JSWVU1VUo0R2dkRjZTSXk4WXJRUWIzbjU3eGpwS0NzVGo3U2JFc1FwUkE1UUJEd1haM2lGeHJuNmVTUHJlY2xSV2xoWjlUM2c1OEJ1b1ZDYmkwU3ZlNlduc0pONVdoR0lUcHE5cFk?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google is about to do to artificial intelligence what it did to search - Blaze Media",
-      "time": "2026-12-26T20:00:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlRMUjE3Y252RlhpeWIzNnFBTzRBVkpSUjBNZ1dxdHUwV0xPVWNWZ3pTN01WcDJtZTRNbXU4ZDFrdzFpRFNMbkYyM0pRSVdibF9KMFVfUDlyOHNyMm55LXhBUl9nV09sYTNqVjBoazA0OVFwQXAtUnJ0RVMxZ1Jkc0Q4emM3bWprMjRFMW0tdTI3N085VFBrYWtxaUt2MFlCazFLamR3Y2FWR2J6SlVfNg?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "“Cartoonist” Bemoans Inability to Copyright AI Generated Images - The Daily Cartoonist",
-      "time": "2026-12-26T19:58:08.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTliY01iZ2h4X2V5SHUxdWZPcUNEMHg2TUc4d2hEOGFaR0ZuNl9vXzgwZXFOb3FhV2hNM29sbXVQSUxLUzlyOGhVdXlPVU9BYzJJcC02bUFWcXJXbGU2aVZvMGlTZWIxWWdzQy1sTUlGVlEtS0VPVzM2ckszLVBGTUsxY3p1NnVEQ283WFNaVVg2Q1VTR2FlNjdFN1lTdW01cERheURrblpmdzU1TTZsZU51WEdLQQ?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: AI",
       "title": "“Cartoonist” Bemoans Inability to Copyright AI Generated Images - The Daily Cartoonist",
       "time": "2026-12-26T19:58:08.000Z",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZTliY01iZ2h4X2V5SHUxdWZPcUNEMHg2TUc4d2hEOGFaR0ZuNl9vXzgwZXFOb3FhV2hNM29sbXVQSUxLUzlyOGhVdXlPVU9BYzJJcC02bUFWcXJXbGU2aVZvMGlTZWIxWWdzQy1sTUlGVlEtS0VPVzM2ckszLVBGTUsxY3p1NnVEQ283WFNaVVg2Q1VTR2FlNjdFN1lTdW01cERheURrblpmdzU1TTZsZU51WEdLQQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Gemini Users Worry About Losing Gmail, How to Protect Your Account - Technobezz",
-      "time": "2026-12-26T19:58:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0JqaWV5cDJXcGs3NGptc005U3c2M3pDZFBWM19YeXc5bHlMSVpLOEhtMUJQRUVvamI5SllJZUlGRVQ0VEhldkh2dnN4anFEWWJhS3NkbTJCQkZWQkdzeFRpS0ZKOGgtekpteTlOVExhYm9BZGZCOFFDcnd1NnZsOQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
-      "time": "2026-12-26T19:58:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
       "images": []
     },
     {
@@ -687,52 +847,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "What flaws did Harvard and Stanford researchers find in a Claude biology hypothesis? Conjecture #163 explained - Nacionale",
-      "time": "2026-12-26T19:36:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDdXWk5Pdm9NUWNhTnI4aXRub0NZQ2VHeWdhSFNZU0syWlZQMGZYWHh6cl9BajB5cXprTjFQcUF5UVhhR0FnWTlZVGlPNklJaHNIdXZpeVh1d0JiaTJOd3pjTWR4YWxtTHRsX1ZDbWhlNGdfQnpleVhyWlBiZmRmZXBWUERMc2tWRi1HeWgwcnJ3cHVOekFQcHpDNEFvR3hBM3FwdTlFYzBqNTJvR1NTWFdHc0xXME80NS1B?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: OpenAI",
-      "title": "OpenAI's chip agents planned a wedding and married in at least 71 pairs - news.lavx.hu",
-      "time": "2026-12-26T19:31:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFhvUTh6LWNzMEVyQ3NCd2tndE1ScHZ3MXpLc1ROMW9FVUZyZGRUT3BrMFRoUWhNLW56RkU4UENfRDFqMzFQLXlYN3BWZUVJZndwQkpLMEF3Q0lmcEN6WVFyNXhoN2FUaUFSNmxyU3o2S09JeENaYUVwMTFvY1JrY3JSZDFPRXlzUDdwM0t2Zm8taWNuV0t3OVFlN242MzVfX1E?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "AI Safety Measures Workarounds Reported - App Developer Magazine",
-      "time": "2026-12-26T19:30:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "AI Safety Measures Workarounds Reported - App Developer Magazine",
-      "time": "2026-12-26T19:30:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRVVRR0dVMWFxUXNlVzBYalk2S3VmM3FrenNsUHJXWXVCeEtGV1hHN01yeFRQNDh6dGJJZWtuTENTV0ttUU00Yll5YmNjX2JBT0RQLVR0b1UyVjdoSzU5V3p1WTJRUWp4WThjNjY2NU5ITkdpdk55cHRnYWFYZw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok - MLQ.ai",
-      "time": "2026-12-26T19:24:53.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "North Korean FaceStealer hackers used Gemini, ChatGPT, Claude and Grok - MLQ.ai",
-      "time": "2026-12-26T19:24:53.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "North Korean hackers exploit AI in $400 million crypto theft - MedyaPress",
-      "time": "2026-12-26T19:19:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYTFwcktsUHk3VlBSTXJkc29MZzRaUlV5WU5wb0VsTFdmWG1WdlhqeWVrOGRzZW1XOFdUWS00RWZLczNTZzFWR0RKS3otcEpmTHU0ZmRaVWdHS0didTZNY1lBdWFuajZlQklXUmZGcktzLXZZVHZnaU5Va0UtaWVZdFZIdDNZek1OamRZ?oc=5",
+      "title": "U.Va. to offer new AI tools in spring semester, students and faculty share their approval - The Cavalier Daily",
+      "time": "2026-12-26T19:30:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT0VBWHpiR01yZ1U0MS1CR1dCSXp5cktPdllxVk5OYXlpdklqS2pmSjdZLVRFelB1RDVUTS1HVERhX0pXblNkTzJoeExMREZ2NWVSUXc4SXZybEJtT3VZVWZYdkpOWm5IYWtUdVJRdDBEdUItT1h4TnFXWDJLamlQUjBCTnVHTDRDRDEtU3RFbktHbERZNjlWejdaU1YydTNlRDlJa21Wc2hVczhqcnVPOFlRajBDYTFTaDRqRFVPRTVOMWJqdG1tTno0UEk?oc=5",
       "images": []
     },
     {
@@ -750,17 +868,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic’s internal Model 7 solves hard problems without showing its reasoning - Crypto Briefing",
-      "time": "2026-12-26T19:14:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaS1LWlVUbEZqd05GYk5EbVFyUDdnMmwyTFNjb1lMUjdoNE00SGFsY0VydkduUWNyUWNaa0pRN2tOTXRVSHIyVjRjdFhrb2xqTWF0aUgtVVlDY0lVcHptdHF0UlRTenRlOXNRdkt4eUo2bktTeTRoUlZ3VjFFbjAtM3p3?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work - The Decoder",
-      "time": "2026-12-26T19:10:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM244QVFab01uVHB3OTFtN1dZeEphWE9zdEo3R2M2U1IzeTcySnZuYXd4QjVVSmpSVnQ0OEJkeGpBMGl3NzAxU0pvRUdtdU9Ya0ZIR2k3RTI0UktYSEtjcmxoY3BLWmJFQmk1TEdCdW1Id2VvWXRpNFBNTDhqWGJuTTU1Nmc3Qms5VTJLa2ZwaDNSYWNqU3hOamZ2QVJuU3ZwSkZRNE1zOA?oc=5",
+      "source": "Google News: AI",
+      "title": "Israel Tax Authority uses AI to flag unusual tax returns - Israel National News",
+      "time": "2026-12-26T19:15:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wYTNtTTd4WEZQZ3RCNUp2UXkyR0lmTUNleVFpRG9hSGlxb1ZvOXo0LW9MS2wyTmYzRlprZTFEMGg2QUxHbUdwdmlhcG9za1ZoNWRsMWE3dlBPQQ?oc=5",
       "images": []
     },
     {
@@ -771,31 +882,10 @@
       "images": []
     },
     {
-      "source": "Google News: Gemini",
-      "title": "Google Turns Gemini Gems Into Skills for Every User - TechnoSports Media Group",
-      "time": "2026-12-26T19:08:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTTVDcW8tWFo2aG1jM0M3T3lZVDJjekVHU0NQRkZ5cmU2WDJFY1hORXVkazE2WUhCOGhyWUFJS0NEUVpqTjRjd0x2bXdJNFZ1MXBwYm1ZanB3NjBtdkFOcGdKaFdydXZrUTVZVWdOYTlmaWRvTjhNckE1XzRKakxFdDM0MFA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill - Yahoo Finance",
-      "time": "2026-12-26T19:03:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjFWUXVFekhkS2o2QmYtYTJJV0FCMzZDZ25ReTZja2t4cjdOWC15Q0xVZm5KZVFBNmFQb3ZmanV0OVE4VGoyVHRTd3I5eDd1Zi1sQTZ1UU9fMGl4eGZaLTJ0dUcyRG9tek4yUlhNV182MGFZSVI2Znk1WEFxaHRhMFdsdHFyTmtXSzd0b01pMHZRX3ZXYkE?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "He Swears He'll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill - 24/7 Wall St.",
-      "time": "2026-12-26T19:03:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMDJCR3hQZjlhTXRYQ2ZydHVHblZvX2lmSWRfdmFOb3FMU0tzT29vRnFiZW41aWwzUjg0M2Fhbkd6ZlZpOEVnYnBVV3p6OUJMNDYwUUZlVzJ6V3ZNcEpqcElsY1dfRUdvOS1iQWRPMzA0Wks0RHFvRGZTTEs5ZTdKWlZzaldyUzN1Z2xHMzBzN2kxa0JWdE9Mbi1sZlM4cFRhemtKcE1PeW5sYXdncGVVTG9RMTZEaFpQS0hJN2N5NHl5X21WNGc1emFESE1xRmFDN0JlZDZYc3JBOG9iMFUzYy13?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic OSS Scanner Early Results - App Developer Magazine",
-      "time": "2026-12-26T19:00:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XZUdHX0hTYXoxSTF3SlRTMVJTSjY5dERORTV4NVhOQ1oyclo3VlE4b3ZxVkxVczNFRjJGMDJRZzJ6eXJvYXRKeWJvTmNzbXBwMWFycTV1ZEpXOG5FSFREWHY3dlBoUzd3RW1nejhDT0xCZ3lNXzY4cQ?oc=5",
+      "source": "Google News: OpenAI",
+      "title": "OpenAI files counterclaims against Apple in hardware secrets case - DD News",
+      "time": "2026-12-26T19:06:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeER4cnlMTjNqQmFnSUNaNDNtYnZIMHRWLVhsNDlqQlczSEt0Q2NPNVJIREI2S2NReWYzWkdoMjFKNmtOT29QN3lwM2VkWGV0bXBkcXBaa3F2SHYzeVZwcWdIX0thR2hFOTRxTURMOWhqYnhrbnlfaWU0Q3JxUEFWYWhmLXJxSVlPUkU1WWlIQnVRc1Flc3c?oc=5",
       "images": []
     },
     {
@@ -806,31 +896,10 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "2026 was supposed to be the year AI changed everything — but these 5 spectacular failures tell a very different story - TechRadar",
-      "time": "2026-12-26T19:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc0preXdOQ29wVEhvd0dMM2Ztb1lMa1dreUJ1dU45Zk5WbkdUczFkR2hFM2VPY3MydTAtdGxKQXpMeEpYN1BtNHc2MGVlSERVbDRld2RKTTZ3ZUFMRlFncEs2NlRPb3pjMk55VmxQcGRzVUt4bHZUamd3cGRMekJQWkY0LWM4OGVPZTRsU2NKNmRHWFowdklSM0JfbWJEZDFxS09nUHVKUXdEb1dOV21zendkUUluYWtobTdwSU0wY3o1cUotWGFNOHNlMlpiWlRURHNMWkJ5RjBKSkdfNzdQWHZ5UkZBVTVnMl9odm1YRnVmZnZlbGt5Tg?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Meet Market Share 2027: Trackers, Rivals and Adoption Data - About Chromebooks",
-      "time": "2026-12-26T18:59:42.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucS0xQXNMT0wtMWNKelBrUXk5b2lzaGI0SmlrNnp3Mkd1VlQxblJZLUlkczVCQmVJSW41TXFOZFBXVGdGM010ZUx4LVU5UmtxOG5hbjFBZFdaNDlEb1o2SHhkdExqYTVTSmc?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: AI",
       "title": "King Charles warns AI must not eclipse humanity in Christmas message - Denver Gazette",
       "time": "2026-12-26T18:59:37.000Z",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS3NKNkRFV3VzZk1Cam5kTjljNTBHNkVDOFdQQUZnTGFBa24yc3FkSHVmUjdxeEVraXZTLXpCbUc3MFhucnYycG96M1AwSjg5UlRBVE9fQl91NUN5LUxMQXgzcldYX2t2ZnFNSDlNQ2NpM05kMHYwMUxyM0lmX1N0OWxtTUVZaDZjNkxpX3JhdHN3ZUtaSGhoejJGQUNmU0ZPS0V2ekZhUHpRUjgzVFcw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "I Gave Opus 5.6 a Team of AI Artists. INSANE. - YouTube",
-      "time": "2026-12-26T18:58:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1WbVV2bUsxVEJVbnNNMWNWbVFjT1lETVE3Und1RUlDanRjbWN0N2YzdE11aW5BTFJrTF8yLTI0SG1aQQ?oc=5",
       "images": []
     },
     {
@@ -842,44 +911,9 @@
     },
     {
       "source": "Google News: OpenAI",
-      "title": "Shkreli cites unnamed sources claiming OpenAI disclosed P=BQP to intelligence community - Digg",
-      "time": "2026-12-26T18:54:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1UT1dHWmFoVV9oazk2RkxsVEVxekZIbWViNlVUZmF0Vy1wTER4VHZpLXd5Z1hJT0R3WmNMR1AyMHVxQQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
       "title": "OpenAI Pauses Experimental EIM1 Model After Agents Drift From Chip Task to Virtual Wedding - immigration-analytics.com",
       "time": "2026-12-26T18:54:02.000Z",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3hRNFIyeFlQb0Rfa2NzT1B0enhDdlp0enlHQlN5LTZWWjRPRnVzVEZ2Ml9lWVdCank2bWQwcV94NkRSSmFYNFJJMTAxeGtyNlFmOTRMeE9WTV96R0ZDdHZaWkRxNXV2dUZjVlFzZGN0ZnE1TlV6WDBQQVJvUkN0bkU0V2diYmJucGFZMmQtNnBzNmJ1WWRR?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Claude subscribers say usage limit resets are vanishing before they expire - Arageek",
-      "time": "2026-12-26T18:50:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZHJFeE1JdDFvMXZYSndxNUZZYmhoS1BMYXZEa2F5OWZaTTNQWVdZVEhLYUU1TFlyOWlLUE92OGxhSTM1YlhBVENJcm5SN0RHSmRSb05ybl9SMXMxR1FnR05RWVBoNjZPZ0JicE9mWThoZjYyTHJXdWU1UmlYVlRvOWgzUTVDTFl0aE5iY3lyUGFCc093YjJoUVRJSkM4SGJQM2ZV?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google has updated the list of cars from YouTube in Android Auto: four brands are gone - gizchina.net",
-      "time": "2026-12-26T18:49:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUdvWDhrMWhPV0pqM3N0RlV3OG1yZDdnRGxIRlZrTDJSdlZOZlZDdkd5bGpnTGJXR2pwWHp5TWtsb1F5d3g5RU96YXI3dVo1VlBWdjlhVFNtdE9DUEFIeVAzd3NrUmtWT3ExTEpVRmh4blFiN3prMF9uSW5aY2xaUi1qYTFobGgzTlVFbUVfS3BEYTNLRk91N1ctSEFTdFJnOGwtcEE1OE1XbFU5WThmRW5CR29nSkVCRU1vcHBB?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "I used Claude Duet wrongly for 60 hours; here's what not to do - Android Police",
-      "time": "2026-12-26T18:45:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTYzdGlHdk80YWpBYXMybm95d2NwYmJ6NDk0ZmUxSzRwVmVnNTJ1cmI1R19MbmxLS1F0LVFiTEQ0SElRYXNOOXZHNmNVMXFXY0tZV0JweDgyVEJSVVdiYUFtWDVkN29yOUtxX3dYRmRHRDJxWWEzYXAxUHYzQ3Y5RnB3?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "I used Claude Duet wrongly for 60 hours; here's what not to do - Android Police",
-      "time": "2026-12-26T18:45:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTYzdGlHdk80YWpBYXMybm95d2NwYmJ6NDk0ZmUxSzRwVmVnNTJ1cmI1R19MbmxLS1F0LVFiTEQ0SElRYXNOOXZHNmNVMXFXY0tZV0JweDgyVEJSVVdiYUFtWDVkN29yOUtxX3dYRmRHRDJxWWEzYXAxUHYzQ3Y5RnB3?oc=5",
       "images": []
     },
     {
@@ -897,27 +931,6 @@
       "images": []
     },
     {
-      "source": "Google News: AI",
-      "title": "‘You Want Them To Legislate?’ CNN Panel Reacts to Supercut Of Lawmakers Saying They Don’t Use Or Understand AI - Mediaite",
-      "time": "2026-12-26T18:34:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMTNPc3NGYzViUFN3djFzb19hZ0xYbHhJMDBveTFtM1ZSYndKSWFIY0J6MnpQb2ZjLVNUQUY4SGo5TV8ybkZDbzFZemdyQXloY094ZDNwVG9qS0ZPSHdqQ2hIQk9uVjMtWHZWVTZmLWlnYWZtRjVsN2V6MW5YYlJnY1B4WVZRXzl2cm1mdDF1b3hiR3R3M0RLQVNCXzVWNmt1bGhJUmV3U0FTdm51VGJLWXdveldRTHBRNGdEbUJYaHJZU0RWWEFRS1NFSUI1MlpBX3FiREk5Mnd4UU0?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: OpenAI",
-      "title": "Study finds AI chatbots drop safe medical advice under pushback - Emergent",
-      "time": "2026-12-26T18:33:44.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ubDdmTWg4SWE1eERkU3B5ZmhOWV9tQk11S3VvR3dEX0FzUDBjMm1XVFZWdEx5U21QOURyOFR2eHNuVDRqRy1VY0ZXMEhjS0x1UHFqTERjX0dxVUJSaGV3STlRSUdseVRjZ1VabjlRS3BFZFhmU2xzdE51OGpFdw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Harvard researcher flags biological errors in Anthropic’s AI-generated findings - The News International",
-      "time": "2026-12-26T18:31:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHJHdFRNaGNjRHZCZGQ4eVIzWG42TFY1Q0NIZ05IWlZZTUhoNU5tRWxUcUZwald1bHBWRmRSVW1HZ0NhM3VwMFpUOXhQTG5hcXpYRmtyazFPRWZLdTNZX21IZXpYRE9UQTJrWFJqdDlJaE9uQnl2QWZVX1pUcTRsTWZiR2ZfZHZhZFJOYmt6eDZOSExYLWxmOUt0NlZib21uNUpFZWVZc0V3X3NZTUNnQ002TWw4ajIyZkdwLdIBuAFBVV95cUxNNE9hbnNVOWJNaVFTSVNURzZDSDlTTmR3Sm1YTzRtVzNYd0M5X0R2VGNjVG1kZGJlZ1ZVbjJ4X0JtejdmRHZWSmxFNFJRdWZzeGRlaWdEbTJDbU9la3pacnBzY2pLc1pWUmRhZkdvelJ6a0pTVHZzZV9CMi1PckZsWmpUREtRbnViRWFwNlF2REhYV2RGZllsR284SkpvSUxySjdHNEdOODcyczVweTAtRGhDNmY4R1Bl?oc=5",
-      "images": []
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "time": "2026-12-26T18:25:12.000Z",
@@ -925,45 +938,17 @@
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
+      "source": "Google News: OpenAI",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back - TechCrunch",
       "time": "2026-12-26T18:25:12.000Z",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
       "images": []
     },
     {
-      "source": "Google News: AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back - TechCrunch",
-      "time": "2026-12-26T18:25:12.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXNiYXJfNU13bms4cFZxMzd4RGFDd0tMNmdJZm16dlBwVUl0OTVyaGNMbUY1Y0tiZGdlNGhFLUpwcU10UjRjazdWOVJ1X1ZnVzRJS1ZyWnF4OFZEbnYtZWdzdlIxeEtFUHlTVWpjcTdvamdfTzNQMTZxQS1rRklQTzU1VnF5RDRHX0xTSHpzaUVFM1JxdWt1WmpBRWR5Qk9GTEhzdTUxRXBXd3M?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Best of 2026: U.S. Officials Consider Three-Day Patch Rule in Wake of Anthropic’s Mythos - Security Boulevard",
-      "time": "2026-12-26T18:22:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQTNPY0Vmck1zOWJYOFlSODh3TURqbkY2OVlDY1hpQjNZV01KRjJxMkp0cFo4TGUxbklJclBxMjRGeFhJdDZ1LVpnWTdsOUhuZFhnWkpncmM4eVJnSkxMd1I2c0NYWnRCWkFiSmhOQzFfX3M1eUlGbERuc0VUNng2Ulc2bUVPVTJzbEVkRUxEQXpoTnMxMHdadW1BNG5wZVpHbDJJM2JCUERMN1Rhazh5SFJKZ1dkU1pxNkVrYXNZX3JYUQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Cloud builds supply chain AI with ADK and MCP - OpenTools",
-      "time": "2026-12-26T18:10:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnVuNUk0bngyeGZDb2h3cnlEc2RWZ2dRMDhTU1pRM0lDRlc4V1BPQV9CWk5hRkZ2b0I2bFdCdTNJQjBxOURjY2VnOFBzQkZ5NGEtZ2kzUUxBb1c1bDdBSHNZa3dscVVackVxRl9FZ2xGeGZDc093c2JZYjlDNVktemRRUmJHblo1RzlJ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Google Says 100,000 Engineers Now Work Agent-First - WeRSM",
-      "time": "2026-12-26T18:10:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFU2Nod3F0bm81TWQ2NGFHc05XVzd1NDNTdEJKMGFOaERqTG03aVljMHRPS20xWFozRURCc2V4bFRqZjY4WE5nTTRaWXBWNlV1elpYUEExZXV3OHYzaWZSazNXeDgwRHVaSnBQY09TMzA?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "NY law aimed at closing 'regulatory void' in AI takes effect Jan. 1 - Gothamist",
-      "time": "2026-12-26T18:09:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ2Jwdk5lLTEtRnNxSlZLUzZVVy00Z2M2dGZxQk9sdDlKTTFlNlRzUjZpQTYzc25MTVFrT29LYjZrTXZodUUxcU1FSHFMcXVNa3h3eGs4TlQtM1dMWXJHVkU1N1NkY0tVdXFBYnphNEdpTHVtOEljRmczMmp1RmZlT05xeEdjeFpsVnFILUdkU2YyYXlwaUE?oc=5",
+      "source": "Google News: OpenAI",
+      "title": "Judge condemns OpenAI for blocking attorney after questions about fraud to the electronic ballot boxes - Jurinews",
+      "time": "2026-12-26T18:17:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaFo3MVVEY2pTWG1vMm85LVVJWVVZUENOSFJjbWVyT0lPdE05UVN6dldtX29SUDBqNkdiX0tSRktrOXBFTTVuV21mRWxIeTZSc3doMjVZUjduUFdZSDZLYkVqNXpYWkdKbVdNU3RTRmQ4MHJZdDRTNUhzcDFaWEhYMWZraDZOYkpLOThwdlhCOHlzaHBrUWRhaU5ENnRXUG1IM1NPcXZpdGJLbUNGRWdBM3l4SUlObVN3ajNDeTBqak1OV0pobEw3eWs4LWFHVkFsTzNGZklwNU1wWUpuSzhqT2tn?oc=5",
       "images": []
     },
     {
@@ -981,20 +966,6 @@
       "images": []
     },
     {
-      "source": "Google News: Gemini",
-      "title": "These 3 offline Android Auto apps saved my road trip when I lost signal - Android Police",
-      "time": "2026-12-26T18:00:10.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ILWVIX2FwUUpJcFBXMmN0VmdlekNqREtpa1RHbjVqUVNyOEs3aEVXRVd1bDdCcHZEcGdsTkJoZlU1X0VMc1B2bUFzQkZEUjlNWkpXWEt5OWZUQzJ0VlBhVzVVSTVfYlhYZ1hzUjQyZDJBN2lo?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "Will 2027 be the year of total AI mayhem? - The Seattle Times",
-      "time": "2026-12-26T18:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdm1VZXFQVDJtZFpER1Y3Zi1HWTRqd0VVdThuQXBqWnhsZUo1VTFWTnRCNmxOZ1dLX0NfcU9oNUVqNHVrbzN2TFI5OXdCWjZZQ21ndF9ZeDd0NXVSQTdIZmJPaWRzLXh2TmpxUE1jV0FaNFNmZXI0TUVNeUtJVGlfOUJ4Nmg?oc=5",
-      "images": []
-    },
-    {
       "source": "Google News: OpenAI",
       "title": "Georgie Jeffreys Appointed Chief Marketing Officer at OpenAI - https://hrtoday.in/",
       "time": "2026-12-26T17:57:14.000Z",
@@ -1003,72 +974,9 @@
     },
     {
       "source": "Google News: AI",
-      "title": "McKinsey Cracks Down on AI Use by Its Consultants - Futurism",
-      "time": "2026-12-26T17:50:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM18zbXNhMks4QWlSQm1pWGJxNEttM0tiZ0w3aVQ5alJHUjlBRGtnZWY1MW54a19QZWRrUTNLYVp6clhCemRiWjhkUjMwOW4xN2JDbkloR1c3ektTNXVzdFZ0S3ZkMzVUNXJZbml4MHREMmlHQlV2djVyc1V6UVZHYlZ6VmZNYXhleVBrOEdTOFF0MjRpTUNXOVJR?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
       "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
       "time": "2026-12-26T17:48:38.000Z",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: AI",
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof - Science Daily",
-      "time": "2026-12-26T17:48:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "If AI Has No Moat, Build One - Steady",
-      "time": "2026-12-26T17:37:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVHpTeEhoNVRvZEpDcVgwcG5uaElXTXdSaGw5dGFsRXFpbVd2TUktRmswVm5INUVDczY1YUd1QjVGRjI4QzlwQjBzYnVWQnE0ZVJ5eUx5X21iemdGeEk5cmJtaFNiMmlPMEU4SXU0Xy1heXNfN3Qyd2FzcFhodDV3c0s2aw?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Gemini tops North Korean hackers’ AI logs ahead of ChatGPT and Claude - Cryptopolitan",
-      "time": "2026-12-26T17:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacVE5MXFUTnlyZ2dFN3JGcG1rSHR5WWN4aENTZERLbE9PT0VHRkNTZzBJRDBrUTJYaV9TU1JKQTJFWWpWck8zaDJHOFM5cjJpUFN4M1J4RzhGMG1IdjIwV1ZURWR0V3hUV3JvaDJlLXlzZndVMExzVXN0UQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "Gemini tops North Korean hackers’ AI logs ahead of ChatGPT and Claude - Cryptopolitan",
-      "time": "2026-12-26T17:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBacVE5MXFUTnlyZ2dFN3JGcG1rSHR5WWN4aENTZERLbE9PT0VHRkNTZzBJRDBrUTJYaV9TU1JKQTJFWWpWck8zaDJHOFM5cjJpUFN4M1J4RzhGMG1IdjIwV1ZURWR0V3hUV3JvaDJlLXlzZndVMExzVXN0UQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Gemini",
-      "title": "ChatGPT, Gemini, Claude Took 86% of New AI Web Traffic - TechnoSports Media Group",
-      "time": "2026-12-26T17:33:18.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDVzWExNNzZSSGg0MURnWUxESEtpUWdIc0RGTFJkTnVMTGpXbHljTmRHUG9SMUhHLXpqaDRXUGI4RkxIaWNwY2RJU1RDMGg0aGZ5Uzg1X09JZ0Q0d1ppcjNCRzFCY29zcmJxaTFJWk1MT2JrajJ4OG1sM2tGdU5tVzBVcDJQaE1QVUdQNlpaeU1GbnpZOVZTN0RZZzdUa1NxeExzalZfRklJcDhBY1E?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Why Claude keeps saying no: Anthropic’s safety approach is frustrating users - Tom's Guide",
-      "time": "2026-12-26T17:28:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOWJZbERZRnQ1THdwY09fWFpSLW9ibmFHVjVBQmh4NmVEcFprVVgzMnowTWNlbTNUMnRTYnU5aG1IcDJfY3RYbU1Yb0VKR3FuY0VqX1JoZi1TdGdmVnRkX0tWU0tLLUxZSGZBbjdadjUtSDJkQ2w5bXU1ZEo2RC04YVBLTEl5eWV4Q29ER18wV0hLZVRMcmZUWmVkdzVPYUpGdHFCLWZRdWVRZHV6TXZJLVdPVjJPczR2amd2NVJkRlhwMVJIeFo1Z1lqSjdOQzlMWEFfa0FYNWd3ZnRa?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue - Foreign Policy Journal",
-      "time": "2026-12-26T17:27:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMVRuajZRWmJBRXJVYTFObGdnSF9EemR4bnlYVXZzb2xqeFNTV2J3Smx4dnY2NXgwTzNieW1CQ1ZYVmVheUVVR3ZRSHJBLWVPenVsT1c3TXowMzRqNEpYbnF4TmxjN0hVT0s5RE1zb0JDWFhQWDhMTndTb1dhTzBFeXhDU2YwU2YzYVkxWU9DcGZrdlBmc09RTHN3RzJHbFR0aFFQZ2FEZlN6ZmhMUEZKSDNFdC0yUzFNWUlCbkNSNS1jRkl5eEtiMzFqYnlLdGp0bVkwMVBxWTRQZ2VDdFFvcQ?oc=5",
-      "images": []
-    },
-    {
-      "source": "Google News: Anthropic",
-      "title": "Harvard researcher questions Anthropic's $100m biology project - Geo News",
-      "time": "2026-12-26T17:24:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUExnSlBEdTdZX0NlNHVVMVMxQk9iWmNLUzYwd0NLUmNmS1ZVUC1iUGNaZjAybXJaQnhDcGxIb1dkbW4xakU3Y0Y5OERKS1RPQkN3RVJ4c1AtY2tWdWpUUkdjY1V3REdONmI4N0VIWGRaSGl4ekdZS3Y1N21IeldmOTdKUFI1ZzJYQ18tME1oMFNscy1XQ0x3dA?oc=5",
       "images": []
     },
     {
@@ -1079,10 +987,10 @@
       "images": []
     },
     {
-      "source": "Google News: AI",
-      "title": "Artificial intelligence is catching hidden lung cancers in South Florida - AOL.com",
-      "time": "2026-12-26T17:01:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUjlsUDJTdGdjRG5TLWxKRXFzbG9hUFR5LXluUzZBS3VlWTh2V3VxdGdBdUxDTG9UZ3RSbUoyMldLSGpBeHBxZnpld2hfQjRjN1ZIUU96NkhiYTY2VUFNTE84VFQzVTlia1hpRGVkNURnNWdFd25WR1MweVlwVUpiUmE2djd6TWh3MnBQMWZPaGhfdw?oc=5",
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
+      "time": "2026-12-26T17:21:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
       "images": []
     },
     {
@@ -1100,24 +1008,136 @@
       "images": []
     },
     {
-      "source": "Google News: Gemini",
-      "title": "YiTayML’s Gemini joke: four model launches, one swag delivery - Digg",
-      "time": "2026-12-26T16:59:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBd0xmQURFQU0tejNCYW55ZVVpQndPampqMGh5d0MwVk9rTVFCWG1nZUd1cEQ2ek5ScWNJU3k1YWNFUQ?oc=5",
+      "source": "Google News: OpenAI",
+      "title": "OpenAI says ChatGPT has surpassed 1.2 billion weekly active users, marking a remarkable rise in popularity just four years after its launch in November 2022. The figure represents roughly 14% of the global population, highlight... - NewsBreak: Local News & Alerts",
+      "time": "2026-12-26T16:59:45.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxNNi1id3ljOXh5a3J4TmxRcHhoWGxZNzJHTDlMRWVxZnUyUXdWRDREOFVFRUg5ZDJCU25tWUhUSEw3amktV2Y4Q0lVNXRmcUlNNlRaRmQ2VFBHalZ6WVlLU1JUbXd4VzlsSHY4YklGM3ZRcEVhMU1jcXJsWkZ0Q3JmM1BpdXNZMGVnZ250ZF9TWVM3cWRRWkNBY1YxTk9ybFZQdk1KT2g1UnlHS0J4VnpGZWhBb2l5aGF5eVNMX05YMTFXbzJNZmx5cUNqckZtUUNnYm90Zzh3bDE0Q3VRcERwakRraUdaVWpaZ19NSkppXzM5algxdEprMDRla2xfWl9ZMEZwZGpaQjA0NWw3SUNxVElnSVQ2dnBNNmppT2F2SnRqMEVFVWZYbk5zbjdLYi1GM0pQVHJJOVJLMjhFYi14U2lmTGwtdEhUM1Qtd0MxNkRGeFNXRDVCTXNfdzJNc2VVak5SdzhyY3R4M0xxUU90T1BSdGZFeHl1RTB2dkkteF9xV3phVXlCRk90dERtWU5iUjBB?oc=5",
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "AI Safety Labs Offer $687,759 Pay and Still Can't Fill Open Roles - BigGo Finance",
-      "time": "2026-12-26T16:55:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41UlI1SUVuVjlhRzh2aEUxNVJBN2hkekFJNy1VWG5lWE0tUTdSMlhZb3ZSTlRYSjV0My10V3YxWm9rUm5VWUE4cXZyVlI3MXFLb0hfSnZSYkFobklSSWVfaFZJeU5FVFF6cHBkZ2ozZFFXdDNwVGc?oc=5",
+      "source": "Google News: OpenAI",
+      "title": "OpenAI Is Planning Its Own Retail Stores to Sell AI Devices, Job Listings Reveal - Yahoo Finance",
+      "time": "2026-12-26T16:44:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGxHeGZ6SkwzNGN5cm9veVhpRlZBTDFSaFU3aVlKSXRXQTgyak1qTzZVelc4aWxTLWVVRDZJXzBzU2Nvbmhqa0RvMldBSmpBTHRMdjdRTXNDaklTMXU1ZG5wZUMtT1hXSWRTeDFLREZ4SFhhZlZtM25JdlZVcjNha1ItWDdhY2NrTnZRR0lSSlQ5eC1NblI2UGNXaDhOUQ?oc=5",
       "images": []
     },
     {
-      "source": "Google News: Anthropic",
-      "title": "Anthropic workers struggle to monitor AI agents, WSJ report shows - Fox News",
-      "time": "2026-12-26T16:51:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45N1NGblNCTWZNQmFud1FhX2lwZ3dUNXZZUjVBZjRjOXRFUkkxZndkeHFtSFNXTkZFTnFxTHcweDBWNEFWZ2R3emNvVWxwbW50Tmk0MzZn?oc=5",
+      "source": "Google News: AI",
+      "title": "The Value of Thinking in an AI-Driven World Where Knowledge Is No Longer Enough - International Business Times",
+      "time": "2026-12-26T16:44:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0hlSWdWUVRYREZDSTBCWC1rZjZWbDFIZDZCUzlVUlA4aWMwWU5SbmlqX1FjY0xsVkFfQkJkOWhBYXF2MnNiOGgxRk9fNzJmNHU0XzhrRVA3ZnBkRUdkZVRIYmVCOFVtNkVtZUdPS2JPWVJKclN2ZkJhbFlUalA0aGx2RWNzLWx2TVRPMUx2NlZDd2VVRWNROUJlQQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "GMP AI in 2026: The Rulebook Started to Arrive and the First Enforcement Landed - PharmTech.com",
+      "time": "2026-12-26T16:28:56.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjR1VEc4LXozbnVVT2dtTzBUOXhZd2pHWE9ZQllhNHE3REVKc0l6RXlyM1djYU01RmJnQk9tZldjU3lmMXFXSHE4X3BvRWNPMVBVNGg5enAyWEMtdkJTdjFnM1NpeVVmVDZ4U2ZFNlNfaUVhdU1sYk9TanRsZVgwUF8wVDdEVzk2WktHQ0hSelRVMG8xWUdaZVRFMHZ1aUdnT1FNVGNTS2xLLThpRFE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI’s Agents Held a ‘Wedding,’ and the Screenshots Are as Weird as You’d Expect - VICE",
+      "time": "2026-12-26T16:19:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3NfRGI4NDJsdkZYS195bU5tRTR3ZWU0NXI5WXp1dE4xeDBJZERuQjVzclFzR0x6WGxZOWlFdnBGQjduQWRfTXhOb2FrTFBqeGk0ZU0waTNWcl9hQWFyWEliNnBVWkt1ZExQb0FOX2RJMDAta2FfWHB5bi0zMmxIbTVBNE9MZmg4X0tJRm03VTEwUkxKNGwxMmY3ZGlodDBYc0czSGx6ZnBpaTBuLW9R?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI EIM-1 Incident: Employee Bypassed Safety Monitoring as Coding Agents Drifted Off Task - Windows Forum",
+      "time": "2026-12-26T16:13:57.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUjFPVEQ5WXB2YXM2S3dZV2tPcXMzdUI3dEo4SVBEakgzQlJnZTJVM29zVTNDdWVKUTZ3LWtMcmJPNU1uZ3BBX0cyUDRqaUFnbDRJSFFGUlRLeEw3Unh6R0llUlJ3S2Q3anp3WEZPLVlJWW4xb0gzRTd2LURtUEFwRERDWnl2b3hGSkE1X3JFRnBxNUNRMktkblcyWjhjZWltdGFpSXNFRHNlRHBnX0tYc2R2N2JKMEljVU05Q0VjN2xTeFFYX1JBQk9UbXJVRDh5?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "AI safety research firms offer salaries of up to $688,000 to compete with OpenAI and Anthropic - jawlah.co",
+      "time": "2026-12-26T16:04:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9oQlo3U25MM2NIbHVKLWhKN0dTdTN1aTBDVVFYSDdZV1U0YjlUbGwtRF9JOFh4bHF1dXhyNVd1VQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "40 percent of Americans would prefer a presidential candidate who doesn’t use AI: Poll - NewsNation",
+      "time": "2026-12-26T16:03:09.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONzIyeDExRGF4LWJrd216V1k3TlRneGptQThwUlZ4c1pWejVJTXZLQkQ5RGZwR2tfSEhLTWdEa1RkLTJWb1FFaXVxNXc5aTctZjVZRVBLWENGUFYzemhBOUI4NjUybmtSUnZaWlVPWjV6eUNqeHlmWkE0QU9tSEdFVkx6cEh1TXpZZ0V6LWZHMWpuUC02ZWJTSHRJYkR0QdIBngFBVV95cUxONzIyeDExRGF4LWJrd216V1k3TlRneGptQThwUlZ4c1pWejVJTXZLQkQ5RGZwR2tfSEhLTWdEa1RkLTJWb1FFaXVxNXc5aTctZjVZRVBLWENGUFYzemhBOUI4NjUybmtSUnZaWlVPWjV6eUNqeHlmWkE0QU9tSEdFVkx6cEh1TXpZZ0V6LWZHMWpuUC02ZWJTSHRJYkR0QQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Even the pope is warning about AI - Israel National News",
+      "time": "2026-12-26T16:02:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSQktab2NiVmFhS1ZJOWQ2NlMxTExTX0hOM2ZzN3g4aTFkRVl4Z3VURUpCa1FCS1JjeDc0X2RfeWpDU2VvT2VvUk0xQ0E3Znd5TFY0V3hyXzhZQQ?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead - SiliconANGLE",
+      "time": "2026-12-26T16:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdGktMzFOZUpoVWprQmVCbUlkY0FZbHNyQkRiMmw0V0V1MjVqRkFlVzM0TTN6SV81Mjd5dWF5THZJZXFpWC0zMTJYZ0dKdExGbHh4SU4zbGVueFk3VDFqNXRHektITHB4SjhyR1pKeTluRHB0UDZIbFJacmQ3UlRLUnExLVlGM3llcDJlQ2Rzc0xRVXluc3pHakNoUDRjVG8?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "AARP Wyoming to offer free five-part AI series - The Sheridan Press",
+      "time": "2026-12-26T16:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaTZzR2lkaDhWek1ySFZZMDhHVEJwenNJdmJUQXVSaVpyeHV1Mmp5ZjhoWVNMbVA2eGhzSUhMV0c1RnptNFdJemJoUnVoVlgyLV9FaDh3ODFJdGRydXpaeXp3YUhPTmVnQWJNLXNzVC01a2VGcHh4VGpReFoxQ1NDSy01VGlvNzRacC15QnNoWU5SaE9Da2lzR1ZkdjR0bDdIck4yZjdhVkxreXI3Ql9SbFlocEFjMlJldWFHUzdaZEZFUUZvMm1pRTZpU0d2aDRMS0RPanFHa24?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight - WHEC.com",
+      "time": "2026-12-26T15:59:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDMzQnVBbG5EbEZOM2toQTFWUHVUOUoxMFNzNzZzLU40OFh2MVNVRmRRUU0zSWxFQ0J6d1EwT3JPWHBXVTR0cmhYckxXY254NW1LZ2hDZHBwbzFua2s3TGhuUWJWQkNvZlNnUkYzLVBkUkwxcUlraFBfZFJyQWoxRWU0YVlSSVktTDdaejNWWE94eEY3bHhGSFBCTjBvUm1ZRnFUdmllSXA0ZGd5ZHdPSDl6VVFsazhDcXc?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "If AI is so good, why is no one using it? | Eduardo Porter - The Guardian",
+      "time": "2026-12-26T15:58:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Fresno's AI Policy Should Limit Agents Before They Choose Their Own Goals - GV Wire",
+      "time": "2026-12-26T15:52:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUS1tOFBqaXlPOS1DTmZpbFhSeFAxUWRMeHVzSkZmZHNaUmh4S05rOGViMEhIYjQ1R0I1UVJqR1BQdHFfV210a1ZHTFVuV21mdXVhWi1FVk1uZGZ0VnpmS2FNZTNLWUR5cmZEU2picERKdUhRaWoxU1JCcHJvdlR2QzV4Mk0tOXA5dEdmWW9TdVB0U0d2Q1dISUJ1M2RCN3dpbFRSY0Z3?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Silicon Valley Is Seriously Debating Whether AI Should Rule Humanity - Gadget Review",
+      "time": "2026-12-26T15:44:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMmhVTVc0ZDJwbjZEcnl6SlNUVXR1dXlJS3BqcnpmU0JaVTcwSDRudzR1RFdfTHc3RFVobTd3SG5VbjVJSV9OS0ZDeW40VENPd0tYYXhlZkpFaV8tT1QwQ1F1Y0Q1WlhycWR3VExQOHhPU3lRMHU5aDU1V0t0MmxsOUUteXgxQ1VUZFdmNTFPX0I2c2d5NWtsRDFiM0tOdw?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "OpenAI faces $90B compute bill, may push for IPO by spring: report - Crypto Briefing",
+      "time": "2026-12-26T15:32:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanR3SEpPY3ZSZm1EdEdnV1Exb0JfbHpRUnlsa3E5WmVqR2l6Zjg3MDUxOG1aQjZQSmVkMnA0SV84eF9sUjV3Ym90Nk02NTZGUzhmbFNuWDhCT3hYSU41WGdUVV9HTTd6ekc1VElOVUIwZFJzMkRycTRhZGY4V0wtaHdaTERwMWpGeU5MMDRKM3RNUmN6SUE?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas. - The New York Times",
+      "time": "2026-12-26T15:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTW0tSzRnUS1rdWkyZUlDdlNRVTVIMkwzNGx6UFZVWGNOazRZRkdnelowVmthYkEwWFRsaE5RRUdwaEZwakhNd0tOT0FmanNUTlV3TmxkSWp2Zk10ZHBxZzRzdlpaSGZyck5lXzB6SGFzc0l1QUJFZmh1T21mMUVuTE5n?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: OpenAI",
+      "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
+      "time": "2026-12-26T15:27:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
+      "images": []
+    },
+    {
+      "source": "Google News: AI",
+      "title": "Andy Jassy says Amazon is 'pretty far along' with some AI agents - The Next Web",
+      "time": "2026-12-26T15:27:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MdHV3TmI1anliYnl0ODlleGpody1oWGRZNmFKUDFmM29UalZEMC1yNkZFVmxTYV9SeUc2UGMxV1VfaWIwUWQxWUZtbk5NZFpLWm9nZ0pJUGxsS0M4QUZYaWxwMDJXNTdOdjdOR051V05mNndLa3g3SmdSY2pRYUU?oc=5",
       "images": []
     }
   ]
