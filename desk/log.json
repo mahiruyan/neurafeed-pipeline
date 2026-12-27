@@ -1980,5 +1980,74 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-27T20:02:59.144Z",
+    "summary": "14:52 run: no open links or requests. Queued 1 site-only news article (AI scan flags data problems in David Baker's papers) and 1 site-only guide (where Claude styles went and how to use them as skills). No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Blacklight Science AI scan flags Nobel laureate David Baker's Nature paper; his review finds three more",
+        "source": "https://geekwire.com/2026/uw-nobel-laureate-david-baker-identifies-3-additional-papers-with-potentially-concerning-data",
+        "decision": "queued",
+        "job_id": "2026-12-27-david-baker-ai-flagged-papers",
+        "priority": 2,
+        "reason": "A person plus AI story not yet covered, site-only, from two GeekWire reports and STAT. Not timely (latest update December 18)."
+      },
+      {
+        "story": "Guide: Claude styles are moving to skills",
+        "source": "https://support.claude.com/en/articles/10181068-styles-are-moving-to-skills",
+        "decision": "queued",
+        "job_id": "2026-12-27-where-did-claude-styles-go-guide",
+        "priority": 2,
+        "reason": "Second guide of the day; guides/plan.md is covered, so I picked a change people search for. Facts from two Claude Help Center pages plus Swapnil Biswas and FreakyJolly. Only one guide this run, so the day will end short of 6."
+      },
+      {
+        "story": "Harvard study: chatbots drop medical advice when users push back",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-24-chatbots-drop-medical-advice-pushback."
+      },
+      {
+        "story": "OpenAI model wrote poems and planned a wedding on its own",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "Google DeepMind cryptanalysis safeguards for Gemini",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-google-gemini-cryptanalysis-safeguards."
+      },
+      {
+        "story": "Japan's word of the year gyurareru",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-japan-gyurareru-word-of-year."
+      },
+      {
+        "story": "DeepSeek and Moonshot AI adopt Huawei chips to cut Nvidia reliance (Nikkei Asia)",
+        "source": "https://www.trendforce.com/news/2026/12/04/news-minimaxs-2-74t-m4-runs-on-domestic-chips-deepseek-expands-huawei-ascend-support-as-u.s.-curbs-tighten/",
+        "decision": "skipped",
+        "reason": "Nikkei report not readable here and the trend was already reported earlier in December; insider chip news."
+      },
+      {
+        "story": "Woman billed $700 after an AI scribe turned baby plans into a prenatal test charge",
+        "decision": "skipped",
+        "reason": "A private person's health; only one trade outlet in leads."
+      },
+      {
+        "story": "Grok 4.8 compared with Claude, GPT and Gemini, according to Musk",
+        "decision": "skipped",
+        "reason": "Release details are unclear and xAI's release notes could not be opened; not enough for an article or guide."
+      },
+      {
+        "story": "Engadget: Claude may seem meaner than ChatGPT",
+        "decision": "skipped",
+        "reason": "Opinion piece; used only as the prompt for the Claude styles guide."
+      },
+      {
+        "story": "US bill would require identity checks to download certain AI models",
+        "decision": "skipped",
+        "reason": "Still a single trade outlet in leads."
+      }
+    ],
+    "requests": []
   }
 ]

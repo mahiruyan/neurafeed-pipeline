@@ -1,0 +1,201 @@
+{
+  "id": "2026-12-27-where-did-claude-styles-go-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-27T20:30:00Z",
+  "story_time": "2026-12-26T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Help Center: Styles are moving to skills",
+      "url": "https://support.claude.com/en/articles/10181068-styles-are-moving-to-skills"
+    },
+    {
+      "name": "Claude Help Center: Use Claude's personalization features",
+      "url": "https://support.claude.com/en/articles/10185728"
+    },
+    {
+      "name": "Swapnil Biswas",
+      "url": "https://swapbiswas.com/blog/claude-styles/"
+    },
+    {
+      "name": "FreakyJolly",
+      "url": "https://freakyjolly.com/claude-styles-guide/"
+    }
+  ],
+  "caption": "Claude's styles menu is going away.\nYour custom styles become skills you call with a slash command, and Concise, Formal and Explanatory are gone.\nThe full guide, with instructions to copy, is on neurafeedai.com.\n\nDid you use Claude styles?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: MacRumors",
+  "threads_text": "Claude's styles menu is going away. Custom styles turn into skills you call with a slash command, and the Concise, Formal and Explanatory presets are gone. Did you actually use styles, or just your own instructions?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Claude's styles are *disappearing*. Here is how to get yours back",
+      "image": {
+        "url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+        "credit": "MacRumors",
+        "fallback_urls": [
+          "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Turn on your *old styles*",
+      "paras": [
+        "Custom styles are moved to skills automatically, but they arrive switched off.",
+        "Open Customize > Skills and turn on the ones you want."
+      ],
+      "image": {
+        "url": "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg",
+        "credit": "WinCentral"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Call it with a *slash*",
+      "paras": [
+        "Type /your-style-name-style in the chat box. \"Concise pirate\" becomes /concise-pirate-style.",
+        "Concise, Formal and Explanatory are gone. Put that wording in your instructions for Claude instead."
+      ],
+      "image": {
+        "url": "https://assets.claude.com/568189c995715d838ab164bfcff3a5210087db2c.jpg",
+        "credit": "Anthropic"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides every time Claude changes how it works."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Where did Claude styles go: how to use your old styles as skills",
+    "dek": "Anthropic is moving Claude's styles into skills. Here is where your custom styles end up, how to call them, and what to do now that Concise, Formal and Explanatory are gone.",
+    "summary": "Claude's styles menu is being removed. Custom styles are migrated to skills that start switched off and are called with a slash command, the Learning style lives on as a skill, and the Concise, Formal and Explanatory presets are removed.",
+    "seo_title": "Where did Claude styles go: how to use your styles as skills",
+    "seo_description": "Claude styles are moving to skills. How to turn on your migrated styles, call them with a slash command, add Learning and replace the removed presets.",
+    "answer_summary": "Anthropic is replacing Claude's styles with skills. Your custom styles are migrated automatically but switched off: turn them on in Customize > Skills, then type /your-style-name-style in a chat. Concise, Formal and Explanatory are removed, so put that guidance in your instructions for Claude.",
+    "tags": [
+      "Claude",
+      "Anthropic",
+      "Claude styles",
+      "Claude skills",
+      "How to"
+    ],
+    "hero_alt": "Claude promotional image from Anthropic used by MacRumors.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "If the styles menu in Claude looks different or has vanished, nothing is broken. Anthropic is moving styles into skills. According to the Claude Help Center, your custom styles are migrated to skills automatically, the Learning style is kept as a skill, and the Concise, Explanatory and Formal presets are removed. The styles menu itself goes away once the migration is done.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Styles launched in November 2024 as a way to set how Claude writes: a few presets, plus custom styles that Claude built from samples of your writing. Two independent guides that tracked the change, by Swapnil Biswas and FreakyJolly, say the switch to skills happened during 2026.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Turn your old styles back on"
+      },
+      {
+        "kind": "fact",
+        "text": "A skill is a folder of instructions, built around a SKILL.md file, that Claude loads when your request matches its description or when you call it by name, FreakyJolly explains. That is why your old style now behaves like a command you run rather than a setting you pick from a menu.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "step",
+        "title": "1. Find your migrated styles",
+        "text": "Open Customize > Skills. Your old custom styles are there, but they are switched off by default, so Claude will not use them until you turn them on. If your sidebar shows Plugins instead of Customize, Swapnil Biswas reports that the same switches are under Plugins."
+      },
+      {
+        "kind": "step",
+        "title": "2. Switch on the ones you want",
+        "text": "Turn on each style you still use. A skill that is off is not available to Claude at all. Both outside guides say skills need code execution turned on, so if nothing happens, check Settings > Capabilities. On Team and Enterprise plans, the owner controls that setting."
+      },
+      {
+        "kind": "step",
+        "title": "3. Call a style with a slash command",
+        "text": "In the chat box, type a slash, your style's name and -style. The name is made lowercase, spaces become hyphens, punctuation, emoji and accents are dropped. A style called Concise pirate becomes /concise-pirate-style. Very long names are cut short, and if two styles end up with the same command, one gets a number added."
+      },
+      {
+        "kind": "heading",
+        "text": "Get the Learning style back"
+      },
+      {
+        "kind": "step",
+        "title": "4. Install the Learning skill",
+        "text": "Learning, the style that teaches instead of just answering, is now a skill you install. Go to Customize > Skills, click the + button, choose Browse skills, search for Learning, then click + or Install."
+      },
+      {
+        "kind": "heading",
+        "text": "Replace Concise, Formal and Explanatory"
+      },
+      {
+        "kind": "fact",
+        "text": "The three removed presets do not come back as skills. Anthropic's suggestion is to put the same tone and format guidance in your instructions for Claude, which apply to every conversation. You find them by clicking your initials in the lower left, then Settings, then Your Claude, then Instructions. Projects have their own instructions too, which apply only to chats inside that project.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Instruction 1: Concise",
+        "text": "Keep answers short and direct. Lead with the answer in the first sentence. Skip introductions, recaps and offers to help further. Use a list only when I ask for steps or options."
+      },
+      {
+        "kind": "prompt",
+        "title": "Instruction 2: Formal",
+        "text": "Write in a clear, polished, professional tone. Use full sentences, no slang and no emojis. When you draft emails or documents for me, keep them ready to send to a client or a manager."
+      },
+      {
+        "kind": "prompt",
+        "title": "Instruction 3: Explanatory",
+        "text": "When I ask how something works, explain it step by step as if I am new to the topic. Define any technical term the first time you use it, and give one simple example before the details."
+      },
+      {
+        "kind": "tip",
+        "text": "Account instructions apply to everything, so keep them short. If you only want formal writing for work, put that line in a work project's instructions instead of your account."
+      },
+      {
+        "kind": "heading",
+        "text": "Claude Code output styles are separate"
+      },
+      {
+        "kind": "fact",
+        "text": "Claude Code has its own output styles, and those are separate from the chat styles. Both outside guides say they still exist, with built-in options such as Explanatory and Learning set through the /output-style command.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic's own help page on personalization sums up the split. Use your account instructions for settings that should apply everywhere, project instructions for context that belongs to one project, and skills for formatting and delivery you want on demand. The page says the three can be combined.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "The honest downside: a style used to sit one click away in the chat box, and now it is a skill you have to switch on and call by name. If you mostly used one style all the time, account instructions are the simpler fix. If you switched between several voices, migrated skills with slash commands do the same job once they are turned on."
+      }
+    ]
+  }
+}
