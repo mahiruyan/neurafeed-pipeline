@@ -1,0 +1,195 @@
+{
+  "id": "2026-12-27-google-gemini-cryptanalysis-safeguards",
+  "created_at": "2026-12-27T17:20:00Z",
+  "story_time": "2026-12-27T14:30:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "policy",
+  "ab": {
+    "headline": "short",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "Google DeepMind (release via MediaRelease)",
+      "url": "https://mediarelease.co/us/mr04183-dedicated-cryptanalysis-safeguards-for-gemini-27122026.html"
+    },
+    {
+      "name": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/google-deepmind-adds-cryptanalysis-safeguards-to-latest-gemi-a7b18cb0"
+    },
+    {
+      "name": "AI Weekly",
+      "url": "https://aiweekly.co/editors-blog/anthropic-banned-ai-cryptanalysis-openai-and-google-followed-298"
+    }
+  ],
+  "caption": "Google DeepMind now blocks Gemini from helping break widely used encryption.\nThe rule covers its newest models, Carbon and Neon. Defensive security work and textbook study stay allowed.\nAnthropic and OpenAI put similar limits in place earlier this month.\n\nShould AI labs decide what math researchers can explore?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google DeepMind · Photo: Google",
+  "threads_text": "Google just told Gemini to stop helping anyone break widely used encryption. Anthropic and OpenAI did the same in early December, and 298 cryptographers already protested those limits. Should AI labs decide which math is off limits?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Google just banned Gemini from *cracking encryption*",
+      "image": {
+        "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+        "credit": "Google DeepMind",
+        "fallback_urls": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What Gemini will *refuse*",
+      "paras": [
+        "Carbon and Neon now decline requests to break widely used cryptography or weaken the math it rests on.",
+        "Google says only a small number of very specific requests should be affected."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Gemini-4-Carbon-cover.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Defenders still *get help*",
+      "paras": [
+        "Moving code to post-quantum encryption, security reviews and textbook study of code-breaking stay allowed.",
+        "Google admits guardrails like this can cause unnecessary refusals and says it is tuning them."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Gemini-app-Argon-Carbon-models.jpg",
+        "credit": "9to5Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Now all *three labs*",
+      "paras": [
+        "Anthropic added a ban on cryptographic attacks to its usage policy on December 8. OpenAI told its researchers to stop such work in November.",
+        {
+          "t": "298 cryptographers have signed a letter asking for access.",
+          "strong": true
+        }
+      ],
+      "image": {
+        "url": "https://i.gadgets360cdn.com/large/demis_hassabis_reuters_1749118579595.jpg",
+        "credit": "Reuters via gadgets360.com",
+        "fallback_urls": [
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_4.jpg/1280px-Demis_Hassabis%2C_2024_Nobel_Prize_Laureate_in_Chemistry_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+        ]
+      },
+      "note": "Google DeepMind CEO Demis Hassabis."
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see what AI labs lock down next, and who pushes back."
+    }
+  ],
+  "site_article": {
+    "headline": "Google DeepMind blocks Gemini from helping break widely used encryption",
+    "dek": "New safeguards on Gemini Carbon and Neon refuse code-breaking requests while keeping defensive security work and teaching allowed, following similar moves by Anthropic and OpenAI.",
+    "summary": "Google DeepMind said on December 27, 2026 that its latest Gemini models, Carbon and Neon, will refuse requests that would reduce the security of widely used cryptography. The company tied the change to a December 2 U.S. government advisory urging faster migration to post-quantum encryption.",
+    "seo_title": "Google blocks Gemini from breaking encryption with new safeguards",
+    "seo_description": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon, blocking help to break widely used encryption while keeping defensive work open.",
+    "answer_summary": "Gemini Carbon and Neon now refuse requests to break widely used cryptographic schemes or weaken the math behind them. Post-quantum migration, security reviews, defensive work and educational study of cryptanalysis remain allowed.",
+    "tags": [
+      "Google DeepMind",
+      "Gemini",
+      "Cryptography",
+      "AI safety",
+      "Post-quantum encryption"
+    ],
+    "hero_alt": "Google DeepMind graphic announcing new cryptanalysis safeguards for its Gemini models.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Google DeepMind said on December 27, 2026 that it is rolling out dedicated cryptanalysis safeguards on its latest Gemini models, currently Gemini Carbon and Gemini Neon. Under the new rules, the models are meant to refuse requests that would help break widely used cryptographic schemes, weaken the hardness assumptions those schemes depend on, or narrow the gap between computational complexity classes in ways that affect cryptography.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The company said that using its models to reduce the security of widely used cryptography is prohibited, and that it will update its Generative AI Prohibited Use Policy to state the restriction explicitly. According to Let's Data Science, the post gives no date for that policy update.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What stays allowed"
+      },
+      {
+        "kind": "fact",
+        "text": "Google DeepMind listed several uses it wants to keep open. Gemini can still help port code to post-quantum cryptography, secure software that relies on cryptographic libraries, run security reviews, rewrite systems for stronger protection and support defensive security operations. Educational and textbook study of cryptography and cryptanalysis algorithms also remains allowed, as does generating and checking mathematical proofs. The company pointed to its formal verification of the Signal messaging protocol with AlphaProof Code as an example of that kind of work.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The company said it expects the guardrails to affect a limited number of very specific requests. It also acknowledged that AI-based guardrails for dual-use work such as cryptanalysis can occasionally produce unnecessary refusals, and said it is refining the system to reduce false positives. It pointed cyber defenders to its Fairwind Program for closer work with the company.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Why Google made the change"
+      },
+      {
+        "kind": "fact",
+        "text": "Google DeepMind said recent progress in cryptanalysis shows that some widespread schemes are weaker than previously thought against attackers using AI or quantum computers. It said the policy followed discussions with defenders and engagement with the U.S. government, and that it sits alongside existing restrictions on cyberattacks and on chemical, biological, radiological and nuclear misuse.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The post cited a December 2 advisory from the National Security Agency, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director that urged faster migration to post-quantum encryption. Google DeepMind said it had joined seven other AI labs and internet companies in pledging support for that transition. The post did not name the other companies.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Following Anthropic and OpenAI"
+      },
+      {
+        "kind": "fact",
+        "text": "Google is the third major lab to restrict this kind of work. According to AI Weekly, Anthropic models found a weakness in the math behind the P-256 elliptic curve in October 2026, and OpenAI models reproduced the finding in November. OpenAI research leadership then asked its researchers on November 30 to stop using in-house models on problems such as integer factorization and discrete logarithms, and Anthropic added a clause titled Do Not Develop Cryptographic Attacks to its usage policy on December 8.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The restrictions have drawn pushback from academics. AI Weekly reported that on December 11, cryptographer Martin Hellman signed an open letter asking Anthropic and OpenAI to stop blocking researchers from using their models for cryptanalysis. By the following days 298 people had signed, including Joan Daemen, Craig Gentry and Matthew Green, and the letter asks the labs to give the cryptography community access to their models under narrow safeguards.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "With Google joining Anthropic and OpenAI, the three best-funded Western labs now treat attacks on deployed cryptography much like they treat weapons misuse. The open question is how precisely a classifier can separate a researcher testing a scheme from an attacker breaking one, and Google's own admission about false refusals suggests the line will move as complaints arrive."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next signal to watch is whether any of the three labs creates a vetted access route for academic cryptographers, the step the 298 signers asked for, and when Google publishes the updated Prohibited Use Policy text."
+      }
+    ]
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "id": "2026-12-27-how-to-connect-google-messages-to-gemini-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-27T17:20:00Z",
+  "story_time": "2026-12-22T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "9to5Google (December 22 update)",
+      "url": "https://9to5google.com/2026/12/22/gemini-integration-google-mes"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/"
+    },
+    {
+      "name": "Android Authority",
+      "url": "https://androidauthority.com/google-messages-gemini-connector-search-summarize-3749582"
+    },
+    {
+      "name": "Chrome Unboxed",
+      "url": "https://chromeunboxed.com/gemini-can-finally-read-search-and-summarize-your-old-text-messages/"
+    },
+    {
+      "name": "Gemini Apps Help: send messages",
+      "url": "https://support.google.com/gemini/answer/15574940?hl=en"
+    }
+  ],
+  "caption": "Gemini can now search and summarize your old texts in Google Messages.\nIt is a US English beta on Android, and the first sync takes a few hours.\nThe full setup guide is on neurafeedai.com.\n\nWould you let an AI read your whole text history?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: 9to5Google · Photo: Android Authority",
+  "threads_text": "Gemini can now dig through your old texts in Google Messages to find a door code or a dinner plan. It is opt-in, US English only and one-way: you cannot go back to the old connector. Would you give an AI your whole text history?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to connect *Google Messages* to Gemini and search your old texts",
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/12/Google-Messages-Connector-Gemini-95-scaled.jpeg",
+        "credit": "Android Authority",
+        "fallback_urls": [
+          "https://chromeunboxed.com/wp-content/uploads/2026/12/GoogleMessagesGemini.webp"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Open *Connectors*",
+      "paras": [
+        "In the Gemini app on Android, tap Menu, then Customize, then Connectors, then Google Messages.",
+        "Tap Install or Continue and follow the steps."
+      ],
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/12/Messages-Connector-Gemini-95-scaled.jpeg",
+        "credit": "Android Authority",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Let it *sync*",
+      "paras": [
+        "The first sync usually takes a few hours. Keep the phone on Wi-Fi and charging.",
+        "Gemini cannot pull a thread until the sync is done."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/1038.jpg",
+        "credit": "9to5Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Ask about your *texts*",
+      "paras": [
+        "Try: \"What was the door code Melissa texted me?\" It can also mix texts with Calendar, Maps and Gmail.",
+        "Switching is one-way: the old connector cannot come back."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/1035.jpg",
+        "credit": "9to5Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain setup guides every time Gemini gets a new power."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to connect Google Messages to Gemini and search your old texts",
+    "dek": "A new beta connector lets Gemini search, summarize and pull details from your text history. Here is who gets it, how to turn it on and what to think about first.",
+    "summary": "Google is testing a new Google Messages connector in the Gemini app for Android that can search and summarize past text conversations. It is a beta for US English users on recent Android flagship phones, and the first sync can take a few hours.",
+    "seo_title": "How to connect Google Messages to Gemini: setup and limits",
+    "seo_description": "How to connect Google Messages to Gemini on Android: who gets the beta, the exact menu steps, the sync wait, prompts to try and the one-way switch to know.",
+    "answer_summary": "Open the Gemini app on Android, tap Menu, then Customize, then Connectors, then Google Messages, and tap Install or Continue. The beta needs US English, Gemini History turned on and Google Messages as your default texting app.",
+    "tags": [
+      "Google Gemini",
+      "Google Messages",
+      "Android",
+      "Gemini connectors",
+      "Guides"
+    ],
+    "hero_alt": "Phone screen showing the Google Messages connector settings inside the Gemini app.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "To connect Google Messages to Gemini, open the Gemini app on your Android phone, go to Customize, then Connectors, and pick Google Messages. The new connector, which Google started testing in December 2026, lets Gemini search and summarize your past text conversations and pull details out of them, such as flight times, door codes or dinner plans. It is a beta, and it is not available to everyone yet.",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "This is a real change from what Gemini could do before. Google's own help page for the older Messages connection says Gemini can send texts for you but cannot read or summarize the messages in your messaging app. The new Google Messages connector adds exactly that reading part, according to 9to5Google and Android Authority, and it can combine what is in your texts with Gmail, Calendar, Photos, Maps, Tasks, Search and YouTube.",
+        "sources": [
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Who can use the Google Messages connector"
+      },
+      {
+        "kind": "fact",
+        "text": "The beta is narrow. According to the requirements Google lists and Android Authority reports, you need the Gemini app on Android, in the US, set to English, on an unlocked Android 17 or newer flagship phone with more than 2 GB of RAM. Google Messages has to be your default messaging app, and the History setting in the Gemini app has to be on. Chrome Unboxed reports that the beta is tightly gated at launch, so meeting every requirement still does not guarantee you will see it.",
+        "sources": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "If you do not see Google Messages under Connectors, check the basics first: default texting app, Gemini History, app language set to English. If all of that is right, you are probably just not in the beta yet."
+      },
+      {
+        "kind": "heading",
+        "text": "How to turn it on, step by step"
+      },
+      {
+        "kind": "step",
+        "title": "1. Open the Gemini app",
+        "text": "On your Android phone, open the Gemini mobile app. The connector lives in the app's own settings."
+      },
+      {
+        "kind": "step",
+        "title": "2. Go to Connectors",
+        "text": "Tap Menu on the left, then Customize, then Connectors. If you do not see Customize, tap More first. Google Messages is listed separately from the older Messages option."
+      },
+      {
+        "kind": "step",
+        "title": "3. Install the connector",
+        "text": "Tap Google Messages, then Install or Continue to connect it or upgrade from the old Messages connection. Follow the on-screen instructions. 9to5Google reports that the next screen is titled Connect Google Messages to Gemini."
+      },
+      {
+        "kind": "step",
+        "title": "4. Wait for the sync",
+        "text": "Google says the first sync typically takes a few hours, depending on how many conversations you have. Keep the phone on Wi-Fi and plugged in to speed it up. In 9to5Google's test, Gemini could not pull up a thread while the sync was still running, so give it time before you judge it."
+      },
+      {
+        "kind": "heading",
+        "text": "Prompts to try"
+      },
+      {
+        "kind": "fact",
+        "text": "Google's own examples show the kind of request the connector is built for: small facts buried in old threads, often combined with another app. These are taken from the examples 9to5Google published, with the names left as placeholders.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Find a code",
+        "text": "What was the door code [name] texted me?"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Party duties",
+        "text": "Which food items am I responsible for bringing to the holiday party from my texts?"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Text to reminder",
+        "text": "Find the vet appointment [name] texted me and set a reminder for the day before."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 4: Text to directions",
+        "text": "Look up the address [name] texted me for dinner and check how long the drive is."
+      },
+      {
+        "kind": "fact",
+        "text": "Chrome Unboxed adds two more simple uses: asking what time someone said dinner was on a given day, and finding a confirmation code that someone sent you.",
+        "sources": [
+          3
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Privacy and the one-way switch"
+      },
+      {
+        "kind": "fact",
+        "text": "Google says your message history stays private to you in Private AI Compute, according to 9to5Google, and that Gemini only accesses the messages that are relevant to what you ask. The same report says the data is used to personalize Gemini and to make recommendations and summaries.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "There is one catch to know before you tap Install. Android Authority and Chrome Unboxed both report that moving from the old Messages connector to the new Google Messages connector is one-way: you cannot restore the old one afterward. You can still turn the new connector off at any time.",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Google's help page for the older connection says you can disconnect Messages at any time in your Connected Apps settings, but that Gemini can still see your device contacts if the Google app has Contacts permission. It also says messages created with the Gemini app are not end-to-end encrypted. Google has not said in the coverage so far whether that applies to the new connector.",
+        "sources": [
+          4
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Before you connect it, think about what sits in your text history: codes, addresses, health and money conversations. If you only want Gemini to send texts for you, the old connection already does that, and switching is the part you cannot undo."
+      },
+      {
+        "kind": "analysis",
+        "text": "The connector is genuinely useful for one thing most people do every week: scrolling up through a long thread to find a code, a time or an address. It is less convincing as an everyday assistant while it is a gated beta that needs hours to sync and only works on recent flagship phones in the US. Try it on a few small lookups first, and turn it off if it does not save you real time."
+      }
+    ]
+  }
+}
