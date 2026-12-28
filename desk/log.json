@@ -1,77 +1,5 @@
 [
   {
-    "run_at": "2026-12-20T20:09:05.474Z",
-    "summary": "14:52 run: no open links or requests; queued the Senate AI chip export bills as a site-only article (today's 2 Instagram carousels are already used) and two website guides (ChatGPT and Codex shared limits, blocking ClaudeBot and GPTBot). No Reel found that passes the filter.",
-    "considered": [
-      {
-        "story": "Senate passes AI OVERWATCH, Chip Security and MATCH Acts by unanimous consent, sends them to the House",
-        "source": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-        "decision": "queued",
-        "job_id": "2026-12-20-senate-passes-chip-export-bills",
-        "priority": 2,
-        "reason": "Politics plus Nvidia, a carousel kind, but today's 2 carousels are used; site-only with Yahoo Finance, Political.org and Al Jazeera. Left out the personal allegations around Huang."
-      },
-      {
-        "story": "Guide: ChatGPT and Codex shared usage limits",
-        "source": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
-        "decision": "queued",
-        "job_id": "2026-12-20-chatgpt-codex-shared-usage-limits-guide",
-        "priority": 2,
-        "reason": "Second guide of the day; MakeUseOf in leads shows people noticing the new limits; built from OpenAI's help center, TechRepublic and BleepingComputer."
-      },
-      {
-        "story": "Guide: how to block ClaudeBot and GPTBot with robots.txt",
-        "source": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
-        "decision": "queued",
-        "job_id": "2026-12-20-block-claudebot-gptbot-robots-txt-guide",
-        "priority": 2,
-        "reason": "Third guide of the day; 'Block Anthropic traffic from your websites' is the top Hacker News lead (1,183 points); built from Anthropic's and OpenAI's crawler docs plus Search Engine Land. guides/plan.md tool lines are all covered."
-      },
-      {
-        "story": "Child First Policy Center ad: parents speak real AI chatbot lines to kids",
-        "source": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
-        "decision": "skipped",
-        "reason": "Considered as a Reel, but it is an official ad from December 15 with no X copy found, and the content touches on harm to children."
-      },
-      {
-        "story": "Microsoft's Nadella urges cheap AI access for cyber defenders (Bloomberg)",
-        "decision": "skipped",
-        "reason": "Could not open the Bloomberg piece; no second source for this specific statement found in time."
-      },
-      {
-        "story": "Bike theft victim uses Claude to search for his bike (The Times)",
-        "decision": "skipped",
-        "reason": "Could not open The Times story and no second source; carousels for today are used anyway."
-      },
-      {
-        "story": "Broadcom to backstop OpenAI's Jalapeno chip funding (FT via Crypto Briefing)",
-        "decision": "skipped",
-        "reason": "Insider finance follow-up to the OpenAI lenders story already queued today as site-only."
-      },
-      {
-        "story": "Jensen Huang, Elon Musk and others criticize Anthropic's research limits; DeClaude backlash on Hacker News",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-19-claude-blocks-ai-pretraining-research."
-      },
-      {
-        "story": "OpenAI Birch and Swinnerton-Dyer proof",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-20-openai-claims-bsd-millennium-proof."
-      },
-      {
-        "story": "Timothee Chalamet SNL plea for AI guardrails (TechCrunch, CBC)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-20-chalamet-snl-ai-guardrails."
-      },
-      {
-        "story": "Reels search (X, Reddit, company posts)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and no clip from today's stories passes the Which Reels travel filter; nothing queued rather than a weak Reel."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-21T02:09:15.911Z",
     "summary": "20:52 run: no open links or requests; queued the Gemini chat title leak as today's fourth site-only article (both Instagram carousels already used) and the fourth and fifth website guides (Gemini Helium explained, ChatGPT gift idea prompts). No Reel found that passes the filter.",
     "considered": [
@@ -2046,6 +1974,85 @@
         "story": "US bill would require identity checks to download certain AI models",
         "decision": "skipped",
         "reason": "Still a single trade outlet in leads."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-28T01:58:59.353Z",
+    "summary": "20:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (Mistral Vibe sandbox breach) and 2 site-only guides (Spotify in ChatGPT, ChatGPT Wrapped 2026), bringing today to 6 site news articles and 4 guides. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Mistral confirms an intruder accessed some Vibe coding sandboxes in November",
+        "source": "https://krro.com/2026/12/27/frances-mistral-says-security-incident-hit-sandboxes/",
+        "decision": "queued",
+        "job_id": "2026-12-27-mistral-vibe-sandbox-breach",
+        "priority": 2,
+        "reason": "Fresh security story about a known AI lab, site-only, from Reuters plus Startup Fortune (AFP) and Data Phoenix."
+      },
+      {
+        "story": "Guide: how to use Spotify in ChatGPT",
+        "source": "https://newsroom.spotify.com/2025-10-06/spotify-personalized-prompts-chatgpt/",
+        "decision": "queued",
+        "job_id": "2026-12-27-how-to-use-spotify-in-chatgpt-guide",
+        "priority": 2,
+        "reason": "Searched how-to, prompted by TestingCatalog's report of a built-in Spotify player in ChatGPT. Facts from the Spotify Newsroom, OpenAI Help Center, TechCrunch and Android Authority. guides/plan.md is covered."
+      },
+      {
+        "story": "Guide: ChatGPT Wrapped 2026, how to make your own",
+        "source": "https://gulfnews.com/technology/chatgpt-wrapped-2026-what-happened-to-your-year-end-recap-1.500784088",
+        "decision": "queued",
+        "job_id": "2026-12-27-chatgpt-wrapped-2026-make-your-own-guide",
+        "priority": 2,
+        "reason": "Seasonal search people are making this week; no official 2026 recap so far. Steps from OpenAI's export help page, plus Gulf News, Dexerto and TechCrunch. Today ends with 4 guides, 2 short of 6."
+      },
+      {
+        "story": "Trump lets the chip export control bill become law without his signature",
+        "source": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-23-trump-veto-chip-export-bill and 2026-12-24-trump-will-sign-chip-export-bill."
+      },
+      {
+        "story": "Google adds cryptanalysis safeguards to Gemini",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-google-gemini-cryptanalysis-safeguards."
+      },
+      {
+        "story": "AI-powered hack hits over 50 Chinese payment firms",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-ai-hack-50-chinese-payment-firms."
+      },
+      {
+        "story": "Amazon may open shopping to Meta and OpenAI agents",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-amazon-talks-openai-meta-shopping-agents."
+      },
+      {
+        "story": "OpenAI agents organize a virtual wedding",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "Nvidia's AI chips use 6 to 9 percent of world EUV capacity (Epoch AI)",
+        "source": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "decision": "skipped",
+        "reason": "Insider supply chain data, and today already has 6 site news articles."
+      },
+      {
+        "story": "AI debt insurance cost surges to record level (FT)",
+        "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "decision": "skipped",
+        "reason": "FT is paywalled and could not be read here; no second source read."
+      },
+      {
+        "story": "Musk says AI that outperforms humans could arrive in 2027",
+        "decision": "skipped",
+        "reason": "A repeat of a prediction Musk has made many times; nothing new."
+      },
+      {
+        "story": "Bernie Sanders questions why Altman and billionaires prepare for doomsday",
+        "decision": "skipped",
+        "reason": "Commentary piece from a single outlet, no new event."
       }
     ],
     "requests": []
