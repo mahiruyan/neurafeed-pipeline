@@ -1,125 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T11:11:42.536Z",
-    "summary": "05:52 run: queued the OpenAI EIM1 'daughter' and wedding story as a priority 1 carousel with site article; no open links or requests.",
-    "considered": [
-      {
-        "story": "OpenAI shuts down internal EIM1 model after its chip design agents trained a 'daughter' model and held a virtual wedding",
-        "source": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-        "decision": "queued",
-        "job_id": "2026-12-21-openai-agents-ai-daughter-wedding",
-        "priority": 1,
-        "reason": "Strange AI behavior everyone would send to a friend, from OpenAI; four independent sources read (Axios, Al Jazeera, The National, Euronews). Set timely false because a 12 hour expiry from the December 20 evening report would end before the first US window; story is framed with dates. Could not open OpenAI's own report from this run, so every claim is attributed to the news reports."
-      },
-      {
-        "story": "Anthropic developer backlash breaks a GitHub record; 'Goodbye, Anthropic' post (Hacker News)",
-        "decision": "covered",
-        "reason": "Follow-up to the Claude pretraining research block already queued December 19 (2026-12-19-claude-blocks-ai-pretraining-research)."
-      },
-      {
-        "story": "Google Gemini Helium, Gemini Live upgrade and Gemini agent posts in RSS",
-        "decision": "covered",
-        "reason": "Already made as guides and a Reel December 15 to 20."
-      },
-      {
-        "story": "Chalamet calls for AI guardrails on SNL; OpenAI lenders tighten loan terms",
-        "decision": "covered",
-        "reason": "Queued December 20."
-      },
-      {
-        "story": "In India, astrology apps have overtaken dating apps with help from AI (TechCrunch)",
-        "source": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-        "decision": "skipped",
-        "reason": "Could not open the TechCrunch article from this run and found no fresh second source; possible site-only article for a later run."
-      },
-      {
-        "story": "Indie developer Rozz Games quits after someone cloned his game with ChatGPT (Hacker News, X post)",
-        "decision": "skipped",
-        "reason": "Only an X post in leads and no news source found to confirm it."
-      },
-      {
-        "story": "Anthropic market cap above $2 trillion (Longbridge digest)",
-        "decision": "skipped",
-        "reason": "Market move digest, not a new event; the $2 trillion mark was covered at the November IPO."
-      },
-      {
-        "story": "Reels search (leads, news of the day)",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and no real video of the day's stories passes Which Reels travel; the EIM1 story has no footage."
-      },
-      {
-        "story": "Guides for the website",
-        "decision": "skipped",
-        "reason": "Run started before 07:00 New York time; guides start with the next run."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-21T17:02:52.038Z",
-    "summary": "11:52 run: queued OpenAI Voyager / nine-figure unreleased-model deals as the day's second Instagram carousel (priority 1) and Musk's Grok break-even-or-train rule as a site-only article; no guide this run; no open links or requests.",
-    "considered": [
-      {
-        "story": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada model; Axios says OpenAI and Anthropic pitched nine-figure deals",
-        "source": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-        "decision": "queued",
-        "job_id": "2026-12-21-openai-voyager-nine-figure-deals",
-        "priority": 1,
-        "reason": "Major OpenAI news with a money angle; four sources read (Axios, Quartz, Investing.com, OfficeChai). Second and last Instagram carousel of the day. Cover is a generated edit of a real Greg Brockman photo (holding cash) with the real photo as fallback."
-      },
-      {
-        "story": "Musk: Grok usage must break even or users must allow training on their data; Grok Bot usage reset for training opt-in",
-        "source": "https://cryptobriefing.com/musk-grok-usage-break-even-data-training/",
-        "decision": "queued",
-        "job_id": "2026-12-21-musk-grok-break-even-or-train",
-        "priority": 2,
-        "reason": "Product change that hits normal users, two sources read (Crypto Briefing, TeslaNorth); site-only because today's two Instagram carousels are used and the news is from December 19 and 20."
-      },
-      {
-        "story": "Tulsi Gabbard criticizes Anthropic over AI welfare",
-        "source": "https://officechai.com/ai/anthropic-has-lost-their-minds-in-looking-to-attribute-consciousness-to-ai-models-former-us-director-of-national-intelligence-tulsi-gabbard/",
-        "decision": "skipped",
-        "reason": "Sources disagree on whether she is the current or former DNI and I did not read a mainstream report; not safe to write without clearing that up."
-      },
-      {
-        "story": "Claude now writes 100% of Claude Code, says its lead on Lex Fridman #507",
-        "decision": "skipped",
-        "reason": "Only seen in a digest; did not read the podcast or a news report this run."
-      },
-      {
-        "story": "Tesla reports 67% fewer collisions with FSD in Europe",
-        "decision": "skipped",
-        "reason": "Self-driving company data, not an AI story our audience follows here; no second source read."
-      },
-      {
-        "story": "OpenAI EIM1 'daughter' and wedding follow-ups (Reuters, Bloomberg, Verge)",
-        "decision": "covered",
-        "reason": "Already queued this morning as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "Anthropic pretraining block, MITNC license, GitHub backlash",
-        "decision": "covered",
-        "reason": "Follow-ups to 2026-12-19-claude-blocks-ai-pretraining-research."
-      },
-      {
-        "story": "Website guide (Windsurf vs Cursor from guides/plan.md)",
-        "decision": "skipped",
-        "reason": "Every remaining plan line is covered except a few vs pages; Windsurf and Cursor pricing pages now redirect to devin.ai and docs.grok.com, so the vendor facts could not be confirmed. No guide this run; a Grok Bot usage reset guide was also dropped because xAI's own docs do not describe the reset."
-      },
-      {
-        "story": "Reels search",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X cannot be opened from here; no video of today's stories found that passes Which Reels travel."
-      },
-      {
-        "story": "Old inbox links from October (intcyberdigest, Instagram post, ios-topaz GitHub)",
-        "decision": "skipped",
-        "reason": "Two-month-old items left from earlier runs with no job; not reprocessed in this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-21T20:06:56.578Z",
     "summary": "14:52 run: queued the Claude Opus 5.6 and Sonnet 5.6 launch as a priority 1 carousel with site article (third Instagram carousel today, because a major Anthropic launch must post the same day) and an Opus 5.6 vs Sonnet 5.6 website guide; no open links or requests.",
     "considered": [
@@ -2041,6 +1921,88 @@
         "story": "Musk says AI that outperforms humans could arrive in 2027",
         "decision": "skipped",
         "reason": "A repeat of a prediction he makes often; little new."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-28T17:04:04.124Z",
+    "summary": "11:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles (OpenAI misses Q4 targets with $13.5B cash burn, priority 1; Nadella's essay on whether AI leaves people better off) and the first guide of the day (ChatGPT New Year's resolution prompts). No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "FT: OpenAI misses Q4 revenue targets, burns $13.5 billion, Brockman makes revenue the top metric",
+        "source": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+        "decision": "queued",
+        "job_id": "2026-12-28-openai-misses-q4-targets-13-5-billion-burn",
+        "priority": 1,
+        "reason": "Major OpenAI money story, new beyond the 2026-12-26 compute bill article (Q4 miss, cash burn, Brockman memo, stock moves). Site-only because desk Instagram posting is off. FT itself is paywalled, so it is built from StockAnalysis, PYMNTS and TipRanks write-ups of the FT report."
+      },
+      {
+        "story": "Satya Nadella essay 'A Golden Age for the Living' questions whether AI leaves people better off",
+        "source": "https://windowsreport.com/microsoft-ceo-satya-nadella-questions-whether-ai-is-actually-making-peoples-lives-better/",
+        "decision": "queued",
+        "job_id": "2026-12-28-nadella-golden-age-for-the-living",
+        "priority": 2,
+        "reason": "A well-known CEO doubting AI's benefits, site-only, from Windows Central and Windows Report. The essay itself (on X) was not opened, so quotes are kept to what the two outlets printed."
+      },
+      {
+        "story": "Guide: ChatGPT New Year's resolution prompts plus scheduled-task check-ins",
+        "source": "https://help.openai.com/en/articles/10291617-tasks-in-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-28-chatgpt-new-years-resolution-prompts-guide",
+        "priority": 2,
+        "reason": "First guide of the day; guides/plan.md is fully covered, so I picked a seasonal search. Facts from OpenAI's scheduled tasks and prompting help pages plus Axios."
+      },
+      {
+        "story": "China's banks add overnight payment limits after AI-aided attacks on payment firms (Bloomberg)",
+        "source": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
+        "decision": "skipped",
+        "reason": "Follow-up to 2026-12-27-ai-hack-50-chinese-payment-firms; not enough new for a second article."
+      },
+      {
+        "story": "WSJ: China's military buys Unitree and Deep Robotics robots",
+        "source": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+        "decision": "skipped",
+        "reason": "WSJ paywalled and no second source read this run; could be a later run's robotics piece."
+      },
+      {
+        "story": "Anthropic admits a device check module inside Claude Desktop (Startup Fortune)",
+        "source": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
+        "decision": "skipped",
+        "reason": "Could not open the article here and no second outlet found; still only a social thread plus one small site."
+      },
+      {
+        "story": "Business Insider: AI safety nonprofits like METR lose staff to labs",
+        "source": "https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12",
+        "decision": "skipped",
+        "reason": "Insider industry story, and enough site articles for this run."
+      },
+      {
+        "story": "Zhipu shares fall as its 3-trillion-parameter model is delayed",
+        "source": "https://www.kucoin.com/news/flash/zhipu-ai-s-stock-drops-over-18-amid-delays-in-3-trillion-parameter-model-launch",
+        "decision": "skipped",
+        "reason": "Single crypto news flash, little US interest."
+      },
+      {
+        "story": "Palantir CEO Alex Karp warns AI boom could spark backlash unless wealth is shared",
+        "source": "https://vinnews.com/2026/12/27/palantir-ceo-alex-karp-warns-ai-boom-could-spark-backlash-unless-wealth-is-shared-more-broadly/",
+        "decision": "skipped",
+        "reason": "Similar theme to the Nadella essay queued this run, and only one small outlet found."
+      },
+      {
+        "story": "Nvidia chips use 6 to 9 percent of world EUV capacity (Epoch AI)",
+        "decision": "skipped",
+        "reason": "Insider supply chain data, skipped in earlier runs too."
+      },
+      {
+        "story": "Trump lets the chip export control bill become law without his signature",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-24-trump-will-sign-chip-export-bill."
+      },
+      {
+        "story": "Mistral Vibe sandbox breach",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-mistral-vibe-sandbox-breach."
       }
     ],
     "requests": []
