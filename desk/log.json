@@ -2006,5 +2006,76 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-28T20:03:35.753Z",
+    "summary": "14:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles (Claude Desktop's hidden Umber Finch device check, priority 1; Orlando Health's Artex AI-enabled cyberattack) and the second guide of the day (ChatGPT deep research). No Instagram desk posts (desk posting off since 2026-12-22). Leads were 13 hours old (Reddit empty), so stories came from web searches.",
+    "considered": [
+      {
+        "story": "Researchers find encrypted 'Umber Finch' device check module in Claude Desktop; Anthropic's Addy Osmani says it was an anti account farm test, now off",
+        "source": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/",
+        "decision": "queued",
+        "job_id": "2026-12-28-claude-desktop-umber-finch-device-check",
+        "priority": 1,
+        "reason": "Major Anthropic story now confirmed by CyberInsider, Cybernews and IBTimes UK (the 11:52 run skipped it for lack of a second source). Site-only because desk Instagram posting is off."
+      },
+      {
+        "story": "Orlando Health says Artex, an AI-enabled hacking tool, forced systems offline; incident now contained, lawsuits allege data theft",
+        "source": "https://spectrumlocalnews.com/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+        "decision": "queued",
+        "job_id": "2026-12-28-orlando-health-artex-ai-cyberattack",
+        "priority": 2,
+        "reason": "First big US hospital outage the victim ties to an AI hacking tool; built from Spectrum News 13, FOX 35, Chief Healthcare Executive, Healthcare IT News and Forethreat. Site-only, timely false (attack began December 20)."
+      },
+      {
+        "story": "Guide: how to use ChatGPT deep research (start, edit plan, limit sites, export)",
+        "source": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-28-how-to-use-chatgpt-deep-research-guide",
+        "priority": 2,
+        "reason": "Second guide of the day; no deep research guide existed among the 267 guides. Facts from OpenAI's help page plus Android Headlines."
+      },
+      {
+        "story": "Anthropic engineer post saying Claude may take lethal action in some circumstances",
+        "source": "https://wpnews.pro/news/ai-news-december-28-2026-anthropic-s-encrypted-telemetry-binary-sparks-trojan",
+        "decision": "skipped",
+        "reason": "Only a viral X post and an aggregator; no news outlet read that confirms what was said or its context."
+      },
+      {
+        "story": "FT: cost of insuring AI-related debt (CoreWeave, Oracle CDS) hits record",
+        "source": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "decision": "skipped",
+        "reason": "FT paywalled and only a November explainer found as second source; OpenAI money story already queued today."
+      },
+      {
+        "story": "Epoch: Nvidia AI chips use 6 to 9 percent of world EUV capacity",
+        "source": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "decision": "skipped",
+        "reason": "Insider supply-chain data point with a single source."
+      },
+      {
+        "story": "Josh Strange essay: Anthropic and OpenAI 'pulling up the ladder'",
+        "source": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "decision": "skipped",
+        "reason": "Opinion blog post, not news."
+      },
+      {
+        "story": "AIR Security: malicious AI skills held the top six trending spots in a skills directory over Christmas",
+        "source": "https://daliborttc.substack.com/p/daily-ai-brief-for-business-leaders-2026-12-28",
+        "decision": "skipped",
+        "reason": "Seen only in an unsourced newsletter; similar to 2026-12-22-fake-agent-skills-infostealer."
+      },
+      {
+        "story": "Google adds Gemini guardrails against breaking cryptography",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-google-gemini-cryptanalysis-safeguards."
+      },
+      {
+        "story": "Japan's word of the year 'gyurareru'",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-japan-gyurareru-word-of-year."
+      }
+    ],
+    "requests": []
   }
 ]

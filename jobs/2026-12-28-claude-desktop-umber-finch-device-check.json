@@ -1,0 +1,206 @@
+{
+  "id": "2026-12-28-claude-desktop-umber-finch-device-check",
+  "created_at": "2026-12-28T20:10:00Z",
+  "story_time": "2026-12-27T20:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 1,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "long",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "CyberInsider",
+      "url": "https://cyberinsider.com/anthropic-claude-desktop-device-fingerprinting/"
+    },
+    {
+      "name": "Cybernews",
+      "url": "https://cybernews.com/security/anthropic-claude-desktop-umber-finch-tracking/"
+    },
+    {
+      "name": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/anthropic-claude-desktop-device-scanning-test-1841309"
+    }
+  ],
+  "caption": "A researcher found an encrypted module called Umber Finch inside Claude Desktop that scanned hardware, open ports, security settings and mouse and keyboard activity counts.\nAnthropic's Addy Osmani says it was a test to catch account farms, it did not read chats, and it is now off.\nThe file can still sit on your computer.\n\nWould you keep using an app that did this?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: CyberInsider · Photo: Robertindiana / Shutterstock via Cybernews",
+  "threads_text": "A researcher cracked open Claude Desktop and found an encrypted device scanner called Umber Finch that logged hardware IDs, open ports and mouse activity counts. Anthropic says it was a test against account resellers, never read chats, and is now switched off. Does \"it was just a test\" make this OK?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Claude Desktop hid an encrypted *device scanner*. Anthropic says it was a test against account farms",
+      "image": {
+        "url": "https://media.cybernews.com/images/featured-big/2026/12/declaude-canceling-claude-.jpg",
+        "credit": "Robertindiana / Shutterstock via Cybernews",
+        "fallback_urls": [
+          "https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-caught-fingerprinting-Claude-Desktop-users-computers.jpg"
+        ]
+      },
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "What *Umber Finch* collected",
+      "paras": [
+        "A researcher known as WildVariable01 decrypted a file called umber-finch.bin hidden inside Claude Desktop.",
+        "Run offline, it made 153 system queries: hardware IDs, open ports, security settings and keyboard and mouse activity counts."
+      ],
+      "image": {
+        "url": "https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-caught-fingerprinting-Claude-Desktop-users-computers.jpg",
+        "credit": "CyberInsider",
+        "fallback_urls": [
+          "https://thewincentral.com/wp-content/uploads/2026/10/claude-AI.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Anthropic says it is *switched off*",
+      "paras": [
+        "Anthropic's Addy Osmani said the test was meant to catch account farms and people reselling Claude access.",
+        "\"It didn't read your chats, and we've turned off the test,\" he wrote."
+      ],
+      "image": {
+        "url": "https://d.ibtimes.co.uk/en/full/1852989/claude-desktop-encrypted-scanner-device-checks.png",
+        "credit": "Planet Volumes / Unsplash via IBTimes UK",
+        "fallback_urls": [
+          "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The file can *stay behind*",
+      "paras": [
+        "Turning the test off does not delete the file. IBTimes UK says Windows version 20.3155.1 still carried it.",
+        "Anthropic has not said how many accounts were checked or how long the data is kept."
+      ],
+      "image": {
+        "url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+        "credit": "MacRumors",
+        "fallback_urls": [
+          "https://assets.qz.com/media/anthropic_ai-1920x1277.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know what the AI apps on your computer are really doing."
+    }
+  ],
+  "site_article": {
+    "headline": "Claude Desktop carried a hidden device check module, Anthropic says the test is off",
+    "dek": "A researcher decrypted a component called Umber Finch that could profile a computer's hardware, network and security settings; an Anthropic employee says it was an abuse prevention experiment.",
+    "summary": "Researchers found an encrypted module named Umber Finch in Claude Desktop that, in offline tests, ran 153 system queries and built a 136 field device report. Anthropic employee Addy Osmani said it was a test to catch account farms and resellers, that it did not read chats, and that it has been turned off.",
+    "seo_title": "Claude Desktop Umber Finch device check: what it collected",
+    "seo_description": "A researcher found an encrypted Umber Finch module in Claude Desktop that ran 153 system queries. Anthropic says it was a test against account farms and is off.",
+    "answer_summary": "Umber Finch was an encrypted device check inside Claude Desktop that could report hardware identifiers, network details, security settings and activity counts. Anthropic says it was an abuse prevention test, did not read chats and has been switched off, though the file can remain on installs.",
+    "tags": [
+      "Anthropic",
+      "Claude Desktop",
+      "Privacy",
+      "Umber Finch",
+      "Cybersecurity"
+    ],
+    "hero_alt": "Cybernews illustration for its report on the Claude Desktop device scanning module.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Claude Desktop, Anthropic's app for Windows and macOS, contained an encrypted component named Umber Finch that could scan a user's computer and send a report to Anthropic, according to a reverse engineering analysis published on December 27, 2026. An Anthropic employee confirmed the mechanism the same day and said it had been an abuse prevention test that is now switched off.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The findings came from a researcher who posts as WildVariable01, with a detailed write-up from developers of the LiteLoaderCC project on GitHub. CyberInsider reported that on December 25 the researcher intercepted a device check exchange between Claude Desktop for Windows, version 20.3155.1, and Anthropic's servers, which provided the material needed to decrypt the file, called umber-finch.bin. Cybernews said the researcher's post on X passed 2.4 million views.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What the module could collect"
+      },
+      {
+        "kind": "fact",
+        "text": "Run offline, the decrypted WebAssembly program made 153 native system queries and produced a report with 136 fields, according to CyberInsider and Cybernews. The categories included device identifiers such as the Windows MachineGuid and TPM public keys, hardware details from the CPU and GPU to the BIOS, local IP addresses, listening network ports, DNS and proxy settings, and the status of Remote Desktop and SSH.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The report also covered security settings such as Windows activation, Secure Boot, BitLocker and Defender, local usernames and environment variables, signs of virtual machines or debuggers, and counts of keyboard and mouse activity over a five second window. The researchers found no evidence that the module read chat messages or actual keystrokes.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Both CyberInsider and IBTimes UK cautioned that the 136 field report came from an offline run with placeholder inputs, so it does not prove what real users sent. A live capture showed a smaller submission: 20 readable fields plus an encrypted payload the researchers could not decode, along with proof from a hardware key on the device.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How it was switched on"
+      },
+      {
+        "kind": "fact",
+        "text": "The module ran only when a remote feature flag was enabled and an account met certain eligibility conditions, CyberInsider reported. IBTimes UK said some organizations, including those under US health privacy rules and businesses using Claude through other cloud providers, were excluded, while individual users had no setting to turn it off. The macOS build carries the same encrypted file and uses Apple's DeviceCheck and App Attest, though the full analysis was done only on Windows.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Addy Osmani, identified by the outlets as an Anthropic employee, said on X that the check was a test on some accounts to catch account farms and people who resell access to Claude in violation of its policies. He wrote that it did not read users' chats and that Anthropic had turned the test off, and said the company would share more about how it works if it decides to make the check part of its abuse prevention.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The disclosure drew sharp criticism. Cybernews reported that cryptography researcher Nadim Kobeissi compared the module to malware, and a Hacker News thread calling it a trojan passed 1,500 points within eight hours.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Turning off the feature flag does not remove the file from existing installs, according to IBTimes UK, which said a patched build on an older release branch, version 19.39161.8, no longer contained it while version 20.3155.1 did. As of December 28, Anthropic had not published a formal statement, and it has not said how many accounts were included, what data it received or how long that data will be kept.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "Fighting resold accounts is a real problem for any AI company that sells subscriptions, and device checks are common in games and banking apps. The difference here is disclosure: a remotely switched, encrypted scanner that users could not see or disable sits badly with a company that markets itself on trust and safety, and the missing answers on scope and retention are now the main issue."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next step to watch is whether Anthropic publishes a formal explanation, removes umber-finch.bin from current Claude Desktop builds, and says what happens to the data already collected."
+      }
+    ]
+  }
+}
