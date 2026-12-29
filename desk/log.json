@@ -1,151 +1,5 @@
 [
   {
-    "run_at": "2026-12-21T20:06:56.578Z",
-    "summary": "14:52 run: queued the Claude Opus 5.6 and Sonnet 5.6 launch as a priority 1 carousel with site article (third Instagram carousel today, because a major Anthropic launch must post the same day) and an Opus 5.6 vs Sonnet 5.6 website guide; no open links or requests.",
-    "considered": [
-      {
-        "story": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6; Sonnet 5.6 becomes the free default and paid plans get up to double limits until January 3",
-        "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "decision": "queued",
-        "job_id": "2026-12-21-claude-opus-sonnet-5-6-double-limits",
-        "priority": 1,
-        "reason": "Major Anthropic launch with a change that hits normal users; read Anthropic's announcement and The New Stack. Today's two carousels were already used, but priority 1 launches must post the same day, so this is a third carousel (3 Instagram posts today, under the cap of 8). Could not open the images from here, so the cover is The New Stack's Claude booth photo with Anthropic's launch image as fallback."
-      },
-      {
-        "story": "Website guide: Claude Opus 5.6 vs Sonnet 5.6, which one to use",
-        "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "decision": "queued",
-        "job_id": "2026-12-21-claude-opus-5-6-vs-sonnet-5-6-guide",
-        "priority": 2,
-        "reason": "First guide of the day; a vs search people will type this week, facts from Anthropic's announcement and The New Stack. Site only."
-      },
-      {
-        "story": "Anthropic updates Claude's constitution and publishes its alignment approach (Reuters)",
-        "decision": "covered",
-        "reason": "Part of the same December 21 release; mentioned through the safeguards in the Opus 5.6 job rather than a separate post."
-      },
-      {
-        "story": "Another AI employee leaves Google over frontier pacing concerns (TechCrunch)",
-        "source": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-        "decision": "skipped",
-        "reason": "Could not open the TechCrunch article from here and could not confirm who left or whether it overlaps with the Neel Nanda story already covered on 2026-12-20."
-      },
-      {
-        "story": "Google launches Gemini Titanium cybersecurity model",
-        "decision": "skipped",
-        "reason": "Insider security news; only aggregator coverage in leads, and the site-only slot went to the Claude launch this run."
-      },
-      {
-        "story": "Anthropic stock slides 7% on first day in the Nasdaq 100",
-        "decision": "skipped",
-        "reason": "Stock move from investing sites only; no mainstream report read."
-      },
-      {
-        "story": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer (JFrog)",
-        "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "decision": "skipped",
-        "reason": "Developer security story with a single research source; no second source read this run."
-      },
-      {
-        "story": "OpenAI EIM1 'daughter' and wedding follow-ups; Voyager and GPT-Ada coverage",
-        "decision": "covered",
-        "reason": "Already queued today as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-21-openai-voyager-nine-figure-deals."
-      },
-      {
-        "story": "Kaiser nurses strike over AI",
-        "decision": "covered",
-        "reason": "Covered on 2026-12-15 as 2026-12-15-kaiser-nurses-strike-ai."
-      },
-      {
-        "story": "Reels search",
-        "decision": "skipped",
-        "reason": "Reddit leads are empty and X cannot be opened from here; Anthropic's launch videos are official launch clips without a surprising shot."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-22T02:08:21.469Z",
-    "summary": "20:52 run: queued two site-only news articles (OpenAI GPT-6.2 Cyber, Anthropic's 14-day speed limit results) and one website guide (Google Home automations with Gemini); no new Instagram posts because today already has 3 carousels; no open links or requests.",
-    "considered": [
-      {
-        "story": "OpenAI releases GPT-6.2 Cyber to vetted Daybreak Red customers; beats Gemini Titanium and Mythos 5.2 on OpenAI's exploit benchmark",
-        "source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-        "decision": "queued",
-        "job_id": "2026-12-21-openai-gpt-6-2-cyber-daybreak",
-        "priority": 2,
-        "reason": "Model news mostly insiders follow, so site-only; read OpenAI's post, TestingCatalog and DataCamp. Could not open the images from here, so every picture slide has fallbacks."
-      },
-      {
-        "story": "Anthropic reports first results of its 14-day speed limit on AI self-improvement: capabilities research use fell about 98%",
-        "source": "https://www.anthropic.com/news/piloting-a-speed-limit",
-        "decision": "queued",
-        "job_id": "2026-12-21-anthropic-speed-limit-pilot-results",
-        "priority": 2,
-        "reason": "Safety policy news for the site; read Anthropic's post, Interesting Engineering and Cointelegraph (for the November background). Site-only because today's Instagram carousels are already used."
-      },
-      {
-        "story": "Website guide: How to create Google Home automations with Gemini (Help me create)",
-        "source": "https://support.google.com/googlehome/answer/15684131",
-        "decision": "queued",
-        "job_id": "2026-12-21-google-home-gemini-automations-guide",
-        "priority": 2,
-        "reason": "Second guide of the day; Android Central covered Gemini in Google Home automations today, and every step comes from Google's help center plus Google's blog. Only 2 of 6 guides today: a second guide this run was dropped because I could not open the sources for the candidate topics (JFrog skills.sh report, ChatGPT Atlas for Windows status)."
-      },
-      {
-        "story": "Thousands of Kaiser nurses begin 48-hour strike over AI concerns (US News, Fresno Bee)",
-        "decision": "covered",
-        "reason": "The strike notice was already covered as 2026-12-15-kaiser-nurses-strike-ai; the strike starting is the same story."
-      },
-      {
-        "story": "OpenAI EIM1 rogue agents 'wedding' follow-ups (CBS, People, Computerworld); Chalamet AI plea",
-        "decision": "covered",
-        "reason": "Queued as 2026-12-21-openai-agents-ai-daughter-wedding and 2026-12-20-chalamet-snl-ai-guardrails."
-      },
-      {
-        "story": "OpenAI Voyager early access (Bloomberg, Yahoo)",
-        "decision": "covered",
-        "reason": "Queued as 2026-12-21-openai-voyager-nine-figure-deals."
-      },
-      {
-        "story": "Anthropic updates Claude's rules (constitution), Claude 5.6 system card",
-        "decision": "covered",
-        "reason": "Part of the December 21 Claude 5.6 release already queued as 2026-12-21-claude-opus-sonnet-5-6-double-limits."
-      },
-      {
-        "story": "Chips export package cleared for Trump's signature (Roll Call)",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; no new step beyond clearing Congress that I could read."
-      },
-      {
-        "story": "FSU shooting victims argue ChatGPT is not shielded by First Amendment (WTXL)",
-        "decision": "skipped",
-        "reason": "Involves a shooting and victims, so it would be sensitive; only a local TV report in leads and no second source read this run."
-      },
-      {
-        "story": "Commerce readies rule to bar Chinese firms from US cloud access (Bloomberg Government)",
-        "decision": "skipped",
-        "reason": "Paywalled report of a rule not yet issued; no second source."
-      },
-      {
-        "story": "4,000 malicious agent skills on skills.sh deliver a Windows infostealer (JFrog, Hacker News)",
-        "decision": "skipped",
-        "reason": "Could not open the JFrog report from this run; good candidate for a later site article or guide."
-      },
-      {
-        "story": "FAA whistleblower warns of AI tool safety risk; Nvidia and SpaceXSI join Frontier Model Forum",
-        "decision": "skipped",
-        "reason": "Not read in full this run and lower interest for our readers than the stories queued."
-      },
-      {
-        "story": "Reels search",
-        "decision": "skipped",
-        "reason": "No real video among the day's stories passes Which Reels travel; Reddit leads are empty. From December 22 desk Reels stop anyway."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-22T11:02:24.145Z",
     "summary": "05:52 run: no open links or requests; desk Instagram posting is off, so queued 2 site-only news articles (Kaiser nurses AI strike, Nadella on AI cyber defense). No guide yet (guides start at 07:00).",
     "considered": [
@@ -2074,6 +1928,78 @@
         "story": "Japan's word of the year 'gyurareru'",
         "decision": "covered",
         "reason": "Already queued as 2026-12-27-japan-gyurareru-word-of-year."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-29T02:13:58.737Z",
+    "summary": "20:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (Anthropic engineer says Claude should be allowed to kill, priority 1) and the third guide of the day (Codex Cloud iPhone app previews). Only one guide this run: the guides plan is used up except Sora, which OpenAI discontinued, and no other topic had vendor docs I could read. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Anthropic engineer Michael Graczyk posted that Claude should be allowed to kill in some circumstances, deleted it; interim comms head Edwin Arbus says it is not OK",
+        "source": "https://cybernews.com/ai-news/anthropic-claude-kill/",
+        "decision": "queued",
+        "job_id": "2026-12-28-anthropic-engineer-claude-allowed-to-kill",
+        "priority": 1
+      },
+      {
+        "story": "Guide: how to preview iPhone and iPad apps in Codex Cloud (launched December 28)",
+        "source": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+        "decision": "queued",
+        "job_id": "2026-12-28-how-to-preview-iphone-apps-codex-cloud-guide",
+        "priority": 2
+      },
+      {
+        "story": "Codex Cloud iPhone app previews as a news article",
+        "decision": "covered",
+        "reason": "Written as this run's guide instead, so the day stays at 6 news articles."
+      },
+      {
+        "story": "Reuters: former OpenAI and Anthropic researchers detail efforts to lower safety standards in court documents",
+        "decision": "covered",
+        "reason": "Already covered on 2026-12-17 as 2026-12-17-former-researchers-sworn-safety-claims."
+      },
+      {
+        "story": "Claude Desktop hidden device scanner (spyware allegations, Futurism, Security Affairs)",
+        "decision": "covered",
+        "reason": "Already queued today as 2026-12-28-claude-desktop-umber-finch-device-check."
+      },
+      {
+        "story": "AI traffic lights cause holiday gridlock in Saint-Jerome, Quebec (CTV, Tom's Hardware)",
+        "source": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/",
+        "decision": "skipped",
+        "reason": "Fun story, but from December 24 and Canadian local news; today already has 6 site articles with this one."
+      },
+      {
+        "story": "Apple wins document order against OpenAI in hardware dispute (9to5Mac)",
+        "decision": "skipped",
+        "reason": "Small procedural step in a case covered on 2026-11-30; not read in full this run."
+      },
+      {
+        "story": "OpenAI could face a cash squeeze in 2028 (The Information via Crypto Briefing)",
+        "decision": "covered",
+        "reason": "Same money story as 2026-12-28-openai-misses-q4-targets-13-5-billion-burn."
+      },
+      {
+        "story": "SomebodyGPT, humans answering instead of AI (Hacker News)",
+        "decision": "skipped",
+        "reason": "A joke site with no news coverage to confirm who made it."
+      },
+      {
+        "story": "Higgsfield adds Meta's Muse Video 2",
+        "decision": "skipped",
+        "reason": "Muse Video 2 already has a guide (2026-12-17-how-to-use-muse-video-2-guide); the Higgsfield add is insider news."
+      },
+      {
+        "story": "Guide: how to use Sora (last open line in guides/plan.md)",
+        "decision": "skipped",
+        "reason": "OpenAI discontinued the Sora app in March 2026 (CBS, Axios), so the guide would be wrong."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
       }
     ],
     "requests": []
