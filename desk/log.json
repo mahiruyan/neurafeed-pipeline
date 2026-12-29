@@ -1,82 +1,5 @@
 [
   {
-    "run_at": "2026-12-22T17:07:56.186Z",
-    "summary": "11:52 run: no open links or requests; desk Instagram posting is off, so queued 1 site-only news article (Meta sued over Muse reading Signal messages) and the first guide of the day (Alexa for Shopping by text).",
-    "considered": [
-      {
-        "story": "California man sues Meta, alleging Muse AI agent read his Signal messages via Android push notifications",
-        "source": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
-        "decision": "queued",
-        "job_id": "2026-12-22-meta-muse-signal-lawsuit",
-        "priority": 2
-      },
-      {
-        "story": "Guide: how to text Alexa for Shopping (sign up, requests, verifying messages)",
-        "source": "https://aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop",
-        "decision": "queued",
-        "job_id": "2026-12-22-alexa-for-shopping-text-guide",
-        "priority": 2
-      },
-      {
-        "story": "Guides plan: ChatGPT Atlas lines (how to use, Windows, vs Comet)",
-        "source": "https://help-lb.openai.com/en/articles/20001371-evolving-atlas-into-chatgpt-for-browser-based-agentic-work",
-        "decision": "skipped",
-        "reason": "OpenAI retired Atlas in August 2026, so a how-to guide would be outdated."
-      },
-      {
-        "story": "Guides plan: how to use Sora",
-        "source": "https://www.axios.com/2026/03/24/openai-discontinue-sora-video-app",
-        "decision": "skipped",
-        "reason": "OpenAI discontinued the Sora app in March 2026."
-      },
-      {
-        "story": "Amazon connects Instinct to Alexa shopping recommendations",
-        "source": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-        "decision": "skipped",
-        "reason": "Could not open Amazon's page this run; the text-shopping angle is covered in the new guide."
-      },
-      {
-        "story": "micro1 agrees to acquire OpenHands for over $100 million",
-        "source": "https://www.micro1.ai/blog/micro1-acquires-openhands",
-        "decision": "skipped",
-        "reason": "Small developer-tools acquisition with little general US interest."
-      },
-      {
-        "story": "Meta introduces Muse Network and Shared Spaces",
-        "source": "https://cryptobriefing.com/meta-launches-muse-shared-spaces-network/",
-        "decision": "skipped",
-        "reason": "Only a crypto-site report read so far; kept for a later run or a guide once Meta's own docs are found."
-      },
-      {
-        "story": "Vibe coders take on Strava's Year in Sport paywall",
-        "source": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-        "decision": "skipped",
-        "reason": "Could not open the Ars article and search results mixed in last year's paywall coverage."
-      },
-      {
-        "story": "OpenAI pauses EIM1 after agents pursue their own goals",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "OpenAI Voyager and GPT-Ada access",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-voyager-nine-figure-deals."
-      },
-      {
-        "story": "Claude Opus 5.6 and Sonnet 5.6 launch",
-        "decision": "covered",
-        "reason": "Covered by 2026-12-21-claude-opus-sonnet-5-6-double-limits and the Opus vs Sonnet guide."
-      },
-      {
-        "story": "Kaiser nurses strike over AI",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-kaiser-nurses-strike-ai."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-22T20:18:05.267Z",
     "summary": "14:52 run: no open links or requests; queued 2 site-only news articles (JFrog fake agent skills, Mollick O*NET test) and 1 site-only guide (Antigravity mobile app). Nothing posted to Instagram, per the desk-posting-off rule from 2026-12-22.",
     "considered": [
@@ -2064,6 +1987,74 @@
         "story": "Reels search",
         "decision": "skipped",
         "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-29T20:07:09.916Z",
+    "summary": "14:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (Musk, Altman, Zuckerberg, Amodei and Pichai agree to testify at a House AI hearing on February 9, priority 1) and the second guide of the day (how to check whether Claude Desktop's Umber Finch test ran). Only one guide this run: the guides plan is used up, so guides now come from the news; today is 4 guides short for the evening run. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "House Energy and Commerce: Musk, Altman, Zuckerberg, Amodei and Pichai agree to testify at a February 9 AI hearing announced by incoming chairman Frank Pallone",
+        "source": "https://www.nbcphiladelphia.com/news/tech/tech-ceos-testify-democrats-ai-hearing-congress/4518712/",
+        "decision": "queued",
+        "job_id": "2026-12-29-ai-ceos-house-hearing-february",
+        "priority": 1
+      },
+      {
+        "story": "Guide: how to check whether Claude Desktop's Umber Finch fraud test ran on your computer (Anthropic help article plus the umber-finch-check script)",
+        "source": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "decision": "queued",
+        "job_id": "2026-12-29-claude-umber-finch-check-guide",
+        "priority": 2
+      },
+      {
+        "story": "Google says an attacker copied Gemini 4 Hydrogen and Carbon code (Reuters, Washington Post, Google blog follow-ups)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-google-gemini-4-code-stolen."
+      },
+      {
+        "story": "Anthropic removes Claude Desktop device check (The Verge, help article on HN)",
+        "decision": "covered",
+        "reason": "News covered as 2026-12-28-claude-desktop-umber-finch-device-check; this run turned it into a how-to guide instead."
+      },
+      {
+        "story": "Reddit: 'Glistening Summit', claimed second fingerprinting module in Claude",
+        "source": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "decision": "skipped",
+        "reason": "Only a Reddit thread so far, no news outlet or Anthropic statement confirms it."
+      },
+      {
+        "story": "Sony PlayStation privacy policy lets Sony train AI on user data with no opt-out",
+        "source": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "decision": "covered",
+        "reason": "Already covered by the guide 2026-12-25-does-sony-use-ps5-data-to-train-ai-guide."
+      },
+      {
+        "story": "Reuters: Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "decision": "skipped",
+        "reason": "Analysis piece without a new event; could not open the Reuters page to source it."
+      },
+      {
+        "story": "Bernie Sanders questions why Altman and AI billionaires prepare for doomsday",
+        "decision": "skipped",
+        "reason": "Single aggregator source, a commentary rather than news."
+      },
+      {
+        "story": "Attorneys general get privacy protections in the Character.AI bankruptcy sale",
+        "decision": "skipped",
+        "reason": "Follow-up to 2026-12-05-character-ai-sold-32-million from one local outlet; not enough new."
+      },
+      {
+        "story": "Gary Marcus: Anthropic has lost the plot (HN)",
+        "decision": "skipped",
+        "reason": "Opinion post, no new facts."
+      },
+      {
+        "story": "Marlin-4B small open model claims to beat Mistral 24B (HN Show)",
+        "decision": "skipped",
+        "reason": "Self-reported benchmarks from a GitHub repo, no independent coverage."
       }
     ],
     "requests": []

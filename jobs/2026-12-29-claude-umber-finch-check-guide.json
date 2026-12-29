@@ -1,0 +1,204 @@
+{
+  "id": "2026-12-29-claude-umber-finch-check-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-29T20:20:00Z",
+  "story_time": "2026-12-29T01:18:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Help Center: Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "name": "umber-finch-check on GitHub",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+  ],
+  "caption": "Anthropic ran a hidden fraud test in Claude Desktop from December 15 to 27, on fewer than 10% of Free, Pro, Max and Ultra accounts.\nIt is off now and the data is being deleted. To remove the code, update to 20.3155.2 or later.\nThe full guide, with the files to look for and a free checker script, is on neurafeedai.com.\n\nDid you check your computer yet?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Claude Help Center · Photo: Unsplash",
+  "threads_text": "Anthropic says its hidden Claude Desktop fraud test reached under 10% of consumer accounts and the data is being deleted. A free script on GitHub reads your logs and tells you how far it got on your machine. Would you run it?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Did Claude's hidden *device check* run on your computer? Here is how to find out",
+      "image": {
+        "url": "https://images.unsplash.com/photo-1759662011366-8a743eae9649?fm=jpg&q=80&w=1920&auto=format&fit=crop",
+        "credit": "Unsplash",
+        "fallback_urls": [
+          "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+        ]
+      },
+      "pos": "center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. *Update* Claude Desktop",
+      "paras": [
+        "Anthropic says the test is off. Updating removes the leftover code.",
+        "Stable: 20.3155.2 or higher. Latest: 20.9373.0 or higher. Staggered: 19.39161.8 or higher."
+      ],
+      "image": {
+        "url": "https://d.ibtimes.co.uk/en/full/1852989/claude-desktop-encrypted-scanner-device-checks.png",
+        "credit": "Planet Volumes / Unsplash via IBTimes UK",
+        "fallback_urls": [
+          "https://images.unsplash.com/photo-1759662011366-8a743eae9649?fm=jpg&q=80&w=1920&auto=format&fit=crop"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Look for *three files*",
+      "paras": [
+        "umber-finch.json means the check started. umber-finch-3.json means the server accepted a report.",
+        "On a Mac they sit in ~/Library/Application Support/Claude."
+      ],
+      "image": {
+        "url": "https://opengraph.githubassets.com/1/LayoutXML/Umber-Finch-check",
+        "credit": "GitHub",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Or run the *free checker*",
+      "paras": [
+        "A free Python script on GitHub, umber-finch-check, reads those files and your logs. It does not use the network.",
+        "No trace is not proof: logs get rotated."
+      ],
+      "image": {
+        "url": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg",
+        "credit": "MacRumors"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for plain guides when an AI app does something you did not sign up for."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Claude Umber Finch: how to check if the device test ran on your computer",
+    "dek": "Anthropic has turned off a hidden fraud test in Claude Desktop. Here is how to remove the code, which files show how far it got, and what the free checker script can and cannot tell you.",
+    "summary": "Anthropic says a fraud prevention test, known as Umber Finch, ran in Claude Desktop from December 15 to 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and that the collected data is being deleted. This guide shows how to update the app, where to look for the files the test left, and how to use a free script that reads them.",
+    "seo_title": "Claude Umber Finch: how to check if it ran on your computer",
+    "seo_description": "Check if Claude Desktop's Umber Finch test ran on your PC: versions to update to, the 3 files to look for on Mac, Windows and Linux, and a free checker script.",
+    "answer_summary": "Update Claude Desktop to 20.3155.2 or later on the stable channel to remove the code. Then look in the app's data folder for umber-finch.json, umber-finch-2.json and umber-finch-3.json, or run the free umber-finch-check script, which reads those files and the logs without using the network.",
+    "tags": [
+      "Claude",
+      "Claude Desktop",
+      "Anthropic",
+      "Privacy",
+      "Umber Finch",
+      "How to"
+    ],
+    "hero_alt": "Hands typing on a keyboard in a dark office, with lit computer screens in the background.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "Umber Finch is the name of an encrypted module found inside Claude Desktop in December 2026, and Anthropic has now explained it as a fraud prevention test. Anthropic says the test was meant to find accounts tied to bulk-created fake accounts that were resold to banned users or to people in unsupported regions. It ran from December 15 to 27, reached fewer than 10% of Free, Pro, Max and Ultra accounts that use Claude Desktop, and is now turned off for everyone. Anthropic says it is removing the code and deleting the data, and that the code was broader than the test needed.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The short answer: update the app first, then, if you want to know whether the check reached your computer, look for three small files in Claude's data folder or run a free script that does it for you. If you only use Claude Code in a terminal, a Team or Enterprise plan, or the API, Anthropic says the test did not run for you.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What the test collected"
+      },
+      {
+        "kind": "fact",
+        "text": "According to Anthropic, the data varied by device. It could include hashed device identifiers, hardware details such as the processor, memory, graphics card and disk model, the operating system version, whether the disk is encrypted, antivirus status, the type of connection including VPN or proxy use, time zone, language and country, whether the computer was being accessed remotely or was managed by an employer or school, and whether certain tools were installed, including tools used to disguise a device. Anthropic says the test did not read chats, documents or anything you typed.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic says it is deleting what was collected, except where the law requires it to keep data, and that you do not need to do anything for that deletion to happen.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Step by step: remove the code and check your computer"
+      },
+      {
+        "kind": "step",
+        "title": "1. Update Claude Desktop",
+        "text": "The test is already off, but updating removes the inactive code. Anthropic lists the versions that no longer contain it: 20.3155.2 or higher on the stable channel, which is the default, 20.9373.0 or higher on the latest channel, and 19.39161.8 or higher on the staggered channel. The app normally updates itself. If you installed it on Linux with apt, run sudo apt update and then sudo apt upgrade. If your organization manages your computer, ask your IT team. Fresh installers are at claude.ai/download."
+      },
+      {
+        "kind": "tip",
+        "text": "A higher version number is not always a clean one. The checker's author notes a report that Windows version 20.5529.0 also contained the module, so update to the newest build Anthropic offers rather than stopping at the first number above the cutoff."
+      },
+      {
+        "kind": "step",
+        "title": "2. Find Claude's data folder",
+        "text": "On a Mac it is ~/Library/Application Support/Claude. On Windows it is %LOCALAPPDATA%\\Claude-Data or %APPDATA%\\Claude, depending on the version. On Linux it is ~/.config/Claude. Claude Code in a terminal keeps its files in ~/.claude instead, and there is nothing there to check."
+      },
+      {
+        "kind": "step",
+        "title": "3. Look for the three record files",
+        "text": "According to the checker's documentation, which is based on reading the app's code, umber-finch.json is written just before the first request to Anthropic's server when the check is switched on for your account. umber-finch-2.json is written on Macs at an Apple attestation step after the server has sent the key that unlocks the module. umber-finch-3.json is only saved after the server accepts a report. A log line reading [umber-finch] worker forked means the module actually started."
+      },
+      {
+        "kind": "tip",
+        "text": "Do not panic over the first file alone. Anthropic says a file named Umber Finch on your computer does not mean data was collected, because the app creates it when it asks permission to run the check, before it collects anything."
+      },
+      {
+        "kind": "step",
+        "title": "4. Or run the free checker script",
+        "text": "A developer published umber-finch-check on GitHub. Download umber_finch_check.py, read it, then run it with Python 3.9 or newer using python3 umber_finch_check.py, or py on Windows. The author says it only reads files and does not use the network. It reports how far the check got on your computer: no trace, started, activated, or report accepted by the server, and lists which affected versions appear in your logs."
+      },
+      {
+        "kind": "step",
+        "title": "5. Read the result carefully",
+        "text": "Finding nothing is not proof that nothing happened. Logs get rotated and the record files can be deleted, and the author says the server does not always ask for the values in the second and third files. The script also cannot tell you what was in a report. The author has only run it on a Mac, though others have run it on Windows and Linux."
+      },
+      {
+        "kind": "tip",
+        "text": "If you share your result online, remove your username from the file paths and never post the record files themselves. The checker's author warns they can contain keys and a hash of your account ID."
+      },
+      {
+        "kind": "heading",
+        "text": "Phones, work laptops and what to do next"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic says the Claude apps for iPhone and Android had a similar test, which is also off and no longer collecting data. Updates that remove that code are coming through the App Store and Google Play, so keep the mobile app updated as well. Anthropic also says a personal account used on a work computer may have been included, even though Team and Enterprise accounts were not.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The checker's README lists the affected desktop builds as shipping between December 15 and 28, in four series: 19.28495.x, 19.39161.0 to 19.39161.7, 19.56994.x, and 20.3155.0 and 20.3155.1. Having one of those versions does not by itself mean the check ran on your computer.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "For most people the practical step is the update. The files are worth a look if you use Claude on a personal account on a managed or work machine, since the test recorded whether a computer was managed or accessed remotely. The checker is a community tool, not an Anthropic one, and its readings of the files come from its author's study of the code, so treat its answer as a strong hint rather than a verdict."
+      }
+    ]
+  }
+}
