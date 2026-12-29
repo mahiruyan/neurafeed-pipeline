@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-29-chatgpt-scheduled-tasks-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-29T17:20:00Z",
+  "story_time": "2026-12-29T15:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "OpenAI Help Center: Scheduled tasks in ChatGPT", "url": "https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2025/01/14/chatgpt-now-lets-you-schedule-reminders-and-recurring-tasks" }
+  ],
+  "caption": "ChatGPT can run a prompt for you every morning, remind you of a deadline, or act when an email arrives.\nFree users get 3 active tasks, Plus 5, Pro 15.\nThe full guide, with 6 task prompts to copy, is on neurafeedai.com.\n\nWhat would you have ChatGPT do for you every morning?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: OpenAI Help Center · Photo: TechCrunch",
+  "threads_text": "ChatGPT scheduled tasks can send you a news briefing every morning or act when a Gmail message arrives. Free accounts get 3 active tasks, Plus gets 5. What would you automate first?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "ChatGPT can do things *on a schedule*. Here is how to set it up",
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2024/05/openAI-spiral-teal.jpg?resize=1200,675",
+        "credit": "Bryce Durbin / TechCrunch",
+        "fallback_urls": [
+          "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600"
+        ]
+      },
+      "badges": [ { "url": "assets/logos/openai.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Open *Scheduled*",
+      "paras": [
+        "Set a schedule on the Scheduled page, or just ask in a chat: \"Tell me when my package is delivered.\"",
+        "Turn on push or email alerts in Settings, then Notifications."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/chatgpt-app-icon-dark-openai.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": [ "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/chatgpt-orange.webp?w=1600" ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Know your *limits*",
+      "paras": [
+        "Active tasks: 3 on Free and Go, 5 on Plus, 10 on Business and Edu, 15 on Pro and Enterprise.",
+        "Free tasks run at most once a day. Exact times and hourly runs need a paid plan."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/chatgpt-orange.webp?w=1600",
+        "credit": "9to5Mac",
+        "fallback_urls": [ "https://www.androidheadlines.com/wp-content/uploads/2023/08/chatgpt-app-3-AH-1420x1065.webp" ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Trigger it with *an event*",
+      "paras": [
+        "Paid users can connect Gmail, Slack or GitHub and have ChatGPT act when something happens there.",
+        "Set it up in Work: describe the event and the action, then check the trigger."
+      ],
+      "image": {
+        "url": "https://www.androidheadlines.com/wp-content/uploads/2023/08/chatgpt-app-3-AH-1420x1065.webp",
+        "credit": "Android Headlines"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for short guides that make ChatGPT work for you while you sleep."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "ChatGPT scheduled tasks: how to set them up, plan limits and event triggers",
+    "dek": "How to make ChatGPT run a prompt on a schedule, notify you, react to Gmail, Slack or GitHub events, and what each plan allows.",
+    "summary": "ChatGPT scheduled tasks run a prompt one time or on repeat, watch for changes and, on paid plans, react to events in Gmail, Slack or GitHub. This guide covers setup, notifications, the active task limits on each plan, event triggers, six prompts to copy and the limits that trip people up.",
+    "seo_title": "ChatGPT scheduled tasks: setup, plan limits and event triggers",
+    "seo_description": "How to use ChatGPT scheduled tasks: create one, get push or email alerts, trigger tasks from Gmail, Slack or GitHub, limits per plan and 6 prompts to copy.",
+    "answer_summary": "Open Scheduled in ChatGPT and set a schedule, or ask ChatGPT in a chat to do something later. Free and Go accounts can keep 3 active tasks, Plus 5, Business and Edu 10, Pro and Enterprise 15. Alerts are set in Settings, then Notifications.",
+    "tags": ["ChatGPT", "Scheduled tasks", "OpenAI", "How to", "Automation"],
+    "hero_alt": "The OpenAI logo drawn as a teal spiral on a light background.",
+    "paragraphs": [
+      { "kind": "fact", "text": "ChatGPT scheduled tasks let ChatGPT do something later without you typing the prompt again: run it once at a set time, repeat it every day or week, keep an eye on something for changes, or, on paid plans, respond when an event happens in an app you connected. You manage all of them on one page called Scheduled.", "sources": [0] },
+      { "kind": "fact", "text": "The feature started in January 2025 as a beta called tasks, first for paying subscribers, with examples like a daily news briefing at 7 a.m. or a reminder before a passport expires. It is now on every consumer plan, including Free and Go, with different limits per plan.", "sources": [0, 1] },
+      { "kind": "heading", "text": "ChatGPT scheduled tasks: limits on each plan" },
+      { "kind": "fact", "text": "OpenAI caps how many tasks can be active at once. Free and Go accounts get 3, Plus gets 5, Business and Edu get 10, and Pro and Enterprise get 15. Other plans depend on the account or workspace settings.", "sources": [0] },
+      { "kind": "fact", "text": "On the Free plan, a task can run at most once a day, and you pick a flexible window such as morning or night rather than an exact minute. Exact times and hourly schedules need an eligible paid plan.", "sources": [0] },
+      { "kind": "tip", "text": "Because the cap counts active tasks, spend your slots on things you will actually read. One daily briefing you open every morning beats three alerts you swipe away." },
+      { "kind": "heading", "text": "How to create a scheduled task" },
+      { "kind": "step", "title": "1. Open Scheduled", "text": "Go to Scheduled in ChatGPT and set up a new task with what ChatGPT should do and when it should run. If you do not see Scheduled in the desktop app, use the ChatGPT website: OpenAI says the page may not appear in every desktop version." },
+      { "kind": "step", "title": "2. Or ask in a normal chat", "text": "You can also ask ChatGPT in a conversation to do something later, for example to tell you when a package has been delivered. ChatGPT turns the request into a task." },
+      { "kind": "step", "title": "3. Turn on notifications", "text": "Go to Settings, then Notifications, and choose Push, Email or both. Browser alerts need your browser's permission. For push alerts on your phone, create the task in the ChatGPT mobile app." },
+      { "kind": "step", "title": "4. Edit, pause or delete", "text": "Select the task title in its conversation to open the task panel, or open Scheduled. You can also reach your tasks from Settings, then Notifications, then Manage tasks, or from the more options menu (•••) in a chat, then See scheduled tasks." },
+      { "kind": "tip", "text": "Deleting a task does not delete its chat, and deleting the chat pauses the task rather than removing it. Clean up both if you want a task fully gone." },
+      { "kind": "heading", "text": "Event-triggered tasks: Gmail, Slack and GitHub" },
+      { "kind": "fact", "text": "Event-triggered tasks run when something happens in a connected app instead of at a set time. They need Work and a Plus, Pro, Business, Enterprise, Edu or eligible ChatGPT for Healthcare account. They are not available on Free or Go.", "sources": [0] },
+      { "kind": "step", "title": "1. Connect the app", "text": "Go to Settings, then Apps, and connect Gmail, Slack or GitHub." },
+      { "kind": "step", "title": "2. Describe the event and the action", "text": "Open Work and write what should start the task and what ChatGPT should do, for example: when an email from my landlord arrives, summarize it and list any dates." },
+      { "kind": "step", "title": "3. Review the trigger", "text": "Check the Trigger, Condition and Prompt that ChatGPT drafts, fix anything that is too broad, and complete any authorization it asks for. In Slack, add @ChatGPT to the channel first. GitHub tasks only work on github.com repositories you authorized." },
+      { "kind": "fact", "text": "Event-triggered tasks can run up to 30 times an hour and 720 times a day in total. Actions that send messages or change data in another app may need your approval, and the task pauses until you give it.", "sources": [0] },
+      { "kind": "heading", "text": "6 task prompts to copy" },
+      { "kind": "prompt", "title": "Prompt 1: Morning briefing", "text": "Every weekday at 7 a.m., give me a five-bullet briefing on [topic, for example AI news or my city's weather and traffic]. One line per bullet, with a source link for each." },
+      { "kind": "prompt", "title": "Prompt 2: Deadline reminder", "text": "On [date], remind me that [thing] is due on [deadline]. List the three steps I still need to finish." },
+      { "kind": "prompt", "title": "Prompt 3: Weekly review", "text": "Every Sunday evening, ask me what went well this week, what did not, and what I want to focus on next week. Keep the questions short." },
+      { "kind": "prompt", "title": "Prompt 4: Price watch", "text": "Every morning, check the price of [product] at [store]. Only tell me if it drops below [price]." },
+      { "kind": "prompt", "title": "Prompt 5: Learn one thing", "text": "Every day at lunchtime, teach me one [Spanish phrase / Excel formula / history fact] with a short example, and quiz me on yesterday's one first." },
+      { "kind": "prompt", "title": "Prompt 6: Email trigger (paid plans, Work)", "text": "When an email from [sender or domain] arrives in Gmail, summarize it in three lines, list any dates or amounts, and tell me if it needs a reply today." },
+      { "kind": "tip", "text": "Prompt 4 works better with a hard condition like \"only tell me if\". A clear condition tells ChatGPT when an update is worth sending, so the alerts you get mean something." },
+      { "kind": "heading", "text": "What scheduled tasks are bad at" },
+      { "kind": "fact", "text": "Tasks do not work in voice chats, GPTs or locked chats. A task made inside a project cannot read that project's uploaded files. Tasks can pause on their own when they are inactive, waiting for an action, or when their chat is archived or deleted, so check Scheduled once in a while.", "sources": [0] },
+      { "kind": "fact", "text": "Completed tasks use your plan or workspace credits even when they post no update. You can share a task with a link, which includes its title, instructions, schedule and time zone but not your chat history, memories, files or app logins. Anyone with the link can read the instructions, so keep private details out of them.", "sources": [0] },
+      { "kind": "analysis", "text": "The honest verdict: scheduled tasks are a good replacement for a few calendar reminders and a news alert, but 3 slots on the Free plan fill up fast. Start with one daily task you will actually read, and add more only when that one proves useful." }
+    ]
+  }
+}

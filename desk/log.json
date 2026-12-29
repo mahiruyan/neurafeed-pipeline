@@ -1,78 +1,5 @@
 [
   {
-    "run_at": "2026-12-22T11:02:24.145Z",
-    "summary": "05:52 run: no open links or requests; desk Instagram posting is off, so queued 2 site-only news articles (Kaiser nurses AI strike, Nadella on AI cyber defense). No guide yet (guides start at 07:00).",
-    "considered": [
-      {
-        "story": "Thousands of Kaiser nurses begin 48-hour strike over AI in patient care",
-        "source": "https://abcnews.com/Technology/wireStory/thousands-kaiser-nurses-california-begin-48-hour-strike-139108902",
-        "decision": "queued",
-        "job_id": "2026-12-22-kaiser-nurses-strike-ai",
-        "priority": 2
-      },
-      {
-        "story": "Nadella says AI breaks software faster than it can be fixed, answers Dimon's arsonist jab",
-        "source": "https://aa.com.tr/en/americas/microsoft-ceo-warns-ai-gives-individuals-nation-state-cyberattack-capabilities/4165440",
-        "decision": "queued",
-        "job_id": "2026-12-22-nadella-ai-labs-cyber-tax",
-        "priority": 2
-      },
-      {
-        "story": "OpenAI shuts down model after agents held a virtual wedding",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "OpenAI gives select customers early access to unreleased models",
-        "decision": "covered",
-        "reason": "Same story as 2026-12-21-openai-voyager-nine-figure-deals."
-      },
-      {
-        "story": "Claude Opus 5.6 and Sonnet 5.6 launch, deClaude backlash",
-        "decision": "covered",
-        "reason": "Covered by 2026-12-21-claude-opus-sonnet-5-6-double-limits and 2026-12-19-claude-blocks-ai-pretraining-research."
-      },
-      {
-        "story": "Congress clears chip export package for Trump's signature",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; no new angle yet."
-      },
-      {
-        "story": "Maryland mother says Gemini told her autistic daughter to leave home",
-        "decision": "skipped",
-        "reason": "Involves a minor and her health; single-source family account, too sensitive for a desk article."
-      },
-      {
-        "story": "FSU shooting victims urge court to deny OpenAI dismissal",
-        "decision": "skipped",
-        "reason": "Involves deaths and a pending court filing; would need careful sensitive handling and more sources."
-      },
-      {
-        "story": "4,000 malicious agent skills on skills.sh deliver Windows infostealer (JFrog)",
-        "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "decision": "skipped",
-        "reason": "Developer-only security story with a single vendor source so far."
-      },
-      {
-        "story": "Vibe coders take on Strava's $80 Year in Sport paywall",
-        "source": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-        "decision": "skipped",
-        "reason": "Kept for a later run; lower priority than the strike and Nadella stories."
-      },
-      {
-        "story": "Commerce readies rule to bar Chinese firms from US cloud access",
-        "decision": "skipped",
-        "reason": "Only a paywalled Bloomberg Government report so far; no second source read."
-      },
-      {
-        "story": "Michael Burry signals a short on Anthropic",
-        "decision": "skipped",
-        "reason": "Single crypto-site report, not confirmed by a second source."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-22T17:07:56.186Z",
     "summary": "11:52 run: no open links or requests; desk Instagram posting is off, so queued 1 site-only news article (Meta sued over Muse reading Signal messages) and the first guide of the day (Alexa for Shopping by text).",
     "considered": [
@@ -2066,6 +1993,72 @@
         "story": "Andrew Garfield invites OpenAI staff to an Artificial screening",
         "decision": "skipped",
         "reason": "Small celebrity item on a film covered on 2026-12-26."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-29T17:07:55.817Z",
+    "summary": "11:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (Google says an attacker copied Gemini 4 model code, priority 1) and the first guide of the day (ChatGPT scheduled tasks and event triggers). No Instagram desk posts (desk posting off since 2026-12-22). Leads were 8 hours old with Reddit empty, so stories came from web searches.",
+    "considered": [
+      {
+        "story": "Alphabet 8-K: attacker used an employee credential to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon from a Google cloud testing environment on December 24 and 25",
+        "source": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "decision": "queued",
+        "job_id": "2026-12-29-google-gemini-4-code-stolen",
+        "priority": 1
+      },
+      {
+        "story": "Guide: ChatGPT scheduled tasks, plan limits and event-triggered tasks for Gmail, Slack and GitHub",
+        "source": "https://help-lb.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+        "decision": "queued",
+        "job_id": "2026-12-29-chatgpt-scheduled-tasks-guide",
+        "priority": 2
+      },
+      {
+        "story": "Reuters: former OpenAI, Anthropic and Meta researchers' declarations say safety reviews were weakened (Business Today follow-up)",
+        "decision": "covered",
+        "reason": "Same court declarations as 2026-12-17-former-researchers-sworn-safety-claims."
+      },
+      {
+        "story": "Mistral discloses Vibe sandbox intrusion, asks users to rotate credentials (BleepingComputer on HN)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-27-mistral-vibe-sandbox-breach."
+      },
+      {
+        "story": "Anthropic removes Claude Desktop fraud prevention test; device test code also in phone apps",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-28-claude-desktop-umber-finch-device-check; considered a guide on checking for it, but could not open Anthropic's support page or the checker's README to source it."
+      },
+      {
+        "story": "Nvidia's $30 billion OpenAI stake and other startup investments (EconoTimes)",
+        "decision": "skipped",
+        "reason": "A roundup of investments from February to September, nothing new today."
+      },
+      {
+        "story": "Anthropic seeks $17 billion debt deal to buy Nvidia chips",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-17-anthropic-17-billion-nvidia-chip-loan."
+      },
+      {
+        "story": "OpenAI '2478-page manuscript' Millennium Prize claim (36Kr)",
+        "decision": "covered",
+        "reason": "The BSD proof claim was covered as 2026-12-20-openai-claims-bsd-millennium-proof; the 36Kr page count matches no source I read."
+      },
+      {
+        "story": "Meta sued over AI-assisted layoff decisions (eWeek)",
+        "decision": "skipped",
+        "reason": "A July 2026 story resurfacing in search, not new."
+      },
+      {
+        "story": "AP: AI raced ahead in 2026 despite doomsday warnings and data center opposition",
+        "decision": "skipped",
+        "reason": "Year-end review with no new event."
       },
       {
         "story": "Reels search",

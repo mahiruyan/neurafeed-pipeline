@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-29-google-gemini-4-code-stolen",
+  "format": "carousel",
+  "site_only": true,
+  "created_at": "2026-12-29T17:20:00Z",
+  "story_time": "2026-12-29T15:00:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_category": "breaking",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/" },
+    { "name": "Alphabet Form 8-K (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm" },
+    { "name": "StockAnalysis", "url": "https://stockanalysis.com/news/google-gemini-model-code-stolen-breach/" }
+  ],
+  "caption": "Google says an attacker copied code from two of its Gemini 4 models over Christmas.\nThe intruder used an employee credential to get into a cloud testing environment on December 24 and 25.\nGoogle says no customer, user or training data was touched, and it is working with law enforcement.\n\nShould AI companies guard model code like state secrets?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: BleepingComputer, Alphabet SEC filing · Photo: BleepingComputer",
+  "threads_text": "Someone broke into a Google test environment over Christmas and walked off with code from two Gemini 4 models. Google says it was one employee credential and no user data. Should AI model code be guarded like state secrets?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Hackers stole *Gemini 4 code* from Google over Christmas",
+      "image": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/29/gemini-header-red.jpg",
+        "credit": "BleepingComputer",
+        "fallback_urls": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg"
+        ]
+      },
+      "pos": "center",
+      "badges": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/500px-Google_%22G%22_logo.svg.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Two models, *two days*",
+      "paras": [
+        "The attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25.",
+        "Google has not said how much code was taken."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_4_carbon_key_art_16-9_lockup.width-1300.jpg",
+        "credit": "Google",
+        "fallback_urls": [
+          "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CarbonLogo_Socialshare.max-1440x810.png"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "One *employee credential*",
+      "paras": [
+        "The way in was a weakness tied to an employee credential, in a standalone cloud testing setup.",
+        "Google's security team cut off access. Alphabet reported it to the SEC on December 29."
+      ],
+      "image": {
+        "url": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/gemini-4-hydrogen.png",
+        "credit": "MakeUseOf",
+        "fallback_urls": [
+          "https://www.androidauthority.com/wp-content/uploads/2026/09/gemini-logo-november-2025-2-1000w-562h.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "No *user data*, Google says",
+      "paras": [
+        "The filing says there are no signs of tampering, insider help or access to customer, user or training data.",
+        { "t": "Google is working with law enforcement to find the attacker.", "strong": true }
+      ],
+      "image": {
+        "url": "https://www.androidauthority.com/wp-content/uploads/2026/09/gemini-logo-november-2025-2-1000w-562h.jpg",
+        "credit": "Android Authority",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to hear first when an AI company you rely on gets breached."
+    }
+  ],
+  "site_article": {
+    "headline": "Google says attacker copied code from two Gemini 4 models",
+    "dek": "Alphabet told the SEC that an intruder used an employee credential to reach a cloud testing environment on December 24 and 25.",
+    "summary": "Alphabet disclosed on December 29, 2026 that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon after breaking into a standalone Google cloud testing environment over Christmas. Google says it found no sign of model tampering, insider involvement or access to customer, user or training data.",
+    "seo_title": "Google says hackers copied Gemini 4 model code in breach",
+    "seo_description": "Alphabet's SEC filing says an attacker used an employee credential to copy code from Gemini 4 Hydrogen and Carbon on December 24 and 25. What Google says now.",
+    "answer_summary": "An attacker used a weakness involving a Google employee credential to enter a standalone cloud testing environment on December 24 and 25, 2026, and copied code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says no customer, user or training data was accessed.",
+    "tags": ["Google", "Gemini", "Alphabet", "Cybersecurity", "Data breach"],
+    "hero_alt": "A red banner graphic with the Google Gemini name and logo.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Alphabet disclosed on December 29, 2026 that an attacker copied code from two of Google's Gemini artificial intelligence models. In a Form 8-K filed with the U.S. Securities and Exchange Commission, the company said the intrusion took place on December 24 and 25 and reached a standalone cloud testing environment that hosted Gemini models.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The two affected models are Gemini 4 Hydrogen and Gemini 4 Carbon, both of which are already available to the public, according to BleepingComputer and StockAnalysis. Google did not say how much code the attacker obtained.", "sources": [0, 2] },
+      { "kind": "heading", "text": "How the attacker got in" },
+      { "kind": "fact", "text": "According to the filing, the attacker exploited a vulnerability involving an employee credential to get into the testing environment. Google did not describe the vulnerability in detail. Its security teams blocked the attacker's access, and the company said it is working with law enforcement to investigate and identify the person or group behind the intrusion.", "sources": [0, 1] },
+      { "kind": "fact", "text": "No threat actor or group has been named, and none has publicly claimed responsibility, based on the reports available on December 29. Google has also not said whether the attacker used AI tools during the intrusion.", "sources": [0] },
+      { "kind": "heading", "text": "What Google says was not affected" },
+      { "kind": "fact", "text": "The filing states that Google found no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. Google also said it had seen no indication that the attacker reached its other models, including unreleased next-generation models, and that its products and operations continue to run normally.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "In a related blog post, Google said it has observed a number of attempts to access, distill or exfiltrate the code of AI models from Google and other AI companies. The company said it counters those efforts with automated detection, anti-distillation sampling, fast account enforcement and its Secure AI Framework.", "sources": [0, 2] },
+      { "kind": "fact", "text": "The filing gives no estimate of the incident's effect on Alphabet's business. Alphabet's Class A shares were down 1.4 percent at 11:18 a.m. Eastern time on December 29, according to StockAnalysis.", "sources": [1, 2] },
+      { "kind": "analysis", "text": "The disclosure stands out because the stolen material was model code rather than personal data. Companies usually file an Item 1.05 report when they judge a cyber incident to be material, and Alphabet chose to do so even while saying user data and products were untouched. That suggests the company treats the code behind its frontier models as a core business asset, in the same category as the trade secrets that AI labs have accused rivals of trying to copy through distillation."},
+      { "kind": "analysis", "text": "The entry point also matters. A single employee credential was enough to reach a testing environment that held copies of production model code, which is the kind of gap security teams at every large AI developer will now be asked about." },
+      { "kind": "why_it_matters", "text": "Watch for whether Google names the attacker or says how much code was copied, and whether other AI developers report similar attempts on their testing environments in the coming weeks." }
+    ]
+  }
+}
