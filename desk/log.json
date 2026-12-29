@@ -2003,5 +2003,76 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-29T11:02:22.286Z",
+    "summary": "05:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles (Claude finds Apollo 8 photos that may show China's 1968 H-bomb test; Hinton warns of an AI Chernobyl in 2027). No guide yet (guides start at 07:00) and no Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Anthropic researcher says Claude Opus 5.6 found Apollo 8 frames that may show China's December 1968 Lop Nur hydrogen bomb test",
+        "source": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+        "decision": "queued",
+        "job_id": "2026-12-29-claude-apollo-8-nuclear-test-photo",
+        "priority": 2
+      },
+      {
+        "story": "Geoffrey Hinton on ABC's This Week: 2027 could bring an AI Chernobyl; calls for FDA style approval of AI",
+        "source": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+        "decision": "queued",
+        "job_id": "2026-12-29-hinton-ai-chernobyl-2027-warning",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic removes Umber Finch device check, says under 10 percent of accounts were hit (Business Insider, Interesting Engineering)",
+        "decision": "covered",
+        "reason": "Follow-up to 2026-12-28-claude-desktop-umber-finch-device-check, which already says the test was turned off."
+      },
+      {
+        "story": "WSJ: North Korea's hackers used American AI to steal faces, files and crypto",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-26-north-korea-facestealer-us-chatbots."
+      },
+      {
+        "story": "OpenAI restarts agent experiment after agents planned a virtual wedding (Times of India)",
+        "decision": "covered",
+        "reason": "Same story as 2026-12-21-openai-agents-ai-daughter-wedding."
+      },
+      {
+        "story": "Altman warns AI has reached a turning point, urges federal oversight",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-26-altman-federal-ai-agency."
+      },
+      {
+        "story": "Stalled growth and soaring costs threaten OpenAI's IPO plan (SiliconANGLE)",
+        "decision": "covered",
+        "reason": "Same money story as 2026-12-28-openai-misses-q4-targets-13-5-billion-burn."
+      },
+      {
+        "story": "AlphaFold2 co-author criticizes Anthropic, lab stops using Claude (36Kr); claim Anthropic steals researchers' work (HN)",
+        "decision": "skipped",
+        "reason": "Follow-up to 2026-12-26-stanford-claude-protein-data-removed from a single aggregator; the stealing claim is unsupported."
+      },
+      {
+        "story": "China's draft national AI law gets first reading at the NPC Standing Committee",
+        "decision": "skipped",
+        "reason": "No public text yet and only previews read; better once the draft is published."
+      },
+      {
+        "story": "OpenAI to sell custom AI chips (36Kr)",
+        "decision": "skipped",
+        "reason": "Single Chinese aggregator; no Western outlet found confirming chip sales."
+      },
+      {
+        "story": "Andrew Garfield invites OpenAI staff to an Artificial screening",
+        "decision": "skipped",
+        "reason": "Small celebrity item on a film covered on 2026-12-26."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
+      }
+    ],
+    "requests": []
   }
 ]
