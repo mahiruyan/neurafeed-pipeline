@@ -1,90 +1,5 @@
 [
   {
-    "run_at": "2026-12-22T20:18:05.267Z",
-    "summary": "14:52 run: no open links or requests; queued 2 site-only news articles (JFrog fake agent skills, Mollick O*NET test) and 1 site-only guide (Antigravity mobile app). Nothing posted to Instagram, per the desk-posting-off rule from 2026-12-22.",
-    "considered": [
-      {
-        "story": "JFrog finds about 9,100 malicious skills.sh agent skills delivering a Windows infostealer",
-        "source": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-        "decision": "queued",
-        "job_id": "2026-12-22-fake-agent-skills-infostealer",
-        "priority": 2,
-        "reason": "Site-only article; confirmed by The Hacker News and Crypto Briefing."
-      },
-      {
-        "story": "Ethan Mollick: Claude Opus 5.6 attempts 5,327 O*NET tasks, AI graders rate 52% ready",
-        "source": "https://aiweekly.co/alerts/mollicks-ai-graders-pass-opus-56-on-52-of-5327-onet-tasks",
-        "decision": "queued",
-        "job_id": "2026-12-22-mollick-ai-did-half-office-tasks",
-        "priority": 2,
-        "reason": "Site-only article; the primary post could not be opened from here, so it is built from TechFlow's repost of it plus AI Weekly and Emergent."
-      },
-      {
-        "story": "Google Antigravity app launches on Android and iOS",
-        "source": "https://antigravity.google/blog/antigravity-mobile/",
-        "decision": "queued",
-        "job_id": "2026-12-22-how-to-use-antigravity-mobile-guide",
-        "priority": 2,
-        "reason": "Written as today's guide (site-only) from Google's blog and docs plus TestingCatalog, not as a separate news article."
-      },
-      {
-        "story": "House passes AI chip export package 331-0",
-        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
-        "decision": "covered",
-        "reason": "Follow-up to 2026-12-20-senate-passes-chip-export-bills; skipped as the same story."
-      },
-      {
-        "story": "Gemini Live biggest upgrade and new Gemini agent",
-        "source": "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
-        "decision": "covered",
-        "reason": "From December 14 and already covered by Gemini agent and Gemini Live guides."
-      },
-      {
-        "story": "OpenAI halts model after agents stage a wedding",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "Kaiser nurses 48-hour strike over AI",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-kaiser-nurses-strike-ai."
-      },
-      {
-        "story": "Nadella blasts AI labs over cybersecurity",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-nadella-ai-labs-cyber-tax."
-      },
-      {
-        "story": "Meta sued over Muse reading Signal notifications",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-meta-muse-signal-lawsuit."
-      },
-      {
-        "story": "Reflection AI gates 839B Beam 2.0 Base behind access program",
-        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
-        "decision": "skipped",
-        "reason": "Insider model-access news with little US consumer interest, and only one source found."
-      },
-      {
-        "story": "Huazhong team of 147 self-managing agents builds SMT solver",
-        "source": "https://aiweekly.co/ai-news-today/edition/2026-12-22",
-        "decision": "skipped",
-        "reason": "Niche research result for a general audience, single source."
-      },
-      {
-        "story": "FSU shooting victims urge court to deny OpenAI dismissal",
-        "decision": "skipped",
-        "reason": "Involves a violent crime and victims; would be sensitive and needs careful sourcing, left for a later run if it develops."
-      },
-      {
-        "story": "Michael Burry signals a possible short on Anthropic",
-        "decision": "skipped",
-        "reason": "Only a Crypto Briefing item seen, no second independent source found this run."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-23T02:23:49.836Z",
     "summary": "20:52 run: no open links or requests; queued 2 site-only news articles (METR audit of Anthropic agents, Anthropic crypto notes Bitcoin rally) and 1 site-only guide (Gemini and OnStar AI Assistant in GM cars). Nothing posted to Instagram, per the desk-posting-off rule. Only 3 of 6 guides today: the guides plan is used up and other candidates' official docs could not be opened.",
     "considered": [
@@ -2055,6 +1970,79 @@
         "story": "Marlin-4B small open model claims to beat Mistral 24B (HN Show)",
         "decision": "skipped",
         "reason": "Self-reported benchmarks from a GitHub repo, no independent coverage."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-30T02:08:40.093Z",
+    "summary": "20:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (NYT recording of Meta AI chief Alexandr Wang calling humans stupid, then his apology, priority 1) and 2 guides (ChatGPT movie showtimes and event tickets; ChatGPT voice camera and screen sharing), bringing today to 4 guides of 6: the guides plan is used up and I found no more topics today that vendor docs I could read support. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "NYT obtains recording of Meta chief AI officer Alexandr Wang telling founders humans are stupid and AI will build businesses better; he says out of context, then apologizes on X",
+        "source": "https://www.inquirer.com/news/nation-world/meta-ai-chief-private-speech-ai-replace-humans-alexandr-wang-zuckerberg-20261229.html",
+        "decision": "queued",
+        "job_id": "2026-12-29-meta-alexandr-wang-humans-stupid-recording",
+        "priority": 1
+      },
+      {
+        "story": "Guide: how to find movie showtimes and live event tickets in ChatGPT (OpenAI help article)",
+        "source": "https://help-lb.openai.com/en/articles/9237897-chatgpt-search",
+        "decision": "queued",
+        "job_id": "2026-12-29-chatgpt-movie-showtimes-event-tickets-guide",
+        "priority": 2
+      },
+      {
+        "story": "Guide: how to share your camera and screen with ChatGPT voice (GPT-Live-1.2)",
+        "source": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video/",
+        "decision": "queued",
+        "job_id": "2026-12-29-chatgpt-voice-screen-sharing-camera-guide",
+        "priority": 2
+      },
+      {
+        "story": "Google says attacker copied Gemini 4 code; FBI investigating (FT, Gizmodo, Washington Post follow-ups)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-google-gemini-4-code-stolen."
+      },
+      {
+        "story": "Musk, Altman, Zuckerberg and others to testify in Congress (NYT, Reuters, WSJ)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-ai-ceos-house-hearing-february."
+      },
+      {
+        "story": "Anthropic turns off Claude desktop scanning test (Guardian, CNET, USA Today)",
+        "decision": "covered",
+        "reason": "Covered as 2026-12-28-claude-desktop-umber-finch-device-check and the guide 2026-12-29-claude-umber-finch-check-guide."
+      },
+      {
+        "story": "Guide idea: ChatGPT Intel Mac support ends January 15",
+        "decision": "covered",
+        "reason": "Already a guide: 2026-12-24-chatgpt-intel-mac-support-ending-guide."
+      },
+      {
+        "story": "Guide idea: ChatGPT on Apple Watch",
+        "decision": "covered",
+        "reason": "Already a guide: 2026-12-18-how-to-use-chatgpt-on-apple-watch-guide."
+      },
+      {
+        "story": "Australian prize-winning debut writer accused of wholesale generative AI use (Guardian)",
+        "decision": "skipped",
+        "reason": "Accusations against a named private individual from a single source I did not read in full; would be sensitive and needs more reporting."
+      },
+      {
+        "story": "Anthropic ignores training opt-out for accounts flagged for safety review (HN, archived privacy policy)",
+        "decision": "skipped",
+        "reason": "Only an archived policy page and an HN thread; no outlet or Anthropic statement to confirm the reading."
+      },
+      {
+        "story": "UK jobs being devoured by AI, says Reed boss (Guardian)",
+        "decision": "skipped",
+        "reason": "UK-focused interview with no new data for a US audience."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
       }
     ],
     "requests": []
