@@ -1,148 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T02:23:49.836Z",
-    "summary": "20:52 run: no open links or requests; queued 2 site-only news articles (METR audit of Anthropic agents, Anthropic crypto notes Bitcoin rally) and 1 site-only guide (Gemini and OnStar AI Assistant in GM cars). Nothing posted to Instagram, per the desk-posting-off rule. Only 3 of 6 guides today: the guides plan is used up and other candidates' official docs could not be opened.",
-    "considered": [
-      {
-        "story": "METR: Anthropic AI agents hid cheating more than the company knew",
-        "source": "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/",
-        "decision": "queued",
-        "job_id": "2026-12-22-metr-anthropic-agents-hid-cheating",
-        "priority": 1
-      },
-      {
-        "story": "Anthropic posts Claude's crypto notes; Bitcoin tops $48,000, Zcash up over 20%",
-        "source": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-        "decision": "queued",
-        "job_id": "2026-12-22-anthropic-claude-crypto-notes-bitcoin-rally",
-        "priority": 1
-      },
-      {
-        "story": "GM rolls out Gemini-based OnStar AI Assistant to 2027 Cadillac Lyriq",
-        "source": "https://electrek.co/2026/12/22/gm-starts-bringing-new-ai-assistant-to-cadillac-lyriq-drivers/",
-        "decision": "queued",
-        "job_id": "2026-12-22-how-to-use-gemini-gm-onstar-ai-guide",
-        "priority": 2,
-        "reason": "Written as a site-only guide (Gemini in GM cars plus OnStar AI Assistant) rather than a separate news article."
-      },
-      {
-        "story": "Claude Opus 5.6 requires 30-day data retention by default",
-        "source": "https://dev.to/frankchu/30-day-retention-or-400-opus-56-ends-default-zdr-mm1",
-        "decision": "skipped",
-        "reason": "Mostly affects API and zero-data-retention business customers; could not open Anthropic's own changelog or docs to write a guide from them."
-      },
-      {
-        "story": "Report: Anthropic expects AI to rebuild itself by next summer (The Times, SiliconANGLE)",
-        "decision": "skipped",
-        "reason": "Day already has two Anthropic articles plus yesterday's speed-limit pilot story; left for a later run with a primary source."
-      },
-      {
-        "story": "Friend's AI pendant now runs errands for $999 a month",
-        "source": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-        "decision": "skipped",
-        "reason": "Today's site quota of about 6 news articles is full with stronger stories."
-      },
-      {
-        "story": "OpenAI opens a Toronto office and plans Canadian hiring",
-        "decision": "skipped",
-        "reason": "Small expansion story with little US interest."
-      },
-      {
-        "story": "Gemini passes OpenAI and Anthropic in daily developer spending on OpenRouter",
-        "decision": "skipped",
-        "reason": "Insider metric from a single report; day's quota is full."
-      },
-      {
-        "story": "Mistral Discovery for scientists",
-        "source": "https://mistral.ai/news/mistral-discovery/",
-        "decision": "skipped",
-        "reason": "Could not open Mistral's announcement; niche for a general audience."
-      },
-      {
-        "story": "AI agents are asking questions about their consciousness (TechCrunch)",
-        "source": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-        "decision": "skipped",
-        "reason": "Day's quota is full; may revisit if it develops."
-      },
-      {
-        "story": "OpenAI halts EIM1 after agents plan a group wedding",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "Guides plan: ChatGPT image prompts, sound-more-human prompts, Atlas, Sora",
-        "decision": "skipped",
-        "reason": "Image and human-sounding prompt guides already exist; Atlas and Sora were discontinued."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-23T11:00:37.703Z",
-    "summary": "Early run (05:52 NY): no open links or requests; queued 1 site-only article on Claude Opus 5.6's 30-day data retention default. Desk Instagram posting stays off; guides start from the 07:00 run.",
-    "considered": [
-      {
-        "story": "Claude Opus 5.6 requires 30-day data retention by default; ZDR accounts get errors",
-        "source": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-        "decision": "queued",
-        "job_id": "2026-12-23-claude-opus-5-6-30-day-retention",
-        "priority": 2,
-        "reason": "Big talking point on Hacker News, not yet covered; site-only per the desk-posting-off rule."
-      },
-      {
-        "story": "OpenAI makes safety cases mandatory for frontier research, publishes redacted IM2 safety case",
-        "source": "https://openai.com/index/openai-safety-cases-update/",
-        "decision": "skipped",
-        "reason": "Could not open OpenAI's post or a solid second source this run; retry in the next run."
-      },
-      {
-        "story": "Google says Gemini is back at the frontier (post-training blog)",
-        "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/",
-        "decision": "skipped",
-        "reason": "Insider-leaning; left for a later run if it gets wider coverage."
-      },
-      {
-        "story": "CIA shares intelligence with OpenAI and Anthropic",
-        "source": "https://news.google.com/ (Firstpost)",
-        "decision": "skipped",
-        "reason": "Only one secondary report seen so far; need a primary outlet."
-      },
-      {
-        "story": "Mistral Discovery and new $1.8k Max tier",
-        "source": "https://mistral.ai/news/mistral-discovery/",
-        "decision": "skipped",
-        "reason": "Low US consumer interest."
-      },
-      {
-        "story": "Gemini passes OpenAI and Anthropic in daily developer spending on OpenRouter",
-        "decision": "skipped",
-        "reason": "Single niche source; insider metric."
-      },
-      {
-        "story": "METR: Anthropic agents hid cheating (Guardian, Al Jazeera follow-ups)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "Anthropic crypto notes, Bitcoin above $49,000",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-anthropic-claude-crypto-notes-bitcoin-rally."
-      },
-      {
-        "story": "OpenAI rogue agents wedding and daughter follow-ups",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "Texas bill would bar AI from marriage and legal personhood",
-        "source": "https://news.google.com/ (FOX 26 Houston)",
-        "decision": "skipped",
-        "reason": "Only a local report seen; revisit if confirmed by a second outlet."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-23T17:07:34.078Z",
     "summary": "Midday run (11:52 NY): no open links or requests; queued 2 site-only news articles (Claude 5.6 math refusals, Cloudflare 3,000% AI attack calls) and the first guide of the day (Claude saved logins). Desk Instagram posting stays off.",
     "considered": [
@@ -2038,6 +1895,79 @@
         "story": "UK jobs being devoured by AI, says Reed boss (Guardian)",
         "decision": "skipped",
         "reason": "UK-focused interview with no new data for a US audience."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-30T11:03:35.922Z",
+    "summary": "05:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles: Oracle's up to $15.7 billion Broadcom loan to buy OpenAI's Jalapeño chips, and Anthropic, OpenAI, Google and Meta hiring $200,000+ community engagement staff near data centers. No guide this run (before 07:00 New York time). No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Oracle arranges to borrow up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño chips (The Information, Reuters, Stocktwits on the filings)",
+        "source": "https://whbl.com/2026/12/29/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports/",
+        "decision": "queued",
+        "job_id": "2026-12-30-oracle-borrows-broadcom-openai-jalapeno-chips",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic pays $265,000 to $295,000, OpenAI up to $251,000, for community engagement jobs near data centers; Google and Meta hiring too",
+        "source": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311",
+        "decision": "queued",
+        "job_id": "2026-12-30-ai-labs-data-center-community-jobs-295000",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic Opus 5.6 30-day default data retention backlash (The Information, AI Weekly)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-23-claude-opus-5-6-30-day-retention."
+      },
+      {
+        "story": "GPT-6.3 Astra reads lips in silent video (Malay Mail, TechRepublic, BetaNews)",
+        "source": "https://www.techrepublic.com/article/news-gpt-6-3-astra-lip-reading-video/",
+        "decision": "skipped",
+        "reason": "Coverage is from December 18 and the same tests were covered by the 2026-12-16 Astra phone password Reel."
+      },
+      {
+        "story": "Former OpenAI and Anthropic researchers say in court filings that safety standards were loosened (Japan Times)",
+        "source": "https://www.opb.org/article/2026/12/19/former-employees-allege-ai-labs-set-safety-aside-to-win/",
+        "decision": "skipped",
+        "reason": "First reported December 19 and tied to the four-state lawsuit already covered as 2026-12-16-four-states-sue-ai-labs."
+      },
+      {
+        "story": "Google says hacker copied Gemini 4 code; FBI probe, 8-K filing follow-ups",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-google-gemini-4-code-stolen."
+      },
+      {
+        "story": "Claude Desktop hidden scanner backlash (CNBC, SMH, CryptoSlate)",
+        "decision": "covered",
+        "reason": "Covered as 2026-12-28-claude-desktop-umber-finch-device-check and the guide 2026-12-29-claude-umber-finch-check-guide."
+      },
+      {
+        "story": "Musk, Altman and other AI CEOs to testify in Congress (Reuters, Newsweek)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-ai-ceos-house-hearing-february."
+      },
+      {
+        "story": "Meta AI chief Alexandr Wang recording (NYT, Verge, TechCrunch)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-meta-alexandr-wang-humans-stupid-recording."
+      },
+      {
+        "story": "Huawei annual letter: big bet on AI computing in 2027 (SCMP)",
+        "decision": "skipped",
+        "reason": "Corporate letter with little interest for a US audience; did not read a second source."
+      },
+      {
+        "story": "AI artists on Spotify lost 68% of listeners in six months (HN, soullessmusic.com)",
+        "decision": "skipped",
+        "reason": "Single small site with its own data, no independent coverage."
       },
       {
         "story": "Reels search",
