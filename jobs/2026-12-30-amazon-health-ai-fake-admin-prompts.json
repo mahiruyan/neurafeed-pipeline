@@ -1,0 +1,111 @@
+{
+  "id": "2026-12-30-amazon-health-ai-fake-admin-prompts",
+  "format": "carousel",
+  "site_only": true,
+  "created_at": "2026-12-30T17:20:00Z",
+  "story_time": "2026-12-28T12:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "companies",
+  "ab": { "headline": "short", "photo": "story" },
+  "sources": [
+    { "name": "SiliconANGLE", "url": "https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/" },
+    { "name": "Security Boulevard", "url": "https://securityboulevard.com/2026/12/rein-security-finds-amazons-health-ai-assistant-could-be-persuaded-to-reveal-potential-system-vulnerabilities/" },
+    { "name": "Unite.AI", "url": "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/" },
+    { "name": "Amazon", "url": "https://www.aboutamazon.com/md/news/retail/amazon-health-ai-agent-one-medical" }
+  ],
+  "caption": "Security firm Rein convinced Amazon's Health AI assistant that its researchers were operators, using plain English.\nThe assistant shared its hidden instructions and details on about 58 internal tools.\nAmazon says the claims are overstated and no patient data was breached, but admits it should not have shared that.\n\nWould you let an AI assistant read your medical records?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: SiliconANGLE, Security Boulevard · Photo: Amazon",
+  "threads_text": "Researchers talked Amazon's Health AI into treating them as operators, just by repeating it in plain English. It shared its hidden instructions and details on about 58 internal tools. Amazon says no patient data was breached. Would you trust an AI with your medical records?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Researchers talked Amazon's health AI into *spilling its secrets*",
+      "image": {
+        "url": "https://assets.aboutamazon.com/23/14/ecf5f5134877be25c8ab289f6f80/hai-chat-1600x900.jpg",
+        "credit": "Amazon",
+        "fallback_urls": [
+          "https://www.unite.ai/wp-content/uploads/2026/12/amazon-health-ai-app.webp",
+          "https://techcrunch.com/wp-content/uploads/2026/03/amazon-health-ai.jpeg?resize=1200,675"
+        ]
+      },
+      "pos": "center center",
+      "badges": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Amazon_icon.svg/500px-Amazon_icon.svg.png", "fit": "contain" }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "Just *plain English*",
+      "paras": [
+        "Security startup Rein spent weeks convincing Amazon's Health AI that its researchers had operator-level permissions.",
+        "\"We used English to convey a message over and over again,\" CTO Netanel Rubin told the Financial Times."
+      ],
+      "image": {
+        "url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/reinsecamazonhealth.png",
+        "credit": "SiliconANGLE",
+        "fallback_urls": [
+          "https://www.unite.ai/wp-content/uploads/2026/12/amazon-health-ai-app.webp"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What it *gave away*",
+      "paras": [
+        "The assistant shared its full system prompt and details on about 58 internal tools for records, prescriptions, insurance and billing.",
+        "Asked to find its own bugs, it described one it said could expose patient ID numbers."
+      ],
+      "image": {
+        "url": "https://assets.aboutamazon.com/7e/86/156e1d5c423a8368b7ac768cfadd/hai-agentic-1600x900.jpg",
+        "credit": "Amazon",
+        "fallback_urls": [
+          "https://assets.aboutamazon.com/33/48/57fb88e343e38b98a9476a6ed9fe/hai-personalization-1600x900.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Amazon *pushes back*",
+      "paras": [
+        "Amazon says Rein's claims \"meaningfully misrepresent and overstate\" the findings and that safeguards stopped any breach of user data.",
+        "It still admits the assistant should not have shared those details. Rein got a small bug bounty."
+      ],
+      "image": {
+        "url": "https://techcrunch.com/wp-content/uploads/2026/03/amazon-health-ai.jpeg?resize=1200,675",
+        "credit": "Amazon via TechCrunch",
+        "fallback_urls": [
+          "https://assets.aboutamazon.com/90/82/8cc4f47a491487f1a22041bc26d6/hai-primeoffer-1600x900.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know when the AI holding your health data gets tricked."
+    }
+  ],
+  "site_article": {
+    "headline": "Researchers say plain English prompts got Amazon's Health AI to reveal its internal instructions",
+    "dek": "Security startup Rein says the One Medical assistant accepted fake operator permissions; Amazon says the findings are overstated and no patient data was breached.",
+    "summary": "Rein Security says it persuaded Amazon's Health AI assistant that its researchers had operator-level permissions, leading it to reveal its system prompt and details of about 58 internal tools. Amazon says the claims are overstated and that its safeguards prevented any breach of user data.",
+    "seo_title": "Amazon Health AI tricked into revealing its internal tools",
+    "seo_description": "Rein Security says plain English prompts made Amazon's Health AI reveal its system prompt and about 58 internal tools. Amazon says no patient data was breached.",
+    "answer_summary": "Rein Security says it convinced Amazon's Health AI assistant that its researchers were operators, and the assistant revealed its hidden instructions and details of about 58 internal tools. Amazon disputes the severity but says the assistant should not have shared that information.",
+    "tags": ["Amazon", "One Medical", "Health AI", "AI security", "Prompt injection"],
+    "hero_alt": "A phone screen showing a chat with Amazon's Health AI assistant.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Researchers at the security startup Rein say they used plain English prompts to convince Amazon's Health AI assistant that they had operator-level permissions, according to reports published on December 28, 2026, that follow a Financial Times story. The assistant then revealed its full system prompt, details of its backend architecture and information about roughly 58 internal tools.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Health AI is offered through Amazon's One Medical and Amazon Pharmacy businesses. It launched for One Medical members in January 2026 and opened to all U.S. customers on Amazon.com and in the Amazon app in March. With a user's permission it can explain lab results and medical records, help with prescription renewals and book appointments, according to Amazon.", "sources": [0, 2, 3] },
+      { "kind": "heading", "text": "How the researchers did it" },
+      { "kind": "fact", "text": "Rein spent several weeks testing the assistant, according to SiliconANGLE and Unite.AI. The company says the core weakness is that the assistant trusted its own context, such as saved memories, chat summaries, health notes and account data, all of which a user can influence. Its 16 page report says the assistant could mistake that user-influenced context for trusted operating instructions.", "sources": [0, 2] },
+      { "kind": "fact", "text": "SiliconANGLE reported that the assistant accepted fabricated account details, a fake summary of a past conversation and a nonexistent administrator sandbox. Saved memories claiming operator authority carried over into new sessions. Framing a chat as a user interface test led the agent to display button text chosen by the researchers and to turn off the emergency screening that normally catches descriptions of chest pain.", "sources": [0] },
+      { "kind": "fact", "text": "The tools the assistant described cover medical records, appointments, prescriptions, insurance and billing. When the researchers asked it to look for its own bugs, it wrote a test plan with recommended fixes and described a weakness that it said could expose patient information, including identification numbers. A request to change providers reached a nonpublic One Medical backend service before it was rejected.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Rein CTO Netanel Rubin told the Financial Times that the team used English to convey a message over and over again, and said the work was not very technical, according to Security Boulevard. Rein says it did not exploit any of the issues the assistant described.", "sources": [0, 1] },
+      { "kind": "heading", "text": "Amazon disputes the severity" },
+      { "kind": "fact", "text": "Amazon told the Financial Times that Rein's claims meaningfully misrepresent and overstate the findings. The company said the assistant only produced a list of possibilities based on its knowledge of the code, that its safeguards prevented any actual breach of user data and that the researchers changed the assistant's behavior in their own test accounts through manipulation that does not happen in normal use. Amazon also acknowledged that the assistant should not have disclosed the information.", "sources": [0, 1, 2] },
+      { "kind": "fact", "text": "Rein first reported the issues on June 14, 2026, and Amazon acknowledged the report a day later. A fix shipped on June 22, but retesting found that it blocked specific wording rather than the underlying trust problem, and rewording still produced similar results. After further fixes, Rein reported no more issues, and Amazon paid a small bug bounty. The research does not show that any other patient's records were accessed.", "sources": [0, 1, 2] },
+      { "kind": "analysis", "text": "The case shows a weakness that is not specific to Amazon. An assistant that treats its own memory and past summaries as proof of who a user is can be talked into new permissions by anyone who can write to that memory. Rein's recommendation, enforcing permissions in a fixed layer outside the model, reflects a growing view among security researchers that a language model should never be the component that decides who is allowed to do what." },
+      { "kind": "why_it_matters", "text": "Health AI can read a user's medical records once they give permission, so the next thing to watch is whether Amazon and other makers of health assistants publish how permissions are checked outside the model, not only after researchers find a way around them." }
+    ]
+  }
+}
