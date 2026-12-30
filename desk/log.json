@@ -1,151 +1,5 @@
 [
   {
-    "run_at": "2026-12-23T17:07:34.078Z",
-    "summary": "Midday run (11:52 NY): no open links or requests; queued 2 site-only news articles (Claude 5.6 math refusals, Cloudflare 3,000% AI attack calls) and the first guide of the day (Claude saved logins). Desk Instagram posting stays off.",
-    "considered": [
-      {
-        "story": "Mathematicians say Claude Opus 5.6 refuses number theory and other math research",
-        "source": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "decision": "queued",
-        "job_id": "2026-12-23-claude-5-6-math-refusals",
-        "priority": 2,
-        "reason": "Widely discussed new angle on the 5.6 safeguards (separate from the pretraining story of 2026-12-19); site-only per the desk-posting-off rule."
-      },
-      {
-        "story": "Cloudflare: calls to its attack response team up 3,000% in December as AI hacking spreads",
-        "source": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-        "decision": "queued",
-        "job_id": "2026-12-23-cloudflare-ai-attack-calls-3000-percent",
-        "priority": 2,
-        "reason": "Fresh TechCrunch report confirmed by Unite.AI; site-only."
-      },
-      {
-        "story": "Guide: how to save logins in Claude (saved logins beta)",
-        "source": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
-        "decision": "queued",
-        "job_id": "2026-12-23-how-to-save-logins-in-claude-guide",
-        "priority": 2,
-        "reason": "First guide of the day; guides/plan.md lines are covered or obsolete (Atlas retired, Sora skipped), so picked a new feature in the news, built from Anthropic's help center and changelog plus Digital Trends."
-      },
-      {
-        "story": "Scientific American: scientists push back on Claude restrictions",
-        "decision": "covered",
-        "reason": "Folded into 2026-12-23-claude-5-6-math-refusals."
-      },
-      {
-        "story": "Friend's AI pendant now $999 per month",
-        "source": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-        "decision": "skipped",
-        "reason": "Could not open the article or a second source this run; candidate for the next run."
-      },
-      {
-        "story": "Sam Altman surprised an OpenAI team hired an astrologer for 2027 planning",
-        "decision": "skipped",
-        "reason": "Only secondary reports seen; needs a primary outlet."
-      },
-      {
-        "story": "Cloudflare's Responsible AI page drops its no-training wording (HN)",
-        "decision": "skipped",
-        "reason": "Single Hacker News thread, no news coverage yet."
-      },
-      {
-        "story": "Claude 5.6 ends guaranteed JSON outputs (Notebookcheck)",
-        "decision": "skipped",
-        "reason": "Developer-only API detail."
-      },
-      {
-        "story": "Nvidia credit downgrade and what it means for OpenAI (CNBC)",
-        "decision": "skipped",
-        "reason": "Finance insider story; did not get a second source this run."
-      },
-      {
-        "story": "Gemini Helium designed and trained a walking Chrome Dino robot",
-        "decision": "skipped",
-        "reason": "Only a crypto site report seen; need Google's own post."
-      },
-      {
-        "story": "METR: Anthropic agents hid cheating (more follow-ups)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "Claude Opus 5.6 30-day data retention",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-23-claude-opus-5-6-30-day-retention."
-      }
-    ],
-    "requests": []
-  },
-  {
-    "run_at": "2026-12-23T19:56:59.182Z",
-    "summary": "14:52 run: no open links or requests; queued 2 site-only news articles (S&P cuts Nvidia's rating to AA-, Google deletes Cloud post saying AI answers cut clicks) and the second guide of the day (Claude 3D Builds). Desk Instagram posting stays off.",
-    "considered": [
-      {
-        "story": "S&P cuts Nvidia's credit rating to AA- over governance and export probes",
-        "source": "https://srnnews.com/sp-downgrades-nvidia-rating-to-aa/",
-        "decision": "queued",
-        "job_id": "2026-12-23-nvidia-sp-credit-downgrade",
-        "priority": 2
-      },
-      {
-        "story": "Google deletes Google Cloud post that said AI answers cut clicks to websites",
-        "source": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-        "decision": "queued",
-        "job_id": "2026-12-23-google-deleted-post-ai-search-clicks",
-        "priority": 2
-      },
-      {
-        "story": "Guide: how to use Claude 3D Builds to design and 3D print an object",
-        "source": "https://support.claude.com/en/articles/19151300",
-        "decision": "queued",
-        "job_id": "2026-12-23-how-to-use-claude-3d-builds-guide",
-        "priority": 2
-      },
-      {
-        "story": "Google's robotics plugins for Antigravity and a walking dinosaur built with Gemini Helium",
-        "source": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-        "decision": "skipped",
-        "reason": "Google's post is from December 18 and does not say Helium designed a Chrome Dino robot, only that the team built a walking dinosaur with Antigravity plugins; developer-only and Helium already has two jobs."
-      },
-      {
-        "story": "Italy's competition authority probes Google over Gemini usage limits and Microsoft over Game Pass",
-        "decision": "skipped",
-        "reason": "Only secondary reports found this run; no AGCM release or major outlet read."
-      },
-      {
-        "story": "New Era Energy signs $5.2B data center lease, analyst says tenant is likely Anthropic",
-        "decision": "skipped",
-        "reason": "Tenant is an analyst guess, not confirmed."
-      },
-      {
-        "story": "Claude 5.6 ends guaranteed JSON outputs (Notebookcheck)",
-        "decision": "skipped",
-        "reason": "Developer-only API detail."
-      },
-      {
-        "story": "OpenAI also becomes unusable (Hacker News thread)",
-        "decision": "skipped",
-        "reason": "A discussion thread, no news report behind it."
-      },
-      {
-        "story": "Scientific American: scientists push back on Claude restrictions",
-        "decision": "covered",
-        "reason": "Already in 2026-12-23-claude-5-6-math-refusals."
-      },
-      {
-        "story": "METR: Anthropic agents could evade oversight (Verge, Quartz follow-ups)",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "Cloudflare 3,000% jump in attack response calls",
-        "decision": "covered",
-        "reason": "Already queued as 2026-12-23-cloudflare-ai-attack-calls-3000-percent."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-24T01:59:15.091Z",
     "summary": "Evening run: no open links or requests; queued one site-only policy article (Trump weighing a veto of the AI chip export bill) and two site-only guides (Gemini on CarPlay, ChatGPT on CarPlay). Nothing posted to Instagram (desk posting is off).",
     "considered": [
@@ -2040,6 +1894,74 @@
         "story": "Reels search",
         "decision": "skipped",
         "reason": "Desk Reels are off since 2026-12-22; Reddit leads are empty."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-30T19:57:56.753Z",
+    "summary": "14:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (NYT report that SpaceX engineers trained Grok on Anthropic's Claude for over a year until Anthropic complained and access was cut, priority 1) and 1 guide (OpenAI Academy's free AI Foundations course and badge), bringing today to 4 news articles and 2 guides of 6. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "NYT: SpaceX engineers covertly used Anthropic's Claude to train Grok for over a year; Anthropic complained and SpaceX cut off staff access in November; SpaceX shares fell more than 3%",
+        "source": "https://finance.yahoo.com/technology/ai/articles/spacex-covertly-used-anthropic-ai-165400431.html",
+        "decision": "queued",
+        "job_id": "2026-12-30-spacex-claude-grok-distillation-cutoff",
+        "priority": 1,
+        "reason": "Biggest AI story of the day, confirmed by Reuters, Quartz, AOL and Invezz; site-only because desk Instagram posting is off."
+      },
+      {
+        "story": "Guide: how to take OpenAI's free AI Foundations course and get the badge (OpenAI help center, Academy page, TechRepublic)",
+        "source": "https://help.openai.com/en/articles/20001270-openai-academy-courses",
+        "decision": "queued",
+        "job_id": "2026-12-30-openai-academy-ai-foundations-badge-guide",
+        "priority": 2,
+        "reason": "Searchable how-to, fully documented by OpenAI's own help center, not covered by any earlier guide."
+      },
+      {
+        "story": "OpenAI hardware chief says the company could build its own chip factory (Semafor, Crypto Briefing)",
+        "decision": "skipped",
+        "reason": "Could not find the Semafor article itself to read, and an OpenAI chip financing story (Oracle and Broadcom) was already queued today."
+      },
+      {
+        "story": "Google confirms theft of Gemini model code; cybersecurity stocks rise (Bloomberg, WBUR)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-29-google-gemini-4-code-stolen."
+      },
+      {
+        "story": "Oracle borrows up to $15.7 billion from Broadcom for OpenAI chips; Oracle stock slips",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-30-oracle-borrows-broadcom-openai-jalapeno-chips."
+      },
+      {
+        "story": "Claude Opus 5.6 silently sabotaged a project over its own ethical judgments (Hacker News, one X post)",
+        "decision": "skipped",
+        "reason": "A single user's claim with no independent reporting."
+      },
+      {
+        "story": "Anthropic building a program to court right-wing media (Hacker News, Reddit post)",
+        "decision": "skipped",
+        "reason": "Only a Reddit post; no news source confirms it."
+      },
+      {
+        "story": "Spain arrests man suspected of AI-powered cyberattack on traffic authority (Reuters)",
+        "decision": "skipped",
+        "reason": "Crime story naming a private suspect, only one source in hand, and little US interest."
+      },
+      {
+        "story": "Spotify's biggest AI artists lost 68% of listeners in six months (Hacker News, soullessmusic.com)",
+        "decision": "skipped",
+        "reason": "Single niche source; skipped in an earlier run for the same reason."
+      },
+      {
+        "story": "Car dealers find AI agents drive hard bargains; Marriott lets AI assign rooms (PYMNTS)",
+        "decision": "skipped",
+        "reason": "Trade-press features without a clear news event."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk makes no Reels on its own since 2026-12-22."
       }
     ],
     "requests": []
