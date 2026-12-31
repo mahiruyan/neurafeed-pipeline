@@ -1,87 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T17:08:45.406Z",
-    "summary": "Midday run (11:52 NY): no open links or requests; queued two site-only articles (Huang says Nvidia will be a frontier AI model company; Anthropic's report on 43,000 internal agents and their busywork) and the first guide of the day (ChatGPT and Codex lose Intel Mac support on January 15). Nothing posted to Instagram (desk posting is off).",
-    "considered": [
-      {
-        "story": "Jensen Huang says Nvidia will now be a frontier AI model company (No Priors podcast)",
-        "source": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "decision": "queued",
-        "job_id": "2026-12-24-nvidia-frontier-ai-model-company",
-        "priority": 1,
-        "reason": "Top Hacker News story and major NVIDIA strategy news not yet covered; Vector Wire and The News International confirm. Site only, not timely (podcast came out December 22)."
-      },
-      {
-        "story": "Anthropic's Scaling agents report: 43,000 agents, 8 per employee, one team asked for permission 61,435 times in a day",
-        "source": "https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop",
-        "decision": "queued",
-        "job_id": "2026-12-24-anthropic-43000-agents-busywork",
-        "priority": 2,
-        "reason": "Never covered and back in the news (The Decoder 'shadow company' piece on Hacker News); Futurism and Digital Information World confirm the report's numbers. Site only."
-      },
-      {
-        "story": "OpenAI ends ChatGPT desktop app and Codex support on Intel Macs on January 15",
-        "source": "https://help.openai.com/en/articles/20001756",
-        "decision": "queued",
-        "job_id": "2026-12-24-chatgpt-intel-mac-support-ending-guide",
-        "priority": 2,
-        "reason": "First guide of the day; useful, searchable and not covered by the December 19 ChatGPT Classic guide."
-      },
-      {
-        "story": "OpenAI has banned composing music in Codex",
-        "source": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-        "decision": "skipped",
-        "reason": "Only Reddit threads so far, no OpenAI statement or news report to confirm it."
-      },
-      {
-        "story": "Opus 5.6 called the most condescending model (HN blog post)",
-        "decision": "skipped",
-        "reason": "One blogger's opinion with no second source, same as the morning run."
-      },
-      {
-        "story": "Tell HN: OpenAI is nerfing its models too, even with Daybreak",
-        "decision": "skipped",
-        "reason": "User complaints on a forum, no confirmed facts."
-      },
-      {
-        "story": "The Atlantic: auditors got a peek inside Anthropic and came away spooked",
-        "decision": "covered",
-        "reason": "The METR audit is already covered as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "OpenAI revises its rogue AI (EIM-1) account",
-        "decision": "covered",
-        "reason": "Already queued this morning as 2026-12-24-openai-eim1-employee-removed-monitoring."
-      },
-      {
-        "story": "Anthropic changes IPO filing after SEC flags 'super intelligence'",
-        "decision": "covered",
-        "reason": "Already queued this morning as 2026-12-24-sec-anthropic-super-intelligence."
-      },
-      {
-        "story": "Sam Altman urges Congress to create a federal AI agency",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-15-openai-wants-federal-agency-ai-limits."
-      },
-      {
-        "story": "Google plans ads in AI Overviews with a Gemini note",
-        "decision": "skipped",
-        "reason": "Only an RSS headline from The Next Web; check for a second source in a later run."
-      },
-      {
-        "story": "Bill Gurley says Anthropic's patent filings are a 'red alert' for life science customers",
-        "decision": "skipped",
-        "reason": "Investor commentary from a single outlet, little reader interest."
-      },
-      {
-        "story": "Nvidia Nemotron Dory2.0 4B looped model",
-        "decision": "skipped",
-        "reason": "Developer-only model release; its context is in the Nvidia article."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-24T20:07:59.440Z",
     "summary": "Afternoon run (14:52 NY): no open links or requests; queued one site-only article (Bill Gurley's red alert over Anthropic's patent filings on Claude Conjectures) and the second guide of the day (how to turn off on-device AI in Chrome). Nothing posted to Instagram (desk posting is off).",
     "considered": [
@@ -2050,6 +1968,75 @@
         "story": "Reels search",
         "decision": "skipped",
         "reason": "Desk Reels are off since 2026-12-22."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-31T20:04:25.256Z",
+    "summary": "14:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles (Claude users' class action against Anthropic over Umber Finch, priority 1; Musk opens the Grok 5 beta, priority 1) and 1 guide (how to use Claude in Chrome), bringing today to 6 news articles and 2 guides of 6. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Two Claude subscribers file a proposed class action against Anthropic over the Umber Finch device check in Claude Desktop (Boswell v. Anthropic, N.D. Cal.)",
+        "source": "https://www.hallattorneys.com/anthropic",
+        "decision": "queued",
+        "job_id": "2026-12-31-anthropic-sued-claude-desktop-class-action",
+        "priority": 1
+      },
+      {
+        "story": "Elon Musk opens a Grok 5 beta to select users and claims wins on Tesla and SpaceX engineering benchmarks",
+        "source": "https://cryptobriefing.com/musk-grok-5-beta-select-users/",
+        "decision": "queued",
+        "job_id": "2026-12-31-musk-opens-grok-5-beta",
+        "priority": 1
+      },
+      {
+        "story": "Guide: how to use Claude in Chrome (Anthropic help center, blog, Chrome Web Store)",
+        "source": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
+        "decision": "queued",
+        "job_id": "2026-12-31-how-to-use-claude-in-chrome-guide",
+        "priority": 2
+      },
+      {
+        "story": "Amodei says Anthropic will put security first even if AI development slows (CBC, ANI)",
+        "decision": "covered",
+        "reason": "Already in 2026-12-31-anthropic-foils-hacking-attempts-google-breach, which reports his post and the security push."
+      },
+      {
+        "story": "ChatGPT Desktop uploads local code with training and analytics off (mooth.ai blog, Hacker News)",
+        "source": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "decision": "skipped",
+        "reason": "Could not open the blog post and found no news outlet confirming it."
+      },
+      {
+        "story": "Five states declare cyber emergencies as AI threats escalate (Newsweek)",
+        "decision": "skipped",
+        "reason": "Follow-up to the state cyberattack story covered on December 10; could not confirm what is new beyond the count."
+      },
+      {
+        "story": "OpenAI targets a 2027 IPO (Fox Business)",
+        "decision": "skipped",
+        "reason": "IPO plans were covered on December 26; nothing new confirmed."
+      },
+      {
+        "story": "SpaceX paid Anthropic to help run Grok; Musk downplays it",
+        "decision": "covered",
+        "reason": "Covered as 2026-12-30-spacex-claude-grok-distillation-cutoff."
+      },
+      {
+        "story": "Mustafa Suleyman's 15 predictions for 2027 (X post)",
+        "decision": "skipped",
+        "reason": "Opinion list with no news; only an X post."
+      },
+      {
+        "story": "Gemini Live could tap and swipe through Android apps (SammyGuru)",
+        "decision": "skipped",
+        "reason": "Unconfirmed code teardown, not a launch."
+      },
+      {
+        "story": "Guide plan lines",
+        "decision": "skipped",
+        "reason": "Every line in guides/plan.md already has a guide except Sora, which OpenAI discontinued, so the guide came from a current product with official docs."
       }
     ],
     "requests": []

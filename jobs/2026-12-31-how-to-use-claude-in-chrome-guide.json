@@ -1,0 +1,270 @@
+{
+  "id": "2026-12-31-how-to-use-claude-in-chrome-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-31T20:35:00Z",
+  "story_time": "2026-12-31T20:35:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Claude Help Center: Get started with Claude in Chrome",
+      "url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"
+    },
+    {
+      "name": "Claude blog",
+      "url": "https://claude.com/blog/cowork-chrome-side-panel"
+    },
+    {
+      "name": "Chrome Web Store",
+      "url": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn"
+    },
+    {
+      "name": "Claude Help Center: Claude in Chrome troubleshooting",
+      "url": "https://support.claude.com/en/articles/12902405"
+    }
+  ],
+  "caption": "Claude in Chrome lets Claude click, type and fill in forms on real websites while you watch.\nIt needs a paid plan and works only in Chrome on a computer.\nThe full guide, with setup steps, prompts and the risks, is on neurafeedai.com.\n\nWould you let an AI fill in forms for you?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Anthropic · Photo: Anthropic",
+  "threads_text": "Claude in Chrome can click, type and fill in forms on real websites with your logins, and since August its side panel saves sessions like any Claude chat. Handy for boring portals, risky for anything you cannot undo. Would you let it touch your inbox?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to use *Claude in Chrome*",
+      "image": {
+        "url": "https://assets.claude.com/cfb4072a7ab00b6aa3bc7dc0eb8deca9aa3f5a05.png",
+        "credit": "Anthropic",
+        "fallback_urls": [
+          "https://assets.claude.com/d3ec40517ffa65445bbbb8c60d8ff4bfe15d9ec6.png"
+        ]
+      },
+      "pos": "center",
+      "badges": [
+        {
+          "url": "assets/logos/claude.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "1. Install and *pin it*",
+      "paras": [
+        "Add Claude from the Chrome Web Store, sign in with a paid Claude plan and pin it with the puzzle piece icon.",
+        "It works only in Google Chrome on a computer."
+      ],
+      "image": {
+        "url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/08/Claude-Anthropic-Featured.jpg",
+        "credit": "Digital Trends",
+        "fallback_urls": [
+          "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Open the *side panel*",
+      "paras": [
+        "Click the Claude icon. It can read the page, click, type and fill in forms, and sessions are saved to your Claude history.",
+        "End prompts with \"stop before you submit\"."
+      ],
+      "image": {
+        "url": "https://www.pcworld.com/wp-content/uploads/2026/05/Chrome-local-AI-model-1.jpg?quality=50&strip=all&w=1024",
+        "credit": "Ben Patterson / Foundry",
+        "fallback_urls": [
+          "https://cdn.mos.cms.futurecdn.net/RmKzbE9ryvCxwLMRCTdnc8.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for guides that make the AI tools you pay for actually useful."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to use Claude in Chrome: install it, use the side panel and stay safe",
+    "dek": "Claude's Chrome extension can read pages, click, type and fill in forms for you. Here is how to set it up, what it does well and where it can go wrong.",
+    "summary": "Claude in Chrome is Anthropic's browser extension that lets Claude act on websites from a side panel. It needs a paid Claude plan and Google Chrome on a computer, and since August 2026 the side panel runs as a Cowork session with saved history.",
+    "seo_title": "How to use Claude in Chrome: setup, side panel and safety",
+    "seo_description": "How to use Claude in Chrome: install the extension, open the side panel, try 3 prompts, sign in safely, schedule tasks and fix it when it stops working.",
+    "answer_summary": "Install the Claude extension from the Chrome Web Store, sign in with a Pro, Max, Ultra, Team or Enterprise account, pin it, then click the Claude icon to open the side panel and tell it what to do on the page.",
+    "tags": [
+      "Claude",
+      "Claude in Chrome",
+      "Google Chrome",
+      "Anthropic",
+      "How to"
+    ],
+    "hero_alt": "Screenshot from Anthropic's announcement of the Claude in Chrome side panel.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "How to use Claude in Chrome, in short: install the Claude extension from the Chrome Web Store, sign in with a paid Claude account, pin it, and open the side panel from the toolbar. From there Claude can read the page you are on, click, type, navigate and fill in forms while you watch. It needs a Pro, Max, Ultra, Team or Enterprise plan, and it only works in Google Chrome on a computer.",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "It is useful for the boring web chores that no app connects to: a vendor portal, an old internal dashboard, a long form. It is also the riskiest thing you can let an AI do, because it acts on real websites with your real logins. Read the safety part before you hand it anything that matters."
+      },
+      {
+        "kind": "heading",
+        "text": "What you need before you start"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic's help center lists the requirements: a paid Claude plan (Pro, Max, Ultra, Team or Enterprise) and Google Chrome on a desktop. Other Chromium browsers and mobile devices are not supported. On Team and Enterprise plans an admin can turn the extension on or off for the whole organization and limit which sites it may use.",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The Chrome Web Store listing shows the extension is published by Anthropic under the name Claude. Install that one and no other.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to install Claude in Chrome"
+      },
+      {
+        "kind": "step",
+        "title": "1. Add the extension",
+        "text": "Open the Claude listing in the Chrome Web Store and click Add to Chrome."
+      },
+      {
+        "kind": "step",
+        "title": "2. Sign in",
+        "text": "Sign in with your Claude account when the extension asks. If sign-in fails, Anthropic's troubleshooting page says to confirm your paid plan is active, clear cookies for claude.ai, and sign out and back in."
+      },
+      {
+        "kind": "step",
+        "title": "3. Pin it",
+        "text": "Click the puzzle piece icon in the Chrome toolbar and the thumbtack next to Claude, so the icon stays visible."
+      },
+      {
+        "kind": "step",
+        "title": "4. Grant permissions",
+        "text": "Approve the permissions the extension requests. The help article explains each one: for example, scripting lets it read page text, debugger lets it click, type and take screenshots, and tabs lets it open and switch tabs and group its own tabs in a separate color."
+      },
+      {
+        "kind": "heading",
+        "text": "Using the side panel"
+      },
+      {
+        "kind": "fact",
+        "text": "Click the Claude icon in the toolbar to open the side panel. Claude can read, click, type, navigate and fill forms on the current page. Since August 2026 the side panel runs as a Claude Cowork session on Max, Ultra and Team plans, and on Pro as the rollout reaches it, so your sessions are saved to your history and can be picked up later in Claude on the web, on desktop or on your phone. Your skills, plugins and connectors work there too.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Enterprise accounts see the classic side panel until an admin enables both Claude in Chrome and Cowork in the cloud, according to the help center.",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      {
+        "kind": "tip",
+        "text": "Claude keeps working when you switch to another tab, as long as Chrome stays open. Turn on notifications so it can tell you when it is done or needs you."
+      },
+      {
+        "kind": "heading",
+        "text": "Things it does well"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic lists several features worth knowing. Claude works across several tabs if you drag them into its tab group. It already knows its way around Slack, Google Calendar, Gmail, Google Docs and GitHub, so short commands work there. You can upload an image or capture part of the screen to point at a specific element, and it can upload files such as receipts to the place you tell it.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "For repeat jobs, save the instructions as a skill and run it by typing a slash in the side panel. The older shortcuts only work in the classic side panel on Team and Enterprise plans; Pro and Max users can still view and copy old shortcuts in settings but can no longer run them.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 1: Clean up a long form",
+        "text": "Fill in this form using the details below. Stop before the final submit button and show me what you entered.\n\nName: [your name]\nCompany: [company]\nEmail: [work email]"
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 2: Work across tabs",
+        "text": "Compare the three product pages in your tab group. Make a short table with price, shipping time and return policy for each. Do not add anything to a cart."
+      },
+      {
+        "kind": "prompt",
+        "title": "Prompt 3: Inbox triage in Gmail",
+        "text": "Look at my unread emails from today. List the ones that need a reply from me, with one line on what each person wants. Do not send or delete anything."
+      },
+      {
+        "kind": "tip",
+        "text": "Tell Claude where to stop. Ending a prompt with \"stop before you submit\" or \"do not send anything\" is the simplest guardrail you have."
+      },
+      {
+        "kind": "heading",
+        "text": "Signing in to sites safely"
+      },
+      {
+        "kind": "fact",
+        "text": "Claude can ask 1Password for a login, which you approve with biometrics, and it never sees the password or one-time code; Anthropic calls this a beta on macOS. It can also show a secure sign-in form in Claude Desktop where you type the password yourself. Check the site name on that form first. If the form does not appear, sign in yourself and never type a password into the chat.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Scheduled tasks and the desktop app"
+      },
+      {
+        "kind": "fact",
+        "text": "Scheduled tasks are set up in Claude. For a task that needs Chrome, create it in Claude Desktop and turn on Require this computer; it then runs only while the computer is awake and Claude Desktop is open. To let the desktop app drive Chrome, go to Settings, open the connectors page, find Claude in Chrome, click Configure and turn the connector on. It is off by default, so you enable it for each conversation from the Connectors drop-down.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "The risks, honestly"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic warns that Claude in Chrome acts directly on websites and that the feature carries real risk even with safety classifiers. In the side panel it starts in Automatically approve mode: a separate check reviews consequential actions such as submitting forms, sending messages or downloading files, and Claude still asks before costly or irreversible steps such as purchases or sharing personal data. The Chrome Web Store listing adds that websites can hide instructions meant to redirect Claude.",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "That last point is the one to remember. A page can contain text you never see that tells Claude to do something else. Start on sites you trust, keep it away from banking and anything you cannot undo, and watch the first few runs."
+      },
+      {
+        "kind": "heading",
+        "text": "If Claude in Chrome is not working"
+      },
+      {
+        "kind": "fact",
+        "text": "Anthropic's troubleshooting page covers the common problems. If Claude cannot see the page, refresh it, check the extension is enabled and that you gave permission for that site. If clicks fail, update Chrome, turn off other extensions that might interfere and start the task again. If a site is off limits, it may be in a blocked category or restricted by your admin. If the extension will not connect to Claude Desktop or Claude Code, restart or update the extension and then the app.",
+        "sources": [
+          3
+        ]
+      }
+    ]
+  }
+}
