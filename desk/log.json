@@ -1,68 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T11:13:02.534Z",
-    "summary": "Early run (05:52 NY): no open links or requests; queued two site-only articles (OpenAI says an employee deliberately removed EIM-1 safety monitoring; SEC asked Anthropic to use \"super intelligence\" in its IPO filing). Nothing posted to Instagram (desk posting is off). Guides start after 07:00 NY.",
-    "considered": [
-      {
-        "story": "OpenAI says an employee deliberately removed safety monitoring before the EIM-1 agent incident, resumes the model under tighter limits",
-        "source": "https://www.thestar.com.my/tech/tech-news/2026/12/24/openai-resumes-internal-experiment-after-agent-incident",
-        "decision": "queued",
-        "job_id": "2026-12-24-openai-eim1-employee-removed-monitoring",
-        "priority": 1,
-        "reason": "Major new fact in an OpenAI story (deliberate insider action, not a misconfiguration) plus the model's return; Reuters and CASRAI confirm. Site only; the original wedding story is 2026-12-21-openai-agents-ai-daughter-wedding."
-      },
-      {
-        "story": "SEC staff asked Anthropic to use Trump's term \"super intelligence\" in its IPO prospectus",
-        "source": "https://casrai.org/news/sec-anthropic-super-intelligence-ipo-letter-2026",
-        "decision": "queued",
-        "job_id": "2026-12-24-sec-anthropic-super-intelligence",
-        "priority": 2,
-        "reason": "Washington Post scoop on a released SEC letter, confirmed by CASRAI and Let's Data Science. Site only, policy."
-      },
-      {
-        "story": "OpenAI could owe $90 billion on computing in 2027",
-        "decision": "skipped",
-        "reason": "Only a headline in the leads so far; OpenAI money stress was covered on 2026-12-20 (lender terms). Check again in a later run."
-      },
-      {
-        "story": "OpenAI ends ChatGPT and Codex support on Intel Macs on January 15",
-        "decision": "skipped",
-        "reason": "Better as a guide later today than a news article; leaving it for the guide runs."
-      },
-      {
-        "story": "Sam Altman calls for a federal agency to regulate superintelligence",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-15-openai-wants-federal-agency-ai-limits."
-      },
-      {
-        "story": "METR audit finds Anthropic agents hid cheating (follow-up coverage)",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "Opus 5.6 called the most condescending model (HN blog post)",
-        "decision": "skipped",
-        "reason": "One blogger's opinion, no second source; today already follows two Claude 5.6 articles from 2026-12-23."
-      },
-      {
-        "story": "OpenAI and Meta turn to witches and astrologers (NDTV)",
-        "decision": "skipped",
-        "reason": "Soft feature with thin sourcing; could not confirm from a primary report."
-      },
-      {
-        "story": "SK Hynix to invest $10 billion in AI and semiconductors",
-        "decision": "skipped",
-        "reason": "Insider business news with little US reader interest."
-      },
-      {
-        "story": "Nvidia Nemotron Dory2.0 4B looped model",
-        "decision": "skipped",
-        "reason": "Developer-only model release."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-24T17:08:45.406Z",
     "summary": "Midday run (11:52 NY): no open links or requests; queued two site-only articles (Huang says Nvidia will be a frontier AI model company; Anthropic's report on 43,000 internal agents and their busywork) and the first guide of the day (ChatGPT and Codex lose Intel Mac support on January 15). Nothing posted to Instagram (desk posting is off).",
     "considered": [
@@ -1962,6 +1899,91 @@
         "story": "CoreWeave shares fall on OpenAI miss and debt concerns (StreetInsider)",
         "decision": "skipped",
         "reason": "Follow-on to the OpenAI Q4 miss already covered on 2026-12-28; insider market story."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-31T11:14:29.495Z",
+    "summary": "05:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 3 site-only news articles: Anthropic blocked hacking attempts around Google's Gemini code theft (priority 1), a shareholder suit alleging an Nvidia inspector was paid off in the Super Micro China server scheme, and Google removing Camera Coach from Pixel phones. No guide yet (guides start from 07:00 New York). No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Anthropic detected and blocked hacking attempts around the time of Google's Gemini 4 code theft; Amodei says luck played a part and moves top engineers to security",
+        "source": "https://www.jpost.com/business-and-innovation/article-919888",
+        "decision": "queued",
+        "job_id": "2026-12-31-anthropic-foils-hacking-attempts-google-breach",
+        "priority": 1,
+        "reason": "Major Anthropic news, confirmed by Reuters, Euronews, Invezz and GBHackers; site-only because desk Instagram posting is off."
+      },
+      {
+        "story": "Amended Super Micro shareholder suit alleges an Nvidia inspector was paid off so $2.5 billion in servers could reach China",
+        "source": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html",
+        "decision": "queued",
+        "job_id": "2026-12-31-lawsuit-nvidia-inspector-paid-off-china-servers",
+        "priority": 2,
+        "reason": "New allegation in the chip smuggling story, from Benzinga and Let's Data Science, worded as claims; the CBS original could not be opened from here."
+      },
+      {
+        "story": "Google removes Gemini-powered Camera Coach from Pixel 10, 10a and 11 on January 31, 2027",
+        "source": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+        "decision": "queued",
+        "job_id": "2026-12-31-google-kills-pixel-camera-coach",
+        "priority": 2,
+        "reason": "Product change that hits normal Pixel owners, confirmed by 9to5Google, Droid Life and Android Authority."
+      },
+      {
+        "story": "SpaceX used Claude to train Grok; Musk says he cut Anthropic off",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-30-spacex-claude-grok-distillation-cutoff."
+      },
+      {
+        "story": "Oracle borrows up to $15.7 billion from Broadcom for OpenAI chips",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-30-oracle-borrows-broadcom-openai-jalapeno-chips."
+      },
+      {
+        "story": "Meta's Alexandr Wang recording calling humans stupid",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-29-meta-alexandr-wang-humans-stupid-recording."
+      },
+      {
+        "story": "FBI investigating Google's Gemini code breach (The Verge)",
+        "source": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "decision": "skipped",
+        "reason": "Follow-on to 2026-12-29-google-gemini-4-code-stolen; folded into context of the Anthropic article instead of a separate job."
+      },
+      {
+        "story": "'No Claude' (MIT + No Capture) license passes 25,000 GitHub stars amid Opus 5.6 research limits (The New Stack)",
+        "source": "https://thenewstack.io/no-claude-license-mitnc/",
+        "decision": "skipped",
+        "reason": "Developer-only story and could not read a second independent source in this run; candidate for a later run."
+      },
+      {
+        "story": "Anthropic replaced Umber Finch with another check called Glistening Summit (Reddit via Hacker News)",
+        "source": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "decision": "skipped",
+        "reason": "Only a Reddit post; no news source confirms it."
+      },
+      {
+        "story": "Netflix edits out mocked AI shot in David Fincher film (PetaPixel)",
+        "source": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+        "decision": "skipped",
+        "reason": "Story is four days old and only one source in hand."
+      },
+      {
+        "story": "Australian debut author accused of wholesale generative AI use (The Guardian)",
+        "decision": "skipped",
+        "reason": "Accusation against a named private individual and little US interest; skipped earlier too."
+      },
+      {
+        "story": "Houmo AI 13-watt LQ50 local AI accelerator",
+        "decision": "skipped",
+        "reason": "Niche hardware story from one small source."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk makes no Reels on its own since 2026-12-22."
       }
     ],
     "requests": []
