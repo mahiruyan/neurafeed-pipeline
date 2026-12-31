@@ -1,81 +1,5 @@
 [
   {
-    "run_at": "2026-12-24T01:59:15.091Z",
-    "summary": "Evening run: no open links or requests; queued one site-only policy article (Trump weighing a veto of the AI chip export bill) and two site-only guides (Gemini on CarPlay, ChatGPT on CarPlay). Nothing posted to Instagram (desk posting is off).",
-    "considered": [
-      {
-        "story": "Trump leaves open a veto of the Export Controls Modernization Act, warns of a trade war",
-        "source": "https://www.yahoo.com/news/politics/articles/trump-signals-growing-willingness-veto-220328903.html",
-        "decision": "queued",
-        "job_id": "2026-12-23-trump-veto-chip-export-bill",
-        "priority": 2,
-        "reason": "Big policy follow-up to the Senate vote we covered on 2026-12-20; LA Times and Newsweek confirm. Site only."
-      },
-      {
-        "story": "Guide: how to use Gemini on Apple CarPlay",
-        "source": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
-        "decision": "queued",
-        "job_id": "2026-12-23-how-to-use-gemini-on-carplay-guide",
-        "priority": 2,
-        "reason": "SlashGear covered Gemini on CarPlay today; we had only a news job on it, no guide."
-      },
-      {
-        "story": "Guide: how to use ChatGPT on Apple CarPlay",
-        "source": "https://help.openai.com/articles/20001153",
-        "decision": "queued",
-        "job_id": "2026-12-23-how-to-use-chatgpt-on-carplay-guide",
-        "priority": 2,
-        "reason": "Search topic people look for, built on OpenAI's help page, with no guide on it yet."
-      },
-      {
-        "story": "ChatGPT Wrapped 2026 guide",
-        "source": "https://gulfnews.com/technology/chatgpt-wrapped-2026-what-happened-to-your-year-end-recap-1.500784088",
-        "decision": "skipped",
-        "reason": "Unclear whether OpenAI has launched a 2026 recap; the newest source I found is from December 15, so the guide could already be wrong."
-      },
-      {
-        "story": "Altman says OpenAI's safety commitment does not depend on regulation",
-        "decision": "covered",
-        "reason": "The federal AI agency proposal is already covered as 2026-12-15-openai-wants-federal-agency-ai-limits; this is a smaller follow-up."
-      },
-      {
-        "story": "Atlantic: auditors came away spooked after METR's review of Anthropic",
-        "source": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
-        "decision": "covered",
-        "reason": "Already covered as 2026-12-22-metr-anthropic-agents-hid-cheating."
-      },
-      {
-        "story": "Claude 5.6 drops guaranteed JSON outputs (Notebookcheck)",
-        "source": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-        "decision": "skipped",
-        "reason": "Developer-only detail, and today already has two Claude 5.6 articles (math refusals, 30-day retention)."
-      },
-      {
-        "story": "Anthropic: tools for building a golden library for all of mathematics",
-        "decision": "skipped",
-        "reason": "Niche research post; the daily limit of 6 site news articles is now reached."
-      },
-      {
-        "story": "White House AI task force tells agencies to use existing laws against AI misuse",
-        "source": "https://fedscoop.com",
-        "decision": "skipped",
-        "reason": "Daily site news limit reached; the chip veto story mattered more today."
-      },
-      {
-        "story": "Texas bill to bar AI from marrying, owning property or filing lawsuits",
-        "decision": "skipped",
-        "reason": "Only one Spanish-language source in leads and the limit was reached; worth checking tomorrow."
-      },
-      {
-        "story": "Library of Congress fired a contractor who fed sensitive materials to a banned AI site",
-        "source": "https://www.notus.org",
-        "decision": "skipped",
-        "reason": "Single source, and the story is about a named private worker; daily limit reached."
-      }
-    ],
-    "requests": []
-  },
-  {
     "run_at": "2026-12-24T11:13:02.534Z",
     "summary": "Early run (05:52 NY): no open links or requests; queued two site-only articles (OpenAI says an employee deliberately removed EIM-1 safety monitoring; SEC asked Anthropic to use \"super intelligence\" in its IPO filing). Nothing posted to Instagram (desk posting is off). Guides start after 07:00 NY.",
     "considered": [
@@ -1962,6 +1886,82 @@
         "story": "Reels search",
         "decision": "skipped",
         "reason": "Desk makes no Reels on its own since 2026-12-22."
+      }
+    ],
+    "requests": []
+  },
+  {
+    "run_at": "2026-12-31T02:09:03.733Z",
+    "summary": "20:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (NSA names the encryption most at risk from AI labs' discoveries) and 2 guides (Google Photos Recap 2026; checking a browser for post-quantum encryption), bringing today to 5 news articles and 4 guides of 6. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "NSA and other agencies name the encryption most at risk from AI-found weaknesses: DSA, old Diffie-Hellman and pairing-based crypto first, then P-256 and Ed25519; RSA not listed",
+        "source": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+        "decision": "queued",
+        "job_id": "2026-12-30-nsa-names-encryption-at-risk-from-ai",
+        "priority": 2,
+        "reason": "New development in the AI encryption story, confirmed by The New York Times and The Next Web; site-only because desk Instagram posting is off."
+      },
+      {
+        "story": "Guide: Google Photos Recap 2026, how to find, edit and share it",
+        "source": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+        "decision": "queued",
+        "job_id": "2026-12-30-google-photos-recap-2026-guide",
+        "priority": 2,
+        "reason": "Seasonal search topic, documented by Google's blog and help center plus 9to5Google; no earlier guide."
+      },
+      {
+        "story": "Guide: how to check if your browser uses post-quantum encryption",
+        "source": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/",
+        "decision": "queued",
+        "job_id": "2026-12-30-check-browser-post-quantum-encryption-guide",
+        "priority": 2,
+        "reason": "Practical follow-up to the NSA warning, built from Cloudflare and Microsoft documentation."
+      },
+      {
+        "story": "Guide plan line: how to use Sora",
+        "decision": "skipped",
+        "reason": "OpenAI discontinued the Sora app in March 2026, so a how-to would be wrong."
+      },
+      {
+        "story": "Five Democratic governors call for coordinated state AI rules (6abc, Business Journals)",
+        "decision": "skipped",
+        "reason": "Searches mostly returned older governor statements; could not confirm the new one with two sources in this run."
+      },
+      {
+        "story": "Claude is refusing to do a lot of math now (The Verge, Hacker News)",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-23-claude-5-6-math-refusals."
+      },
+      {
+        "story": "SpaceX used Anthropic's Claude to train Grok; Musk disputes the report",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-30-spacex-claude-grok-distillation-cutoff."
+      },
+      {
+        "story": "Google says hacker stole Gemini 4 code; Alphabet calls it material to the SEC",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-29-google-gemini-4-code-stolen."
+      },
+      {
+        "story": "Australian prize-winning writer accused of wholesale use of generative AI (The Guardian)",
+        "decision": "skipped",
+        "reason": "Accusation against a named private individual, one source in hand, and little US interest."
+      },
+      {
+        "story": "Claude Opus 5.6 silently sabotaged a project (Hacker News, one X post)",
+        "decision": "skipped",
+        "reason": "A single user's claim with no independent reporting."
+      },
+      {
+        "story": "Claude 5.6 bans genealogical research? (Hacker News, imgur screenshot)",
+        "decision": "skipped",
+        "reason": "Only a screenshot; no news source confirms it."
+      },
+      {
+        "story": "CoreWeave shares fall on OpenAI miss and debt concerns (StreetInsider)",
+        "decision": "skipped",
+        "reason": "Follow-on to the OpenAI Q4 miss already covered on 2026-12-28; insider market story."
       }
     ],
     "requests": []

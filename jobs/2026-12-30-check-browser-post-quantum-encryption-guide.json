@@ -1,0 +1,194 @@
+{
+  "id": "2026-12-30-check-browser-post-quantum-encryption-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2026-12-31T02:30:00Z",
+  "story_time": "2026-12-30T20:00:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    {
+      "name": "Cloudflare Docs: Post-quantum support",
+      "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/index.md"
+    },
+    {
+      "name": "Microsoft Tech Community: Browsers and post-quantum cryptography",
+      "url": "https://techcommunity.microsoft.com/blog/post-quantum-crypto-tech-blog/browsers-and-post-quantum-cryptography/4579454"
+    },
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027"
+    }
+  ],
+  "caption": "The NSA just named the encryption most at risk after AI labs found weaknesses.\nMost up-to-date browsers already use post-quantum key exchange. Here is how to check yours in 30 seconds.\nThe full guide is on neurafeedai.com.\n\nDid your browser pass?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Cloudflare, Microsoft · Photo: Apple Scoop",
+  "threads_text": "After the NSA's encryption warning, it is worth checking your own browser. Recent Chrome, Edge, Firefox and Safari use a post-quantum key exchange called X25519MLKEM768, and a free test shows if yours does. Did your phone pass too?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "How to check if your browser uses *post-quantum encryption*",
+      "image": {
+        "url": "https://applescoop.org/image/story/ai-encryption-2048-padlock-centered-apple-scoop-cover-2026-11-26.jpg",
+        "credit": "Apple Scoop",
+        "fallback_urls": [
+          "https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "1. Update, then *run the test*",
+      "paras": [
+        "Chrome and Edge 131+, Firefox 132+ and Safari 26+ support it by default.",
+        "Open Cloudflare Radar's browser check. X25519MLKEM768 in the result means post-quantum key exchange."
+      ],
+      "image": {
+        "url": "https://news.sulat.com/wp-content/uploads/2026/11/coinbase-ai-cryptography-vault-padlock-hero.jpg",
+        "credit": "Sulat"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for simple steps to stay safe as AI changes security."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "How to check if your browser uses post-quantum encryption",
+    "dek": "Which browser versions use the X25519MLKEM768 hybrid key exchange by default, two free tests to check yours, and what the result means.",
+    "summary": "Chrome and Edge 131 and later, Firefox 132 and later on desktop and Safari 26 and later use a hybrid post-quantum key exchange by default. Cloudflare Radar and pqc.ninja show whether your connection used it.",
+    "seo_title": "How to check if your browser uses post-quantum encryption",
+    "seo_description": "Check if your browser uses post-quantum encryption: which Chrome, Edge, Firefox and Safari versions support X25519MLKEM768, plus two free tests to run.",
+    "answer_summary": "Update your browser, then open Cloudflare Radar's post-quantum browser check or pqc.ninja's browser test. If it shows X25519MLKEM768, your connection used a hybrid post-quantum key exchange; Chrome and Edge 131+, Firefox 132+ and Safari 26+ do this by default.",
+    "tags": [
+      "Post-quantum cryptography",
+      "Encryption",
+      "Chrome",
+      "Safari",
+      "Firefox",
+      "How to"
+    ],
+    "hero_alt": "A padlock image illustrating encryption.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "To check if your browser uses post-quantum encryption, update it and open Cloudflare Radar's browser check or the pqc.ninja test page. If the result shows X25519MLKEM768, your connection is set up with a hybrid post-quantum key exchange. Chrome, Edge, Firefox, Safari, Brave and Opera all support it by default in recent versions. This guide shows which versions, how to run the test and what the result does and does not mean.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "The question got more urgent on December 30, 2026, when the NSA and other US agencies named the encryption methods most exposed by weaknesses that AI labs found, according to The Next Web. Elliptic curves such as P-256 and Ed25519 are on that list, and the agencies and NIST are pushing everyone toward the post-quantum algorithms NIST approved in 2024.",
+        "sources": [
+          2
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What post-quantum encryption means in a browser"
+      },
+      {
+        "kind": "fact",
+        "text": "When your browser opens a secure HTTPS connection, it first agrees on secret keys with the website. Microsoft's post-quantum team explains that modern browsers now offer a hybrid group called X25519MLKEM768 for that step. It combines the classical X25519 method with ML-KEM, a post-quantum algorithm. Browsers also still offer classical options such as P-256, and the site picks the hybrid one when both sides support it.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Both sides matter. Cloudflare and Microsoft both note that the website's server also has to support a post-quantum group. An up-to-date browser on an old server still falls back to classical encryption.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "Which browsers support it by default"
+      },
+      {
+        "kind": "fact",
+        "text": "According to Cloudflare's documentation, X25519MLKEM768 is on by default in Chrome 131 and later, Edge 131 and later, Brave 1.73.86 and later, Opera 116 and later, Firefox 132 and later on desktop, Firefox 145 and later on Android, Tor Browser 15.0 and later, and Safari 26 and later.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Safari uses Apple's system encryption, so support depends on your operating system: iOS 26, iPadOS 26, visionOS 26 and macOS Tahoe 26 or later. Microsoft adds that Chrome and Edge on iPhone use the iOS network stack, so on an iPhone the iOS version decides, whichever browser you pick. Microsoft also says the default browser on Samsung Android phones supports it.",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "How to check if your browser uses post-quantum encryption"
+      },
+      {
+        "kind": "step",
+        "title": "1. Update your browser and system",
+        "text": "Install the latest browser version. On an iPhone, iPad or Mac, also update the operating system, because Safari's support comes from the system."
+      },
+      {
+        "kind": "step",
+        "title": "2. Open Cloudflare Radar",
+        "text": "Go to radar.cloudflare.com/post-quantum and find the browser support check. Cloudflare's documentation points to this page for testing your own browser."
+      },
+      {
+        "kind": "step",
+        "title": "3. Or use the pqc.ninja test",
+        "text": "Microsoft's team suggests opening pqc.ninja/api/browsertest/ and reading the negotiated_curve value in the result."
+      },
+      {
+        "kind": "step",
+        "title": "4. Read the result",
+        "text": "X25519MLKEM768 or SecP384r1MLKEM1024 means a hybrid post-quantum key exchange was used. A plain value such as X25519 or P-256 means the connection used classical key exchange only."
+      },
+      {
+        "kind": "tip",
+        "text": "Run the test on every device you use, not just your laptop. An older iPhone that has not moved to iOS 26 will show a different result from the same person's desktop Chrome."
+      },
+      {
+        "kind": "tip",
+        "text": "If you use a company laptop and the result is classical, ask IT before changing anything. Microsoft notes that other tools on the same computer can behave differently from the browser."
+      },
+      {
+        "kind": "heading",
+        "text": "For the technical reader"
+      },
+      {
+        "kind": "fact",
+        "text": "Command line tools do not always match the browser. Microsoft found that Windows PowerShell negotiated plain X25519 by default until the curve order was changed with the Enable-TlsEccCurve command, which only affects tools built on Windows' own TLS library. For curl, Microsoft says to check which OpenSSL version it uses, and notes OpenSSL 3.5.5 supports the post-quantum groups.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "fact",
+        "text": "Cloudflare Radar also publishes worldwide statistics on how much traffic uses post-quantum encryption, so you can see how far the switch has come beyond your own browser.",
+        "sources": [
+          0
+        ]
+      },
+      {
+        "kind": "heading",
+        "text": "What this test does not tell you"
+      },
+      {
+        "kind": "fact",
+        "text": "A post-quantum result covers the key exchange for that connection. It does not tell you whether the rest of your software has moved. Microsoft's guide reminds organizations to plan for disk encryption, secure boot and other programs that are not browsers.",
+        "sources": [
+          1
+        ]
+      },
+      {
+        "kind": "analysis",
+        "text": "For most people the fix is boring: keep the browser and the phone updated. The test is still worth thirty seconds, because it shows whether an old device is quietly holding you back. What you cannot fix from your side is the website, so a classical result on one site and a post-quantum result on another is normal for now."
+      }
+    ]
+  }
+}
