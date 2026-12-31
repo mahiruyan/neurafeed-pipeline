@@ -1987,5 +1987,71 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2026-12-31T17:07:08.495Z",
+    "summary": "11:52 run: no open links or requests (the four October links stay in inbox/skipped.json). Queued 1 site-only news article (1X begins delivering NEO humanoid robots to the first homes) and 1 guide (how to turn off Gemini in Google Docs), bringing today to 4 news articles and 1 guide of 6. No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "1X begins delivering NEO humanoid robots to friends and family in the Bay Area, with no remote operators as the core",
+        "source": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+        "decision": "queued",
+        "job_id": "2026-12-31-1x-neo-first-home-deliveries",
+        "priority": 2
+      },
+      {
+        "story": "Guide: how to turn off Gemini in Google Docs (TechCrunch republished its how-to on December 30)",
+        "source": "https://support.google.com/drive/answer/15604322",
+        "decision": "queued",
+        "job_id": "2026-12-31-how-to-turn-off-gemini-in-google-docs-guide",
+        "priority": 2
+      },
+      {
+        "story": "Anthropic confirms failed cyberattacks around the Google Gemini breach (BleepingComputer)",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-31-anthropic-foils-hacking-attempts-google-breach."
+      },
+      {
+        "story": "SpaceX used Claude to train Grok; Musk says he cut Anthropic off",
+        "decision": "covered",
+        "reason": "Already queued as 2026-12-30-spacex-claude-grok-distillation-cutoff."
+      },
+      {
+        "story": "Oracle borrows from Broadcom for OpenAI chips; OpenAI could build its own chip fab (Semafor)",
+        "decision": "covered",
+        "reason": "Oracle loan already queued; the fab comment was skipped yesterday as speculative."
+      },
+      {
+        "story": "Google's Gemini code breach investigated by the FBI (The Verge)",
+        "decision": "skipped",
+        "reason": "Follow-up to the breach story already covered twice; no new facts worth a separate article."
+      },
+      {
+        "story": "Meta's Alexandr Wang recording calling humans stupid",
+        "decision": "covered",
+        "reason": "Already covered in an earlier job."
+      },
+      {
+        "story": "Adobe Firefly combines multi-model video generation with clip editing (ProVideo Coalition)",
+        "decision": "skipped",
+        "reason": "Single trade source, incremental product update."
+      },
+      {
+        "story": "Snap joins Meta in social media youth safety settlement (CBS News)",
+        "decision": "skipped",
+        "reason": "Youth safety settlement, not an AI story."
+      },
+      {
+        "story": "Nvidia open models for enterprises (NVIDIA Newsroom)",
+        "decision": "skipped",
+        "reason": "Older newsroom post with no clear news hook today."
+      },
+      {
+        "story": "Reels search",
+        "decision": "skipped",
+        "reason": "Desk Reels are off since 2026-12-22."
+      }
+    ],
+    "requests": []
   }
 ]
