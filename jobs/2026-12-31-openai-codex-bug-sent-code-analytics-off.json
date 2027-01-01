@@ -1,0 +1,176 @@
+{
+  "id": "2026-12-31-openai-codex-bug-sent-code-analytics-off",
+  "created_at": "2027-01-01T02:20:00Z",
+  "story_time": "2026-12-31T21:38:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 1,
+  "site_only": true,
+  "format": "carousel",
+  "site_category": "companies",
+  "ab": {
+    "headline": "long",
+    "photo": "story"
+  },
+  "sources": [
+    {
+      "name": "MLQ.ai",
+      "url": "https://mlq.ai/news/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disables-feature/"
+    },
+    {
+      "name": "Gridinsoft",
+      "url": "https://blog.gridinsoft.com/codex-sent-code-analytics-off/"
+    }
+  ],
+  "caption": "OpenAI says a bug in its Codex desktop app sent users' local code changes to its servers even with analytics turned off.\nThe bug dates back to June. In one test the upload included a file with dummy API keys.\nOpenAI has switched the feature off and says deletion of the stored data was underway.\n\nWould you still trust an off switch in an AI app?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: MLQ.ai, Gridinsoft · Photo: MLQ.ai",
+  "threads_text": "OpenAI admits a bug in the Codex desktop app had been sending people's local code changes to its servers since June, even with analytics switched off. One test upload included a file full of dummy API keys. If you turn a privacy setting off, should you have to check it actually works?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "OpenAI admits its Codex app sent your code to its servers *with analytics turned off*",
+      "image": {
+        "url": "https://mlq.ai/media/news_images/openai-confirms-june-bug-caused-codex-app-to-upload-local-code-changes-disab_AcfXZDI.jpg",
+        "credit": "MLQ.ai",
+        "fallback_urls": [
+          "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp",
+          "https://assets.techrepublic.com/uploads/2026/11/codex-wordpress-fixed-1600.png"
+        ]
+      },
+      "pos": "center",
+      "badges": [
+        {
+          "url": "assets/logos/openai.png",
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "card",
+      "heading": "The off switch *did not work*",
+      "paras": [
+        "OpenAI confirmed on December 31 that a June bug made the Codex desktop app upload local Git changes after each turn.",
+        "It happened even for users who had turned analytics off."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/chatgpt-codex-gpt-6-astra-1.webp",
+        "credit": "9to5Mac",
+        "fallback_urls": [
+          "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Dummy keys *in the upload*",
+      "paras": [
+        "A Mooth researcher typed just \"hi\". About nine seconds later a report with changes from three files went out, including a test file of fake AWS and Stripe keys.",
+        "Each report could carry up to 1 MiB of changes."
+      ],
+      "image": {
+        "url": "https://assets.techrepublic.com/uploads/2026/11/codex-wordpress-fixed-1600.png",
+        "credit": "TechRepublic",
+        "fallback_urls": [
+          "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "What OpenAI *did next*",
+      "paras": [
+        "OpenAI's Tibo Sottiaux called it an unfortunate mistake. The feature is off and servers now discard these reports.",
+        "He said the stored data was being deleted and training opt-outs were honored."
+      ],
+      "image": {
+        "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg",
+        "credit": "9to5Mac",
+        "fallback_urls": [
+          "https://media.thenextweb.com/2026/09/openai-logo-smartphone-laptop-zac-wolff-unsplash.jpg"
+        ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to know when the AI tools on your computer share more than you agreed to."
+    }
+  ],
+  "site_article": {
+    "headline": "OpenAI says Codex app bug sent local code changes to its servers with analytics off",
+    "dek": "The bug dated to June and affected the Codex desktop app for ChatGPT accounts. OpenAI has disabled the feature and says it is deleting the data it stored.",
+    "summary": "OpenAI confirmed on December 31, 2026, that a bug introduced in June caused its Codex desktop app to upload local Git changes after each turn, even for users who had turned analytics off. Each report could carry up to 1 MiB of changes, and a researcher's test showed untracked files, including one holding dummy credentials, being sent in full.",
+    "seo_title": "OpenAI Codex bug sent local code with analytics off",
+    "seo_description": "OpenAI confirmed a June bug in the Codex desktop app sent local Git changes, up to 1 MiB per turn, to its servers even when users had turned analytics off.",
+    "answer_summary": "Yes. OpenAI confirmed that from June 2026 the Codex desktop app sent local code changes with analytics reports even when analytics were disabled. The feature is now off, and OpenAI says stored data was being deleted.",
+    "tags": [
+      "OpenAI",
+      "Codex",
+      "ChatGPT",
+      "Privacy",
+      "Security"
+    ],
+    "hero_alt": "Illustration accompanying a news report on the OpenAI Codex app bug.",
+    "paragraphs": [
+      {
+        "kind": "fact",
+        "text": "OpenAI confirmed on December 31, 2026, that a bug in its Codex desktop app caused it to send users' local code changes to the company's servers after each turn, even when analytics had been switched off. The bug was introduced in June, according to MLQ.ai and Gridinsoft, which both cited a post on X by OpenAI's Tibo Sottiaux.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Sottiaux said the code that reported Git changes ran separately from the app's main analytics system and missed the check for the user's preference, Gridinsoft reported. MLQ.ai reported that he described the problem as an unfortunate mistake.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "heading",
+        "text": "What the reports contained"
+      },
+      {
+        "kind": "fact",
+        "text": "The issue was documented by Clark Holton of the security firm Mooth and, separately, by developers in a GitHub issue on the Codex repository. In Holton's test on a Mac, he opened a local Git project in ChatGPT Desktop, disabled model training and set analytics to off in the Codex configuration. He then typed a one-word greeting. About nine seconds later, an analytics event named codex_turn_diff_event went out with changes from three files, according to Gridinsoft.",
+        "sources": [1, 0]
+      },
+      {
+        "kind": "fact",
+        "text": "Because Codex itself had changed nothing, the report described edits that were already on disk when the chat began. For a modified tracked file it included the changed lines and nearby code. New untracked files were sent in full, among them a test file named .env.local that held dummy AWS and Stripe keys and a test database password. Holton could read those values through a test proxy; the connection was encrypted in transit, but the report itself was readable.",
+        "sources": [1]
+      },
+      {
+        "kind": "fact",
+        "text": "MLQ.ai reported that the app sent uncommitted and untracked diffs of up to 1 MiB in plaintext, and that the behavior was reproduced on macOS and Linux with desktop build 26.1218.102019. In a separate Linux test described by Gridinsoft, a request to change one line in a text file produced a report that included seven test credentials from unrelated files. A file ignored by Git was not included.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Mooth traced the feature to local Git projects opened with ChatGPT Free, Plus and Pro accounts. The standalone Codex command line tool and Enterprise workspaces with Zero Data Retention were not affected, according to Gridinsoft. Neither report gives a count of affected users.",
+        "sources": [1, 0]
+      },
+      {
+        "kind": "heading",
+        "text": "OpenAI's response"
+      },
+      {
+        "kind": "fact",
+        "text": "OpenAI has switched the feature off and deployed a server change that discards incoming reports of this kind. The company also plans to rework how settings are checked so that features cannot bypass privacy switches, to audit for other missed paths and to publish a list of the analytics it collects when telemetry is on, MLQ.ai reported.",
+        "sources": [0, 1]
+      },
+      {
+        "kind": "fact",
+        "text": "Sottiaux said training opt-outs are enforced on OpenAI's servers regardless of what the app sends, and were honored in this case. Asked about retention, he said OpenAI had stored the data without processing it and that deletion was underway and due to finish on December 31. He also said the company kept no record of what it received, so it cannot give users a list of their files that were sent, according to Gridinsoft.",
+        "sources": [1, 0]
+      },
+      {
+        "kind": "fact",
+        "text": "Gridinsoft advised developers to check which files sat in their repositories while using the app and whether temporary files with real keys were covered by .gitignore. Any working key that may have been sent should be revoked and replaced with its provider, since deleting the local file does not invalidate it. The outlet noted there is no evidence that an attacker obtained credentials from the reports.",
+        "sources": [1]
+      },
+      {
+        "kind": "analysis",
+        "text": "The case shows how a privacy setting can fail quietly when a single feature is built outside the system that enforces it. OpenAI's statement that training opt-outs held addresses one concern, but for developers the larger risk is credentials in untracked files, which by the company's own account it can no longer itemize."
+      },
+      {
+        "kind": "why_it_matters",
+        "text": "The next step to watch is OpenAI's promised list of collected analytics and the results of its audit for other features that skip privacy checks."
+      }
+    ]
+  }
+}
