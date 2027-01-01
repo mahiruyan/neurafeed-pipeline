@@ -1984,5 +1984,71 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2027-01-01T11:02:05.840Z",
+    "summary": "05:52 run (New Year's Day): no open links or requests (the four October links stay in inbox/skipped.json). Queued 2 site-only news articles (Anthropic CTO apologizes after Claude chat titles went to Sift for two and a half years, priority 1; OpenAI posts 55 AI-written math papers including a claimed cosmic censorship counterexample, priority 2). No guide yet (guides start after 07:00 New York time). No Instagram desk posts (desk posting off since 2026-12-22).",
+    "considered": [
+      {
+        "story": "Anthropic CTO Rahul Patil apologizes for two Claude privacy incidents; Claude sent chat, project and artifact titles to fraud vendor Sift from June 2024 to December 2026; vendor and data audits promised",
+        "source": "https://www.business-standard.com/amp/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html",
+        "decision": "queued",
+        "job_id": "2027-01-01-anthropic-cto-apologizes-sift-data",
+        "priority": 1
+      },
+      {
+        "story": "OpenAI adds 55 AI-written papers to openai/math, claiming a cosmic censorship counterexample and Navier-Stokes blowup",
+        "source": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
+        "decision": "queued",
+        "job_id": "2027-01-01-openai-55-math-papers-cosmic-censorship",
+        "priority": 2
+      },
+      {
+        "story": "White House says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft met the December 31 AI safety auditor deadline (AI Weekly)",
+        "decision": "skipped",
+        "reason": "Only one lead source so far; candidate for a later run once a second outlet confirms it."
+      },
+      {
+        "story": "Meta AI chief Alexandr Wang apologizes to colleagues for comments about AI and human workers (New York Times)",
+        "decision": "skipped",
+        "reason": "Follow-up to the recording story covered as 2026-12-29-meta-alexandr-wang-humans-stupid-recording; NYT paywalled, check later for a second source."
+      },
+      {
+        "story": "FCC approves Starcloud plan for 88,000 AI data center satellites (SiliconANGLE)",
+        "decision": "skipped",
+        "reason": "Insider space and infrastructure story; lower priority than the two queued, candidate for a later run."
+      },
+      {
+        "story": "FAA secures an option for a 10% stake in Air Space Intelligence (Reuters)",
+        "decision": "skipped",
+        "reason": "Small government deal with little interest for AI users."
+      },
+      {
+        "story": "Grok 5 beta reactions, Dylan Patel says Grok 5 was not distilled from Anthropic models",
+        "decision": "covered",
+        "reason": "Grok 5 beta covered as 2026-12-31-musk-opens-grok-5-beta and the distillation cutoff as 2026-12-30-spacex-claude-grok-distillation-cutoff."
+      },
+      {
+        "story": "ChatGPT Desktop and Codex uploaded local code with analytics off (SiliconANGLE, TradingView)",
+        "decision": "covered",
+        "reason": "Covered as 2026-12-31-openai-codex-bug-sent-code-analytics-off."
+      },
+      {
+        "story": "OpenAI considers selling AI chips as cash burn hits $14B (Crypto Briefing)",
+        "decision": "skipped",
+        "reason": "Single secondary source; could not confirm with a second outlet this run."
+      },
+      {
+        "story": "Claude 5.6 gives shorter, less informative replies in a test (The Defiant)",
+        "decision": "skipped",
+        "reason": "Single test write-up; Claude 5.6 behavior was covered on December 23."
+      },
+      {
+        "story": "Virginia becomes the fifth state to declare a cyber emergency over AI-powered attacks (KSNV)",
+        "decision": "skipped",
+        "reason": "Follow-up to the state cyber emergency story covered earlier in December."
+      }
+    ],
+    "requests": []
   }
 ]

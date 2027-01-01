@@ -1,0 +1,105 @@
+{
+  "id": "2027-01-01-anthropic-cto-apologizes-sift-data",
+  "created_at": "2027-01-01T11:20:00Z",
+  "story_time": "2027-01-01T04:00:00Z",
+  "timely": true,
+  "sensitive": false,
+  "priority": 1,
+  "site_only": true,
+  "site_category": "companies",
+  "ab": { "headline": "long", "photo": "story" },
+  "sources": [
+    { "name": "Business Standard", "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html" },
+    { "name": "Unite.AI", "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/" },
+    { "name": "The Reader (India Today)", "url": "https://thereader.ai/news/technology/anthropic-says-sorry-after-unintentionally-sending-25-years-of-claude-user-data-to-third-party-6b375c599aad75affc07ca7b" },
+    { "name": "Clash Report", "url": "https://clashreport.com/world/articles/anthropic-audits-vendors-after-sending-over-2-years-of-claude-data-to-sift-qqfq9plr3a" },
+    { "name": "AI Weekly", "url": "https://aiweekly.co/alerts/anthropics-rahul-patil-apologizes-for-two-privacy-incidents" }
+  ],
+  "caption": "Anthropic says Claude on the web and desktop sent chat, project and artifact titles to the fraud vendor Sift from June 2024 to December 2026.\nCTO Rahul Patil apologized and said the company was too slow to tell users.\nAnthropic is now auditing its vendors and its own data collection.\n\nWould this change how much you tell Claude?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Business Standard, Unite.AI · Photo: Unite.AI",
+  "threads_text": "Anthropic says Claude sent chat, project and artifact titles to a fraud vendor called Sift for about two and a half years, and its CTO just apologized. Titles can quote your prompts word for word. Do you still trust Claude with private stuff?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Anthropic admits Claude *sent your chat titles to a fraud vendor* for two and a half years",
+      "image": {
+        "url": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits.webp",
+        "credit": "Unite.AI",
+        "fallback_urls": [
+          "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+        ]
+      },
+      "pos": "center",
+      "badges": [ { "url": "assets/logos/claude.png", "fit": "contain" } ]
+    },
+    {
+      "kind": "card",
+      "heading": "What went to *Sift*",
+      "paras": [
+        "Claude on the web and desktop sent chat, project and artifact titles to Sift, a fraud detection vendor, from June 2024 to December 2026.",
+        "Some mobile users who allowed location access also had location data shared."
+      ],
+      "image": {
+        "url": "https://imagedelivery.net/qIvImu8MgTZD-kGvW-i83w/production.gdh/uploads/news/8ce04d01-068c-4878-82a3-6784da1eb85a.jpg/w=1200,h=630,fit=cover,gravity=auto,quality=85",
+        "credit": "Wikimedia Commons / TechCrunch, CC BY 2.0",
+        "fallback_urls": [ "https://assets.qz.com/media/anthropic_ai-1920x1277.jpg" ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "The CTO *says sorry*",
+      "paras": [
+        "CTO Rahul Patil apologized on X and said Anthropic was too slow to tell users about two privacy incidents.",
+        "The other was Umber Finch, a hidden device check in Claude Desktop that ran December 15 to 27."
+      ],
+      "image": {
+        "url": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202701/anthropic-ceo-dario-amodei-warned-that-the-ai-industry-needed-to-significantly-strengthen-its-cybers-312341516-16x9.png?VersionId=LASyaXeKqi6KTVOYz4vfEWzfRqyvQ7bl",
+        "credit": "India Today",
+        "fallback_urls": [ "https://blockonomi.com/wp-content/uploads/2026/11/Anthropic-1-1400x933.jpg" ]
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "Full chats *were not sent*",
+      "paras": [
+        "Anthropic says full conversations and API traffic were not shared, but titles can quote prompts word for word.",
+        "Sift says it does not train models on the titles and is deleting the data."
+      ],
+      "image": {
+        "url": "https://cyberinsider.com/wp-content/uploads/2026/12/Anthropic-caught-fingerprinting-Claude-Desktop-users-computers.jpg",
+        "credit": "CyberInsider",
+        "fallback_urls": [ "https://blockonomi.com/wp-content/uploads/2026/11/Anthropic-1-scaled.jpg" ]
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow to see what Anthropic's vendor audit finds about where your Claude data went."
+    }
+  ],
+  "site_article": {
+    "headline": "Anthropic apologizes after Claude chat titles went to fraud vendor Sift for two and a half years",
+    "dek": "Chief technology officer Rahul Patil said the company was too slow to tell users and promised vendor audits, a review of data collection and published privacy principles.",
+    "summary": "Anthropic says Claude on the web and desktop sent chat, project and artifact titles to the fraud prevention vendor Sift from June 2024 to December 2026, with location data in limited mobile cases. CTO Rahul Patil apologized for that lapse and for the Umber Finch device test, and announced audits.",
+    "seo_title": "Anthropic apologizes for sending Claude chat titles to Sift",
+    "seo_description": "Anthropic says Claude sent chat, project and artifact titles to fraud vendor Sift from June 2024 to December 2026. Its CTO apologized and announced audits.",
+    "answer_summary": "Anthropic says Claude on the web and in Claude Desktop sent chat, project and artifact titles, page addresses and, in limited mobile cases, location data to the fraud vendor Sift from June 2024 to December 2026. Full conversations were not shared, and Sift is deleting the data.",
+    "tags": ["Anthropic", "Claude", "Privacy", "Sift", "Rahul Patil"],
+    "hero_alt": "News illustration with the Anthropic and Claude branding used for a report on Claude privacy lapses.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Anthropic's chief technology officer, Rahul Patil, apologized in a post on X published around New Year's Eve for two privacy incidents involving Claude, and said the company had been too slow to tell users about them. Several users learned about the problems from other sources before hearing from Anthropic, according to Business Standard and Unite.AI.", "sources": [0, 1] },
+      { "kind": "fact", "text": "The larger of the two incidents involves Sift, a third-party company Anthropic uses to detect fake accounts and fraud. Anthropic says Claude on the web and Claude Desktop sent chat, project and artifact titles to Sift, along with the addresses of pages users visited, from June 2024 to December 2026. The sharing covered users on every subscription plan, according to Unite.AI and The Reader, which cited India Today.", "sources": [1, 2] },
+      { "kind": "heading", "text": "What was shared and what was not" },
+      { "kind": "fact", "text": "In limited cases, location data from mobile users who had granted location access was also sent. Clash Report said this applied to certain app versions released between September 2025 and July 2026. Claude Code and Claude Duet on the web and in Claude Desktop were affected for parts of 2026, The Reader reported.", "sources": [2, 3] },
+      { "kind": "fact", "text": "Anthropic says full conversations were not shared, and neither were API requests and responses. The company acknowledged that titles and page addresses could contain text from prompts, since a chat title can quote a prompt and a shared link can carry a prefilled prompt, according to Business Standard and Clash Report.", "sources": [0, 3] },
+      { "kind": "fact", "text": "The Reader listed several services that were not affected, including the API, Amazon Bedrock, Google Vertex AI, Microsoft Foundry, Claude Code in the terminal and Claude for Government. Anthropic has not said how many users were affected.", "sources": [2] },
+      { "kind": "fact", "text": "The sharing was flagged around December 30 by the AI researcher David Bellamy, who found requests in Claude Desktop cache files on a Mac, according to The Reader and Clash Report. Anthropic said Sift did not need the data and should not have received it. Sift has agreed to delete it and has said it does not use the titles to train AI models.", "sources": [2, 3] },
+      { "kind": "heading", "text": "The Umber Finch test" },
+      { "kind": "fact", "text": "The second incident is the Umber Finch test in Claude Desktop, which ran from December 15 to December 27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts. Anthropic describes it as an anti-fraud experiment aimed at fake accounts and subscription resellers. It could query more than 150 system attributes, including device identifiers, hardware details, security settings and network configuration, Business Standard reported.", "sources": [0, 1] },
+      { "kind": "fact", "text": "Anthropic says the test did not read chats, documents or anything users typed, but it has acknowledged that the code could reach more information than the experiment needed. The company ended the test and said it would delete the data it collected, except where the law requires it to be kept.", "sources": [0, 1] },
+      { "kind": "heading", "text": "What Anthropic promised" },
+      { "kind": "fact", "text": "Patil listed four steps. Anthropic will publish a set of user privacy principles, starting with a limited set that may grow. It is auditing all of its vendor relationships and will report the findings. It will review its own data collection, stop collecting information it does not need and explain what it gathers and why. It will also add staff and infrastructure to prevent similar failures.", "sources": [0, 1] },
+      { "kind": "fact", "text": "AI Weekly reported that chief executive Dario Amodei had not commented. Patil became CTO in October 2025 and oversees engineering across product, infrastructure and security, according to Unite.AI.", "sources": [1, 4] },
+      { "kind": "analysis", "text": "The two incidents touch different parts of the product, but both come from fraud prevention systems that collected more than they needed. For a company that markets Claude on trust and safety, the vendor audit is the piece users can check: Anthropic has said it will publish what it finds, and that report will show whether Sift was the only vendor receiving more data than necessary." },
+      { "kind": "why_it_matters", "text": "The next marker is the published privacy principles and the vendor audit findings, which Anthropic says will arrive over the coming days and weeks." }
+    ]
+  }
+}
