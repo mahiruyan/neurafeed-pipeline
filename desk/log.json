@@ -1992,5 +1992,67 @@
       }
     ],
     "requests": []
+  },
+  {
+    "run_at": "2027-01-01T20:02:53.849Z",
+    "summary": "14:52 run: no open links or requests; queued one site-only policy article (New York RAISE Act in force) and the Magnific AI guide (guide 2 of 6 today). Desk Instagram posting stays off.",
+    "considered": [
+      {
+        "story": "New York's RAISE Act takes effect: large AI labs must report critical safety incidents within 72 hours",
+        "source": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
+        "decision": "queued",
+        "job_id": "2027-01-01-new-york-raise-act-ai-law-takes-effect",
+        "priority": 2,
+        "reason": "US law in force from January 1 that covers OpenAI, Anthropic and others; site-only per the desk posting rule."
+      },
+      {
+        "story": "Guide: How to use Magnific AI to upscale images",
+        "source": "https://www.magnific.com/ai/docs/image-upscaler",
+        "decision": "queued",
+        "job_id": "2027-01-01-how-to-use-magnific-ai-guide",
+        "priority": 2,
+        "reason": "Next uncovered line in guides/plan.md."
+      },
+      {
+        "story": "China's draft AI law with rules for 'key AI' and extreme risks",
+        "source": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+        "decision": "skipped",
+        "reason": "Left for a later run; one policy article this run, and the New York law affects US readers directly."
+      },
+      {
+        "story": "Meta AI chief apologizes for calling people stupid in leaked audio",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-29-meta-alexandr-wang-humans-stupid-recording."
+      },
+      {
+        "story": "Anthropic sent chat titles and location data to Sift (The Verge and others)",
+        "source": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "decision": "covered",
+        "reason": "Already covered as 2027-01-01-anthropic-cto-apologizes-sift-data."
+      },
+      {
+        "story": "Grok 5 beta tops research benchmark, terms ban building rivals",
+        "source": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+        "decision": "covered",
+        "reason": "Already covered as 2026-12-31-musk-opens-grok-5-beta."
+      },
+      {
+        "story": "OpenAI schedules January 14 shutdown for nine API model IDs",
+        "decision": "skipped",
+        "reason": "Developer-only change with little interest for general readers."
+      },
+      {
+        "story": "Pope Leo XIV urges cooperation over an AI arms race on World Day of Peace",
+        "decision": "skipped",
+        "reason": "Statement without concrete news; lower priority than the New York law."
+      },
+      {
+        "story": "River-1-Base, a 2.66 trillion parameter open-weight model",
+        "source": "https://river.ai/river-1-base",
+        "decision": "skipped",
+        "reason": "Could not confirm with an independent news source this run."
+      }
+    ],
+    "requests": []
   }
 ]
