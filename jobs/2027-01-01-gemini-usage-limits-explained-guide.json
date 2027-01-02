@@ -1,0 +1,108 @@
+{
+  "id": "2027-01-01-gemini-usage-limits-explained-guide",
+  "format": "utility",
+  "site_only": true,
+  "created_at": "2027-01-02T02:25:00Z",
+  "story_time": "2027-01-02T02:25:00Z",
+  "timely": false,
+  "sensitive": false,
+  "priority": 2,
+  "site_category": "free-tools",
+  "sources": [
+    { "name": "Gemini Apps Help: limits and upgrades", "url": "https://support.google.com/gemini/answer/16275805" },
+    { "name": "9to5Google", "url": "https://9to5google.com/2026/05/28/gemini-new-usage-limits/" }
+  ],
+  "caption": "Gemini does have a limit, and it is not a simple message count.\nUsage is measured by compute, refreshes every 5 hours and stops at a weekly cap. Paid plans get 2x to 20x more.\nThe full guide is on neurafeedai.com.\n\nHave you ever hit the Gemini limit in the middle of a task?\n\nEvery day: what happened in AI, in 60 seconds.\nFollow @neurafeed.ai for daily AI news.\n\nSource: Google Gemini Help · Photo: 9to5Google",
+  "threads_text": "Gemini's limit is not a message count anymore: it measures compute, refreshes every 5 hours and stops at a weekly cap. One long chat with big files can burn more than dozens of quick questions. Did you know Gemini worked like this?",
+  "slides": [
+    {
+      "kind": "cover",
+      "headline": "Gemini usage limits explained: *what each Google AI plan gets*",
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-app-2.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fallback_urls": ["https://9to5google.com/wp-content/uploads/sites/4/2026/05/gemini-app-2.jpg"]
+      },
+      "pos": "center"
+    },
+    {
+      "kind": "card",
+      "heading": "1. It counts *compute*, not messages",
+      "paras": [
+        "Google measures how complex a prompt is, which model and tools it uses and how long the chat is.",
+        "Limits refresh every 5 hours until you reach a weekly cap."
+      ],
+      "image": {
+        "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_SS.max-1440x810.png",
+        "credit": "Google"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "2. Paid plans get *2x to 20x*",
+      "paras": [
+        "AI Plus gets 2x the standard limit and AI Pro gets 4x. AI Ultra gets 5x or 20x the Pro limit, depending on the plan.",
+        "Pro and Ultra get a 1 million token context window."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2025/02/Gemini-Utilities.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google",
+        "fit": "contain"
+      }
+    },
+    {
+      "kind": "card",
+      "heading": "3. Check it in *Settings*",
+      "paras": [
+        "Go to Settings, then Usage Limits, on the web or in the app. Gemini warns you near the limit.",
+        "At the limit you can switch to Flash-Lite, wait for the refresh or upgrade."
+      ],
+      "image": {
+        "url": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/Gemini-4-Carbon-cover.jpg?quality=82&strip=all&w=1600",
+        "credit": "9to5Google"
+      }
+    },
+    {
+      "kind": "cta",
+      "hook": "Follow for more plain answers on how the AI apps you pay for really work."
+    }
+  ],
+  "site_article": {
+    "kind": "guide",
+    "headline": "Gemini usage limits explained: what each Google AI plan gets and how to check yours",
+    "dek": "Gemini no longer counts messages. It measures compute, refreshes every five hours and stops at a weekly cap. Here is what free, AI Plus, AI Pro and AI Ultra get, what burns through the limit and what to do when you hit it.",
+    "summary": "Gemini's usage limits are based on compute: how complex a prompt is, which models and features it uses and how long the chat is. Limits refresh every five hours until a weekly cap is reached, and paid Google AI plans get from two to twenty times more than the standard limit.",
+    "seo_title": "Gemini usage limits explained: what each plan gets",
+    "seo_description": "Gemini usage limits explained: how the 5-hour refresh and weekly cap work, what free, AI Plus, AI Pro and Ultra get, and how to check your usage in Settings.",
+    "answer_summary": "Yes, Gemini has a limit. It is measured in compute rather than messages, refreshes every five hours until you reach a weekly cap, and is larger on paid plans: AI Plus gets 2x the standard limit, AI Pro 4x, and AI Ultra 5x or 20x the AI Pro limit. You can see your usage under Settings, then Usage Limits.",
+    "tags": ["Gemini", "Google AI Pro", "Google AI Ultra", "Usage limits", "How to"],
+    "hero_alt": "The Gemini app open on a smartphone screen.",
+    "paragraphs": [
+      { "kind": "fact", "text": "Gemini usage limits are not a fixed number of messages any more. Google measures how much compute you use, refreshes your allowance every five hours and stops you at a weekly limit. If you pay for a Google AI plan, you get a bigger allowance, from two times the standard limit on AI Plus up to twenty times the AI Pro limit on the top AI Ultra plan.", "sources": [0] },
+      { "kind": "fact", "text": "Google moved the Gemini app to this compute based system at I/O 2026, according to 9to5Google. The idea is simple: a quick question costs very little, and a long chat full of large files costs a lot. So the number of prompts you get depends on what you ask, not on a counter.", "sources": [1] },
+      { "kind": "heading", "text": "How Gemini usage limits work" },
+      { "kind": "fact", "text": "Google's help page lists three things that decide how much of your limit a prompt uses: how complex the prompt is, which models and features it uses, and how long the conversation is. The limit refreshes every five hours. Once you reach the weekly limit, the five hour refresh stops helping until the week resets.", "sources": [0] },
+      { "kind": "fact", "text": "Google also gives a rough guide to cost. A simple chat uses very little. Ongoing conversations, analysis of large files and Deep Research sit in the medium to high range. Video generation uses the most.", "sources": [0] },
+      { "kind": "fact", "text": "Two details from the launch are worth knowing. Google said a request that fails is not charged against your quota, and it said it would cap how much quota a single prompt can use, after complex prompts with large files drained limits quickly, according to 9to5Google.", "sources": [1] },
+      { "kind": "heading", "text": "What each Google AI plan gets" },
+      { "kind": "fact", "text": "Without a paid plan you get the standard limit and a 32,000 token context window, which is how much text Gemini can hold in one chat. Some features are not available at all without a plan, including video generation, scheduled actions and the daily brief, and Deep Research may be unavailable during high demand.", "sources": [0] },
+      { "kind": "fact", "text": "Google AI Plus gets two times the standard limit, a 128,000 token context window and priority access to some new features. Google AI Pro gets four times the standard limit and a context window of 1 million tokens.", "sources": [0] },
+      { "kind": "fact", "text": "Google AI Ultra gets either five or twenty times the AI Pro limit, depending on which Ultra subscription you have, plus the same 1 million token context window as Pro.", "sources": [0] },
+      { "kind": "analysis", "text": "The context window matters as much as the limit. On the free tier, a long document or a long chat can fall out of Gemini's memory long before you run out of usage. If you mostly work with big files, Pro's larger window is the real upgrade, not the extra prompts." },
+      { "kind": "heading", "text": "How to check your Gemini usage" },
+      { "kind": "step", "title": "1. Open Settings", "text": "On the web or in the Gemini mobile app, open Settings." },
+      { "kind": "step", "title": "2. Go to Usage Limits", "text": "Open Usage Limits to see how much of your allowance you have used. Google says Gemini also warns you when you get close to a limit." },
+      { "kind": "step", "title": "3. Note the refresh time", "text": "When you hit a limit, Gemini shows when it refreshes. If it is the five hour limit, the wait is short. If it is the weekly limit, it is longer." },
+      { "kind": "heading", "text": "What to do when you hit the limit" },
+      { "kind": "fact", "text": "Google lists three options for subscribers: keep going with the lighter Flash-Lite model, upgrade to a bigger plan, or wait for the refresh. AI Pro and AI Ultra subscribers can also buy AI credits to keep using heavier models. Those credits are charged at standard API pricing for the model and the complexity of the request.", "sources": [0] },
+      { "kind": "fact", "text": "When Google launched the system, it said Flash-Lite prompts were free and did not count against the quota, and that Gemini remembers the model you pick unless you change it yourself or hit a cap that switches you to a lighter model automatically, according to 9to5Google.", "sources": [1] },
+      { "kind": "heading", "text": "How to make your Gemini limit last longer" },
+      { "kind": "tip", "text": "Start a new chat for a new topic. Chat length is one of the things Google counts, so a conversation that has run all day costs more with every new message." },
+      { "kind": "prompt", "title": "Prompt: Carry a long chat into a fresh one", "text": "Summarize this conversation so I can continue it in a new chat. Include: the goal, the decisions we made, the facts and numbers we rely on, and the open questions. Keep it under 200 words." },
+      { "kind": "tip", "text": "Save Deep Research and video generation for when you need them. Google puts Deep Research in the medium to high cost range and video at the top, so a few of those can use more than a day of normal chat." },
+      { "kind": "tip", "text": "Use the lighter model for easy work. Rewording an email or answering a quick question does not need the heaviest model, and Flash-Lite is the option Google offers when you are near the limit." },
+      { "kind": "tip", "text": "Attach only the part of a file you need. Large file analysis is one of the heavier tasks, so paste the relevant pages instead of a whole report when you can." },
+      { "kind": "analysis", "text": "The weak spot of this system is predictability. A message counter tells you exactly how many prompts you have left. A compute budget does not, and Google says the limits can change without notice. If you rely on Gemini for work, check the Usage Limits page before a big task, not in the middle of it." }
+    ]
+  }
+}
